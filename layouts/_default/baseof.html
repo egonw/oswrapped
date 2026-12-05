@@ -7,11 +7,15 @@
 {{ partial "head-meta.html" . }}
   <meta name="color-scheme" content="dark light">
   <script>
-    // Day or night: the visitor's choice, else night. Set before the page paints.
+    // Day or night, set before the page paints: the visitor's choice with the
+    // button, else the browser's light or dark preference, else night.
     (function () {
       var t = null;
       try { t = localStorage.getItem("theme"); } catch (e) {}
-      if (t !== "day" && t !== "night") t = "night";
+      if (t !== "day" && t !== "night") {
+        t = matchMedia("(prefers-color-scheme: light)").matches ? "day"
+          : matchMedia("(prefers-color-scheme: dark)").matches ? "night" : "night";
+      }
       document.documentElement.dataset.theme = t;
     })();
   </script>
