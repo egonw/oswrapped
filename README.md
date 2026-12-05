@@ -86,3 +86,11 @@ hand (Actions > "Make wraps and deploy" > Run workflow, with optional ORCID,
 force and year). It runs `make wraps`, commits new wraps, builds the site and
 deploys it to GitHub Pages (Settings > Pages > Source = "GitHub Actions").
 Set `baseURL` in `hugo.toml` if the site is not built by the workflow.
+
+License
+-------
+
+The code of Open Science Wrapped (the scripts, templates, styles and
+workflows) is free software under the GNU Affero General Public License,
+version 3 (AGPL-3.0); see [LICENSE.md](LICENSE.md). The figures in the wraps
+come from the open sources named on each page, under their own terms.
