@@ -1,0 +1,70 @@
+{{ define "main" }}
+{{- /* Shown by GitHub Pages for every address on the site that does not exist.
+       A script reads the address: when it holds an ORCID, the page says there is
+       no wrap for it (yet), links to its wraps of other years, and fills in the
+       ORCID in the request form. */ -}}
+<section class="hero">
+  <p class="kicker">404</p>
+  <h1 id="nf-title">Page not found</h1>
+  <p class="lede" id="nf-text">There is no page at this address. Have a look at the <a href="{{ site.Home.RelPermalink }}">wraps there are</a>, or ask for your own below.</p>
+  <p class="lede" id="nf-other" hidden></p>
+</section>
+
+{{ partial "request.html" . }}
+
+{{- /* The wraps there are: ORCID → list of [year, address]. */ -}}
+{{ $wraps := dict }}
+{{ range where site.RegularPages "Section" "wraps" }}
+  {{ $wraps = merge $wraps (dict .Params.orcid ((index $wraps .Params.orcid | default slice) | append (slice (slice .Params.year .RelPermalink)))) }}
+{{ end }}
+<script>
+(function () {
+  var wraps = {{ $wraps | jsonify | safeJS }};
+  var form = {{ printf "%s/issues/new?template=wrap-request.yml" site.Params.repo }};
+  var m = decodeURIComponent(location.pathname).match(/(\d{4}-\d{4}-\d{4}-\d{3}[\dX])/i);
+  var y = location.pathname.match(/\/wraps\/(\d{4})\//);
+  if (!m) return;
+  var orcid = m[1].toUpperCase();
+  var year = y ? y[1] : null;
+
+  // ORCID check digit (ISO 7064 MOD 11-2) over the first 15 digits.
+  function valid(id) {
+    var digits = id.replace(/-/g, ""), total = 0;
+    for (var i = 0; i < 15; i++) total = (total + parseInt(digits[i], 10)) * 2;
+    var check = (12 - total % 11) % 11;
+    return digits[15] === (check === 10 ? "X" : String(check));
+  }
+  function el(id) { return document.getElementById(id); }
+  function link(href, text) { var a = document.createElement("a"); a.href = href; a.textContent = text; return a; }
+
+  var title = el("nf-title"), text = el("nf-text"), other = el("nf-other");
+  if (!valid(orcid)) {
+    title.textContent = "Not a valid ORCID";
+    text.textContent = orcid + " is not a valid ORCID iD: its last character does not match the others. "
+      + "Check the address for a typing error, or look up your ORCID iD at orcid.org.";
+    return;
+  }
+  title.textContent = "No Open Science Wrapped" + (year ? " " + year : "") + " yet";
+  text.textContent = "";
+  text.append("There is no wrap" + (year ? " for " + year : "") + " for ORCID ",
+              link("https://orcid.org/" + orcid, orcid),
+              ". Is this your ORCID? Ask for your wrap with the form below: your ORCID is filled in already.");
+  var others = (wraps[orcid] || []).filter(function (w) { return String(w[0]) !== year; });
+  if (others.length) {
+    other.hidden = false;
+    other.append("This ORCID does have a wrap for ");
+    others.forEach(function (w, i) {
+      if (i) other.append(i === others.length - 1 ? " and " : ", ");
+      other.append(link(w[1], String(w[0])));
+    });
+    other.append(".");
+  }
+  var url = form + "&orcid=" + encodeURIComponent(orcid)
+    + "&title=" + encodeURIComponent("Wrap request: " + orcid);
+  document.querySelectorAll(".request-link").forEach(function (a) {
+    a.href = url;
+    a.textContent = "Request the wrap of " + orcid;
+  });
+})();
+</script>
+{{ end }}

@@ -33,7 +33,11 @@
   {{- $person = dict "@type" "Person" "name" .name "identifier" (printf "https://orcid.org/%s" .orcid) "sameAs" $same -}}
 {{- end }}
   <meta name="description" content="{{ $desc }}">
+{{- if eq .Kind "404" }}
+  <meta name="robots" content="noindex">
+{{- else }}
   <link rel="canonical" href="{{ .Permalink }}">
+{{- end }}
   <meta name="theme-color" content="#02061a">
   <link rel="icon" href="{{ "favicon.svg" | relURL }}" type="image/svg+xml">
   <meta property="og:site_name" content="{{ site.Title }}">

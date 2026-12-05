@@ -1,0 +1,19 @@
+{{- /* How to ask for a wrap, with the button to the GitHub issue form.
+       Used on the home page and the 404 page; on the latter, a script fills
+       in the ORCID from the address (the class request-link). */ -}}
+<section class="block request">
+  <h2>Get your own Open Science Wrapped</h2>
+  <p>Would you like a wrap of your year in open science too? All you need is an
+  <a href="https://orcid.org/">ORCID</a> iD. Fill in the short form on GitHub, and once your ORCID
+  is added, your page is made from open sources:</p>
+  <ul>
+    <li><b>open access publishing:</b> CC-BY journal articles, preprints, citations and open peer review, from OpenAlex and Crossref;</li>
+    <li><b>open data and software:</b> openly licensed datasets and software releases, from DataCite and Zenodo;</li>
+    <li><b>presentations, posters and nanopublications:</b> from Zenodo and the nanopublication network;</li>
+    <li><b>open social media:</b> your accounts on Mastodon, PeerTube and Bluesky, found through Wikidata and your ORCID record.</li>
+  </ul>
+  <p>The more complete your ORCID record and your Wikidata item are, the more complete your wrap will be.
+  A wrap is made once; it is not changed afterwards unless it is remade on purpose.</p>
+  <p><a class="button request-link" href="{{ site.Params.repo }}/issues/new?template=wrap-request.yml">Request my wrap</a>
+  <span class="muted">You need a GitHub account to fill in the form.</span></p>
+</section>
