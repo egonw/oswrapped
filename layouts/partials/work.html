@@ -1,0 +1,2 @@
+{{- /* One work: dict with title, doi, venue, year */ -}}
+<a href="{{ with .doi }}https://doi.org/{{ . }}{{ else }}{{ .openalex }}{{ end }}">{{ .title | plainify }}</a>{{ with .venue }} <span class="venue">{{ . }}</span>{{ end }}

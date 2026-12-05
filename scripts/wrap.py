@@ -1,0 +1,599 @@
+#!/usr/bin/env python3
+"""Collect the "Open Science Wrapped" figures of one or more ORCIDs for a year.
+
+For each ORCID this writes two files:
+
+  data/wraps/<year>/<orcid>.json    the figures, read by Hugo
+  content/wraps/<year>/<orcid>.md   a stub page that Hugo renders with them
+
+A wrap that already exists is left alone, unless --force is given.
+
+Usage:
+  scripts/wrap.py [--year 2026] [--force] ORCID [ORCID ...]
+  scripts/wrap.py [--year 2026] [--force] --file ORCID.txt
+
+Environment variables (all optional):
+  OPENALEX_KEY     OpenAlex API key, for a larger daily budget
+  CONTACT_EMAIL    contact address for the OpenAlex and Crossref polite pools
+  WRAP_CACHE_DIR   where web service answers are cached (default: .cache)
+"""
+
+import argparse
+import datetime
+import hashlib
+import json
+import os
+import re
+import sys
+import time
+from collections import Counter
+from pathlib import Path
+from urllib.parse import quote, urlparse
+
+import requests
+
+ROOT = Path(__file__).resolve().parent.parent
+CACHE_DIR = Path(os.environ.get("WRAP_CACHE_DIR", ROOT / ".cache"))
+CACHE_HOURS = 24
+ORCID_RE = re.compile(r"^\d{4}-\d{4}-\d{4}-\d{3}[\dX]$")
+USER_AGENT = "OpenScienceWrapped/0.1 (+https://github.com/)"
+if os.environ.get("CONTACT_EMAIL"):
+    USER_AGENT += f" mailto:{os.environ['CONTACT_EMAIL']}"
+
+session = requests.Session()
+session.headers["User-Agent"] = USER_AGENT
+
+
+def log(*args):
+    print(*args, file=sys.stderr)
+
+
+# ---------------------------------------------------------------- web access
+
+
+def get_json(url, params=None, headers=None, cache=True):
+    """GET a JSON document, with a disk cache. Returns None on 404."""
+    key_src = url + json.dumps(params or {}, sort_keys=True)
+    path = CACHE_DIR / (hashlib.sha256(key_src.encode()).hexdigest() + ".json")
+    if cache and path.exists() and time.time() - path.stat().st_mtime < CACHE_HOURS * 3600:
+        return json.loads(path.read_text())
+    for attempt in range(4):
+        resp = session.get(url, params=params, headers=headers or {}, timeout=60)
+        if resp.status_code == 429 or resp.status_code >= 500:
+            time.sleep(2 ** attempt * 2)
+            continue
+        break
+    if resp.status_code == 404:
+        data = None
+    else:
+        resp.raise_for_status()
+        data = resp.json()
+    if cache:
+        CACHE_DIR.mkdir(parents=True, exist_ok=True)
+        path.write_text(json.dumps(data))
+    return data
+
+
+# ---------------------------------------------------------------- OpenAlex
+
+OPENALEX = "https://api.openalex.org/works"
+OA_FIELDS = ("id,doi,title,type,publication_year,cited_by_count,counts_by_year,"
+             "primary_location,open_access")
+
+
+def openalex_works(orcid):
+    """All works of an ORCID in OpenAlex (page paging: cursor paging needs a key)."""
+    params = {"filter": f"author.orcid:{orcid}", "per_page": 200,
+              "select": OA_FIELDS, "page": 1}
+    if os.environ.get("OPENALEX_KEY"):
+        params["api_key"] = os.environ["OPENALEX_KEY"]
+    if os.environ.get("CONTACT_EMAIL"):
+        params["mailto"] = os.environ["CONTACT_EMAIL"]
+    works = []
+    while True:
+        data = get_json(OPENALEX, params)
+        if not data:
+            break
+        works.extend(data["results"])
+        if not data["results"] or len(works) >= min(data["meta"].get("count", 0), 10000):
+            break
+        params = dict(params, page=params["page"] + 1)
+    return works
+
+
+def work_summary(w, cites=None):
+    loc = w.get("primary_location") or {}
+    src = loc.get("source") or {}
+    out = {
+        "title": w.get("title") or "(untitled)",
+        "doi": (w.get("doi") or "").replace("https://doi.org/", "") or None,
+        "openalex": w["id"],
+        "venue": src.get("display_name"),
+        "year": w.get("publication_year"),
+        "license": loc.get("license"),
+    }
+    if cites is not None:
+        out["citations"] = cites
+    return out
+
+
+def cites_in(w, year):
+    for c in w.get("counts_by_year") or []:
+        if c.get("year") == year:
+            return c.get("cited_by_count", 0)
+    return 0
+
+
+def dedupe(works):
+    """OpenAlex sometimes has a work twice (for example two DOIs of one
+    preprint): keep one work per normalised title."""
+    seen, out = set(), []
+    for w in works:
+        key = re.sub(r"\W+", " ", (w.get("title") or w["id"]).lower()).strip()
+        if key not in seen:
+            seen.add(key)
+            out.append(w)
+    return out
+
+
+def articles_section(works, year):
+    """Section A: journal articles, preprints, citations in the year."""
+    in_year = dedupe([w for w in works if w.get("publication_year") == year])
+
+    def source_type(w):
+        return ((w.get("primary_location") or {}).get("source") or {}).get("type")
+
+    journal = [w for w in in_year
+               if w.get("type") in ("article", "review") and source_type(w) == "journal"]
+    cc_by = [w for w in journal
+             if ((w.get("primary_location") or {}).get("license") or "") == "cc-by"]
+    preprints = [w for w in in_year if w.get("type") == "preprint"]
+    oa_status = Counter((w.get("open_access") or {}).get("oa_status") or "unknown"
+                        for w in journal)
+
+    ranked = sorted(works, key=lambda w: cites_in(w, year), reverse=True)
+    top = [work_summary(w, cites_in(w, year)) for w in ranked[:5] if cites_in(w, year) > 0]
+
+    return {
+        "works_total": len(in_year),
+        "journal_articles": len(journal),
+        "cc_by_journal_articles": len(cc_by),
+        "cc_by_list": [work_summary(w) for w in cc_by],
+        "oa_status": dict(oa_status.most_common()),
+        "preprints": len(preprints),
+        "preprint_list": [work_summary(w) for w in preprints],
+        "citations_in_year": sum(cites_in(w, year) for w in works),
+        "most_cited_in_year": top,
+    }
+
+
+# ---------------------------------------------------------------- peer review
+
+
+def crossref_reviews(orcid, year):
+    """Open peer reviews registered at Crossref with the reviewer's ORCID."""
+    params = {"filter": f"type:peer-review,orcid:{orcid}", "rows": 1000,
+              "select": "DOI,title,publisher,created,relation"}
+    if os.environ.get("CONTACT_EMAIL"):
+        params["mailto"] = os.environ["CONTACT_EMAIL"]
+    data = get_json("https://api.crossref.org/works", params) or {}
+    items = (data.get("message") or {}).get("items", [])
+    out = []
+    for it in items:
+        created = (it.get("created") or {}).get("date-parts", [[None]])[0][0]
+        if created != year:
+            continue
+        reviewed = [r.get("id") for r in (it.get("relation") or {}).get("is-review-of", [])]
+        out.append({"doi": it["DOI"], "title": (it.get("title") or [""])[0],
+                    "publisher": it.get("publisher"), "review_of": reviewed})
+    return {"total_all_years": len(items), "in_year": out}
+
+
+def orcid_reviews(orcid, year):
+    """Peer review records in the ORCID record (mostly not open reviews)."""
+    data = get_json(f"https://pub.orcid.org/v3.0/{orcid}/peer-reviews",
+                    headers={"Accept": "application/json"}) or {}
+    total, in_year = 0, 0
+    for group in data.get("group", []):
+        for sub in group.get("peer-review-group", []):
+            for r in sub.get("peer-review-summary", []):
+                total += 1
+                y = ((r.get("completion-date") or {}).get("year") or {}).get("value")
+                if y and int(y) == year:
+                    in_year += 1
+    return {"total_all_years": total, "in_year": in_year}
+
+
+# ---------------------------------------------------------------- DataCite
+
+DATACITE = "https://api.datacite.org/dois"
+
+
+def datacite_records(orcid, year):
+    params = {"query": f'creators.nameIdentifiers.nameIdentifier:"https://orcid.org/{orcid}"',
+              "published": str(year), "page[size]": 500,
+              "fields[dois]": "doi,types,titles,rightsList,viewCount,downloadCount,"
+                              "citationCount,publisher,relatedIdentifiers,publicationYear"}
+    recs = []
+    url = DATACITE
+    while url:
+        data = get_json(url, params) or {}
+        recs.extend(data.get("data", []))
+        url = (data.get("links") or {}).get("next")
+        params = None
+    return recs
+
+
+def datasets_section(orcid, year):
+    """Section B: datasets and software, via DataCite."""
+    recs = {r["attributes"]["doi"].lower(): r["attributes"] for r in datacite_records(orcid, year)}
+    # Merge versions into the record they are a version of (figshare .vN, Zenodo).
+    merged = {}
+    for doi, a in recs.items():
+        target = doi
+        for rel in a.get("relatedIdentifiers") or []:
+            if rel.get("relationType") in ("IsVersionOf", "IsIdenticalTo") \
+                    and (rel.get("relatedIdentifier") or "").lower() in recs:
+                target = rel["relatedIdentifier"].lower()
+                break
+        m = merged.setdefault(target, {"doi": target, "attrs": recs[target],
+                                       "views": 0, "downloads": 0, "citations": 0})
+        m["views"] += a.get("viewCount") or 0
+        m["downloads"] += a.get("downloadCount") or 0
+        m["citations"] += a.get("citationCount") or 0
+
+    def entry(m):
+        a = m["attrs"]
+        lic = [r.get("rightsIdentifier") for r in a.get("rightsList") or [] if r.get("rightsIdentifier")]
+        return {"doi": m["doi"], "title": ((a.get("titles") or [{}])[0]).get("title", "(untitled)"),
+                "type": (a.get("types") or {}).get("resourceTypeGeneral") or "Other",
+                "publisher": a.get("publisher"), "license": lic[0] if lic else None,
+                "views": m["views"], "downloads": m["downloads"], "citations": m["citations"]}
+
+    items = [entry(m) for m in merged.values()]
+    types = Counter(i["type"] for i in items)
+    data_like = [i for i in items if i["type"] in ("Dataset", "Software", "Collection", "Workflow")]
+    licenses = Counter(i["license"] or "none given" for i in data_like)
+    open_lic = sum(1 for i in data_like
+                   if i["license"] and re.match(r"^(cc-by|cc0|mit|apache|gpl|lgpl|bsd|odc|pddl)",
+                                                i["license"], re.I))
+    best = max(data_like, key=lambda i: (i["downloads"], i["views"]), default=None)
+    return {
+        "records_total": len(items),
+        "types": dict(types.most_common()),
+        "datasets": types.get("Dataset", 0),
+        "software": types.get("Software", 0),
+        "openly_licensed": open_lic,
+        "licenses": dict(licenses.most_common()),
+        "most_used": best if best and (best["downloads"] or best["views"]) else None,
+        "cited": [i for i in data_like if i["citations"]],
+        "list": sorted(data_like, key=lambda i: i["type"]),
+    }
+
+
+# ---------------------------------------------------------------- accounts
+
+
+def orcid_person(orcid):
+    return get_json(f"https://pub.orcid.org/v3.0/{orcid}/person",
+                    headers={"Accept": "application/json"}) or {}
+
+
+def wikidata_person(orcid):
+    query = f"""SELECT ?item ?itemLabel ?mastodon ?peertube ?bluesky ?fediverse WHERE {{
+  ?item wdt:P496 "{orcid}" .
+  OPTIONAL {{ ?item wdt:P4033 ?mastodon }}
+  OPTIONAL {{ ?item wdt:P12622 ?peertube }}
+  OPTIONAL {{ ?item wdt:P12361 ?bluesky }}
+  OPTIONAL {{ ?item wdt:P14793 ?fediverse }}
+  SERVICE wikibase:label {{ bd:serviceParam wikibase:language "en" }}
+}}"""
+    data = get_json("https://query.wikidata.org/sparql", {"query": query},
+                    headers={"Accept": "application/sparql-results+json"}) or {}
+    rows = (data.get("results") or {}).get("bindings", [])
+    out = {"item": None, "label": None, "mastodon": set(), "peertube": set(),
+           "bluesky": set(), "fediverse": set()}
+    for r in rows:
+        out["item"] = r["item"]["value"].rsplit("/", 1)[-1]
+        out["label"] = r.get("itemLabel", {}).get("value")
+        for k in ("mastodon", "peertube", "bluesky", "fediverse"):
+            if k in r:
+                out[k].add(r[k]["value"])
+    return out
+
+
+def handle_from_url(url):
+    """Turn a profile URL into (kind, handle), or None."""
+    u = urlparse(url.strip())
+    host, path = u.netloc.lower(), u.path.rstrip("/")
+    if host in ("bsky.app", "www.bsky.app"):
+        m = re.match(r"^/profile/([^/]+)$", path)
+        return ("bluesky", m.group(1)) if m else None
+    m = re.match(r"^/@([A-Za-z0-9_.-]+)$", path)
+    if m and host:
+        return ("fediverse", f"{m.group(1)}@{host}")
+    m = re.match(r"^/(?:a|c|accounts|video-channels)/([A-Za-z0-9_.-]+)(?:/videos)?$", path)
+    if m and host:
+        return ("peertube", f"{m.group(1)}@{host}")
+    return None
+
+
+def normalise_handle(h):
+    h = h.strip().lstrip("@")
+    if h.startswith("http"):
+        parsed = handle_from_url(h)
+        return parsed[1] if parsed else None
+    return h if "@" in h else None
+
+
+def find_accounts(orcid, wd):
+    """Collect account handles from Wikidata and the ORCID record."""
+    accounts = {"fediverse": {}, "peertube": {}, "bluesky": {}}
+
+    def add(kind, handle, source):
+        if not handle:
+            return
+        key = handle.lower()
+        accounts[kind].setdefault(key, {"handle": handle, "sources": []})
+        if source not in accounts[kind][key]["sources"]:
+            accounts[kind][key]["sources"].append(source)
+
+    for h in wd["mastodon"] | wd["fediverse"]:
+        add("fediverse", normalise_handle(h), "Wikidata")
+    for h in wd["peertube"]:
+        add("peertube", normalise_handle(h), "Wikidata")
+    for h in wd["bluesky"]:
+        add("bluesky", h.strip().lstrip("@"), "Wikidata")
+
+    person = orcid_person(orcid)
+    for ru in ((person.get("researcher-urls") or {}).get("researcher-url") or []):
+        parsed = handle_from_url((ru.get("url") or {}).get("value", ""))
+        if parsed:
+            add(parsed[0], parsed[1], "ORCID")
+    return accounts, person
+
+
+def iso_year(ts):
+    return int(ts[:4]) if ts else None
+
+
+def mastodon_stats(handle, year, max_pages=60):
+    """Posts in the year of a Mastodon-compatible account (Mastodon, Pixelfed, ...)."""
+    user, host = handle.rsplit("@", 1)
+    base = f"https://{host}/api/v1"
+    try:
+        acct = get_json(f"{base}/accounts/lookup", {"acct": user})
+    except (requests.RequestException, ValueError):
+        return None
+    if not acct or "id" not in acct:
+        return None
+    posts = boosts = replies = favs = reblogged = 0
+    best = None
+    params = {"limit": 40}
+    for _ in range(max_pages):
+        try:
+            page = get_json(f"{base}/accounts/{acct['id']}/statuses", params)
+        except (requests.RequestException, ValueError):
+            break
+        if not page:
+            break
+        done = False
+        for s in page:
+            y = iso_year(s.get("created_at"))
+            if y and y > year:
+                continue
+            if y and y < year:
+                if not s.get("pinned"):
+                    done = True
+                continue
+            if s.get("reblog"):
+                boosts += 1
+                continue
+            posts += 1
+            if s.get("in_reply_to_id"):
+                replies += 1
+            favs += s.get("favourites_count", 0)
+            reblogged += s.get("reblogs_count", 0)
+            score = s.get("favourites_count", 0) + s.get("reblogs_count", 0)
+            if best is None or score > best["score"]:
+                best = {"url": s.get("url"), "score": score,
+                        "favourites": s.get("favourites_count", 0),
+                        "boosts": s.get("reblogs_count", 0),
+                        "date": s.get("created_at", "")[:10],
+                        "text": re.sub(r"<[^>]+>", " ", s.get("content") or "").strip()[:280]}
+        if done:
+            break
+        params = {"limit": 40, "max_id": page[-1]["id"]}
+    return {"handle": handle, "url": acct.get("url"), "platform": "fediverse",
+            "followers": acct.get("followers_count"), "posts": posts, "replies": replies,
+            "boosts_made": boosts, "favourites_received": favs,
+            "boosts_received": reblogged, "top_post": best}
+
+
+def peertube_stats(handle, year):
+    name, host = handle.rsplit("@", 1)
+    out = {"handle": handle, "platform": "PeerTube", "videos": 0, "views": 0,
+           "url": f"https://{host}/a/{name}"}
+    for kind in ("accounts", "video-channels"):
+        try:
+            data = get_json(f"https://{host}/api/v1/{kind}/{name}/videos",
+                            {"count": 100, "sort": "-publishedAt"})
+        except (requests.RequestException, ValueError):
+            continue
+        if data and "data" in data:
+            vids = [v for v in data["data"] if iso_year(v.get("publishedAt")) == year]
+            out["videos"] = len(vids)
+            out["views"] = sum(v.get("views", 0) for v in vids)
+            if kind == "video-channels":
+                out["url"] = f"https://{host}/c/{name}"
+            return out
+    return None
+
+
+def bluesky_stats(handle, year, max_pages=40):
+    api = "https://public.api.bsky.app/xrpc"
+    try:
+        prof = get_json(f"{api}/app.bsky.actor.getProfile", {"actor": handle})
+    except (requests.RequestException, ValueError):
+        return None
+    if not prof or "did" not in prof:
+        return None
+    posts = reposts = likes = 0
+    best = None
+    params = {"actor": prof["did"], "limit": 100, "filter": "posts_with_replies"}
+    for _ in range(max_pages):
+        try:
+            page = get_json(f"{api}/app.bsky.feed.getAuthorFeed", params) or {}
+        except (requests.RequestException, ValueError):
+            break
+        feed = page.get("feed", [])
+        done = False
+        for item in feed:
+            post = item.get("post", {})
+            reason = item.get("reason")
+            if reason:  # a repost by this account, dated by when it was reposted
+                if iso_year(reason.get("indexedAt")) == year:
+                    reposts += 1
+                continue
+            y = iso_year((post.get("record") or {}).get("createdAt") or post.get("indexedAt"))
+            if y and y > year:
+                continue
+            if y and y < year:
+                done = True
+                continue
+            posts += 1
+            likes += post.get("likeCount", 0)
+            score = post.get("likeCount", 0) + post.get("repostCount", 0)
+            if best is None or score > best["score"]:
+                rkey = post.get("uri", "").rsplit("/", 1)[-1]
+                best = {"url": f"https://bsky.app/profile/{handle}/post/{rkey}", "score": score,
+                        "favourites": post.get("likeCount", 0),
+                        "boosts": post.get("repostCount", 0),
+                        "date": ((post.get("record") or {}).get("createdAt") or "")[:10],
+                        "text": ((post.get("record") or {}).get("text") or "")[:280]}
+        if done or not page.get("cursor"):
+            break
+        params = dict(params, cursor=page["cursor"])
+    return {"handle": handle, "platform": "Bluesky", "url": f"https://bsky.app/profile/{handle}",
+            "followers": prof.get("followersCount"), "posts": posts,
+            "favourites_received": likes, "boosts_made": reposts, "top_post": best,
+            "bridged": handle.endswith(".brid.gy")}
+
+
+def social_section(accounts, year):
+    out = []
+    for key, a in accounts["fediverse"].items():
+        s = mastodon_stats(a["handle"], year)
+        if s:
+            s["sources"] = a["sources"]
+            out.append(s)
+    for key, a in accounts["peertube"].items():
+        s = peertube_stats(a["handle"], year)
+        if s:
+            s["sources"] = a["sources"]
+            out.append(s)
+    for key, a in accounts["bluesky"].items():
+        s = bluesky_stats(a["handle"], year)
+        if s:
+            s["sources"] = a["sources"]
+            out.append(s)
+    # Bridged accounts (Bridgy Fed) mirror another account: not counted twice.
+    own = [a for a in out if not a.get("bridged")]
+    return {"accounts": out,
+            "posts_total": sum(a.get("posts", 0) for a in own),
+            "videos_total": sum(a.get("videos", 0) for a in out)}
+
+
+# ---------------------------------------------------------------- main
+
+
+def person_name(person, wd, orcid):
+    name = person.get("name") or {}
+    given = ((name.get("given-names") or {}).get("value") or "").strip()
+    family = ((name.get("family-name") or {}).get("value") or "").strip()
+    credit = ((name.get("credit-name") or {}).get("value") or "").strip()
+    return credit or " ".join(p for p in (given, family) if p) or wd.get("label") or orcid
+
+
+def make_wrap(orcid, year):
+    log(f"[{orcid}] Wikidata and ORCID")
+    wd = wikidata_person(orcid)
+    accounts, person = find_accounts(orcid, wd)
+    log(f"[{orcid}] OpenAlex")
+    works = openalex_works(orcid)
+    log(f"[{orcid}] Crossref and ORCID peer reviews")
+    reviews = {"crossref": crossref_reviews(orcid, year), "orcid": orcid_reviews(orcid, year)}
+    log(f"[{orcid}] DataCite")
+    data = datasets_section(orcid, year)
+    log(f"[{orcid}] Social media")
+    social = social_section(accounts, year)
+    return {
+        "orcid": orcid,
+        "year": year,
+        "name": person_name(person, wd, orcid),
+        "wikidata": wd["item"],
+        "generated": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d"),
+        "articles": articles_section(works, year),
+        "reviews": reviews,
+        "data": data,
+        "social": social,
+    }
+
+
+def read_orcids(path):
+    out = []
+    for line in Path(path).read_text().splitlines():
+        line = line.split("#", 1)[0].strip()
+        if line:
+            out.append(line.replace("https://orcid.org/", ""))
+    return out
+
+
+def main():
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("orcids", nargs="*")
+    ap.add_argument("--file", help="file with one ORCID per line")
+    ap.add_argument("--year", type=int, default=2026)
+    ap.add_argument("--force", action="store_true", help="replace wraps that already exist")
+    args = ap.parse_args()
+
+    orcids = list(args.orcids)
+    if args.file:
+        orcids += read_orcids(args.file)
+    if not orcids:
+        ap.error("give at least one ORCID, or --file")
+
+    failed = 0
+    for orcid in orcids:
+        if not ORCID_RE.match(orcid):
+            log(f"[{orcid}] not a valid ORCID, skipped")
+            failed += 1
+            continue
+        data_file = ROOT / "data" / "wraps" / str(args.year) / f"{orcid}.json"
+        page_file = ROOT / "content" / "wraps" / str(args.year) / f"{orcid}.md"
+        if data_file.exists() and not args.force:
+            log(f"[{orcid}] wrap for {args.year} exists, kept (use --force to replace)")
+        else:
+            try:
+                wrap = make_wrap(orcid, args.year)
+            except requests.RequestException as e:
+                log(f"[{orcid}] failed: {e}")
+                failed += 1
+                continue
+            data_file.parent.mkdir(parents=True, exist_ok=True)
+            data_file.write_text(json.dumps(wrap, indent=2, ensure_ascii=False) + "\n")
+            log(f"[{orcid}] written {data_file.relative_to(ROOT)}")
+            name = wrap["name"].replace('"', '\\"')
+            page_file.parent.mkdir(parents=True, exist_ok=True)
+            page_file.write_text(f'---\ntitle: "{name}"\norcid: "{orcid}"\nyear: {args.year}\n---\n')
+        if not page_file.exists():
+            # Data was kept but the stub page is missing: recreate it from the data.
+            wrap = json.loads(data_file.read_text())
+            name = wrap["name"].replace('"', '\\"')
+            page_file.parent.mkdir(parents=True, exist_ok=True)
+            page_file.write_text(f'---\ntitle: "{name}"\norcid: "{orcid}"\nyear: {args.year}\n---\n')
+    return 1 if failed else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

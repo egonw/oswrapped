@@ -1,0 +1,8 @@
+baseURL = "https://example.org/"
+locale = "en"
+title = "Open Science Wrapped"
+disableKinds = ["taxonomy", "term", "RSS", "sitemap"]
+
+[params]
+  year = 2026
+  description = "A year of open science, one researcher at a time: open access articles, preprints, open peer review, open data and open social media."

@@ -1,0 +1,47 @@
+Open Science Wrapped
+====================
+
+A Hugo website with a "Wrapped" page for each researcher in `ORCID.txt`
+(one ORCID per line). Each page has three sections — open access publishing,
+open data and software, open social media — and ends with the list of open
+sources the figures came from.
+
+Making wraps
+------------
+
+    make wraps                               # wraps that are missing, for all ORCIDs in ORCID.txt
+    make wrap ORCID=0000-0001-7542-0286      # one ORCID
+    make wraps FORCE=1                       # replace wraps that already exist
+    make wraps YEAR=2025                     # another year (default 2026)
+    make serve                               # preview at http://localhost:1313/
+    make build                               # write the site to public/
+
+`scripts/wrap.py` (Python 3, `requests`) writes the figures to
+`data/wraps/<year>/<orcid>.json` and a stub page to
+`content/wraps/<year>/<orcid>.md`. A wrap that exists is never changed unless
+`FORCE=1` is given, so the committed JSON is the record of that year.
+Web service answers are cached for a day in `.cache/` (`make clean-cache`).
+
+Optional environment variables: `OPENALEX_KEY` (a larger OpenAlex budget) and
+`CONTACT_EMAIL` (the polite pools of OpenAlex and Crossref).
+
+Sources
+-------
+
+* OpenAlex: works, CC-BY journal articles, preprints, open access status,
+  citations received in the year (`counts_by_year`)
+* Crossref: open peer reviews (type `peer-review`) with the reviewer's ORCID
+* ORCID: peer review records (shown, but not counted as open), name, profile links
+* DataCite: datasets, software, licences, views, downloads and citations
+* Wikidata: Mastodon address (P4033), Fediverse address (P14793), PeerTube
+  channel (P12622) and Bluesky handle (P12361)
+* Mastodon-compatible servers, PeerTube servers and the public Bluesky API
+
+GitHub Action
+-------------
+
+`.github/workflows/wrap.yml` runs on every push to `main`/`master` and by
+hand (Actions > "Make wraps and deploy" > Run workflow, with optional ORCID,
+force and year). It runs `make wraps`, commits new wraps, builds the site and
+deploys it to GitHub Pages (Settings > Pages > Source = "GitHub Actions").
+Set `baseURL` in `hugo.toml` if the site is not built by the workflow.

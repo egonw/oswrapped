@@ -1,0 +1,8 @@
+{{ define "main" }}
+<section class="hero">
+  <p class="kicker">{{ site.Params.year }}</p>
+  <h1>Open Science Wrapped</h1>
+  <p class="lede">{{ site.Params.description }}</p>
+</section>
+{{ partial "wraplist.html" . }}
+{{ end }}

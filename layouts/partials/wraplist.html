@@ -1,0 +1,16 @@
+{{ $pages := where site.RegularPages "Section" "wraps" }}
+{{ $years := slice }}
+{{ range $pages }}{{ $years = $years | append (printf "%v" .Params.year) }}{{ end }}
+{{ range sort (uniq $years) "value" "desc" }}
+{{ $year := . }}
+<section class="block">
+  <h2>{{ $year }}</h2>
+  <ul class="wraps">
+  {{ range sort (where $pages "Params.year" "eq" (int $year)) "Title" }}
+    <li><a href="{{ .RelPermalink }}">{{ .Title }}</a> <span class="orcid">{{ .Params.orcid }}</span></li>
+  {{ end }}
+  </ul>
+</section>
+{{ else }}
+<p>No wraps yet: add ORCIDs to <code>ORCID.txt</code> and run <code>make wraps</code>.</p>
+{{ end }}

@@ -1,0 +1,421 @@
+{
+  "orcid": "0000-0001-7542-0286",
+  "year": 2026,
+  "name": "Egon Willighagen",
+  "wikidata": "Q20895241",
+  "generated": "2026-12-05",
+  "articles": {
+    "works_total": 83,
+    "journal_articles": 9,
+    "cc_by_journal_articles": 8,
+    "cc_by_list": [
+      {
+        "title": "ToxTempAssistant: using large language models to standardise cell-based toxicological test method descriptions",
+        "doi": "10.1080/2833373x.2026.2638036",
+        "openalex": "https://openalex.org/W7150715962",
+        "venue": "Evidence-Based Toxicology",
+        "year": 2026,
+        "license": "cc-by"
+      },
+      {
+        "title": "pyBiodatafuse: extending interoperability of data using modular queries across biomedical resources",
+        "doi": "10.1093/bioinformatics/btag064",
+        "openalex": "https://openalex.org/W7129054759",
+        "venue": "Bioinformatics",
+        "year": 2026,
+        "license": "cc-by"
+      },
+      {
+        "title": "Outcomes and future activities of the ‘Pan-European network in Lipidomics and EpiLipidomics – EpiLipidNET’",
+        "doi": "10.1007/s11306-026-02396-7",
+        "openalex": "https://openalex.org/W7135031778",
+        "venue": "Metabolomics",
+        "year": 2026,
+        "license": "cc-by"
+      },
+      {
+        "title": "Promoting co-creation and flexibility in transdisciplinary research projects on alternatives - the agile approach of the virtual human platform for safety assessment project",
+        "doi": "10.1016/j.namjnl.2026.100154",
+        "openalex": "https://openalex.org/W7225449940",
+        "venue": "NAM journal.",
+        "year": 2026,
+        "license": "cc-by"
+      },
+      {
+        "title": "User-friendly transcriptomic data analysis with ArrayAnalysis",
+        "doi": "10.1186/s12864-026-13577-y",
+        "openalex": "https://openalex.org/W7169723049",
+        "venue": "BMC Genomics",
+        "year": 2026,
+        "license": "cc-by"
+      },
+      {
+        "title": "User-driven development and evaluation of an agentic framework for analysis of large pathway diagrams",
+        "doi": "10.1093/bioadv/vbag277",
+        "openalex": "https://openalex.org/W7214062598",
+        "venue": "Bioinformatics Advances",
+        "year": 2026,
+        "license": "cc-by"
+      },
+      {
+        "title": "AI-supported digital infrastructures in human health chemical risk assessment: recommendations from a joint VHP4Safety/ONTOX workshop",
+        "doi": "10.1007/s00204-026-04576-9",
+        "openalex": "https://openalex.org/W7239345166",
+        "venue": "Archives of Toxicology",
+        "year": 2026,
+        "license": "cc-by"
+      },
+      {
+        "title": "Semantic annotation of bioactivity data in PubChem using the Resource Description Framework (RDF) and standard ontologies",
+        "doi": "10.1186/s13321-026-01229-y",
+        "openalex": "https://openalex.org/W7242399552",
+        "venue": "Journal of Cheminformatics",
+        "year": 2026,
+        "license": "cc-by"
+      }
+    ],
+    "oa_status": {
+      "gold": 6,
+      "hybrid": 2,
+      "green": 1
+    },
+    "preprints": 8,
+    "preprint_list": [
+      {
+        "title": "INTOXICOM Workshop Report: Advancing FAIR toxicology research output across Europe: ELIXIR & FAIRsharing studies",
+        "doi": "10.37044/osf.io/64dfv_v1",
+        "openalex": "https://openalex.org/W7160328509",
+        "venue": "BioHackrXiv (OSF Preprints)",
+        "year": 2026,
+        "license": "cc-by"
+      },
+      {
+        "title": "INTOXICOM Workshop Report: Making toxicology tools more accessible and interoperable",
+        "doi": "10.37044/osf.io/u3fnh",
+        "openalex": "https://openalex.org/W7203735421",
+        "venue": "BioHackrXiv (OSF Preprints)",
+        "year": 2026,
+        "license": "cc-by"
+      },
+      {
+        "title": "PlantMetWiki: a FAIR knowledge graph for plant metabolic pathway cross-species representation and integration",
+        "doi": "10.64898/2026.07.22.733699",
+        "openalex": "https://openalex.org/W7171374821",
+        "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+        "year": 2026,
+        "license": "cc-by"
+      },
+      {
+        "title": "Limburg Open Science Communities",
+        "doi": null,
+        "openalex": "https://openalex.org/W7160365937",
+        "venue": "OSF Preprints (OSF Preprints)",
+        "year": 2026,
+        "license": null
+      },
+      {
+        "title": "BioHackrXiv: Creating a federated publishing platform",
+        "doi": "10.37044/osf.io/jh3m7_v1",
+        "openalex": "https://openalex.org/W7213975534",
+        "venue": "BioHackrXiv (OSF Preprints)",
+        "year": 2026,
+        "license": "cc-by"
+      },
+      {
+        "title": "Ontology-Driven Annotation of Key Events Enables Transcriptomics-Based Assessment of Adverse Outcome Pathway Networks",
+        "doi": "10.64898/2026.10.06.756965",
+        "openalex": "https://openalex.org/W7221584922",
+        "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+        "year": 2026,
+        "license": "cc-by-nc-nd"
+      },
+      {
+        "title": "BioHackrXiv: Hacking for better PDFs",
+        "doi": "10.37044/osf.io/vxgka",
+        "openalex": "https://openalex.org/W7221630303",
+        "venue": "BioHackrXiv (OSF Preprints)",
+        "year": 2026,
+        "license": "cc-by"
+      },
+      {
+        "title": "10 years of FAIR implementation in Toxicology",
+        "doi": "10.26434/chemrxiv.15013000/v1",
+        "openalex": "https://openalex.org/W7241628867",
+        "venue": "ChemRxiv",
+        "year": 2026,
+        "license": "cc-by"
+      }
+    ],
+    "citations_in_year": 2074,
+    "most_cited_in_year": [
+      {
+        "title": "Artificial intelligence for natural product drug discovery",
+        "doi": "10.1038/s41573-023-00774-7",
+        "openalex": "https://openalex.org/W4386607677",
+        "venue": "Nature Reviews Drug Discovery",
+        "year": 2023,
+        "license": null,
+        "citations": 298
+      },
+      {
+        "title": "WikiPathways 2024: next generation pathway database",
+        "doi": "10.1093/nar/gkad960",
+        "openalex": "https://openalex.org/W4388539880",
+        "venue": "Nucleic Acids Research",
+        "year": 2023,
+        "license": "cc-by",
+        "citations": 293
+      },
+      {
+        "title": "The LOTUS initiative for open knowledge management in natural products research",
+        "doi": "10.7554/elife.70780",
+        "openalex": "https://openalex.org/W4281658583",
+        "venue": "eLife",
+        "year": 2022,
+        "license": "cc-by",
+        "citations": 174
+      },
+      {
+        "title": "FAIR Principles: Interpretations and Implementation Considerations",
+        "doi": "10.1162/dint_r_00024",
+        "openalex": "https://openalex.org/W2988998130",
+        "venue": "Data Intelligence",
+        "year": 2019,
+        "license": "cc-by",
+        "citations": 145
+      },
+      {
+        "title": "WikiPathways: connecting communities",
+        "doi": "10.1093/nar/gkaa1024",
+        "openalex": "https://openalex.org/W3102147110",
+        "venue": "Nucleic Acids Research",
+        "year": 2020,
+        "license": "cc-by",
+        "citations": 98
+      }
+    ]
+  },
+  "reviews": {
+    "crossref": {
+      "total_all_years": 5,
+      "in_year": []
+    },
+    "orcid": {
+      "total_all_years": 8,
+      "in_year": 0
+    }
+  },
+  "data": {
+    "records_total": 12,
+    "types": {
+      "Dataset": 8,
+      "Poster": 2,
+      "Collection": 1,
+      "Text": 1
+    },
+    "datasets": 8,
+    "software": 0,
+    "openly_licensed": 4,
+    "licenses": {
+      "none given": 5,
+      "cc-by-4.0": 3,
+      "cc0-1.0": 1
+    },
+    "most_used": {
+      "doi": "10.6084/m9.figshare.30993322",
+      "title": "Metabolite BridgeDb ID Mapping Database (20260102)",
+      "type": "Dataset",
+      "publisher": "figshare",
+      "license": "cc0-1.0",
+      "views": 21,
+      "downloads": 8,
+      "citations": 0
+    },
+    "cited": [
+      {
+        "doi": "10.6084/m9.figshare.35214616",
+        "title": "Additional file 2 of Semantic annotation of bioactivity data in PubChem using the Resource Description Framework (RDF) and standard ontologies",
+        "type": "Dataset",
+        "publisher": "figshare",
+        "license": "cc-by-4.0",
+        "views": 0,
+        "downloads": 0,
+        "citations": 2
+      },
+      {
+        "doi": "10.6084/m9.figshare.35214613",
+        "title": "Additional file 1 of Semantic annotation of bioactivity data in PubChem using the Resource Description Framework (RDF) and standard ontologies",
+        "type": "Dataset",
+        "publisher": "figshare",
+        "license": "cc-by-4.0",
+        "views": 0,
+        "downloads": 0,
+        "citations": 2
+      }
+    ],
+    "list": [
+      {
+        "doi": "10.6084/m9.figshare.c.8884903",
+        "title": "Semantic annotation of bioactivity data in PubChem using the Resource Description Framework (RDF) and standard ontologies",
+        "type": "Collection",
+        "publisher": "figshare",
+        "license": "cc-by-4.0",
+        "views": 0,
+        "downloads": 0,
+        "citations": 0
+      },
+      {
+        "doi": "10.6084/m9.figshare.35214616",
+        "title": "Additional file 2 of Semantic annotation of bioactivity data in PubChem using the Resource Description Framework (RDF) and standard ontologies",
+        "type": "Dataset",
+        "publisher": "figshare",
+        "license": "cc-by-4.0",
+        "views": 0,
+        "downloads": 0,
+        "citations": 2
+      },
+      {
+        "doi": "10.6084/m9.figshare.35214613",
+        "title": "Additional file 1 of Semantic annotation of bioactivity data in PubChem using the Resource Description Framework (RDF) and standard ontologies",
+        "type": "Dataset",
+        "publisher": "figshare",
+        "license": "cc-by-4.0",
+        "views": 0,
+        "downloads": 0,
+        "citations": 2
+      },
+      {
+        "doi": "10.25504/fairsharing.522e02",
+        "title": "FAIRsharing record for: Cosmetic ingredient database",
+        "type": "Dataset",
+        "publisher": "FAIRsharing",
+        "license": null,
+        "views": 0,
+        "downloads": 0,
+        "citations": 0
+      },
+      {
+        "doi": "10.25504/fairsharing.44ce98",
+        "title": "FAIRsharing record for: Chemistry",
+        "type": "Dataset",
+        "publisher": "FAIRsharing",
+        "license": null,
+        "views": 0,
+        "downloads": 0,
+        "citations": 0
+      },
+      {
+        "doi": "10.25504/fairsharing.ff66e6",
+        "title": "FAIRsharing record for: Findable, Accessible, Interoperable, Reusable Environmental and Health Registry",
+        "type": "Dataset",
+        "publisher": "FAIRsharing",
+        "license": null,
+        "views": 0,
+        "downloads": 0,
+        "citations": 0
+      },
+      {
+        "doi": "10.25504/fairsharing.c7bb32",
+        "title": "FAIRsharing record for: Food and Feed Information Portal Database",
+        "type": "Dataset",
+        "publisher": "FAIRsharing",
+        "license": null,
+        "views": 0,
+        "downloads": 0,
+        "citations": 0
+      },
+      {
+        "doi": "10.25504/fairsharing.f37bb6",
+        "title": "FAIRsharing record for: Biocides in the environment ",
+        "type": "Dataset",
+        "publisher": "FAIRsharing",
+        "license": null,
+        "views": 0,
+        "downloads": 0,
+        "citations": 0
+      },
+      {
+        "doi": "10.6084/m9.figshare.30993322",
+        "title": "Metabolite BridgeDb ID Mapping Database (20260102)",
+        "type": "Dataset",
+        "publisher": "figshare",
+        "license": "cc0-1.0",
+        "views": 21,
+        "downloads": 8,
+        "citations": 0
+      }
+    ]
+  },
+  "social": {
+    "accounts": [
+      {
+        "handle": "egonw@social.edu.nl",
+        "url": "https://social.edu.nl/@egonw",
+        "platform": "fediverse",
+        "followers": 741,
+        "posts": 435,
+        "replies": 242,
+        "boosts_made": 540,
+        "favourites_received": 604,
+        "boosts_received": 412,
+        "top_post": {
+          "url": "https://social.edu.nl/@egonw/115954595299720952",
+          "score": 110,
+          "favourites": 58,
+          "boosts": 52,
+          "date": "2026-01-25",
+          "text": "btw, as a final note, I like to repeat my  # openscience   request to everyone, when you cite websites, please archive the website upon submission. See   https://  doi.org/10.59350/q8zfm-45s98     4/4"
+        },
+        "sources": [
+          "Wikidata",
+          "ORCID"
+        ]
+      },
+      {
+        "handle": "egonw.social.edu.nl.ap.brid.gy",
+        "platform": "Bluesky",
+        "url": "https://bsky.app/profile/egonw.social.edu.nl.ap.brid.gy",
+        "followers": 497,
+        "posts": 252,
+        "favourites_received": 106,
+        "boosts_made": 215,
+        "top_post": {
+          "url": "https://bsky.app/profile/egonw.social.edu.nl.ap.brid.gy/post/3mupqgi3alhc2",
+          "score": 10,
+          "favourites": 3,
+          "boosts": 7,
+          "date": "2026-09-04",
+          "text": "icymi: ChEBI is hiring a curator! \"Open Position: Chemistry Curator\" https://chembl.blogspot.com/2026/08/open-position-chemistry-curator.html\n\n#chemistry #openscience"
+        },
+        "bridged": true,
+        "sources": [
+          "Wikidata",
+          "ORCID"
+        ]
+      },
+      {
+        "handle": "egonw.mastodon.social.ap.brid.gy",
+        "platform": "Bluesky",
+        "url": "https://bsky.app/profile/egonw.mastodon.social.ap.brid.gy",
+        "followers": 877,
+        "posts": 809,
+        "favourites_received": 209,
+        "boosts_made": 787,
+        "top_post": {
+          "url": "https://bsky.app/profile/egonw.mastodon.social.ap.brid.gy/post/3mpntsoqpssl2",
+          "score": 19,
+          "favourites": 8,
+          "boosts": 11,
+          "date": "2026-07-02",
+          "text": "RE: https://digitalcourage.social/@echo_pbreyer/116849906752825989\n\nso ridiculous that after so many times it was rejected, they keep trying\n\nNo wonder citizen are loosing trust. I am."
+        },
+        "bridged": true,
+        "sources": [
+          "Wikidata"
+        ]
+      }
+    ],
+    "posts_total": 435,
+    "videos_total": 0
+  }
+}

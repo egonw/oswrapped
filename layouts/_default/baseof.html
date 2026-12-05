@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="{{ site.Language.Locale }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ if .IsHome }}{{ site.Title }}{{ else }}{{ .Title }} · {{ site.Title }}{{ end }}</title>
+  <meta name="description" content="{{ site.Params.description }}">
+  {{ with resources.Get "css/main.css" | minify | fingerprint }}<link rel="stylesheet" href="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}">{{ end }}
+</head>
+<body>
+  <header class="site"><a href="{{ "/" | relURL }}">Open Science <b>Wrapped</b></a></header>
+  <main>{{ block "main" . }}{{ end }}</main>
+  <footer class="site">Built from open data with <a href="https://gohugo.io/">Hugo</a>. Figures are as the sources reported them on the date shown on each page.</footer>
+</body>
+</html>

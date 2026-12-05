@@ -1,0 +1,2 @@
+{{- /* A big number: dict with n, label, note (optional) */ -}}
+<div class="stat"><span class="n">{{ if eq .n nil }}–{{ else }}{{ lang.FormatNumber 0 .n }}{{ end }}</span><span class="label">{{ .label }}</span>{{ with .note }}<span class="note">{{ . }}</span>{{ end }}</div>

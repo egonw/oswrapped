@@ -1,0 +1,85 @@
+# Make the missing wraps for the ORCIDs in ORCID.txt, commit them,
+# then build the Hugo site and deploy it to GitHub Pages.
+# Requires: Settings > Pages > Source = "GitHub Actions".
+# Optional secrets: OPENALEX_KEY; optional variable: CONTACT_EMAIL.
+name: Make wraps and deploy
+
+on:
+  push:
+    branches: [main, master]
+  workflow_dispatch:
+    inputs:
+      orcid:
+        description: "Only this ORCID (empty: all ORCIDs in ORCID.txt)"
+        required: false
+        default: ""
+      force:
+        description: "Replace wraps that already exist"
+        type: boolean
+        default: false
+      year:
+        description: "Year"
+        required: false
+        default: "2026"
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    env:
+      HUGO_VERSION: 0.170.1
+      OPENALEX_KEY: ${{ secrets.OPENALEX_KEY }}
+      CONTACT_EMAIL: ${{ vars.CONTACT_EMAIL }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - name: Make wraps
+        run: |
+          YEAR="${{ inputs.year || '2026' }}"
+          FORCE="${{ inputs.force && '1' || '' }}"
+          if [ -n "${{ inputs.orcid }}" ]; then
+            make wrap ORCID="${{ inputs.orcid }}" YEAR="$YEAR" FORCE="$FORCE"
+          else
+            make wraps YEAR="$YEAR" FORCE="$FORCE"
+          fi
+      - name: Commit new wraps
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/wraps content/wraps
+          if ! git diff --cached --quiet; then
+            git commit -m "Add or update wraps"
+            git push
+          fi
+      - name: Install Hugo
+        run: |
+          wget -O ${{ runner.temp }}/hugo.deb https://github.com/gohugoio/hugo/releases/download/v${HUGO_VERSION}/hugo_extended_${HUGO_VERSION}_linux-amd64.deb
+          sudo dpkg -i ${{ runner.temp }}/hugo.deb
+      - id: pages
+        uses: actions/configure-pages@v5
+      - name: Build
+        run: hugo --minify --baseURL "${{ steps.pages.outputs.base_url }}/"
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: ./public
+
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    needs: build
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
