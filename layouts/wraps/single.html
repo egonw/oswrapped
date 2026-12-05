@@ -160,9 +160,36 @@
 </section>
 {{ end }}
 
+{{ with $w.methods }}
+<section class="block card methods" tabindex="0" role="button" aria-pressed="false" aria-label="Open methods: click to turn between the numbers and the details">
+  <div class="face front">
+  <h2><span class="num">4</span> Open methods <span class="turn" aria-hidden="true">details ↻</span></h2>
+  <div class="stats">
+    {{ partial "stat.html" (dict "n" (len .registrations) "label" (cond (eq (len .registrations) 1) "preregistration" "preregistrations") "note" "and other study registrations") }}
+    {{ partial "stat.html" (dict "n" (len .protocols) "label" (cond (eq (len .protocols) 1) "protocol" "protocols") "note" "on protocols.io") }}
+    {{ partial "stat.html" (dict "n" (len .workflows) "label" (cond (eq (len .workflows) 1) "workflow" "workflows") "note" "and computational notebooks") }}
+    {{ partial "stat.html" (dict "n" (len .plans) "label" (cond (eq (len .plans) 1) "data management plan" "data management plans") "note" "published with a DOI") }}
+  </div>
+  </div>
+  <div class="face back" hidden>
+  <h2><span class="num">4</span> Open methods <span class="turn" aria-hidden="true">numbers ↻</span></h2>
+  {{ with .registrations }}<h3>Preregistrations and study registrations</h3>
+  <ul class="works">{{ range . }}<li>{{ partial "output.html" . }}</li>{{ end }}</ul>{{ end }}
+  {{ with .protocols }}<h3>Protocols</h3>
+  <ul class="works">{{ range . }}<li>{{ partial "work.html" . }}</li>{{ end }}</ul>{{ end }}
+  {{ with .workflows }}<h3>Workflows and computational notebooks</h3>
+  <ul class="works">{{ range . }}<li>{{ partial "output.html" . }}</li>{{ end }}</ul>{{ end }}
+  {{ with .plans }}<h3>Data management plans</h3>
+  <ul class="works">{{ range . }}<li>{{ partial "output.html" . }}</li>{{ end }}</ul>{{ end }}
+  {{ if not (or .registrations .protocols .workflows .plans) }}<p>No preregistrations, protocols, workflows or data management plans with this ORCID were published in {{ $year }}.</p>{{ end }}
+  <p class="muted">Preregistrations (for example on OSF Registries), workflows (for example on WorkflowHub), computational notebooks and data management plans are the records of those types at DataCite and Zenodo with this ORCID, published in {{ $year }}. Protocols are the works on protocols.io in OpenAlex; they are not counted as preprints.</p>
+  </div>
+</section>
+{{ end }}
+
 <section class="block card social" tabindex="0" role="button" aria-pressed="false" aria-label="Open social media: click to turn between the numbers and the details">
   <div class="face front">
-  <h2><span class="num">4</span> Open social media <span class="turn" aria-hidden="true">details ↻</span></h2>
+  <h2><span class="num">{{ cond (ne $w.methods nil) 5 4 }}</span> Open social media <span class="turn" aria-hidden="true">details ↻</span></h2>
   {{ with $accounts }}
   <div class="stats">
     {{ partial "stat.html" (dict "n" $s.posts_total "label" "posts") }}
@@ -190,7 +217,7 @@
 
   </div>
   <div class="face back" hidden>
-  <h2><span class="num">4</span> Open social media <span class="turn" aria-hidden="true">numbers ↻</span></h2>
+  <h2><span class="num">{{ cond (ne $w.methods nil) 5 4 }}</span> Open social media <span class="turn" aria-hidden="true">numbers ↻</span></h2>
   {{ with $accounts }}
   <div class="accounts">
   {{ range . }}
@@ -219,6 +246,7 @@
   Open peer reviews are the works of type peer review at <a href="https://www.crossref.org/">Crossref</a> (open metadata), and the review counts and profile links come from the public record at <a href="https://orcid.org/{{ $w.orcid }}">ORCID</a> (CC0).
   Datasets, software, licences, usage and citations of data come from <a href="https://datacite.org/">DataCite</a> (CC0) and <a href="https://zenodo.org/">Zenodo</a> (CC0 metadata).
   Social media accounts come from <a href="https://www.wikidata.org/">Wikidata</a> (CC0) and ORCID, and their figures come from the public APIs of the fediverse servers (Mastodon, PeerTube) and of <a href="https://bsky.app/">Bluesky</a>.
+  Preregistrations, workflows, notebooks and data management plans come from DataCite and Zenodo, and protocols from OpenAlex.
   Presentation slide decks and posters come from <a href="https://zenodo.org/">Zenodo</a>, and nanopublications from the nanopublication network, asked through <a href="https://query.knowledgepixels.com/">Nanopub Query</a>.
   The figures are those that the sources gave on the date of the page; works missing from a source are missing here too.</p>
 </section>

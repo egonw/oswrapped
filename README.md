@@ -2,9 +2,9 @@ Open Science Wrapped
 ====================
 
 A Hugo website with a "Wrapped" page for each researcher in `ORCID.txt`
-(one ORCID per line). Each page has four sections — open access publishing,
+(one ORCID per line). Each page has five sections — open access publishing,
 open data and software, presentations, posters and nanopublications,
-open social media — and ends with the list of open
+open methods, open social media — and ends with the list of open
 sources the figures came from.
 
 Making wraps
@@ -64,6 +64,10 @@ Sources
 * `accounts.txt`: accounts added by hand (ORCID, then the profile address), for
   accounts that are in neither Wikidata nor ORCID
 * Zenodo: presentation slide decks and posters
+* Open methods: preregistrations and study registrations (such as OSF
+  Registries), workflows (such as WorkflowHub), computational notebooks and data
+  management plans from DataCite and Zenodo; protocols.io protocols from
+  OpenAlex (recognised by their DOI prefix, and not counted as preprints)
 * Nanopub Query (through the Nanopub Router): nanopublications signed with the
   ORCID, or with it as creator
 * Mastodon-compatible servers, PeerTube servers and the public Bluesky API

@@ -136,6 +136,15 @@ def dedupe(works):
     return out
 
 
+# Protocols on protocols.io: in OpenAlex they are "preprints", mostly without a
+# source, so they are recognised by the DOI prefix of protocols.io.
+PROTOCOL_PREFIXES = ("10.17504/",)
+
+
+def is_protocol(w):
+    return (w.get("doi") or "").replace("https://doi.org/", "").lower().startswith(PROTOCOL_PREFIXES)
+
+
 def articles_section(works, year):
     """Section A: journal articles, preprints, citations in the year."""
     in_year = dedupe([w for w in works if w.get("publication_year") == year])
@@ -147,7 +156,7 @@ def articles_section(works, year):
                if w.get("type") in ("article", "review") and source_type(w) == "journal"]
     cc_by = [w for w in journal
              if ((w.get("primary_location") or {}).get("license") or "") == "cc-by"]
-    preprints = [w for w in in_year if w.get("type") == "preprint"]
+    preprints = [w for w in in_year if w.get("type") == "preprint" and not is_protocol(w)]
     oa_status = Counter((w.get("open_access") or {}).get("oa_status") or "unknown"
                         for w in journal)
 
@@ -236,7 +245,8 @@ def is_open_data_licence(licence):
 ZENODO_TYPES = {"dataset": "Dataset", "software": "Software", "publication": "Text",
                 "poster": "Poster", "presentation": "Presentation", "image": "Image",
                 "video": "Audiovisual", "lesson": "InteractiveResource", "event": "Event",
-                "workflow": "Workflow", "model": "Model", "physicalobject": "PhysicalObject"}
+                "workflow": "Workflow", "model": "Model", "physicalobject": "PhysicalObject",
+                "computationalnotebook": "ComputationalNotebook"}
 
 
 def zenodo_records(orcid, year):
@@ -354,6 +364,25 @@ def datasets_section(orcid, year):
         "sources": dict(Counter(s for i in items for s in i["sources"])),
         "list": sorted(data_like, key=lambda i: (i["type"], -i["downloads"])),
     }, items
+
+
+# ---------------------------------------------------------------- open methods
+
+
+def methods_section(works, outputs, year):
+    """Section: open methods. Preregistrations and study registrations, data
+    management plans, workflows and computational notebooks (DataCite and
+    Zenodo, from the outputs of the data section) and protocols (protocols.io,
+    from OpenAlex). Needs no requests of its own."""
+    def of(*types):
+        return sorted((i for i in outputs if i["type"] in types), key=lambda i: -i["downloads"])
+    protocols = dedupe([w for w in works if w.get("publication_year") == year and is_protocol(w)])
+    return {
+        "registrations": of("StudyRegistration"),
+        "protocols": [work_summary(w) for w in protocols],
+        "workflows": of("Workflow", "ComputationalNotebook"),
+        "plans": of("OutputManagementPlan"),
+    }
 
 
 # ---------------------------------------------------------------- talks, posters, nanopubs
@@ -712,6 +741,7 @@ def make_wrap(orcid, year):
     data, outputs = datasets_section(orcid, year)
     log(f"[{orcid}] Nanopublications")
     outreach = outreach_section(orcid, year, outputs)
+    methods = methods_section(works, outputs, year)
     log(f"[{orcid}] Social media")
     social = social_section(accounts, year)
     return {
@@ -724,6 +754,7 @@ def make_wrap(orcid, year):
         "reviews": reviews,
         "data": data,
         "outreach": outreach,
+        "methods": methods,
         "social": social,
     }
 

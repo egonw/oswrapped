@@ -866,6 +866,28 @@
       ]
     }
   },
+  "methods": {
+    "registrations": [],
+    "protocols": [],
+    "workflows": [
+      {
+        "doi": "10.5281/zenodo.18613544",
+        "title": "Integrating transcriptomics and molecular AOPs to identify T3-dependent regulation of neuronal development in the human neural progenitor test",
+        "type": "Workflow",
+        "publisher": "Zenodo",
+        "license": "cc-by-4.0",
+        "version": "v1.0.1",
+        "views": 1959,
+        "downloads": 91,
+        "citations": 0,
+        "releases": 5,
+        "sources": [
+          "Zenodo"
+        ]
+      }
+    ],
+    "plans": []
+  },
   "social": {
     "accounts": [
       {
