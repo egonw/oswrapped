@@ -3,8 +3,8 @@ Open Science Wrapped
 
 A Hugo website with a "Wrapped" page for each researcher in `ORCID.txt`
 (one ORCID per line). Each page has four sections — open access publishing,
-open data and software, open social media, presentations, posters and
-nanopublications — and ends with the list of open
+open data and software, presentations, posters and nanopublications,
+open social media — and ends with the list of open
 sources the figures came from.
 
 Making wraps

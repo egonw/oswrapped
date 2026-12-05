@@ -115,64 +115,12 @@
   </div>
 </section>
 
-<section class="block card social" tabindex="0" role="button" aria-pressed="false" aria-label="Open social media: click to turn between the numbers and the details">
-  <div class="face front">
-  <h2><span class="num">3</span> Open social media <span class="turn" aria-hidden="true">details ↻</span></h2>
-  {{ with $accounts }}
-  <div class="stats">
-    {{ partial "stat.html" (dict "n" $s.posts_total "label" "posts") }}
-    {{ with $s.videos_total }}{{ partial "stat.html" (dict "n" . "label" "videos") }}{{ end }}
-    {{ partial "stat.html" (dict "n" (len .) "label" (cond (eq (len .) 1) "account" "accounts") "note" "on open platforms") }}
-  </div>
-  <div class="accounts">
-  {{ range . }}
-    <div class="account">
-      <h3><a href="{{ .url }}">{{ .handle }}</a></h3>
-      <div class="stats small">
-        {{ with .posts }}{{ partial "stat.html" (dict "n" . "label" "posts") }}{{ end }}
-        {{ with .videos }}{{ partial "stat.html" (dict "n" . "label" "videos") }}{{ end }}
-        {{ with .views }}{{ partial "stat.html" (dict "n" . "label" "views") }}{{ end }}
-        {{ with .favourites_received }}{{ partial "stat.html" (dict "n" . "label" "favourites received") }}{{ end }}
-        {{ with .boosts_made }}{{ partial "stat.html" (dict "n" . "label" "boosts made") }}{{ end }}
-        {{ with .followers }}{{ partial "stat.html" (dict "n" . "label" "followers" "note" "now") }}{{ end }}
-      </div>
-    </div>
-  {{ end }}
-  </div>
-  {{ else }}
-  <p>No accounts on open platforms were found.</p>
-  {{ end }}
-
-  </div>
-  <div class="face back" hidden>
-  <h2><span class="num">3</span> Open social media <span class="turn" aria-hidden="true">numbers ↻</span></h2>
-  {{ with $accounts }}
-  <div class="accounts">
-  {{ range . }}
-    <div class="account">
-      <h3><a href="{{ .url }}">{{ .handle }}</a></h3>
-      <p class="muted">{{ if eq .platform "fediverse" }}Fediverse (Mastodon API){{ else }}{{ .platform }}{{ end }}{{ $found := slice }}{{ range .sources }}{{ if ne . "added by hand" }}{{ $found = $found | append . }}{{ end }}{{ end }}{{ with $found }} · found in {{ delimit . " and " }}{{ end }}{{ if in .sources "added by hand" }} · added by hand{{ end }}</p>
-      {{ with .replies }}<p>{{ . }} of the posts were replies.</p>{{ end }}
-      {{ with .boosts_received }}<p>Posts were boosted {{ . }} times.</p>{{ end }}
-      {{ with .top_post }}{{ if .url }}
-      <blockquote class="toot"><p>{{ .text }}</p>
-        <footer><a href="{{ .url }}">Top post of {{ $year }}</a>, {{ .date }} · {{ .favourites }} favourites · {{ .boosts }} boosts</footer></blockquote>
-      {{ end }}{{ end }}
-    </div>
-  {{ end }}
-  </div>
-  {{ end }}
-  <p class="muted">Accounts are found through the Mastodon address, Fediverse address, PeerTube channel and Bluesky handle in Wikidata, and through the profile links in the ORCID record; a few were added by hand. Accounts bridged with Bridgy Fed are left out, because they only mirror another account. Followers are the number on the day the page was made.</p>
-
-  </div>
-</section>
-
 {{ $o := $w.outreach }}
 {{ with $o }}
 {{ $np := .nanopubs }}
 <section class="block card outreach" tabindex="0" role="button" aria-pressed="false" aria-label="Presentations, posters and nanopublications: click to turn between the numbers and the details">
   <div class="face front">
-  <h2><span class="num">4</span> Presentations, posters and nanopublications <span class="turn" aria-hidden="true">details ↻</span></h2>
+  <h2><span class="num">3</span> Presentations, posters and nanopublications <span class="turn" aria-hidden="true">details ↻</span></h2>
   <div class="stats">
     {{ partial "stat.html" (dict "n" .presentations "label" "presentation slide decks" "note" "on Zenodo") }}
     {{ partial "stat.html" (dict "n" .posters "label" "posters" "note" "on Zenodo") }}
@@ -180,7 +128,7 @@
   </div>
   </div>
   <div class="face back" hidden>
-  <h2><span class="num">4</span> Presentations, posters and nanopublications <span class="turn" aria-hidden="true">numbers ↻</span></h2>
+  <h2><span class="num">3</span> Presentations, posters and nanopublications <span class="turn" aria-hidden="true">numbers ↻</span></h2>
   {{ with .presentation_list }}
   <h3>Presentation slide decks</h3>
   <ul class="works">{{ range . }}<li>{{ partial "output.html" . }}</li>{{ end }}</ul>
@@ -211,6 +159,58 @@
   </div>
 </section>
 {{ end }}
+
+<section class="block card social" tabindex="0" role="button" aria-pressed="false" aria-label="Open social media: click to turn between the numbers and the details">
+  <div class="face front">
+  <h2><span class="num">4</span> Open social media <span class="turn" aria-hidden="true">details ↻</span></h2>
+  {{ with $accounts }}
+  <div class="stats">
+    {{ partial "stat.html" (dict "n" $s.posts_total "label" "posts") }}
+    {{ with $s.videos_total }}{{ partial "stat.html" (dict "n" . "label" "videos") }}{{ end }}
+    {{ partial "stat.html" (dict "n" (len .) "label" (cond (eq (len .) 1) "account" "accounts") "note" "on open platforms") }}
+  </div>
+  <div class="accounts">
+  {{ range . }}
+    <div class="account">
+      <h3><a href="{{ .url }}">{{ .handle }}</a></h3>
+      <div class="stats small">
+        {{ with .posts }}{{ partial "stat.html" (dict "n" . "label" "posts") }}{{ end }}
+        {{ with .videos }}{{ partial "stat.html" (dict "n" . "label" "videos") }}{{ end }}
+        {{ with .views }}{{ partial "stat.html" (dict "n" . "label" "views") }}{{ end }}
+        {{ with .favourites_received }}{{ partial "stat.html" (dict "n" . "label" "favourites received") }}{{ end }}
+        {{ with .boosts_made }}{{ partial "stat.html" (dict "n" . "label" "boosts made") }}{{ end }}
+        {{ with .followers }}{{ partial "stat.html" (dict "n" . "label" "followers" "note" "now") }}{{ end }}
+      </div>
+    </div>
+  {{ end }}
+  </div>
+  {{ else }}
+  <p>No accounts on open platforms were found.</p>
+  {{ end }}
+
+  </div>
+  <div class="face back" hidden>
+  <h2><span class="num">4</span> Open social media <span class="turn" aria-hidden="true">numbers ↻</span></h2>
+  {{ with $accounts }}
+  <div class="accounts">
+  {{ range . }}
+    <div class="account">
+      <h3><a href="{{ .url }}">{{ .handle }}</a></h3>
+      <p class="muted">{{ if eq .platform "fediverse" }}Fediverse (Mastodon API){{ else }}{{ .platform }}{{ end }}{{ $found := slice }}{{ range .sources }}{{ if ne . "added by hand" }}{{ $found = $found | append . }}{{ end }}{{ end }}{{ with $found }} · found in {{ delimit . " and " }}{{ end }}{{ if in .sources "added by hand" }} · added by hand{{ end }}</p>
+      {{ with .replies }}<p>{{ . }} of the posts were replies.</p>{{ end }}
+      {{ with .boosts_received }}<p>Posts were boosted {{ . }} times.</p>{{ end }}
+      {{ with .top_post }}{{ if .url }}
+      <blockquote class="toot"><p>{{ .text }}</p>
+        <footer><a href="{{ .url }}">Top post of {{ $year }}</a>, {{ .date }} · {{ .favourites }} favourites · {{ .boosts }} boosts</footer></blockquote>
+      {{ end }}{{ end }}
+    </div>
+  {{ end }}
+  </div>
+  {{ end }}
+  <p class="muted">Accounts are found through the Mastodon address, Fediverse address, PeerTube channel and Bluesky handle in Wikidata, and through the profile links in the ORCID record; a few were added by hand. Accounts bridged with Bridgy Fed are left out, because they only mirror another account. Followers are the number on the day the page was made.</p>
+
+  </div>
+</section>
 
 <section class="block sources">
   <h2>Sources</h2>
