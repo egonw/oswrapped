@@ -1,0 +1,4 @@
+# Social media accounts added by hand, for accounts that are not in Wikidata or ORCID.
+# One per line: the ORCID, then the address of the profile
+# (Mastodon and other fediverse servers, PeerTube, Bluesky).
+0000-0001-7542-0286 https://mastodon.social/@egonw

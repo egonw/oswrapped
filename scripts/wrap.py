@@ -410,12 +410,27 @@ def normalise_handle(h):
     return h if "@" in h else None
 
 
+def manual_accounts(orcid):
+    """Profile addresses for an ORCID in accounts.txt (ORCID, then address)."""
+    path = ROOT / "accounts.txt"
+    if not path.exists():
+        return []
+    out = []
+    for line in path.read_text().splitlines():
+        parts = line.split("#", 1)[0].split()
+        if len(parts) >= 2 and parts[0].replace("https://orcid.org/", "") == orcid:
+            out.extend(parts[1:])
+    return out
+
+
 def find_accounts(orcid, wd):
-    """Collect account handles from Wikidata and the ORCID record."""
+    """Collect account handles from Wikidata, the ORCID record and accounts.txt."""
     accounts = {"fediverse": {}, "peertube": {}, "bluesky": {}}
 
     def add(kind, handle, source):
-        if not handle:
+        # Bridgy Fed bridges (handle.ap.brid.gy, name@bsky.brid.gy) only mirror
+        # another account, so they are left out.
+        if not handle or handle.lower().rstrip(".").endswith("brid.gy"):
             return
         key = handle.lower()
         accounts[kind].setdefault(key, {"handle": handle, "sources": []})
@@ -428,6 +443,13 @@ def find_accounts(orcid, wd):
         add("peertube", normalise_handle(h), "Wikidata")
     for h in wd["bluesky"]:
         add("bluesky", h.strip().lstrip("@"), "Wikidata")
+
+    for url in manual_accounts(orcid):
+        parsed = handle_from_url(url)
+        if parsed:
+            add(parsed[0], parsed[1], "added by hand")
+        else:
+            log(f"[{orcid}] accounts.txt: not a profile address I know: {url}")
 
     person = orcid_person(orcid)
     for ru in ((person.get("researcher-urls") or {}).get("researcher-url") or []):
@@ -581,8 +603,7 @@ def social_section(accounts, year):
         if s:
             s["sources"] = a["sources"]
             out.append(s)
-    # Bridged accounts (Bridgy Fed) mirror another account: not counted twice.
-    own = [a for a in out if not a.get("bridged")]
+    own = [a for a in out if not a.get("bridged")]  # none since bridges are left out; kept for old wraps
     return {"accounts": out,
             "posts_total": sum(a.get("posts", 0) for a in own),
             "videos_total": sum(a.get("videos", 0) for a in out)}

@@ -647,50 +647,29 @@
         ]
       },
       {
-        "handle": "egonw.mastodon.social.ap.brid.gy",
-        "platform": "Bluesky",
-        "url": "https://bsky.app/profile/egonw.mastodon.social.ap.brid.gy",
-        "followers": 877,
-        "posts": 809,
-        "favourites_received": 209,
-        "boosts_made": 787,
+        "handle": "egonw@mastodon.social",
+        "url": "https://mastodon.social/@egonw",
+        "platform": "fediverse",
+        "followers": 1048,
+        "posts": 764,
+        "replies": 379,
+        "boosts_made": 1636,
+        "favourites_received": 919,
+        "boosts_received": 445,
         "top_post": {
-          "url": "https://bsky.app/profile/egonw.mastodon.social.ap.brid.gy/post/3mpntsoqpssl2",
-          "score": 19,
-          "favourites": 8,
-          "boosts": 11,
-          "date": "2026-07-02",
-          "text": "RE: https://digitalcourage.social/@echo_pbreyer/116849906752825989\n\nso ridiculous that after so many times it was rejected, they keep trying\n\nNo wonder citizen are loosing trust. I am."
+          "url": "https://mastodon.social/@egonw/117466907108906368",
+          "score": 91,
+          "favourites": 49,
+          "boosts": 42,
+          "date": "2026-10-19",
+          "text": "if you are serious about  # enshitification   and  # sovereignty  , but you still want to be on old platform &quot;to not use/lose your audience&quot;:  1. drop news on inclusive, equitable, open platforms like the  # fediverse   at least an hour earlier than on older platforms 2"
         },
-        "bridged": true,
         "sources": [
-          "Wikidata"
-        ]
-      },
-      {
-        "handle": "egonw.social.edu.nl.ap.brid.gy",
-        "platform": "Bluesky",
-        "url": "https://bsky.app/profile/egonw.social.edu.nl.ap.brid.gy",
-        "followers": 497,
-        "posts": 252,
-        "favourites_received": 106,
-        "boosts_made": 215,
-        "top_post": {
-          "url": "https://bsky.app/profile/egonw.social.edu.nl.ap.brid.gy/post/3mupqgi3alhc2",
-          "score": 10,
-          "favourites": 3,
-          "boosts": 7,
-          "date": "2026-09-04",
-          "text": "icymi: ChEBI is hiring a curator! \"Open Position: Chemistry Curator\" https://chembl.blogspot.com/2026/08/open-position-chemistry-curator.html\n\n#chemistry #openscience"
-        },
-        "bridged": true,
-        "sources": [
-          "Wikidata",
-          "ORCID"
+          "added by hand"
         ]
       }
     ],
-    "posts_total": 435,
+    "posts_total": 1199,
     "videos_total": 0
   }
 }

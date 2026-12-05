@@ -36,6 +36,8 @@ Sources
   views, downloads and citations; a record in both is counted once
 * Wikidata: Mastodon address (P4033), Fediverse address (P14793), PeerTube
   channel (P12622) and Bluesky handle (P12361)
+* `accounts.txt`: accounts added by hand (ORCID, then the profile address), for
+  accounts that are in neither Wikidata nor ORCID
 * Mastodon-compatible servers, PeerTube servers and the public Bluesky API
 
 GitHub Action
