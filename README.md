@@ -90,8 +90,23 @@ People can ask for their own wrap with the issue form
 `.github/ISSUE_TEMPLATE/wrap-request.yml` (linked from the home page; the
 `repo` setting in `hugo.toml` gives the repository). It asks for the ORCID,
 optional social media accounts and consent to a public page, and labels the
-issue `wrap request`. Add the ORCID to `ORCID.txt` (and any accounts to
-`accounts.txt`) and push: the GitHub Action makes the wrap.
+issue `wrap request`.
+
+To accept a request, put the label `approved` on the issue. The workflow
+`.github/workflows/request.yml` then runs `scripts/request.py`, which checks
+the ORCID (its form and check digit) and the consent box:
+
+* valid and new: the ORCID is added to `ORCID.txt`, and the accounts that look
+  like a Mastodon, PeerTube or Bluesky profile address to `accounts.txt`. The
+  change is committed, "Make wraps and deploy" is started for that ORCID, and
+  the issue gets a comment with the address of the wrap and is closed;
+* already in `ORCID.txt`: a comment with the address, and the issue is closed;
+* invalid: a comment that says why, and the label `approved` is removed, so it
+  can be put on again after the issue is edited.
+
+The labels `wrap request` and `approved` must exist in the repository (Issues >
+Labels). To try the script locally on an issue text saved in a file:
+`python3 scripts/request.py issue.md` (this changes `ORCID.txt`).
 
 GitHub Action
 -------------
