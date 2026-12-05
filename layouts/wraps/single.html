@@ -217,9 +217,58 @@
 </section>
 {{ end }}
 
+{{ with $w.knowledge }}
+{{ $k := . }}
+<section class="block card knowledge" tabindex="0" role="button" aria-pressed="false" aria-label="Open knowledge: click to turn between the numbers and the details">
+  <div class="face front">
+  <h2><span class="num">5</span> Open knowledge <span class="turn" aria-hidden="true">details ↻</span></h2>
+  <div class="stats">
+    <div class="stat"><span class="n">{{ if .wikidata_capped }}{{ div .wikidata_edits 1000 }}k+{{ else }}{{ lang.FormatNumber 0 .wikidata_edits }}{{ end }}</span><span class="label">Wikidata edits</span>{{ if .wikidata_capped }}<span class="note">counting stopped at {{ lang.FormatNumber 0 .wikidata_edits }}</span>{{ end }}</div>
+    {{ partial "stat.html" (dict "n" .wikipedia_edits "label" "Wikipedia edits" "note" (printf "in %d %s" (len .wikipedias) (cond (eq (len .wikipedias) 1) "language" "languages"))) }}
+    {{ partial "stat.html" (dict "n" .commons_open "label" (cond (eq .commons_open 1) "openly licensed file" "openly licensed files") "note" "uploaded to Wikimedia Commons") }}
+    {{ with .citations }}{{ partial "stat.html" (dict "n" (len .pages) "label" (cond (eq (len .pages) 1) "Wikipedia page cites your work" "Wikipedia pages cite your work") "note" (printf "in %d Wikipedias, any year" (len .wikipedias))) }}{{ end }}
+  </div>
+  </div>
+  <div class="face back" hidden>
+  <h2><span class="num">5</span> Open knowledge <span class="turn" aria-hidden="true">numbers ↻</span></h2>
+  {{ if not .usernames }}
+  <p>The Wikidata item of this ORCID has no Wikimedia username, so edits and uploads could not be found. Add one to the item (property “Wikimedia username”, P4174) to see them here.</p>
+  {{ else }}
+  <p>Wikimedia {{ cond (eq (len .usernames) 1) "account" "accounts" }}:
+    {{ range $i, $u := .usernames }}{{ if $i }}, {{ end }}<a href="https://meta.wikimedia.org/wiki/Special:CentralAuth/{{ $u }}">{{ $u }}</a>{{ end }}.</p>
+  {{ with .wikipedias }}
+  <h3>Wikipedia edits in {{ $year }}</h3>
+  <p>{{ range $i, $p := . }}{{ if $i }}, {{ end }}<a href="https://{{ .host }}/wiki/Special:Contributions/{{ index $k.usernames 0 }}">{{ .wiki }}</a> {{ lang.FormatNumber 0 .edits }}{{ end }}.</p>
+  {{ end }}
+  {{ $open := where .commons "open" true }}
+  {{ with $open }}
+  <h3>Openly licensed files on Wikimedia Commons</h3>
+  <ul class="commons">{{ range first 24 . }}<li><a href="{{ .url }}" title="{{ .title | strings.TrimPrefix "File:" }} ({{ .license }})">{{ with .thumb }}<img src="{{ . }}" alt="" loading="lazy">{{ end }}<span>{{ .title | strings.TrimPrefix "File:" }}</span></a></li>{{ end }}</ul>
+  {{ if gt (len .) 24 }}<p class="muted">The first 24 of {{ len . }}.</p>{{ end }}
+  {{ end }}
+  {{ $other := sub (len .commons) (len $open) }}
+  {{ if gt $other 0 }}<p class="muted">{{ $other }} other {{ cond (eq $other 1) "upload has" "uploads have" }} a licence that is not counted here.</p>{{ end }}
+  {{ end }}
+  {{ with .citations }}{{ with .pages }}
+  <h3>Wikipedia pages that cite your work</h3>
+  {{ $pages := . }}
+  {{ $names := dict "en" "English" "de" "German" "fr" "French" "pt" "Portuguese" "da" "Danish" }}
+  {{ range slice "en" "de" "fr" "pt" "da" }}{{ $lang := . }}
+    {{ with where $pages "wiki" $lang }}
+    <details><summary>{{ index $names $lang }} Wikipedia: {{ len . }} {{ cond (eq (len .) 1) "page" "pages" }}</summary>
+      <ul class="works">{{ range . }}<li><a href="{{ .url }}">{{ .title }}</a></li>{{ end }}</ul>
+    </details>
+    {{ end }}
+  {{ end }}
+  {{ end }}{{ end }}
+  <p class="muted">Edits are counted with <a href="https://xtools.wmcloud.org/">XTools</a> or, for very active accounts, from the contributions in the MediaWiki API{{ if .wikidata_capped }} (stopped at 100,000 for Wikidata){{ end }}. Commons files count when their licence is CC0, CC BY, CC BY-SA or public domain. Citations are pages in the {{ with .citations }}{{ delimit .wikipedias ", " }}{{ end }} Wikipedias that hold the DOI of one of the {{ with .citations }}{{ .works_searched }}{{ end }} most cited works, found with Wikipedia's search, as in Scholia.</p>
+  </div>
+</section>
+{{ end }}
+
 <section class="block card social" tabindex="0" role="button" aria-pressed="false" aria-label="Open social media: click to turn between the numbers and the details">
   <div class="face front">
-  <h2><span class="num">{{ cond (ne $w.methods nil) 5 4 }}</span> Open social media <span class="turn" aria-hidden="true">details ↻</span></h2>
+  <h2><span class="num">{{ add 4 (cond (ne $w.methods nil) 1 0) (cond (ne $w.knowledge nil) 1 0) }}</span> Open social media <span class="turn" aria-hidden="true">details ↻</span></h2>
   {{ with $accounts }}
   <div class="stats">
     {{ partial "stat.html" (dict "n" $s.posts_total "label" "posts") }}
@@ -247,7 +296,7 @@
 
   </div>
   <div class="face back" hidden>
-  <h2><span class="num">{{ cond (ne $w.methods nil) 5 4 }}</span> Open social media <span class="turn" aria-hidden="true">numbers ↻</span></h2>
+  <h2><span class="num">{{ add 4 (cond (ne $w.methods nil) 1 0) (cond (ne $w.knowledge nil) 1 0) }}</span> Open social media <span class="turn" aria-hidden="true">numbers ↻</span></h2>
   {{ with $accounts }}
   <div class="accounts">
   {{ range . }}
@@ -277,6 +326,7 @@
   Datasets, software, licences, usage and citations of data come from <a href="https://datacite.org/">DataCite</a> (CC0) and <a href="https://zenodo.org/">Zenodo</a> (CC0 metadata).
   Social media accounts come from <a href="https://www.wikidata.org/">Wikidata</a> (CC0) and ORCID, and their figures come from the public APIs of the fediverse servers (Mastodon, PeerTube) and of <a href="https://bsky.app/">Bluesky</a>.
   Preregistrations, workflows, notebooks and data management plans come from DataCite and Zenodo, and protocols from OpenAlex.
+  Edits come from the MediaWiki API of <a href="https://www.wikidata.org/">Wikidata</a> and the Wikipedias and from <a href="https://xtools.wmcloud.org/">XTools</a>, uploads from <a href="https://commons.wikimedia.org/">Wikimedia Commons</a>, and citations from Wikipedia's search.
   Presentation slide decks and posters come from <a href="https://zenodo.org/">Zenodo</a>, and nanopublications from the nanopublication network, asked through <a href="https://query.knowledgepixels.com/">Nanopub Query</a>.
   The figures are those that the sources gave on the date of the page; works missing from a source are missing here too.</p>
 </section>

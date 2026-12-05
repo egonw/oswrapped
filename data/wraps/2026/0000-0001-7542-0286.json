@@ -929,6 +929,405 @@
     ],
     "plans": []
   },
+  "knowledge": {
+    "usernames": [
+      "Egon Willighagen",
+      "Egonw"
+    ],
+    "wikidata_edits": 100000,
+    "wikidata_capped": true,
+    "wikipedia_edits": 68,
+    "wikipedias": [
+      {
+        "wiki": "en",
+        "host": "en.wikipedia.org",
+        "edits": 63
+      },
+      {
+        "wiki": "nl",
+        "host": "nl.wikipedia.org",
+        "edits": 4
+      },
+      {
+        "wiki": "fr",
+        "host": "fr.wikipedia.org",
+        "edits": 1
+      }
+    ],
+    "commons": [
+      {
+        "title": "File:Logo BridgeDb.svg",
+        "url": "https://commons.wikimedia.org/wiki/File:Logo_BridgeDb.svg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Logo_BridgeDb.svg/250px-Logo_BridgeDb.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "Public domain",
+        "open": true,
+        "missing": false
+      }
+    ],
+    "citations": {
+      "pages": [
+        {
+          "wiki": "de",
+          "title": "Chemistry Development Kit",
+          "url": "https://de.wikipedia.org/wiki/Chemistry_Development_Kit"
+        },
+        {
+          "wiki": "de",
+          "title": "Kalzium (KDE)",
+          "url": "https://de.wikipedia.org/wiki/Kalzium_%28KDE%29"
+        },
+        {
+          "wiki": "de",
+          "title": "Peter Murray-Rust",
+          "url": "https://de.wikipedia.org/wiki/Peter_Murray-Rust"
+        },
+        {
+          "wiki": "de",
+          "title": "OpenBabel",
+          "url": "https://de.wikipedia.org/wiki/OpenBabel"
+        },
+        {
+          "wiki": "de",
+          "title": "JChemPaint",
+          "url": "https://de.wikipedia.org/wiki/JChemPaint"
+        },
+        {
+          "wiki": "de",
+          "title": "Blue Obelisk",
+          "url": "https://de.wikipedia.org/wiki/Blue_Obelisk"
+        },
+        {
+          "wiki": "de",
+          "title": "Antony John Williams",
+          "url": "https://de.wikipedia.org/wiki/Antony_John_Williams"
+        },
+        {
+          "wiki": "de",
+          "title": "Henry Rzepa",
+          "url": "https://de.wikipedia.org/wiki/Henry_Rzepa"
+        },
+        {
+          "wiki": "de",
+          "title": "Bioclipse",
+          "url": "https://de.wikipedia.org/wiki/Bioclipse"
+        },
+        {
+          "wiki": "de",
+          "title": "Andreas Dräger (Bioinformatiker)",
+          "url": "https://de.wikipedia.org/wiki/Andreas_Dr%C3%A4ger_%28Bioinformatiker%29"
+        },
+        {
+          "wiki": "de",
+          "title": "Avogadro (Moleküleditor)",
+          "url": "https://de.wikipedia.org/wiki/Avogadro_%28Molek%C3%BCleditor%29"
+        },
+        {
+          "wiki": "de",
+          "title": "SPLASH",
+          "url": "https://de.wikipedia.org/wiki/SPLASH"
+        },
+        {
+          "wiki": "de",
+          "title": "Chemical Abstracts Service",
+          "url": "https://de.wikipedia.org/wiki/Chemical_Abstracts_Service"
+        },
+        {
+          "wiki": "de",
+          "title": "Chemical Markup Language",
+          "url": "https://de.wikipedia.org/wiki/Chemical_Markup_Language"
+        },
+        {
+          "wiki": "de",
+          "title": "Jmol",
+          "url": "https://de.wikipedia.org/wiki/Jmol"
+        },
+        {
+          "wiki": "de",
+          "title": "International Chemical Identifier",
+          "url": "https://de.wikipedia.org/wiki/International_Chemical_Identifier"
+        },
+        {
+          "wiki": "en",
+          "title": "List of cheminformatics toolkits",
+          "url": "https://en.wikipedia.org/wiki/List_of_cheminformatics_toolkits"
+        },
+        {
+          "wiki": "en",
+          "title": "WikiPathways",
+          "url": "https://en.wikipedia.org/wiki/WikiPathways"
+        },
+        {
+          "wiki": "en",
+          "title": "Chemistry Development Kit",
+          "url": "https://en.wikipedia.org/wiki/Chemistry_Development_Kit"
+        },
+        {
+          "wiki": "en",
+          "title": "Christoph Steinbeck",
+          "url": "https://en.wikipedia.org/wiki/Christoph_Steinbeck"
+        },
+        {
+          "wiki": "en",
+          "title": "Aromaticity (cheminformatics)",
+          "url": "https://en.wikipedia.org/wiki/Aromaticity_%28cheminformatics%29"
+        },
+        {
+          "wiki": "en",
+          "title": "Biocuration",
+          "url": "https://en.wikipedia.org/wiki/Biocuration"
+        },
+        {
+          "wiki": "en",
+          "title": "Phytochemical",
+          "url": "https://en.wikipedia.org/wiki/Phytochemical"
+        },
+        {
+          "wiki": "en",
+          "title": "FAIR data",
+          "url": "https://en.wikipedia.org/wiki/FAIR_data"
+        },
+        {
+          "wiki": "en",
+          "title": "Natural product",
+          "url": "https://en.wikipedia.org/wiki/Natural_product"
+        },
+        {
+          "wiki": "en",
+          "title": "OpenPHACTS",
+          "url": "https://en.wikipedia.org/wiki/OpenPHACTS"
+        },
+        {
+          "wiki": "en",
+          "title": "Gerhard Ecker",
+          "url": "https://en.wikipedia.org/wiki/Gerhard_Ecker"
+        },
+        {
+          "wiki": "en",
+          "title": "ChemSpider",
+          "url": "https://en.wikipedia.org/wiki/ChemSpider"
+        },
+        {
+          "wiki": "en",
+          "title": "JOELib",
+          "url": "https://en.wikipedia.org/wiki/JOELib"
+        },
+        {
+          "wiki": "en",
+          "title": "Antony John Williams",
+          "url": "https://en.wikipedia.org/wiki/Antony_John_Williams"
+        },
+        {
+          "wiki": "en",
+          "title": "Blue Obelisk",
+          "url": "https://en.wikipedia.org/wiki/Blue_Obelisk"
+        },
+        {
+          "wiki": "en",
+          "title": "Open Babel",
+          "url": "https://en.wikipedia.org/wiki/Open_Babel"
+        },
+        {
+          "wiki": "en",
+          "title": "Barend Mons",
+          "url": "https://en.wikipedia.org/wiki/Barend_Mons"
+        },
+        {
+          "wiki": "en",
+          "title": "OBO Foundry",
+          "url": "https://en.wikipedia.org/wiki/OBO_Foundry"
+        },
+        {
+          "wiki": "en",
+          "title": "Henry Rzepa",
+          "url": "https://en.wikipedia.org/wiki/Henry_Rzepa"
+        },
+        {
+          "wiki": "en",
+          "title": "Peter Murray-Rust",
+          "url": "https://en.wikipedia.org/wiki/Peter_Murray-Rust"
+        },
+        {
+          "wiki": "en",
+          "title": "Carole Goble",
+          "url": "https://en.wikipedia.org/wiki/Carole_Goble"
+        },
+        {
+          "wiki": "en",
+          "title": "Wikidata",
+          "url": "https://en.wikipedia.org/wiki/Wikidata"
+        },
+        {
+          "wiki": "en",
+          "title": "Nanoinformatics",
+          "url": "https://en.wikipedia.org/wiki/Nanoinformatics"
+        },
+        {
+          "wiki": "en",
+          "title": "Health information on Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Health_information_on_Wikipedia"
+        },
+        {
+          "wiki": "en",
+          "title": "Bioclipse",
+          "url": "https://en.wikipedia.org/wiki/Bioclipse"
+        },
+        {
+          "wiki": "en",
+          "title": "Andreas Dräger",
+          "url": "https://en.wikipedia.org/wiki/Andreas_Dr%C3%A4ger"
+        },
+        {
+          "wiki": "en",
+          "title": "List of OBO Foundry ontologies",
+          "url": "https://en.wikipedia.org/wiki/List_of_OBO_Foundry_ontologies"
+        },
+        {
+          "wiki": "en",
+          "title": "Metadata",
+          "url": "https://en.wikipedia.org/wiki/Metadata"
+        },
+        {
+          "wiki": "en",
+          "title": "International Chemical Identifier",
+          "url": "https://en.wikipedia.org/wiki/International_Chemical_Identifier"
+        },
+        {
+          "wiki": "en",
+          "title": "Ejabberd",
+          "url": "https://en.wikipedia.org/wiki/Ejabberd"
+        },
+        {
+          "wiki": "en",
+          "title": "CAS Registry Number",
+          "url": "https://en.wikipedia.org/wiki/CAS_Registry_Number"
+        },
+        {
+          "wiki": "en",
+          "title": "Arnold Munnich",
+          "url": "https://en.wikipedia.org/wiki/Arnold_Munnich"
+        },
+        {
+          "wiki": "en",
+          "title": "Software for COVID-19 pandemic mitigation",
+          "url": "https://en.wikipedia.org/wiki/Software_for_COVID-19_pandemic_mitigation"
+        },
+        {
+          "wiki": "en",
+          "title": "Chemical Abstracts Service",
+          "url": "https://en.wikipedia.org/wiki/Chemical_Abstracts_Service"
+        },
+        {
+          "wiki": "en",
+          "title": "List of chemical databases",
+          "url": "https://en.wikipedia.org/wiki/List_of_chemical_databases"
+        },
+        {
+          "wiki": "en",
+          "title": "Chemical Markup Language",
+          "url": "https://en.wikipedia.org/wiki/Chemical_Markup_Language"
+        },
+        {
+          "wiki": "en",
+          "title": "Metascience",
+          "url": "https://en.wikipedia.org/wiki/Metascience"
+        },
+        {
+          "wiki": "en",
+          "title": "Jmol",
+          "url": "https://en.wikipedia.org/wiki/Jmol"
+        },
+        {
+          "wiki": "en",
+          "title": "OnlineHPC",
+          "url": "https://en.wikipedia.org/wiki/OnlineHPC"
+        },
+        {
+          "wiki": "en",
+          "title": "Apache Taverna",
+          "url": "https://en.wikipedia.org/wiki/Apache_Taverna"
+        },
+        {
+          "wiki": "en",
+          "title": "PathVisio",
+          "url": "https://en.wikipedia.org/wiki/PathVisio"
+        },
+        {
+          "wiki": "fr",
+          "title": "Chemistry Development Kit",
+          "url": "https://fr.wikipedia.org/wiki/Chemistry_Development_Kit"
+        },
+        {
+          "wiki": "fr",
+          "title": "Métabolite secondaire",
+          "url": "https://fr.wikipedia.org/wiki/M%C3%A9tabolite_secondaire"
+        },
+        {
+          "wiki": "fr",
+          "title": "Composé phytochimique",
+          "url": "https://fr.wikipedia.org/wiki/Compos%C3%A9_phytochimique"
+        },
+        {
+          "wiki": "fr",
+          "title": "Produit naturel",
+          "url": "https://fr.wikipedia.org/wiki/Produit_naturel"
+        },
+        {
+          "wiki": "fr",
+          "title": "Modélisation des réseaux biologiques",
+          "url": "https://fr.wikipedia.org/wiki/Mod%C3%A9lisation_des_r%C3%A9seaux_biologiques"
+        },
+        {
+          "wiki": "fr",
+          "title": "OpenBabel",
+          "url": "https://fr.wikipedia.org/wiki/OpenBabel"
+        },
+        {
+          "wiki": "fr",
+          "title": "Peter Murray-Rust",
+          "url": "https://fr.wikipedia.org/wiki/Peter_Murray-Rust"
+        },
+        {
+          "wiki": "fr",
+          "title": "Bioclipse",
+          "url": "https://fr.wikipedia.org/wiki/Bioclipse"
+        },
+        {
+          "wiki": "fr",
+          "title": "Chemical Markup Language",
+          "url": "https://fr.wikipedia.org/wiki/Chemical_Markup_Language"
+        },
+        {
+          "wiki": "fr",
+          "title": "Wikidata",
+          "url": "https://fr.wikipedia.org/wiki/Wikidata"
+        },
+        {
+          "wiki": "pt",
+          "title": "WikiPathways",
+          "url": "https://pt.wikipedia.org/wiki/WikiPathways"
+        },
+        {
+          "wiki": "pt",
+          "title": "Metadados",
+          "url": "https://pt.wikipedia.org/wiki/Metadados"
+        },
+        {
+          "wiki": "pt",
+          "title": "PathVisio",
+          "url": "https://pt.wikipedia.org/wiki/PathVisio"
+        }
+      ],
+      "works_searched": 150,
+      "wikipedias": [
+        "da",
+        "de",
+        "en",
+        "fr",
+        "pt"
+      ]
+    },
+    "commons_open": 1
+  },
   "social": {
     "accounts": [
       {

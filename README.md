@@ -2,9 +2,9 @@ Open Science Wrapped
 ====================
 
 A Hugo website with a "Wrapped" page for each researcher in `ORCID.txt`
-(one ORCID per line). Each page has five sections — open access publishing,
+(one ORCID per line). Each page has six sections — open access publishing,
 open data and software, presentations, posters and nanopublications,
-open methods, open social media — and ends with the list of open
+open methods, open knowledge, open social media — and ends with the list of open
 sources the figures came from.
 
 Making wraps
@@ -75,6 +75,12 @@ Sources
   OpenAlex (recognised by their DOI prefix, and not counted as preprints)
 * Nanopub Query (through the Nanopub Router): nanopublications signed with the
   ORCID, or with it as creator
+* Open knowledge: edits to Wikidata and the Wikipedias (XTools, or the
+  MediaWiki API for very active accounts, at most 100,000 edits), openly
+  licensed uploads to Wikimedia Commons (CC0, CC BY, CC BY-SA, public domain),
+  and Wikipedia pages that hold the DOI of one of the 150 most cited works (the
+  Danish, German, English, French and Portuguese Wikipedias, as in Scholia).
+  The Wikimedia usernames come from the Wikidata item (property P4174).
 * Mastodon-compatible servers, PeerTube servers and the public Bluesky API
 
 Requests

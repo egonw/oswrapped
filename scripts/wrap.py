@@ -57,10 +57,12 @@ def get_json(url, params=None, headers=None, cache=True):
     path = CACHE_DIR / (hashlib.sha256(key_src.encode()).hexdigest() + ".json")
     if cache and path.exists() and time.time() - path.stat().st_mtime < CACHE_HOURS * 3600:
         return json.loads(path.read_text())
-    for attempt in range(4):
+    for attempt in range(5):
         resp = session.get(url, params=params, headers=headers or {}, timeout=60)
         if resp.status_code == 429 or resp.status_code >= 500:
-            time.sleep(2 ** attempt * 2)
+            # wait as long as the server asks (Retry-After), else back off
+            wait = resp.headers.get("Retry-After", "")
+            time.sleep(min(int(wait), 120) if wait.isdigit() else 2 ** attempt * 3)
             continue
         break
     if resp.status_code == 404:
@@ -449,6 +451,145 @@ def methods_section(works, outputs, year):
     }
 
 
+# ---------------------------------------------------------------- open knowledge (Wikimedia)
+
+WIKIPEDIAS = ["da", "de", "en", "fr", "pt"]   # searched for citations, as in Scholia
+CITING_WORKS = 150                             # the most cited works searched for
+MAX_CONTRIB_PAGES = 200                        # 200 x 500 = 100,000 edits at most
+OPEN_MEDIA_LICENCE = re.compile(r"^(cc0|cc-zero|cc-by(-sa)?(-[0-9.]+)?(-[a-z-]+)?$|pd|public domain)", re.I)
+
+
+def wiki_api(host, params):
+    return get_json(f"https://{host}/w/api.php", dict(params, format="json", formatversion=2))
+
+
+def edits_in_year(host, user, year, max_pages=MAX_CONTRIB_PAGES):
+    """Edits of a user on a wiki in the year: XTools when it gives a number,
+    else counted from the user's contributions. Returns (count, capped)."""
+    try:
+        x = get_json(f"https://xtools.wmcloud.org/api/user/simple_editcount/{host}/"
+                     f"{quote(user)}/all/{year}-01-01/{year}-12-31")
+        if x and x.get("live_edit_count") is not None and not x.get("approximate"):
+            return x["live_edit_count"] + (x.get("deleted_edit_count") or 0), False
+    except (requests.RequestException, ValueError):
+        pass
+    count, params = 0, {"action": "query", "list": "usercontribs", "ucuser": user, "ucdir": "newer",
+                        "ucstart": f"{year}-01-01T00:00:00Z", "ucend": f"{year}-12-31T23:59:59Z",
+                        "uclimit": 500, "ucprop": "timestamp"}
+    for _ in range(max_pages):
+        data = wiki_api(host, params) or {}
+        time.sleep(1)  # be gentle with the Wikimedia API
+        count += len((data.get("query") or {}).get("usercontribs", []))
+        if "continue" not in data:
+            return count, False
+        params = dict(params, **data["continue"])
+    return count, True
+
+
+def commons_uploads(user, year):
+    """Files the user uploaded to Wikimedia Commons in the year, with licence and thumbnail."""
+    titles, params = [], {"action": "query", "list": "logevents", "letype": "upload", "leuser": user,
+                          "lestart": f"{year}-12-31T23:59:59Z", "leend": f"{year}-01-01T00:00:00Z",
+                          "lelimit": 500}
+    while True:
+        data = wiki_api("commons.wikimedia.org", params) or {}
+        for e in (data.get("query") or {}).get("logevents", []):
+            if e.get("action") == "upload" and e.get("title") not in titles:
+                titles.append(e["title"])
+        if "continue" not in data or len(titles) > 5000:
+            break
+        params = dict(params, **data["continue"])
+    files = []
+    for i in range(0, len(titles), 50):
+        data = wiki_api("commons.wikimedia.org", {
+            "action": "query", "titles": "|".join(titles[i:i + 50]), "prop": "imageinfo",
+            "iiprop": "url|extmetadata", "iiurlwidth": 240,
+            "iiextmetadatafilter": "License|LicenseShortName"}) or {}
+        for page in (data.get("query") or {}).get("pages", []):
+            info = (page.get("imageinfo") or [{}])[0]
+            meta = info.get("extmetadata") or {}
+            lic = (meta.get("License") or {}).get("value") or ""
+            files.append({"title": page["title"], "url": info.get("descriptionurl"),
+                          "thumb": info.get("thumburl"),
+                          "license": (meta.get("LicenseShortName") or {}).get("value") or lic or None,
+                          "open": bool(OPEN_MEDIA_LICENCE.match(lic)), "missing": page.get("missing", False)})
+    return [f for f in files if not f["missing"]]
+
+
+def wikipedia_citations(works):
+    """Wikipedia pages (in the Wikipedias Scholia searches) that hold the DOI of one
+    of the most cited works, found with the search of each Wikipedia; several DOIs
+    are searched at once, as phrases joined with OR (at most 300 characters)."""
+    dois = [w["doi"].replace("https://doi.org/", "") for w in
+            sorted((w for w in works if w.get("doi")), key=lambda w: -(w.get("cited_by_count") or 0))]
+    dois = [d for d in dois if re.match(r"^10\.[^\s/\"]+/[^\s\"]+$", d)][:CITING_WORKS]
+    batches, cur = [], []
+    for d in dois:
+        if cur and len(" OR ".join(f'"{x}"' for x in cur + [d])) > 300:
+            batches.append(cur)
+            cur = []
+        cur.append(d)
+    if cur:
+        batches.append(cur)
+    pages = []
+    for lang in WIKIPEDIAS:
+        seen = set()
+        for b in batches:
+            try:
+                data = wiki_api(f"{lang}.wikipedia.org", {
+                    "action": "query", "list": "search", "srsearch": " OR ".join(f'"{x}"' for x in b),
+                    "srnamespace": 0, "srlimit": 500, "srprop": ""}) or {}
+            except (requests.RequestException, ValueError):
+                continue
+            for p in (data.get("query") or {}).get("search", []):
+                if p["title"] not in seen:
+                    seen.add(p["title"])
+                    pages.append({"wiki": lang, "title": p["title"],
+                                  "url": f"https://{lang}.wikipedia.org/wiki/{quote(p['title'].replace(' ', '_'))}"})
+    return {"pages": pages, "works_searched": len(dois), "wikipedias": WIKIPEDIAS}
+
+
+def knowledge_section(wd, works, year):
+    """Section: open knowledge. Edits to Wikidata and Wikipedia, openly licensed
+    uploads to Wikimedia Commons, and Wikipedia pages that cite the person's
+    works. The Wikimedia usernames come from the Wikidata item (P4174)."""
+    users = sorted(u.strip().replace(" ", "_") for u in wd.get("wmuser") or [] if u.strip())
+    out = {"usernames": [u.replace("_", " ") for u in users], "wikidata_edits": 0, "wikidata_capped": False,
+           "wikipedia_edits": 0, "wikipedias": [], "commons": [], "citations": None}
+    per_wiki = {}
+    for user in users:
+        try:
+            info = wiki_api("meta.wikimedia.org", {"action": "query", "meta": "globaluserinfo",
+                                                   "guiuser": user, "guiprop": "merged"}) or {}
+        except (requests.RequestException, ValueError):
+            continue
+        for w in ((info.get("query") or {}).get("globaluserinfo") or {}).get("merged", []):
+            host = urlparse(w.get("url", "")).netloc
+            if not w.get("editcount") or not host:
+                continue
+            if host == "www.wikidata.org":
+                n, capped = edits_in_year(host, user, year)
+                out["wikidata_edits"] += n
+                out["wikidata_capped"] = out["wikidata_capped"] or capped
+            elif host.endswith(".wikipedia.org"):
+                n, capped = edits_in_year(host, user, year, max_pages=20)
+                if n:
+                    per_wiki[host] = per_wiki.get(host, 0) + n
+        try:
+            out["commons"] += commons_uploads(user, year)
+        except (requests.RequestException, ValueError) as e:
+            log(f"Commons uploads of {user} not found: {e}")
+    out["wikipedias"] = [{"wiki": h.split(".")[0], "host": h, "edits": n}
+                         for h, n in sorted(per_wiki.items(), key=lambda kv: -kv[1])]
+    out["wikipedia_edits"] = sum(per_wiki.values())
+    out["commons_open"] = sum(1 for f in out["commons"] if f["open"])
+    try:
+        out["citations"] = wikipedia_citations(works)
+    except (requests.RequestException, ValueError) as e:
+        log(f"Wikipedia citations not found: {e}")
+    return out
+
+
 # ---------------------------------------------------------------- talks, posters, nanopubs
 
 # Nanopub Query, through the Nanopub Router, which sends each request to a
@@ -537,23 +678,24 @@ def orcid_person(orcid):
 
 
 def wikidata_person(orcid):
-    query = f"""SELECT ?item ?itemLabel ?mastodon ?peertube ?bluesky ?fediverse WHERE {{
+    query = f"""SELECT ?item ?itemLabel ?mastodon ?peertube ?bluesky ?fediverse ?wmuser WHERE {{
   ?item wdt:P496 "{orcid}" .
   OPTIONAL {{ ?item wdt:P4033 ?mastodon }}
   OPTIONAL {{ ?item wdt:P12622 ?peertube }}
   OPTIONAL {{ ?item wdt:P12361 ?bluesky }}
   OPTIONAL {{ ?item wdt:P14793 ?fediverse }}
+  OPTIONAL {{ ?item wdt:P4174 ?wmuser }}
   SERVICE wikibase:label {{ bd:serviceParam wikibase:language "en" }}
 }}"""
     data = get_json("https://query.wikidata.org/sparql", {"query": query},
                     headers={"Accept": "application/sparql-results+json"}) or {}
     rows = (data.get("results") or {}).get("bindings", [])
     out = {"item": None, "label": None, "mastodon": set(), "peertube": set(),
-           "bluesky": set(), "fediverse": set()}
+           "bluesky": set(), "fediverse": set(), "wmuser": set()}
     for r in rows:
         out["item"] = r["item"]["value"].rsplit("/", 1)[-1]
         out["label"] = r.get("itemLabel", {}).get("value")
-        for k in ("mastodon", "peertube", "bluesky", "fediverse"):
+        for k in ("mastodon", "peertube", "bluesky", "fediverse", "wmuser"):
             if k in r:
                 out[k].add(r[k]["value"])
     return out
@@ -808,6 +950,12 @@ def make_wrap(orcid, year):
     log(f"[{orcid}] Nanopublications")
     outreach = outreach_section(orcid, year, outputs)
     methods = methods_section(works, outputs, year)
+    log(f"[{orcid}] Wikidata, Wikipedia and Wikimedia Commons")
+    try:
+        knowledge = knowledge_section(wd, works, year)
+    except (requests.RequestException, ValueError) as e:
+        log(f"[{orcid}] Wikimedia could not be asked: {e}")
+        knowledge = None
     log(f"[{orcid}] Social media")
     social = social_section(accounts, year)
     return {
@@ -821,6 +969,7 @@ def make_wrap(orcid, year):
         "data": data,
         "outreach": outreach,
         "methods": methods,
+        "knowledge": knowledge,
         "social": social,
     }
 
