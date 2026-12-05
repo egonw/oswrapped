@@ -21,9 +21,18 @@
   <h2><span class="num">1</span> Open access publishing <span class="turn" aria-hidden="true">details ↻</span></h2>
   <div class="stats">
     {{ partial "stat.html" (dict "n" $a.cc_by_journal_articles "label" "CC-BY journal articles" "note" (printf "of %d articles in journals" (int $a.journal_articles))) }}
+    {{ $oaAll := 0 }}{{ $oaOpen := 0 }}
+    {{ range $k, $v := $a.oa_status }}{{ $oaAll = add $oaAll $v }}{{ if not (in (slice "closed" "unknown") $k) }}{{ $oaOpen = add $oaOpen $v }}{{ end }}{{ end }}
+    <div class="stat"><span class="n">{{ if $oaAll }}{{ math.Round (mul 100 (div (float $oaOpen) $oaAll)) }}%{{ else }}–{{ end }}</span><span class="label">open access</span><span class="note">{{ $oaOpen }} of {{ $oaAll }} journal articles</span></div>
     {{ partial "stat.html" (dict "n" $a.preprints "label" "preprints") }}
     {{ partial "stat.html" (dict "n" $a.citations_in_year "label" (printf "citations in %s" $year) "note" "to all works, any year") }}
+    {{ if isset $r "written" }}
+    {{ partial "stat.html" (dict "n" (len $r.written) "label" (cond (eq (len $r.written) 1) "open review written" "open reviews written") "note" "Crossref, PREreview, Zenodo, DataCite, OpenAlex") }}
+    {{ $nrec := 0 }}{{ range $r.received }}{{ $nrec = add $nrec (len .reviews) }}{{ end }}
+    {{ partial "stat.html" (dict "n" (len $r.received) "label" (cond (eq (len $r.received) 1) "work with open reviews" "works with open reviews") "note" (printf "%d open %s received" $nrec (cond (eq $nrec 1) "review" "reviews"))) }}
+    {{ else }}
     {{ partial "stat.html" (dict "n" (len $r.crossref.in_year) "label" "open peer reviews" "note" (printf "with a DOI; %d in all years" (int $r.crossref.total_all_years))) }}
+    {{ end }}
   </div>
 
   </div>
@@ -53,11 +62,32 @@
   </details>
   {{ end }}
 
-  <h3>Peer review</h3>
+  <h3>Open peer review</h3>
+  {{ if isset $r "written" }}
+  <h4>Reviews written in {{ $year }}</h4>
+  {{ with $r.written }}
+  <ul class="works">{{ range . }}<li>{{ if .doi }}<a href="https://doi.org/{{ .doi }}">{{ .title | plainify }}</a>{{ else }}{{ .title | plainify }}{{ end }}
+    {{- with .venue }} <span class="venue">{{ . }}</span>{{ end }}
+    {{- with .review_of }} <span class="muted">review of {{ range $i, $d := . }}{{ if $i }}, {{ end }}<a href="https://doi.org/{{ $d | replaceRE `^https?://doi.org/` `` }}">{{ $d | replaceRE `^https?://doi.org/` `` }}</a>{{ end }}</span>{{ end }}
+    <span class="badge">{{ delimit .sources ", " }}</span></li>{{ end }}</ul>
+  {{ else }}
+  <p>No open peer reviews with this ORCID were published in {{ $year }}{{ if gt (int $r.crossref.total_all_years) 0 }} (Crossref has {{ $r.crossref.total_all_years }} from other years){{ end }}.</p>
+  {{ end }}
+  <h4>Works of {{ $year }} with open reviews</h4>
+  {{ with $r.received }}
+  <ul class="works">{{ range . }}<li><a href="https://doi.org/{{ .doi }}">{{ .title | plainify }}</a>{{ with .venue }} <span class="venue">{{ . }}</span>{{ end }}
+    <span class="muted">reviews: {{ range $i, $d := .reviews }}{{ if $i }}, {{ end }}<a href="https://doi.org/{{ $d }}">{{ add $i 1 }}</a>{{ end }}</span>
+    <span class="badge">{{ delimit .sources ", " }}</span></li>{{ end }}</ul>
+  {{ else }}
+  <p>None of the works of {{ $year }} has open reviews linked at Crossref or on PREreview.</p>
+  {{ end }}
+  <p class="muted">Reviews written are open reviews with this ORCID: registered at Crossref (Peer Community In, F1000Research, Copernicus and others), published on Zenodo (PREreview and others) or at DataCite, or works of type peer review in OpenAlex; a review in more than one is counted once. Reviews received are open reviews of the works of {{ $year }}, linked to them at Crossref or written on PREreview.</p>
+  {{ else }}
   {{ with $r.crossref.in_year }}
   <ul class="works">{{ range . }}<li><a href="https://doi.org/{{ .doi }}">{{ .title | plainify }}</a> <span class="venue">{{ .publisher }}</span></li>{{ end }}</ul>
   {{ else }}
   <p>No open peer reviews with a DOI and this ORCID were registered at Crossref in {{ $year }}{{ if gt (int $r.crossref.total_all_years) 0 }} (there are {{ $r.crossref.total_all_years }} in earlier years){{ end }}.</p>
+  {{ end }}
   {{ end }}
   <p class="muted">The ORCID record lists {{ $r.orcid.in_year }} reviews completed in {{ $year }} ({{ $r.orcid.total_all_years }} in all years). Those are mostly confidential reviews, so they are not counted as open.</p>
   <p class="muted">“Journal articles” are works of type article or review whose primary location is a journal. OpenAlex does not record whether a journal used peer review.</p>
@@ -243,7 +273,7 @@
   <h2>Sources</h2>
   <p>This page was made on {{ $w.generated }} from open sources only.
   Works, open access status, licences and citations come from <a href="https://openalex.org/">OpenAlex</a> (CC0).
-  Open peer reviews are the works of type peer review at <a href="https://www.crossref.org/">Crossref</a> (open metadata), and the review counts and profile links come from the public record at <a href="https://orcid.org/{{ $w.orcid }}">ORCID</a> (CC0).
+  Open peer reviews come from <a href="https://www.crossref.org/">Crossref</a> (open metadata), <a href="https://prereview.org/">PREreview</a> and Zenodo, DataCite and OpenAlex, and the review counts and profile links come from the public record at <a href="https://orcid.org/{{ $w.orcid }}">ORCID</a> (CC0).
   Datasets, software, licences, usage and citations of data come from <a href="https://datacite.org/">DataCite</a> (CC0) and <a href="https://zenodo.org/">Zenodo</a> (CC0 metadata).
   Social media accounts come from <a href="https://www.wikidata.org/">Wikidata</a> (CC0) and ORCID, and their figures come from the public APIs of the fediverse servers (Mastodon, PeerTube) and of <a href="https://bsky.app/">Bluesky</a>.
   Preregistrations, workflows, notebooks and data management plans come from DataCite and Zenodo, and protocols from OpenAlex.

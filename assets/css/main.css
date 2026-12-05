@@ -113,6 +113,7 @@ footer.site { text-align: center; color: var(--ink); font-size: 14px; padding: 3
 .num { display: inline-grid; place-items: center; width: 40px; height: 40px; border-radius: 50%; background: var(--ink); color: var(--hill3); font-size: 20px; flex: none; }
 [data-theme="night"] .num { color: #0d162e; }
 .block h3 { margin: 22px 0 8px; }
+.block h4 { margin: 14px 0 4px; font-size: 16px; }
 
 .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 14px; margin-bottom: 14px; }
 .stat { background: var(--tile); border-radius: 10px; padding: 14px 16px; display: flex; flex-direction: column; }
@@ -124,6 +125,8 @@ footer.site { text-align: center; color: var(--ink); font-size: 14px; padding: 3
 .methods .stat .n { color: var(--c6); }
 .stat .label { font-weight: 600; margin-top: 6px; }
 .stat .note { color: var(--muted); font-size: 14px; }
+/* Six numbers in two rows of three. */
+.articles .front .stats { grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
 .stats.small { grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); }
 .stats.small .stat .n { font-size: 28px; }
 

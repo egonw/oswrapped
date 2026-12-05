@@ -55,7 +55,12 @@ Sources
 
 * OpenAlex: works, CC-BY journal articles, preprints, open access status,
   citations received in the year (`counts_by_year`)
-* Crossref: open peer reviews (type `peer-review`) with the reviewer's ORCID
+* Open peer review written: Crossref (type `peer-review`, with the reviewer's
+  ORCID: Peer Community In, F1000Research, Copernicus, ...), Zenodo (peer
+  reviews, such as those of PREreview), DataCite (type PeerReview) and OpenAlex
+  (type peer-review), counted once per DOI
+* Open peer review received: the works of the year with reviews linked at
+  Crossref (`has-review`) or written on PREreview (on Zenodo)
 * ORCID: peer review records (shown, but not counted as open), name, profile links
 * DataCite and Zenodo (by ORCID): datasets, software and their releases, licences,
   views, downloads and citations; a record in both is counted once

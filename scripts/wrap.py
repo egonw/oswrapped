@@ -213,6 +213,65 @@ def orcid_reviews(orcid, year):
     return {"total_all_years": total, "in_year": in_year}
 
 
+def reviews_written(crossref, outputs, works, year):
+    """Open peer reviews written in the year, merged by DOI: registered at
+    Crossref with the reviewer's ORCID (Peer Community In, F1000, Copernicus,
+    eLife, ...), published on Zenodo (PREreview and others) or at DataCite as
+    peer reviews, and OpenAlex works of type peer-review."""
+    out = {}
+
+    def add(doi, title, venue, source, review_of=None):
+        key = (doi or title).lower()
+        r = out.setdefault(key, {"doi": doi, "title": title or "(untitled)", "venue": venue,
+                                 "review_of": review_of or [], "sources": []})
+        if source not in r["sources"]:
+            r["sources"].append(source)
+
+    for r in crossref["in_year"]:
+        add(r["doi"].lower(), r["title"], r["publisher"], "Crossref", r["review_of"])
+    for i in outputs:
+        if i["type"] == "PeerReview":
+            add(i["doi"], i["title"], i["publisher"], i["sources"][0], i.get("reviews_of"))
+    for w in works:
+        if w.get("type") == "peer-review" and w.get("publication_year") == year:
+            s = work_summary(w)
+            add((s["doi"] or "").lower() or None, s["title"], s["venue"], "OpenAlex")
+    return list(out.values())
+
+
+def reviews_received(orcid, works, year):
+    """The person's works of the year with open peer reviews: reviews linked at
+    Crossref (has-review: F1000Research, Open Research Europe, eLife, ...) and
+    PREreview reviews of their preprints (on Zenodo)."""
+    params = {"filter": f"orcid:{orcid},relation.type:has-review,"
+                        f"from-pub-date:{year}-01-01,until-pub-date:{year}-12-31",
+              "rows": 1000, "select": "DOI,title,relation,container-title"}
+    if os.environ.get("CONTACT_EMAIL"):
+        params["mailto"] = os.environ["CONTACT_EMAIL"]
+    out = {}
+    data = get_json("https://api.crossref.org/works", params) or {}
+    for it in (data.get("message") or {}).get("items", []):
+        revs = [r.get("id") for r in (it.get("relation") or {}).get("has-review", [])]
+        out[it["DOI"].lower()] = {"doi": it["DOI"].lower(), "title": (it.get("title") or [""])[0],
+                                  "venue": (it.get("container-title") or [None])[0],
+                                  "reviews": revs, "sources": ["Crossref"]}
+    for w in dedupe([w for w in works if w.get("publication_year") == year
+                     and w.get("type") == "preprint" and w.get("doi")]):
+        doi = w["doi"].replace("https://doi.org/", "").lower()
+        try:
+            data = get_json("https://zenodo.org/api/records",
+                            {"q": f'communities:prereview-reviews AND related.identifier:"{doi}"', "size": 25})
+        except (requests.RequestException, ValueError):
+            continue
+        hits = ((data or {}).get("hits") or {}).get("hits", [])
+        if hits:
+            r = out.setdefault(doi, {**{k: v for k, v in work_summary(w).items() if k in ("title", "venue")},
+                                     "doi": doi, "reviews": [], "sources": []})
+            r["reviews"] += [h.get("doi") for h in hits if h.get("doi") not in r["reviews"]]
+            r["sources"].append("PREreview")
+    return list(out.values())
+
+
 # ---------------------------------------------------------------- DataCite
 
 DATACITE = "https://api.datacite.org/dois"
@@ -313,10 +372,14 @@ def zenodo_items(orcid, year):
         m = latest["metadata"]
         st = latest.get("stats") or {}
         lic = ((m.get("license") or {}).get("id") or "").lower() or None
-        rtype = (m.get("resource_type") or {}).get("type") or "other"
+        rt = m.get("resource_type") or {}
+        rtype = rt.get("type") or "other"
+        kind = "PeerReview" if rt.get("subtype") == "peerreview" else ZENODO_TYPES.get(rtype, "Other")
         items.append({"doi": concept, "dois": {concept} | {(r.get("doi") or "").lower() for r in recs},
                       "title": m.get("title") or "(untitled)",
-                      "type": ZENODO_TYPES.get(rtype, "Other"), "publisher": "Zenodo",
+                      "type": kind, "publisher": "Zenodo",
+                      "reviews_of": [x.get("identifier") for x in m.get("related_identifiers") or []
+                                     if x.get("relation") == "reviews"],
                       "license": lic, "version": m.get("version"),
                       # Zenodo's unique_* count all versions together (version_* only
                       # this one), since the first version was published
@@ -344,8 +407,9 @@ def datasets_section(orcid, year):
         match["views"] = max(match["views"], z["views"])
         match["downloads"] = max(match["downloads"], z["downloads"])
         match["releases"] = max(match["releases"], z["releases"])
-        if match["type"] == "Other":
+        if match["type"] == "Other" or z["type"] == "PeerReview":
             match["type"] = z["type"]
+            match["reviews_of"] = z.get("reviews_of", [])
     for i in items:
         i.pop("dois", None)
 
@@ -736,9 +800,11 @@ def make_wrap(orcid, year):
     log(f"[{orcid}] OpenAlex")
     works = openalex_works(orcid)
     log(f"[{orcid}] Crossref and ORCID peer reviews")
-    reviews = {"crossref": crossref_reviews(orcid, year), "orcid": orcid_reviews(orcid, year)}
+    reviews = {"crossref": crossref_reviews(orcid, year), "orcid": orcid_reviews(orcid, year),
+               "received": reviews_received(orcid, works, year)}
     log(f"[{orcid}] DataCite and Zenodo")
     data, outputs = datasets_section(orcid, year)
+    reviews["written"] = reviews_written(reviews["crossref"], outputs, works, year)
     log(f"[{orcid}] Nanopublications")
     outreach = outreach_section(orcid, year, outputs)
     methods = methods_section(works, outputs, year)
