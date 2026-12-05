@@ -4,6 +4,7 @@
 #   make wrap ORCID=0000-0000-0000-0000   make the wrap of one ORCID
 #   add FORCE=1 to replace wraps that already exist, YEAR=2025 for another year
 #   make previews                    make the missing preview cards for social media
+#   make sunspots                    update the sunspots of the day sky from NASA's SDO
 #   make serve / make build          preview / build the Hugo site
 
 YEAR ?= 2026
@@ -11,7 +12,7 @@ FORCE ?=
 PYTHON ?= python3
 FORCE_FLAG = $(if $(filter 1 yes true,$(FORCE)),--force,)
 
-.PHONY: wraps wrap previews serve build clean-cache
+.PHONY: wraps wrap previews sunspots scene serve build clean-cache
 
 wraps:
 	$(PYTHON) scripts/wrap.py --year $(YEAR) $(FORCE_FLAG) --file ORCID.txt
@@ -25,6 +26,14 @@ wrap:
 # Preview cards (Open Graph images) that are missing; needs rsvg-convert (librsvg2-bin)
 previews:
 	$(PYTHON) scripts/preview.py $(FORCE_FLAG)
+
+# Today's sunspots from NASA's SDO, for the day sky (also done when a wrap is made)
+sunspots:
+	$(PYTHON) scripts/sunspots.py
+
+# Rewrite layouts/partials/scene.html after changing scripts/scene.py
+scene:
+	$(PYTHON) scripts/scene.py
 
 serve:
 	hugo server

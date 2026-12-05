@@ -751,7 +751,7 @@ def main():
     if not orcids:
         ap.error("give at least one ORCID, or --file")
 
-    failed = 0
+    failed = made = 0
     for orcid in orcids:
         if not ORCID_RE.match(orcid):
             log(f"[{orcid}] not a valid ORCID, skipped")
@@ -771,6 +771,7 @@ def main():
             data_file.parent.mkdir(parents=True, exist_ok=True)
             data_file.write_text(json.dumps(wrap, indent=2, ensure_ascii=False) + "\n")
             log(f"[{orcid}] written {data_file.relative_to(ROOT)}")
+            made += 1
             name = wrap["name"].replace('"', '\\"')
             page_file.parent.mkdir(parents=True, exist_ok=True)
             page_file.write_text(f'---\ntitle: "{name}"\norcid: "{orcid}"\nyear: {args.year}\n---\n')
@@ -780,6 +781,13 @@ def main():
             name = wrap["name"].replace('"', '\\"')
             page_file.parent.mkdir(parents=True, exist_ok=True)
             page_file.write_text(f'---\ntitle: "{name}"\norcid: "{orcid}"\nyear: {args.year}\n---\n')
+    if made:
+        # A new wrap: show today's sunspots in the day sky.
+        try:
+            import sunspots
+            sunspots.update()
+        except Exception as e:  # the sun is a decoration: never fail a wrap on it
+            log(f"sunspots not updated: {e}")
     return 1 if failed else 0
 
 

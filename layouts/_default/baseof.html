@@ -17,6 +17,8 @@
           : matchMedia("(prefers-color-scheme: dark)").matches ? "night" : "night";
       }
       document.documentElement.dataset.theme = t;
+      // The night sky: northern lights or the Milky Way, at random.
+      document.documentElement.dataset.sky = Math.random() < 0.5 ? "aurora" : "milkyway";
     })();
   </script>
   {{ with resources.Get "css/main.css" | minify | fingerprint }}<link rel="stylesheet" href="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}">{{ end }}
@@ -27,7 +29,8 @@
     <button type="button" class="theme-toggle" aria-label="Switch between day and night"><span class="to-night">☾ night</span><span class="to-day">☀ day</span></button>
   </header>
   <main>{{ block "main" . }}{{ end }}</main>
-  <footer class="site">Built from open data with <a href="https://gohugo.io/">Hugo</a>. Figures are as the sources reported them on the date shown on each page.</footer>
+  <footer class="site">Built from open data with <a href="https://gohugo.io/">Hugo</a>. Figures are as the sources reported them on the date shown on each page.
+    {{- with hugo.Data.sunspots }}<span class="credit-day"><br>The sunspots are those in NASA's image of the sun of {{ .observed }} (<a href="https://sdo.gsfc.nasa.gov/">SDO/HMI</a>), courtesy of {{ .credit }}.</span>{{ end }}</footer>
   <script src="{{ "js/theme.js" | relURL }}" defer></script>
 </body>
 </html>

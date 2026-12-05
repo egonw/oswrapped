@@ -8,7 +8,7 @@
   --c1: #e2532f; --c2: #2a6df4; --c3: #7c3aed; --c4: #138a5e; --c5: #0a7f94;
   --gold: #a87400; --bronze: #95562a;
   --sky-top: #3f86cf; --sky-mid: #8cc2ea; --sky-low: #dcecf7;
-  --sun: #ffe9a8; --sun-core: #fff6d6; --sun-show: 1; --stars-show: 0;
+  --sun: #ffe9a8; --sun-core: #fff6d6; --sun-limb: #ffd98a; --sun-show: 1; --stars-show: 0;
   --hill1: #c4d8ec; --hill2: #e1edf8; --hill3: #f9fcff; --tree: #3d6b5d;
   --toggle-bg: rgb(255 255 255 / .7);
 }
@@ -51,6 +51,36 @@ footer.site { text-align: center; color: var(--ink); font-size: 14px; padding: 3
 .scene .tw1 { animation: twinkle 3.1s ease-in-out infinite; }
 .scene .tw2 { animation: twinkle 4.3s ease-in-out infinite 1s; }
 .scene .tw3 { animation: twinkle 5.7s ease-in-out infinite 2s; }
+
+/* Sunspots from NASA's latest SDO/HMI image (data/sunspots.json), drawn larger than they are. */
+.scene .spots .penumbra { fill: #b8742f; opacity: .75; }
+.scene .spots .umbra { fill: #4a2508; }
+
+/* The night sky shows, at random, northern lights or the Milky Way ([data-sky] on <html>). */
+.scene .aurora, .scene .milkyway { position: absolute; display: none; opacity: var(--stars-show);
+  transition: opacity .6s; pointer-events: none; }
+[data-sky="aurora"] .scene .aurora, [data-sky="milkyway"] .scene .milkyway { display: block; }
+.scene .aurora { left: -10%; width: 120%; top: 6vh; height: 62vh; mix-blend-mode: screen; }
+.scene .aurora svg { width: 100%; height: 100%; display: block; }
+.scene .aurora .curtain { transform-box: fill-box; transform-origin: 50% 100%; will-change: transform, opacity; }
+.scene .aurora .c1 { animation: aurora1 47s ease-in-out infinite alternate; }
+.scene .aurora .c2 { animation: aurora2 61s ease-in-out infinite alternate; }
+.scene .aurora .c3 { animation: aurora3 37s ease-in-out infinite alternate; }
+@keyframes aurora1 { 0% { transform: translateX(-4%) scaleY(.85); opacity: .65; }
+  50% { opacity: 1; } 100% { transform: translateX(5%) scaleY(1.12); opacity: .75; } }
+@keyframes aurora2 { 0% { transform: translateX(5%) scaleY(1.1) skewX(-4deg); opacity: .5; }
+  100% { transform: translateX(-5%) scaleY(.9) skewX(4deg); opacity: .9; } }
+@keyframes aurora3 { 0% { transform: translateX(-2%) scaleY(1); opacity: .35; }
+  50% { opacity: .8; } 100% { transform: translateX(3%) scaleY(1.2); opacity: .45; } }
+.scene .milkyway { left: 50%; top: 34%; width: 170vmax; height: calc(170vmax * .21); margin-left: -85vmax;
+  margin-top: calc(170vmax * -.105); transform-origin: 50% 260%; will-change: transform;
+  animation: milkyway 300s ease-in-out infinite alternate; }
+.scene .milkyway svg { width: 100%; height: 100%; display: block; }
+@keyframes milkyway { from { transform: rotate(-27deg); } to { transform: rotate(-19deg); } }
+/* Nothing moves where it cannot be seen. */
+[data-theme="day"] .scene .aurora *, [data-theme="day"] .scene .milkyway { animation-play-state: paused; }
+.credit-day { display: none; }
+[data-theme="day"] .credit-day { display: inline; }
 
 .theme-toggle { font: inherit; font-size: 14px; font-weight: 600; color: var(--ink); background: var(--toggle-bg);
   border: 1px solid var(--line); border-radius: 99px; padding: 4px 12px; cursor: pointer; backdrop-filter: blur(6px); }

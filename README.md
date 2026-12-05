@@ -36,6 +36,15 @@ that, the person must allow the site under Preferences > Public profile >
 Verification > Author attribution on their Mastodon server (for this site:
 `egonw.github.io`).
 
+The scene behind every page is written by `scripts/scene.py` (`make scene`)
+into `layouts/partials/scene.html`. At night it shows, at random on each visit,
+slowly moving northern lights or the Milky Way. By day the sun has today's
+sunspots: `scripts/sunspots.py` (`make sunspots`; also run whenever a new wrap
+is made) finds them in NASA's latest SDO/HMI image of the sun and writes their
+positions to `data/sunspots.json` (needs Pillow and numpy: Debian packages
+`python3-pil` and `python3-numpy`). Image courtesy of NASA/SDO and the AIA,
+EVE, and HMI science teams.
+
 Web service answers are cached for a day in `.cache/` (`make clean-cache`).
 
 Optional environment variables: `OPENALEX_KEY` (a larger OpenAlex budget) and
