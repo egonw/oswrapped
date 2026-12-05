@@ -32,7 +32,8 @@ Sources
   citations received in the year (`counts_by_year`)
 * Crossref: open peer reviews (type `peer-review`) with the reviewer's ORCID
 * ORCID: peer review records (shown, but not counted as open), name, profile links
-* DataCite: datasets, software, licences, views, downloads and citations
+* DataCite and Zenodo (by ORCID): datasets, software and their releases, licences,
+  views, downloads and citations; a record in both is counted once
 * Wikidata: Mastodon address (P4033), Fediverse address (P14793), PeerTube
   channel (P12622) and Bluesky handle (P12361)
 * Mastodon-compatible servers, PeerTube servers and the public Bluesky API

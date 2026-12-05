@@ -206,53 +206,37 @@
     }
   },
   "data": {
-    "records_total": 12,
+    "records_total": 44,
     "types": {
-      "Dataset": 8,
-      "Poster": 2,
+      "Dataset": 13,
+      "Software": 11,
+      "Poster": 7,
+      "Text": 6,
+      "Presentation": 3,
       "Collection": 1,
-      "Text": 1
+      "Other": 1,
+      "Event": 1,
+      "Workflow": 1
     },
-    "datasets": 8,
-    "software": 0,
-    "openly_licensed": 4,
+    "datasets": 13,
+    "open_datasets": 8,
+    "software": 11,
+    "software_releases": 57,
     "licenses": {
+      "cc-by-4.0": 10,
       "none given": 5,
-      "cc-by-4.0": 3,
-      "cc0-1.0": 1
+      "mit-license": 4,
+      "cc-by-sa-4.0": 2,
+      "cc0-1.0": 1,
+      "lgpl-2.1": 1,
+      "apache2.0": 1,
+      "other-open": 1,
+      "gpl-3.0": 1
     },
-    "most_used": {
-      "doi": "10.6084/m9.figshare.30993322",
-      "title": "Metabolite BridgeDb ID Mapping Database (20260102)",
-      "type": "Dataset",
-      "publisher": "figshare",
-      "license": "cc0-1.0",
-      "views": 21,
-      "downloads": 8,
-      "citations": 0
+    "sources": {
+      "DataCite": 12,
+      "Zenodo": 32
     },
-    "cited": [
-      {
-        "doi": "10.6084/m9.figshare.35214616",
-        "title": "Additional file 2 of Semantic annotation of bioactivity data in PubChem using the Resource Description Framework (RDF) and standard ontologies",
-        "type": "Dataset",
-        "publisher": "figshare",
-        "license": "cc-by-4.0",
-        "views": 0,
-        "downloads": 0,
-        "citations": 2
-      },
-      {
-        "doi": "10.6084/m9.figshare.35214613",
-        "title": "Additional file 1 of Semantic annotation of bioactivity data in PubChem using the Resource Description Framework (RDF) and standard ontologies",
-        "type": "Dataset",
-        "publisher": "figshare",
-        "license": "cc-by-4.0",
-        "views": 0,
-        "downloads": 0,
-        "citations": 2
-      }
-    ],
     "list": [
       {
         "doi": "10.6084/m9.figshare.c.8884903",
@@ -262,77 +246,86 @@
         "license": "cc-by-4.0",
         "views": 0,
         "downloads": 0,
-        "citations": 0
+        "citations": 0,
+        "releases": 1,
+        "sources": [
+          "DataCite"
+        ]
       },
       {
-        "doi": "10.6084/m9.figshare.35214616",
-        "title": "Additional file 2 of Semantic annotation of bioactivity data in PubChem using the Resource Description Framework (RDF) and standard ontologies",
+        "doi": "10.5281/zenodo.13353286",
+        "title": "Adverse Outcome Pathway Wiki RDF",
         "type": "Dataset",
-        "publisher": "figshare",
+        "publisher": "Zenodo",
         "license": "cc-by-4.0",
-        "views": 0,
-        "downloads": 0,
-        "citations": 2
+        "version": "2026-12",
+        "views": 4127,
+        "downloads": 11679,
+        "citations": 0,
+        "releases": 13,
+        "sources": [
+          "Zenodo"
+        ]
       },
       {
-        "doi": "10.6084/m9.figshare.35214613",
-        "title": "Additional file 1 of Semantic annotation of bioactivity data in PubChem using the Resource Description Framework (RDF) and standard ontologies",
+        "doi": "10.5281/zenodo.17967619",
+        "title": "PlantMetWiki RDF",
         "type": "Dataset",
-        "publisher": "figshare",
+        "publisher": "Zenodo",
+        "license": "other-open",
+        "version": "3.4.1",
+        "views": 2791,
+        "downloads": 1015,
+        "citations": 0,
+        "releases": 12,
+        "sources": [
+          "Zenodo"
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.20496414",
+        "title": "AOP-Wiki RDF Dashboard — per-version plot exports",
+        "type": "Dataset",
+        "publisher": "Zenodo",
+        "license": "cc-by-sa-4.0",
+        "version": "2026-07-27",
+        "views": 279,
+        "downloads": 65,
+        "citations": 0,
+        "releases": 2,
+        "sources": [
+          "Zenodo"
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.21264952",
+        "title": "Gene Ontology Biological Process Annotations for Previously Unannotated Key Events in Organ-Specific Adverse Outcome Pathway Networks",
+        "type": "Dataset",
+        "publisher": "Zenodo",
         "license": "cc-by-4.0",
-        "views": 0,
-        "downloads": 0,
-        "citations": 2
+        "version": null,
+        "views": 370,
+        "downloads": 56,
+        "citations": 0,
+        "releases": 3,
+        "sources": [
+          "Zenodo"
+        ]
       },
       {
-        "doi": "10.25504/fairsharing.522e02",
-        "title": "FAIRsharing record for: Cosmetic ingredient database",
+        "doi": "10.5281/zenodo.24215047",
+        "title": "FAIR implementation ecosystem for toxicology",
         "type": "Dataset",
-        "publisher": "FAIRsharing",
-        "license": null,
-        "views": 0,
-        "downloads": 0,
-        "citations": 0
-      },
-      {
-        "doi": "10.25504/fairsharing.44ce98",
-        "title": "FAIRsharing record for: Chemistry",
-        "type": "Dataset",
-        "publisher": "FAIRsharing",
-        "license": null,
-        "views": 0,
-        "downloads": 0,
-        "citations": 0
-      },
-      {
-        "doi": "10.25504/fairsharing.ff66e6",
-        "title": "FAIRsharing record for: Findable, Accessible, Interoperable, Reusable Environmental and Health Registry",
-        "type": "Dataset",
-        "publisher": "FAIRsharing",
-        "license": null,
-        "views": 0,
-        "downloads": 0,
-        "citations": 0
-      },
-      {
-        "doi": "10.25504/fairsharing.c7bb32",
-        "title": "FAIRsharing record for: Food and Feed Information Portal Database",
-        "type": "Dataset",
-        "publisher": "FAIRsharing",
-        "license": null,
-        "views": 0,
-        "downloads": 0,
-        "citations": 0
-      },
-      {
-        "doi": "10.25504/fairsharing.f37bb6",
-        "title": "FAIRsharing record for: Biocides in the environment ",
-        "type": "Dataset",
-        "publisher": "FAIRsharing",
-        "license": null,
-        "views": 0,
-        "downloads": 0,
-        "citations": 0
+        "publisher": "Zenodo",
+        "license": "cc-by-sa-4.0",
+        "version": "1.2.3",
+        "views": 210,
+        "downloads": 30,
+        "citations": 0,
+        "releases": 6,
+        "sources": [
+          "Zenodo"
+        ]
       },
       {
         "doi": "10.6084/m9.figshare.30993322",
@@ -342,7 +335,289 @@
         "license": "cc0-1.0",
         "views": 21,
         "downloads": 8,
-        "citations": 0
+        "citations": 0,
+        "releases": 1,
+        "sources": [
+          "DataCite"
+        ]
+      },
+      {
+        "doi": "10.6084/m9.figshare.35214616",
+        "title": "Additional file 2 of Semantic annotation of bioactivity data in PubChem using the Resource Description Framework (RDF) and standard ontologies",
+        "type": "Dataset",
+        "publisher": "figshare",
+        "license": "cc-by-4.0",
+        "views": 0,
+        "downloads": 0,
+        "citations": 2,
+        "releases": 1,
+        "sources": [
+          "DataCite"
+        ]
+      },
+      {
+        "doi": "10.6084/m9.figshare.35214613",
+        "title": "Additional file 1 of Semantic annotation of bioactivity data in PubChem using the Resource Description Framework (RDF) and standard ontologies",
+        "type": "Dataset",
+        "publisher": "figshare",
+        "license": "cc-by-4.0",
+        "views": 0,
+        "downloads": 0,
+        "citations": 2,
+        "releases": 1,
+        "sources": [
+          "DataCite"
+        ]
+      },
+      {
+        "doi": "10.25504/fairsharing.522e02",
+        "title": "FAIRsharing record for: Cosmetic ingredient database",
+        "type": "Dataset",
+        "publisher": "FAIRsharing",
+        "license": null,
+        "views": 0,
+        "downloads": 0,
+        "citations": 0,
+        "releases": 1,
+        "sources": [
+          "DataCite"
+        ]
+      },
+      {
+        "doi": "10.25504/fairsharing.44ce98",
+        "title": "FAIRsharing record for: Chemistry",
+        "type": "Dataset",
+        "publisher": "FAIRsharing",
+        "license": null,
+        "views": 0,
+        "downloads": 0,
+        "citations": 0,
+        "releases": 1,
+        "sources": [
+          "DataCite"
+        ]
+      },
+      {
+        "doi": "10.25504/fairsharing.ff66e6",
+        "title": "FAIRsharing record for: Findable, Accessible, Interoperable, Reusable Environmental and Health Registry",
+        "type": "Dataset",
+        "publisher": "FAIRsharing",
+        "license": null,
+        "views": 0,
+        "downloads": 0,
+        "citations": 0,
+        "releases": 1,
+        "sources": [
+          "DataCite"
+        ]
+      },
+      {
+        "doi": "10.25504/fairsharing.c7bb32",
+        "title": "FAIRsharing record for: Food and Feed Information Portal Database",
+        "type": "Dataset",
+        "publisher": "FAIRsharing",
+        "license": null,
+        "views": 0,
+        "downloads": 0,
+        "citations": 0,
+        "releases": 1,
+        "sources": [
+          "DataCite"
+        ]
+      },
+      {
+        "doi": "10.25504/fairsharing.f37bb6",
+        "title": "FAIRsharing record for: Biocides in the environment ",
+        "type": "Dataset",
+        "publisher": "FAIRsharing",
+        "license": null,
+        "views": 0,
+        "downloads": 0,
+        "citations": 0,
+        "releases": 1,
+        "sources": [
+          "DataCite"
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.4390079",
+        "title": "Unifying the Identification of Biomedical Entities with the Bioregistry",
+        "type": "Software",
+        "publisher": "Zenodo",
+        "license": "mit-license",
+        "version": "v0.15.15",
+        "views": 11255,
+        "downloads": 3534,
+        "citations": 0,
+        "releases": 33,
+        "sources": [
+          "Zenodo"
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.2638709",
+        "title": "Bacting",
+        "type": "Software",
+        "publisher": "Zenodo",
+        "license": "cc-by-4.0",
+        "version": "bacting-1.0.14",
+        "views": 8623,
+        "downloads": 1355,
+        "citations": 0,
+        "releases": 7,
+        "sources": [
+          "Zenodo"
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.7940339",
+        "title": "cdk-scaffold",
+        "type": "Software",
+        "publisher": "Zenodo",
+        "license": "lgpl-2.1",
+        "version": "2.14",
+        "views": 685,
+        "downloads": 72,
+        "citations": 0,
+        "releases": 5,
+        "sources": [
+          "Zenodo"
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.3883587",
+        "title": "jQUDT",
+        "type": "Software",
+        "publisher": "Zenodo",
+        "license": "cc-by-4.0",
+        "version": "jqudt-1.5.4",
+        "views": 330,
+        "downloads": 56,
+        "citations": 0,
+        "releases": 3,
+        "sources": [
+          "Zenodo"
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.17802424",
+        "title": "SnapQuery",
+        "type": "Software",
+        "publisher": "Zenodo",
+        "license": "apache2.0",
+        "version": "v0.2.8",
+        "views": 365,
+        "downloads": 36,
+        "citations": 0,
+        "releases": 2,
+        "sources": [
+          "Zenodo"
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.20346904",
+        "title": "pathway-lod/Snorql-UI: Snorql UI 1.0",
+        "type": "Software",
+        "publisher": "Zenodo",
+        "license": "gpl-3.0",
+        "version": "v1.0.0",
+        "views": 395,
+        "downloads": 29,
+        "citations": 0,
+        "releases": 1,
+        "sources": [
+          "Zenodo"
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.20487550",
+        "title": "pathway-lod/gpml-to-rdf: PlantMetWiki RDF creation",
+        "type": "Software",
+        "publisher": "Zenodo",
+        "license": "mit-license",
+        "version": "1.0.0",
+        "views": 296,
+        "downloads": 24,
+        "citations": 0,
+        "releases": 1,
+        "sources": [
+          "Zenodo"
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.21384259",
+        "title": "AOP-Wiki RDF Dashboard",
+        "type": "Software",
+        "publisher": "Zenodo",
+        "license": "mit-license",
+        "version": "v1.4",
+        "views": 286,
+        "downloads": 20,
+        "citations": 0,
+        "releases": 2,
+        "sources": [
+          "Zenodo"
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.18468942",
+        "title": "pyBioDataFuse",
+        "type": "Software",
+        "publisher": "Zenodo",
+        "license": "cc-by-4.0",
+        "version": "v1.3.1",
+        "views": 313,
+        "downloads": 6,
+        "citations": 0,
+        "releases": 1,
+        "sources": [
+          "Zenodo"
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.21384261",
+        "title": "AOP-Wiki multi-version RDF endpoint (data pipeline)",
+        "type": "Software",
+        "publisher": "Zenodo",
+        "license": "mit-license",
+        "version": "v1.0",
+        "views": 171,
+        "downloads": 5,
+        "citations": 0,
+        "releases": 1,
+        "sources": [
+          "Zenodo"
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.22179834",
+        "title": "TGX-UM/PRA3006-SPARQL: PRA3006 2025",
+        "type": "Software",
+        "publisher": "Zenodo",
+        "license": "cc-by-4.0",
+        "version": "2025",
+        "views": 160,
+        "downloads": 3,
+        "citations": 0,
+        "releases": 1,
+        "sources": [
+          "Zenodo"
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.18613544",
+        "title": "Integrating transcriptomics and molecular AOPs to identify T3-dependent regulation of neuronal development in the human neural progenitor test",
+        "type": "Workflow",
+        "publisher": "Zenodo",
+        "license": "cc-by-4.0",
+        "version": "v1.0.1",
+        "views": 1959,
+        "downloads": 91,
+        "citations": 0,
+        "releases": 5,
+        "sources": [
+          "Zenodo"
+        ]
       }
     ]
   },
@@ -372,6 +647,27 @@
         ]
       },
       {
+        "handle": "egonw.mastodon.social.ap.brid.gy",
+        "platform": "Bluesky",
+        "url": "https://bsky.app/profile/egonw.mastodon.social.ap.brid.gy",
+        "followers": 877,
+        "posts": 809,
+        "favourites_received": 209,
+        "boosts_made": 787,
+        "top_post": {
+          "url": "https://bsky.app/profile/egonw.mastodon.social.ap.brid.gy/post/3mpntsoqpssl2",
+          "score": 19,
+          "favourites": 8,
+          "boosts": 11,
+          "date": "2026-07-02",
+          "text": "RE: https://digitalcourage.social/@echo_pbreyer/116849906752825989\n\nso ridiculous that after so many times it was rejected, they keep trying\n\nNo wonder citizen are loosing trust. I am."
+        },
+        "bridged": true,
+        "sources": [
+          "Wikidata"
+        ]
+      },
+      {
         "handle": "egonw.social.edu.nl.ap.brid.gy",
         "platform": "Bluesky",
         "url": "https://bsky.app/profile/egonw.social.edu.nl.ap.brid.gy",
@@ -391,27 +687,6 @@
         "sources": [
           "Wikidata",
           "ORCID"
-        ]
-      },
-      {
-        "handle": "egonw.mastodon.social.ap.brid.gy",
-        "platform": "Bluesky",
-        "url": "https://bsky.app/profile/egonw.mastodon.social.ap.brid.gy",
-        "followers": 877,
-        "posts": 809,
-        "favourites_received": 209,
-        "boosts_made": 787,
-        "top_post": {
-          "url": "https://bsky.app/profile/egonw.mastodon.social.ap.brid.gy/post/3mpntsoqpssl2",
-          "score": 19,
-          "favourites": 8,
-          "boosts": 11,
-          "date": "2026-07-02",
-          "text": "RE: https://digitalcourage.social/@echo_pbreyer/116849906752825989\n\nso ridiculous that after so many times it was rejected, they keep trying\n\nNo wonder citizen are loosing trust. I am."
-        },
-        "bridged": true,
-        "sources": [
-          "Wikidata"
         ]
       }
     ],

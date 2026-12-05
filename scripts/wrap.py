@@ -224,16 +224,42 @@ def datacite_records(orcid, year):
     return recs
 
 
-OPEN_DATA_LICENCE = re.compile(r"^(cc0|cc-by(-sa)?(-[0-9.]+)?(-[a-z]+)?$|odc-(by|odbl|pddl)|pddl)", re.I)
+OPEN_DATA_LICENCE = re.compile(r"^(cc0|cc-zero|cc-by(-sa)?(-[0-9.]+)?(-[a-z]+)?$|odc-(by|odbl|pddl)|pddl|other-open$)", re.I)
 
 
 def is_open_data_licence(licence):
-    """CC0, CC BY, CC BY-SA, Open Data Commons and PDDL; not NC or ND."""
+    """CC0, CC BY, CC BY-SA, Open Data Commons, PDDL and Zenodo's "other (open)"; not NC or ND."""
     return bool(licence and OPEN_DATA_LICENCE.match(licence))
 
 
-def datasets_section(orcid, year):
-    """Section B: datasets and software, via DataCite."""
+# Zenodo resource types, as the DataCite resourceTypeGeneral they correspond to.
+ZENODO_TYPES = {"dataset": "Dataset", "software": "Software", "publication": "Text",
+                "poster": "Poster", "presentation": "Presentation", "image": "Image",
+                "video": "Audiovisual", "lesson": "InteractiveResource", "event": "Event",
+                "workflow": "Workflow", "model": "Model", "physicalobject": "PhysicalObject"}
+
+
+def zenodo_records(orcid, year):
+    """Every version published in the year of the Zenodo records with the ORCID.
+
+    all_versions=true, so that each release in the year counts and a record
+    whose newest version is from a later year is still found. Anonymous
+    requests get at most 25 records a page."""
+    params = {"q": f'creators.orcid:"{orcid}" AND publication_date:[{year}-01-01 TO {year}-12-31]',
+              "all_versions": "true", "size": 25, "sort": "newest"}
+    out, url = [], "https://zenodo.org/api/records"
+    for _ in range(80):
+        data = get_json(url, params) or {}
+        out.extend((data.get("hits") or {}).get("hits", []))
+        url = (data.get("links") or {}).get("next")
+        params = None
+        if not url:
+            break
+    return out
+
+
+def datacite_items(orcid, year):
+    """DataCite records of the year, with versions merged into one item."""
     recs = {r["attributes"]["doi"].lower(): r["attributes"] for r in datacite_records(orcid, year)}
     # Merge versions into the record they are a version of (figshare .vN, Zenodo).
     merged = {}
@@ -244,36 +270,88 @@ def datasets_section(orcid, year):
                     and (rel.get("relatedIdentifier") or "").lower() in recs:
                 target = rel["relatedIdentifier"].lower()
                 break
-        m = merged.setdefault(target, {"doi": target, "attrs": recs[target],
+        m = merged.setdefault(target, {"doi": target, "attrs": recs[target], "dois": set(),
                                        "views": 0, "downloads": 0, "citations": 0})
+        m["dois"].add(doi)
         m["views"] += a.get("viewCount") or 0
         m["downloads"] += a.get("downloadCount") or 0
         m["citations"] += a.get("citationCount") or 0
 
-    def entry(m):
+    items = []
+    for m in merged.values():
         a = m["attrs"]
         lic = [r.get("rightsIdentifier") for r in a.get("rightsList") or [] if r.get("rightsIdentifier")]
-        return {"doi": m["doi"], "title": ((a.get("titles") or [{}])[0]).get("title", "(untitled)"),
-                "type": (a.get("types") or {}).get("resourceTypeGeneral") or "Other",
-                "publisher": a.get("publisher"), "license": lic[0] if lic else None,
-                "views": m["views"], "downloads": m["downloads"], "citations": m["citations"]}
+        items.append({"doi": m["doi"], "dois": m["dois"],
+                      "title": ((a.get("titles") or [{}])[0]).get("title", "(untitled)"),
+                      "type": (a.get("types") or {}).get("resourceTypeGeneral") or "Other",
+                      "publisher": a.get("publisher"), "license": lic[0].lower() if lic else None,
+                      "views": m["views"], "downloads": m["downloads"],
+                      "citations": m["citations"], "releases": 1, "sources": ["DataCite"]})
+    return items
 
-    items = [entry(m) for m in merged.values()]
+
+def zenodo_items(orcid, year):
+    """Zenodo records of the year, one item per concept (all its versions)."""
+    groups = {}
+    for r in zenodo_records(orcid, year):
+        concept = (r.get("conceptdoi") or r.get("doi") or str(r.get("id"))).lower()
+        groups.setdefault(concept, []).append(r)
+    items = []
+    for concept, recs in groups.items():
+        recs.sort(key=lambda r: r["metadata"].get("publication_date", ""), reverse=True)
+        latest = recs[0]
+        m = latest["metadata"]
+        st = latest.get("stats") or {}
+        lic = ((m.get("license") or {}).get("id") or "").lower() or None
+        rtype = (m.get("resource_type") or {}).get("type") or "other"
+        items.append({"doi": concept, "dois": {concept} | {(r.get("doi") or "").lower() for r in recs},
+                      "title": m.get("title") or "(untitled)",
+                      "type": ZENODO_TYPES.get(rtype, "Other"), "publisher": "Zenodo",
+                      "license": lic, "version": m.get("version"),
+                      # Zenodo's unique_* count all versions together (version_* only
+                      # this one), since the first version was published
+                      "views": st.get("unique_views", 0) or 0,
+                      "downloads": st.get("unique_downloads", 0) or 0,
+                      "citations": 0, "releases": len(recs), "sources": ["Zenodo"]})
+    return items
+
+
+def datasets_section(orcid, year):
+    """Section B: datasets and software, from DataCite and Zenodo."""
+    items = datacite_items(orcid, year)
+    by_doi = {d: i for i in items for d in i["dois"]}
+    for z in zenodo_items(orcid, year):
+        match = next((by_doi[d] for d in z["dois"] if d in by_doi), None)
+        if match is None:
+            items.append(z)
+            for d in z["dois"]:
+                by_doi[d] = z
+            continue
+        # The same record in both: Zenodo knows the versions, licence and usage best.
+        match["sources"].append("Zenodo")
+        match["license"] = match["license"] or z["license"]
+        match["views"] = max(match["views"], z["views"])
+        match["downloads"] = max(match["downloads"], z["downloads"])
+        match["releases"] = max(match["releases"], z["releases"])
+        if match["type"] == "Other":
+            match["type"] = z["type"]
+    for i in items:
+        i.pop("dois", None)
+
     types = Counter(i["type"] for i in items)
     data_like = [i for i in items if i["type"] in ("Dataset", "Software", "Collection", "Workflow")]
-    licenses = Counter(i["license"] or "none given" for i in data_like)
+    software = [i for i in items if i["type"] == "Software"]
     open_lic = sum(1 for i in data_like if i["type"] == "Dataset" and is_open_data_licence(i["license"]))
-    best = max(data_like, key=lambda i: (i["downloads"], i["views"]), default=None)
     return {
         "records_total": len(items),
         "types": dict(types.most_common()),
         "datasets": types.get("Dataset", 0),
-        "software": types.get("Software", 0),
         "open_datasets": open_lic,
-        "licenses": dict(licenses.most_common()),
-        "most_used": best if best and (best["downloads"] or best["views"]) else None,
-        "cited": [i for i in data_like if i["citations"]],
-        "list": sorted(data_like, key=lambda i: i["type"]),
+        "software": len(software),
+        "software_releases": sum(i["releases"] for i in software),
+        "licenses": dict(Counter(i["license"] or "none given" for i in data_like).most_common()),
+        "sources": dict(Counter(s for i in items for s in i["sources"])),
+        "list": sorted(data_like, key=lambda i: (i["type"], -i["downloads"])),
     }
 
 
@@ -529,7 +607,7 @@ def make_wrap(orcid, year):
     works = openalex_works(orcid)
     log(f"[{orcid}] Crossref and ORCID peer reviews")
     reviews = {"crossref": crossref_reviews(orcid, year), "orcid": orcid_reviews(orcid, year)}
-    log(f"[{orcid}] DataCite")
+    log(f"[{orcid}] DataCite and Zenodo")
     data = datasets_section(orcid, year)
     log(f"[{orcid}] Social media")
     social = social_section(accounts, year)

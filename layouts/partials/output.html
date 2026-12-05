@@ -1,0 +1,5 @@
+{{- /* One dataset or software package of the data section. */ -}}
+<a href="https://doi.org/{{ .doi }}">{{ .title }}</a>
+<span class="venue">{{ .publisher }}{{ with .license }}, {{ . }}{{ end }}</span>
+{{- with .releases }}{{ if gt . 1 }} <span class="badge">{{ . }} releases</span>{{ end }}{{ end }}
+{{- if or .views .downloads }} <span class="badge">{{ lang.FormatNumber 0 .views }} views · {{ lang.FormatNumber 0 .downloads }} downloads</span>{{ end }}

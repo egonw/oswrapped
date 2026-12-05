@@ -63,9 +63,10 @@
   </div>
 </section>
 
-{{- /* Only datasets with an open licence count: CC0, CC BY, CC BY-SA, ODC (BY, ODbL, PDDL), PDDL.
+{{- /* Only datasets with an open licence count: CC0, CC BY, CC BY-SA, ODC (BY, ODbL, PDDL), PDDL,
+       and Zenodo's "other (open)".
        NC and ND licences are not open. Worked out from the licence of each dataset in the JSON. */ -}}
-{{ $openRE := `(?i)^(cc0|cc-by(-sa)?(-[0-9.]+)?(-[a-z]+)?$|odc-(by|odbl|pddl)|pddl)` }}
+{{ $openRE := `(?i)^(cc0|cc-zero|cc-by(-sa)?(-[0-9.]+)?(-[a-z]+)?$|odc-(by|odbl|pddl)|pddl|other-open$)` }}
 {{ $openData := slice }}{{ $software := slice }}
 {{ range $d.list }}
   {{ if and (eq .type "Dataset") .license (findRE $openRE .license) }}{{ $openData = $openData | append . }}{{ end }}
@@ -77,37 +78,37 @@
   <h2><span class="num">2</span> Open data and software <span class="turn" aria-hidden="true">details ↻</span></h2>
   <div class="stats">
     {{ partial "stat.html" (dict "n" (len $openData) "label" "openly licensed datasets" "note" "CC0, CC BY, CC BY-SA, ODC, PDDL") }}
-    {{ partial "stat.html" (dict "n" $d.software "label" "software releases") }}
-    {{ partial "stat.html" (dict "n" $d.records_total "label" "DataCite records" "note" "all types, versions merged") }}
+    {{ partial "stat.html" (dict "n" (or $d.software_releases $d.software) "label" "software releases" "note" (printf "of %d software packages" (int $d.software))) }}
+    {{ partial "stat.html" (dict "n" $d.records_total "label" "research outputs" "note" "DataCite and Zenodo, all types, versions merged") }}
   </div>
 
   </div>
   <div class="face back" hidden>
   <h2><span class="num">2</span> Open data and software <span class="turn" aria-hidden="true">numbers ↻</span></h2>
   {{ with $shown }}
-  {{ $best := index (last 1 (sort . "downloads")) 0 }}
+  {{ $best := index (sort . "downloads" "desc") 0 }}
   {{ if or $best.downloads $best.views }}
   <h3>Most used</h3>
-  <p><a href="https://doi.org/{{ $best.doi }}">{{ $best.title }}</a> <span class="venue">{{ $best.publisher }}</span>
-     <span class="badge">{{ $best.views }} views · {{ $best.downloads }} downloads</span></p>
+  <p><a href="https://doi.org/{{ $best.doi }}">{{ $best.title }}</a> <span class="venue">{{ $best.type }}, {{ $best.publisher }}</span>
+     <span class="badge">{{ lang.FormatNumber 0 $best.views }} views · {{ lang.FormatNumber 0 $best.downloads }} downloads</span></p>
   {{ end }}
   {{ $cited := where . "citations" "gt" 0 }}
   {{ with $cited }}
   <h3>Cited</h3>
   <ul class="works">{{ range . }}<li><a href="https://doi.org/{{ .doi }}">{{ .title }}</a> <span class="badge">{{ .citations }} citations</span></li>{{ end }}</ul>
   {{ end }}
-  {{ with $openData }}
+  {{ with sort $openData "downloads" "desc" }}
   <h3>Openly licensed datasets</h3>
-  <ul class="works">{{ range . }}<li><a href="https://doi.org/{{ .doi }}">{{ .title }}</a> <span class="venue">{{ .publisher }}, {{ .license }}</span></li>{{ end }}</ul>
+  <ul class="works">{{ range . }}<li>{{ partial "output.html" . }}</li>{{ end }}</ul>
   {{ end }}
-  {{ with $software }}
+  {{ with sort $software "downloads" "desc" }}
   <h3>Software</h3>
-  <ul class="works">{{ range . }}<li><a href="https://doi.org/{{ .doi }}">{{ .title }}</a> <span class="venue">{{ .publisher }}{{ with .license }}, {{ . }}{{ end }}</span></li>{{ end }}</ul>
+  <ul class="works">{{ range . }}<li>{{ partial "output.html" . }}</li>{{ end }}</ul>
   {{ end }}
   {{ else }}
   <p>No openly licensed datasets or software with this ORCID were registered at DataCite in {{ $year }}.</p>
   {{ end }}
-  <p class="muted">Datasets count when their licence is CC0, CC BY, CC BY-SA, an Open Data Commons licence or PDDL; datasets without a licence or with an NC or ND licence are left out.</p>
+  <p class="muted">Datasets and software come from DataCite and Zenodo, found by ORCID; a record in both is listed once. Datasets count when their licence is CC0, CC BY, CC BY-SA, an Open Data Commons licence, PDDL or Zenodo's “other (open)”; datasets without a licence or with an NC or ND licence are left out. Releases are the versions published in {{ $year }}; views and downloads are for all versions since the first was published.</p>
 
   </div>
 </section>
@@ -169,7 +170,7 @@
   <p>This page was made on {{ $w.generated }} from open sources only.
   Works, open access status, licences and citations come from <a href="https://openalex.org/">OpenAlex</a> (CC0).
   Open peer reviews are the works of type peer review at <a href="https://www.crossref.org/">Crossref</a> (open metadata), and the review counts and profile links come from the public record at <a href="https://orcid.org/{{ $w.orcid }}">ORCID</a> (CC0).
-  Datasets, software, licences, usage and citations of data come from <a href="https://datacite.org/">DataCite</a> (CC0).
+  Datasets, software, licences, usage and citations of data come from <a href="https://datacite.org/">DataCite</a> (CC0) and <a href="https://zenodo.org/">Zenodo</a> (CC0 metadata).
   Social media accounts come from <a href="https://www.wikidata.org/">Wikidata</a> (CC0) and ORCID, and their figures come from the public APIs of the fediverse servers (Mastodon, PeerTube) and of <a href="https://bsky.app/">Bluesky</a>.
   The figures are those that the sources gave on the date of the page; works missing from a source are missing here too.</p>
 </section>
