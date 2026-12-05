@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{{ if .IsHome }}{{ site.Title }}{{ else }}{{ .Title }} · {{ site.Title }}{{ end }}</title>
-  <meta name="description" content="{{ site.Params.description }}">
+  <title>{{ if .IsHome }}{{ site.Title }}{{ else if and (eq .Section "wraps") .IsPage }}{{ .Title }} · {{ site.Title }} {{ .Params.year }}{{ else }}{{ .Title }} · {{ site.Title }}{{ end }}</title>
+{{ partial "head-meta.html" . }}
   <meta name="color-scheme" content="dark light">
   <script>
     // Day or night: the visitor's choice, else night. Set before the page paints.

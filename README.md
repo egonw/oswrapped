@@ -21,6 +21,21 @@ Making wraps
 `data/wraps/<year>/<orcid>.json` and a stub page to
 `content/wraps/<year>/<orcid>.md`. A wrap that exists is never changed unless
 `FORCE=1` is given, so the committed JSON is the record of that year.
+`scripts/preview.py` (run by the same make commands, or `make previews`) draws
+for each wrap a 1200×630 preview card with its key numbers in the night-sky
+style, `static/previews/<year>/<orcid>.svg`, and converts it to PNG with
+`rsvg-convert` (Debian package `librsvg2-bin`), because social media do not
+show SVG. Cards are kept like wraps, unless `FORCE=1`.
+
+Every wrap page has metadata for search engines and social media: a
+description with the key numbers, a canonical address, Open Graph and Twitter
+card tags with the preview card, JSON-LD (a ProfilePage about the Person, with
+ORCID, Wikidata and accounts), and `fediverse:creator` with the person's first
+fediverse account, so Mastodon shows them as the author of a shared link. For
+that, the person must allow the site under Preferences > Public profile >
+Verification > Author attribution on their Mastodon server (for this site:
+`egonw.github.io`).
+
 Web service answers are cached for a day in `.cache/` (`make clean-cache`).
 
 Optional environment variables: `OPENALEX_KEY` (a larger OpenAlex budget) and

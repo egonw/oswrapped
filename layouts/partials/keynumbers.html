@@ -1,0 +1,16 @@
+{{- /* The key numbers of a wrap, as on the preview card (scripts/preview.py).
+       Takes the wrap's data; returns a list of dicts with n and label. */ -}}
+{{- $w := . -}}
+{{- $openRE := `(?i)^(cc0|cc-zero|cc-by(-sa)?(-[0-9.]+)?(-[a-z]+)?$|odc-(by|odbl|pddl)|pddl|other-open$)` -}}
+{{- $open := 0 -}}
+{{- range $w.data.list }}{{ if and (eq .type "Dataset") .license (findRE $openRE .license) }}{{ $open = add $open 1 }}{{ end }}{{ end -}}
+{{- $posts := 0 -}}
+{{- range $w.social.accounts }}{{ if not .bridged }}{{ $posts = add $posts (or .posts 0) }}{{ end }}{{ end -}}
+{{- $out := slice
+  (dict "n" $w.articles.cc_by_journal_articles "label" "CC-BY journal articles")
+  (dict "n" $w.articles.preprints "label" "preprints")
+  (dict "n" $open "label" "openly licensed datasets")
+  (dict "n" (or $w.data.software_releases $w.data.software) "label" "software releases") -}}
+{{- with $w.outreach }}{{ with .nanopubs }}{{ $out = $out | append (dict "n" .total "label" "nanopublications") }}{{ end }}{{ end -}}
+{{- $out = $out | append (dict "n" $posts "label" "posts on open social media") -}}
+{{- return $out -}}

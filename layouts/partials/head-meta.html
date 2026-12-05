@@ -1,0 +1,63 @@
+{{- /* Metadata for search engines and for previews on social media:
+       description, canonical address, Open Graph, Twitter card,
+       fediverse:creator (Mastodon author attribution) and JSON-LD. */ -}}
+{{- $title := site.Title -}}
+{{- $desc := site.Params.description -}}
+{{- $image := "previews/site.png" | absURL -}}
+{{- $alt := printf "%s: %s" site.Title site.Params.description -}}
+{{- $type := "website" -}}
+{{- $creator := "" -}}
+{{- $person := dict -}}
+{{- $w := false -}}
+{{- if and (eq .Section "wraps") .IsPage }}{{ $w = index hugo.Data.wraps (printf "%v" .Params.year) .Params.orcid }}{{ end -}}
+{{- with $w -}}
+  {{- $title = printf "Open Science Wrapped %v: %s" .year .name -}}
+  {{- $parts := slice -}}
+  {{- range partial "keynumbers.html" . }}{{ if ne .n nil }}{{ $parts = $parts | append (printf "%s %s" (lang.FormatNumber 0 .n) .label) }}{{ end }}{{ end -}}
+  {{- $desc = printf "The year %v in open science of %s: %s." .year .name (delimit $parts ", " " and ") -}}
+  {{- $image = printf "previews/%v/%s.png" .year .orcid | absURL -}}
+  {{- $alt = printf "Open Science Wrapped %v of %s: %s" .year .name (delimit $parts ", ") -}}
+  {{- $type = "profile" -}}
+  {{- /* The author on Mastodon: the first fediverse account, preferring one
+         found in Wikidata or ORCID over one added by hand. */ -}}
+  {{- $fedi := slice -}}{{- $hand := slice -}}
+  {{- range .social.accounts -}}
+    {{- if and (eq .platform "fediverse") (not .bridged) -}}
+      {{- if or (in .sources "Wikidata") (in .sources "ORCID") }}{{ $fedi = $fedi | append .handle }}{{ else }}{{ $hand = $hand | append .handle }}{{ end -}}
+    {{- end -}}
+  {{- end -}}
+  {{- with ($fedi | append $hand) }}{{ $creator = printf "@%s" (index . 0) }}{{ end -}}
+  {{- $same := slice (printf "https://orcid.org/%s" .orcid) -}}
+  {{- with .wikidata }}{{ $same = $same | append (printf "https://www.wikidata.org/wiki/%s" .) }}{{ end -}}
+  {{- range .social.accounts }}{{ if not .bridged }}{{ with .url }}{{ $same = $same | append . }}{{ end }}{{ end }}{{ end -}}
+  {{- $person = dict "@type" "Person" "name" .name "identifier" (printf "https://orcid.org/%s" .orcid) "sameAs" $same -}}
+{{- end }}
+  <meta name="description" content="{{ $desc }}">
+  <link rel="canonical" href="{{ .Permalink }}">
+  <meta name="theme-color" content="#02061a">
+  <link rel="icon" href="{{ "favicon.svg" | relURL }}" type="image/svg+xml">
+  <meta property="og:site_name" content="{{ site.Title }}">
+  <meta property="og:type" content="{{ $type }}">
+  <meta property="og:title" content="{{ $title }}">
+  <meta property="og:description" content="{{ $desc }}">
+  <meta property="og:url" content="{{ .Permalink }}">
+  <meta property="og:locale" content="en">
+  <meta property="og:image" content="{{ $image }}">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="{{ $alt }}">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{{ $title }}">
+  <meta name="twitter:description" content="{{ $desc }}">
+  <meta name="twitter:image" content="{{ $image }}">
+  <meta name="twitter:image:alt" content="{{ $alt }}">
+{{- with $creator }}
+  <meta name="fediverse:creator" content="{{ . }}">
+{{- end }}
+{{- with $w }}
+  <meta name="author" content="{{ .name }}">
+  <script type="application/ld+json">{{ dict "@context" "https://schema.org" "@type" "ProfilePage" "name" $title "description" $desc "url" $.Permalink "image" $image "dateCreated" .generated "mainEntity" $person | jsonify | safeJS }}</script>
+{{- else }}
+  <script type="application/ld+json">{{ dict "@context" "https://schema.org" "@type" "WebSite" "name" site.Title "description" $desc "url" site.Home.Permalink "image" $image | jsonify | safeJS }}</script>
+{{- end }}

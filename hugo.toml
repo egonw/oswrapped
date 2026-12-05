@@ -1,7 +1,7 @@
 baseURL = "https://egonw.github.io/oswrapped/"
 locale = "en"
 title = "Open Science Wrapped"
-disableKinds = ["taxonomy", "term", "RSS", "sitemap"]
+disableKinds = ["taxonomy", "term", "RSS"]
 
 [params]
   year = 2026
