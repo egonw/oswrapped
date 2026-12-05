@@ -63,43 +63,51 @@
   </div>
 </section>
 
+{{- /* Only datasets with an open licence count: CC0, CC BY, CC BY-SA, ODC (BY, ODbL, PDDL), PDDL.
+       NC and ND licences are not open. Worked out from the licence of each dataset in the JSON. */ -}}
+{{ $openRE := `(?i)^(cc0|cc-by(-sa)?(-[0-9.]+)?(-[a-z]+)?$|odc-(by|odbl|pddl)|pddl)` }}
+{{ $openData := slice }}{{ $software := slice }}
+{{ range $d.list }}
+  {{ if and (eq .type "Dataset") .license (findRE $openRE .license) }}{{ $openData = $openData | append . }}{{ end }}
+  {{ if eq .type "Software" }}{{ $software = $software | append . }}{{ end }}
+{{ end }}
+{{ $shown := $openData | append $software }}
 <section class="block card data" tabindex="0" role="button" aria-pressed="false" aria-label="Open data and software: click to turn between the numbers and the details">
   <div class="face front">
   <h2><span class="num">2</span> Open data and software <span class="turn" aria-hidden="true">details ↻</span></h2>
   <div class="stats">
-    {{ partial "stat.html" (dict "n" $d.datasets "label" "datasets") }}
+    {{ partial "stat.html" (dict "n" (len $openData) "label" "openly licensed datasets" "note" "CC0, CC BY, CC BY-SA, ODC, PDDL") }}
     {{ partial "stat.html" (dict "n" $d.software "label" "software releases") }}
-    {{ partial "stat.html" (dict "n" $d.openly_licensed "label" "openly licensed" "note" "datasets, software, collections") }}
     {{ partial "stat.html" (dict "n" $d.records_total "label" "DataCite records" "note" "all types, versions merged") }}
   </div>
 
   </div>
   <div class="face back" hidden>
   <h2><span class="num">2</span> Open data and software <span class="turn" aria-hidden="true">numbers ↻</span></h2>
-  {{ with $d.types }}
-  <p>Types of research outputs:
-    {{ $first := true }}{{ range $k, $v := . }}{{ if not $first }}, {{ end }}{{ $first = false }}{{ $k }} {{ $v }}{{ end }}.</p>
-  {{ end }}
-  {{ with $d.licenses }}
-  <p>Licences of data and software:
-    {{ $first := true }}{{ range $k, $v := . }}{{ if not $first }}, {{ end }}{{ $first = false }}<code>{{ $k }}</code> {{ $v }}{{ end }}.</p>
-  {{ end }}
-  {{ with $d.most_used }}
+  {{ with $shown }}
+  {{ $best := index (last 1 (sort . "downloads")) 0 }}
+  {{ if or $best.downloads $best.views }}
   <h3>Most used</h3>
-  <p><a href="https://doi.org/{{ .doi }}">{{ .title }}</a> <span class="venue">{{ .publisher }}</span>
-     <span class="badge">{{ .views }} views · {{ .downloads }} downloads</span></p>
+  <p><a href="https://doi.org/{{ $best.doi }}">{{ $best.title }}</a> <span class="venue">{{ $best.publisher }}</span>
+     <span class="badge">{{ $best.views }} views · {{ $best.downloads }} downloads</span></p>
   {{ end }}
-  {{ with $d.cited }}
+  {{ $cited := where . "citations" "gt" 0 }}
+  {{ with $cited }}
   <h3>Cited</h3>
   <ul class="works">{{ range . }}<li><a href="https://doi.org/{{ .doi }}">{{ .title }}</a> <span class="badge">{{ .citations }} citations</span></li>{{ end }}</ul>
   {{ end }}
-  {{ with $d.list }}
-  <details><summary>All {{ len . }} datasets, software and collections</summary>
-    <ul class="works">{{ range . }}<li><a href="https://doi.org/{{ .doi }}">{{ .title }}</a> <span class="venue">{{ .type }}, {{ .publisher }}{{ with .license }}, {{ . }}{{ end }}</span></li>{{ end }}</ul>
-  </details>
-  {{ else }}
-  <p>No datasets or software with this ORCID were registered at DataCite in {{ $year }}.</p>
+  {{ with $openData }}
+  <h3>Openly licensed datasets</h3>
+  <ul class="works">{{ range . }}<li><a href="https://doi.org/{{ .doi }}">{{ .title }}</a> <span class="venue">{{ .publisher }}, {{ .license }}</span></li>{{ end }}</ul>
   {{ end }}
+  {{ with $software }}
+  <h3>Software</h3>
+  <ul class="works">{{ range . }}<li><a href="https://doi.org/{{ .doi }}">{{ .title }}</a> <span class="venue">{{ .publisher }}{{ with .license }}, {{ . }}{{ end }}</span></li>{{ end }}</ul>
+  {{ end }}
+  {{ else }}
+  <p>No openly licensed datasets or software with this ORCID were registered at DataCite in {{ $year }}.</p>
+  {{ end }}
+  <p class="muted">Datasets count when their licence is CC0, CC BY, CC BY-SA, an Open Data Commons licence or PDDL; datasets without a licence or with an NC or ND licence are left out.</p>
 
   </div>
 </section>

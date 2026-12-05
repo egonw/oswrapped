@@ -224,6 +224,14 @@ def datacite_records(orcid, year):
     return recs
 
 
+OPEN_DATA_LICENCE = re.compile(r"^(cc0|cc-by(-sa)?(-[0-9.]+)?(-[a-z]+)?$|odc-(by|odbl|pddl)|pddl)", re.I)
+
+
+def is_open_data_licence(licence):
+    """CC0, CC BY, CC BY-SA, Open Data Commons and PDDL; not NC or ND."""
+    return bool(licence and OPEN_DATA_LICENCE.match(licence))
+
+
 def datasets_section(orcid, year):
     """Section B: datasets and software, via DataCite."""
     recs = {r["attributes"]["doi"].lower(): r["attributes"] for r in datacite_records(orcid, year)}
@@ -254,16 +262,14 @@ def datasets_section(orcid, year):
     types = Counter(i["type"] for i in items)
     data_like = [i for i in items if i["type"] in ("Dataset", "Software", "Collection", "Workflow")]
     licenses = Counter(i["license"] or "none given" for i in data_like)
-    open_lic = sum(1 for i in data_like
-                   if i["license"] and re.match(r"^(cc-by|cc0|mit|apache|gpl|lgpl|bsd|odc|pddl)",
-                                                i["license"], re.I))
+    open_lic = sum(1 for i in data_like if i["type"] == "Dataset" and is_open_data_licence(i["license"]))
     best = max(data_like, key=lambda i: (i["downloads"], i["views"]), default=None)
     return {
         "records_total": len(items),
         "types": dict(types.most_common()),
         "datasets": types.get("Dataset", 0),
         "software": types.get("Software", 0),
-        "openly_licensed": open_lic,
+        "open_datasets": open_lic,
         "licenses": dict(licenses.most_common()),
         "most_used": best if best and (best["downloads"] or best["views"]) else None,
         "cited": [i for i in data_like if i["citations"]],
