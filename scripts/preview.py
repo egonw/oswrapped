@@ -40,7 +40,7 @@ FONT = "'Noto Sans', 'DejaVu Sans', 'Liberation Sans', Arial, sans-serif"
 C = {"sky_top": "#02061a", "sky_mid": "#0b1638", "sky_low": "#1f3364",
      "hill1": "#22365e", "hill2": "#2f4775", "hill3": "#4a6391", "tree": "#0d1a2e",
      "ink": "#e6ecf8", "muted": "#9eabc6", "tile": "#111c3a",
-     "c1": "#ff8a66", "c3": "#b997ff", "c4": "#47d39c", "c5": "#4fd3e6"}
+     "c1": "#ff8a66", "c3": "#b997ff", "c4": "#47d39c", "c5": "#4fd3e6", "c6": "#f6c453", "c7": "#ff8fbf"}
 
 
 def stars():
@@ -92,23 +92,62 @@ def fmt(n):
     return "–" if n is None else f"{n:,}"
 
 
+def plural(n, one, many):
+    return one if n == 1 else many
+
+
 def key_numbers(w):
-    """The six numbers on the card, with the colours of their panels."""
-    a, d, s = w.get("articles", {}), w.get("data", {}), w.get("social", {})
-    o = w.get("outreach") or {}
+    """One number per panel, in the order and colours of the panels:
+    (number as text, label, note, colour). Also in layouts/partials/keynumbers.html."""
+    a, d, s = w.get("articles") or {}, w.get("data") or {}, w.get("social") or {}
+    o, m, k = w.get("outreach") or {}, w.get("methods"), w.get("knowledge")
+    out = []
+
+    preprints = a.get("preprints")
+    out.append((fmt(a.get("cc_by_journal_articles")), "CC-BY journal articles",
+                f"and {fmt(preprints)} {plural(preprints, 'preprint', 'preprints')}", C["c1"]))
+
     open_data = sum(1 for i in d.get("list", [])
                     if i.get("type") == "Dataset" and is_open_data_licence(i.get("license")))
     software = d.get("software_releases", d.get("software"))
-    posts = sum(x.get("posts", 0) for x in s.get("accounts", []) if not x.get("bridged"))
+    out.append((fmt(open_data), plural(open_data, "openly licensed dataset", "openly licensed datasets"),
+                f"and {fmt(software)} software {plural(software, 'release', 'releases')}", C["c4"]))
+
+    slides, posters = o.get("presentations") or 0, o.get("posters") or 0
+    talks = f"{slides} slide {plural(slides, 'deck', 'decks')} and {posters} {plural(posters, 'poster', 'posters')}"
     nanopubs = (o.get("nanopubs") or {}).get("total") if o.get("nanopubs") else None
-    return [
-        (a.get("cc_by_journal_articles"), "CC-BY journal articles", C["c1"]),
-        (a.get("preprints"), "preprints", C["c1"]),
-        (open_data, "openly licensed datasets", C["c4"]),
-        (software, "software releases", C["c4"]),
-        (nanopubs, "nanopublications", C["c5"]),
-        (posts, "posts on open social media", C["c3"]),
-    ]
+    if nanopubs is not None:
+        out.append((fmt(nanopubs), plural(nanopubs, "nanopublication", "nanopublications"), talks, C["c5"]))
+    else:
+        out.append((fmt(slides + posters), "slide decks and posters", "on Zenodo", C["c5"]))
+
+    if m is not None:
+        kinds = [("registrations", "preregistration", "preregistrations"), ("protocols", "protocol", "protocols"),
+                 ("workflows", "workflow", "workflows"), ("plans", "data management plan", "data management plans")]
+        counts = [(len(m.get(key) or []), one, many) for key, one, many in kinds]
+        total = sum(n for n, _, _ in counts)
+        note = ", ".join(f"{n} {plural(n, one, many)}" for n, one, many in counts if n) \
+            or "protocols, workflows, registrations"
+        out.append((fmt(total), plural(total, "open method", "open methods"), note, C["c6"]))
+    else:
+        out.append(("–", "open methods", "protocols, workflows, registrations", C["c6"]))
+
+    if k is not None:
+        wd = k.get("wikidata_edits")
+        wd_text = f"{wd // 1000}k+" if k.get("wikidata_capped") and wd else fmt(wd)
+        cites = len((k.get("citations") or {}).get("pages") or [])
+        wp = k.get("wikipedia_edits")
+        out.append((wd_text, "Wikidata edits",
+                    f"{fmt(wp)} Wikipedia {plural(wp, 'edit', 'edits')}, cited on {cites} {plural(cites, 'page', 'pages')}",
+                    C["c7"]))
+    else:
+        out.append(("–", "Wikidata edits", "and Wikipedia", C["c7"]))
+
+    accounts = [x for x in s.get("accounts", []) if not x.get("bridged")]
+    posts = sum(x.get("posts", 0) for x in accounts)
+    out.append((fmt(posts), "posts on open social media",
+                f"on {len(accounts)} {plural(len(accounts), 'account', 'accounts')}", C["c3"]))
+    return out
 
 
 def wrap_card(w):
@@ -116,18 +155,20 @@ def wrap_card(w):
     size = 64 if len(name) <= 22 else 52 if len(name) <= 30 else 42
     body = text(60, 82, f"OPEN SCIENCE WRAPPED {year}", 24, C["c1"], 700, spacing="4")
     body += text(60, 82 + size + 12, name, size, C["ink"], 800)
-    top, tw, th, gap = 200, 346, 136, 21
-    for k, (n, label, colour) in enumerate(key_numbers(w)):
-        x = 60 + (k % 3) * (tw + gap)
-        y = top + (k // 3) * (th + gap)
-        body += f'  <rect x="{x}" y="{y}" width="{tw}" height="{th}" rx="14" fill="{C["tile"]}" fill-opacity=".88"/>\n'
+    top, tw, th, gap = 190, 346, 158, 18
+    numbers = key_numbers(w)
+    for i, (n, label, note, colour) in enumerate(numbers):
+        x = 60 + (i % 3) * (tw + gap)
+        y = top + (i // 3) * (th + gap)
+        body += f'  <rect x="{x}" y="{y}" width="{tw}" height="{th}" rx="14" fill="{C["tile"]}" fill-opacity=".9"/>\n'
         body += f'  <rect x="{x}" y="{y}" width="{tw}" height="6" rx="3" fill="{colour}"/>\n'
-        body += text(x + 24, y + 78, fmt(n), 58, colour, 800)
-        body += text(x + 24, y + 114, label, 23, C["ink"], 600)
+        body += text(x + 24, y + 74, n, 56, colour, 800)
+        body += text(x + 24, y + 110, label, 23 if len(label) <= 26 else 20, C["ink"], 600)
+        body += text(x + 24, y + 140, note, 18 if len(note) <= 32 else 16, C["muted"])
     body += text(60, 590, f"ORCID {w['orcid']}", 20, C["muted"])
     body += text(1140, 590, SITE, 20, C["ink"], 600, "end")
-    label = f"Open Science Wrapped {year} of {name}: " + ", ".join(
-        f"{fmt(n)} {lbl}" for n, lbl, _ in key_numbers(w))
+    label = f"Open Science Wrapped {year} of {name}: " + "; ".join(
+        f"{n} {lbl} ({note})" for n, lbl, note, _ in numbers)
     return frame(body, label)
 
 
@@ -135,7 +176,7 @@ def site_card(year, count):
     body = text(600, 200, str(year), 30, C["c1"], 700, "middle", "6")
     body += text(600, 300, "Open Science Wrapped", 92, C["ink"], 800, "middle")
     body += text(600, 370, "A year of open science, one researcher at a time:", 30, C["muted"], 400, "middle")
-    body += text(600, 412, "open access, open data, software, nanopublications and open social media",
+    body += text(600, 412, "open access, data, software, methods, knowledge and open social media",
                  26, C["muted"], 400, "middle")
     body += text(600, 590, SITE, 22, C["ink"], 600, "middle")
     return frame(body, f"Open Science Wrapped {year}: {count} wraps")

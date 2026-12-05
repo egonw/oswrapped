@@ -1,16 +1,58 @@
-{{- /* The key numbers of a wrap, as on the preview card (scripts/preview.py).
-       Takes the wrap's data; returns a list of dicts with n and label. */ -}}
+{{- /* The key numbers of a wrap: one per panel, as on the preview card
+       (key_numbers in scripts/preview.py: keep the two the same).
+       Takes the wrap's data; returns a list of dicts with text (the number,
+       formatted), label and note. */ -}}
 {{- $w := . -}}
 {{- $openRE := `(?i)^(cc0|cc-zero|cc-by(-sa)?(-[0-9.]+)?(-[a-z]+)?$|odc-(by|odbl|pddl)|pddl|other-open$)` -}}
+{{- $out := slice -}}
+
+{{- $a := or $w.articles dict -}}
+{{- $cc := $a.cc_by_journal_articles -}}{{- $pre := $a.preprints -}}
+{{- $out = $out | append (dict "text" (cond (eq $cc nil) "–" (lang.FormatNumber 0 (or $cc 0))) "label" "CC-BY journal articles"
+     "note" (printf "and %s %s" (cond (eq $pre nil) "–" (lang.FormatNumber 0 (or $pre 0))) (cond (eq $pre 1) "preprint" "preprints"))) -}}
+
+{{- $d := or $w.data dict -}}
 {{- $open := 0 -}}
-{{- range $w.data.list }}{{ if and (eq .type "Dataset") .license (findRE $openRE .license) }}{{ $open = add $open 1 }}{{ end }}{{ end -}}
-{{- $posts := 0 -}}
-{{- range $w.social.accounts }}{{ if not .bridged }}{{ $posts = add $posts (or .posts 0) }}{{ end }}{{ end -}}
-{{- $out := slice
-  (dict "n" $w.articles.cc_by_journal_articles "label" "CC-BY journal articles")
-  (dict "n" $w.articles.preprints "label" "preprints")
-  (dict "n" $open "label" "openly licensed datasets")
-  (dict "n" (or $w.data.software_releases $w.data.software) "label" "software releases") -}}
-{{- with $w.outreach }}{{ with .nanopubs }}{{ $out = $out | append (dict "n" .total "label" "nanopublications") }}{{ end }}{{ end -}}
-{{- $out = $out | append (dict "n" $posts "label" "posts on open social media") -}}
+{{- range $d.list }}{{ if and (eq .type "Dataset") .license (findRE $openRE .license) }}{{ $open = add $open 1 }}{{ end }}{{ end -}}
+{{- $sw := or $d.software_releases $d.software 0 -}}
+{{- $out = $out | append (dict "text" (lang.FormatNumber 0 $open) "label" (cond (eq $open 1) "openly licensed dataset" "openly licensed datasets")
+     "note" (printf "and %s software %s" (lang.FormatNumber 0 $sw) (cond (eq $sw 1) "release" "releases"))) -}}
+
+{{- $o := or $w.outreach dict -}}
+{{- $slides := int (or $o.presentations 0) -}}{{- $posters := int (or $o.posters 0) -}}
+{{- $talks := printf "%d slide %s and %d %s" $slides (cond (eq $slides 1) "deck" "decks") $posters (cond (eq $posters 1) "poster" "posters") -}}
+{{- with $o.nanopubs -}}
+  {{- $out = $out | append (dict "text" (lang.FormatNumber 0 .total) "label" (cond (eq .total 1) "nanopublication" "nanopublications") "note" $talks) -}}
+{{- else -}}
+  {{- $out = $out | append (dict "text" (lang.FormatNumber 0 (add $slides $posters)) "label" "slide decks and posters" "note" "on Zenodo") -}}
+{{- end -}}
+
+{{- with $w.methods -}}
+  {{- $m := . -}}
+  {{- $total := 0 -}}{{- $parts := slice -}}
+  {{- range slice (slice "registrations" "preregistration" "preregistrations") (slice "protocols" "protocol" "protocols") (slice "workflows" "workflow" "workflows") (slice "plans" "data management plan" "data management plans") -}}
+    {{- $n := len (or (index $m (index . 0)) slice) -}}
+    {{- $total = add $total $n -}}
+    {{- if $n }}{{ $parts = $parts | append (printf "%d %s" $n (cond (eq $n 1) (index . 1) (index . 2))) }}{{ end -}}
+  {{- end -}}
+  {{- $out = $out | append (dict "text" (lang.FormatNumber 0 $total) "label" (cond (eq $total 1) "open method" "open methods")
+       "note" (cond (gt (len $parts) 0) (delimit $parts ", ") "protocols, workflows, registrations")) -}}
+{{- else -}}
+  {{- $out = $out | append (dict "text" "–" "label" "open methods" "note" "protocols, workflows, registrations") -}}
+{{- end -}}
+
+{{- with $w.knowledge -}}
+  {{- $wd := cond (and .wikidata_capped .wikidata_edits) (printf "%dk+" (div (int .wikidata_edits) 1000)) (cond (eq .wikidata_edits nil) "–" (lang.FormatNumber 0 (or .wikidata_edits 0))) -}}
+  {{- $cites := 0 -}}{{ with .citations }}{{ $cites = len .pages }}{{ end -}}
+  {{- $wp := or .wikipedia_edits 0 -}}
+  {{- $out = $out | append (dict "text" $wd "label" "Wikidata edits"
+       "note" (printf "%s Wikipedia %s, cited on %d %s" (lang.FormatNumber 0 $wp) (cond (eq $wp 1) "edit" "edits") $cites (cond (eq $cites 1) "page" "pages"))) -}}
+{{- else -}}
+  {{- $out = $out | append (dict "text" "–" "label" "Wikidata edits" "note" "and Wikipedia") -}}
+{{- end -}}
+
+{{- $posts := 0 -}}{{- $accounts := 0 -}}
+{{- with $w.social }}{{ range .accounts }}{{ if not .bridged }}{{ $posts = add $posts (or .posts 0) }}{{ $accounts = add $accounts 1 }}{{ end }}{{ end }}{{ end -}}
+{{- $out = $out | append (dict "text" (lang.FormatNumber 0 $posts) "label" "posts on open social media"
+     "note" (printf "on %d %s" $accounts (cond (eq $accounts 1) "account" "accounts"))) -}}
 {{- return $out -}}
