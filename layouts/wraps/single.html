@@ -14,14 +14,19 @@
   <p class="lede">In {{ $year }}, {{ $w.name }} had {{ $a.works_total }} works in OpenAlex, received {{ lang.FormatNumber 0 $a.citations_in_year }} citations, shared {{ $d.records_total }} research outputs through DataCite and wrote {{ lang.FormatNumber 0 $s.posts_total }} posts on open platforms.</p>
 </section>
 
-<section class="block articles">
-  <h2><span class="num">1</span> Open access publishing</h2>
+<section class="block card articles" tabindex="0" role="button" aria-pressed="false" aria-label="Open access publishing: click to turn between the numbers and the details">
+  <div class="face front">
+  <h2><span class="num">1</span> Open access publishing <span class="turn" aria-hidden="true">details ↻</span></h2>
   <div class="stats">
     {{ partial "stat.html" (dict "n" $a.cc_by_journal_articles "label" "CC-BY journal articles" "note" (printf "of %d articles in journals" (int $a.journal_articles))) }}
     {{ partial "stat.html" (dict "n" $a.preprints "label" "preprints") }}
     {{ partial "stat.html" (dict "n" $a.citations_in_year "label" (printf "citations in %s" $year) "note" "to all works, any year") }}
     {{ partial "stat.html" (dict "n" (len $r.crossref.in_year) "label" "open peer reviews" "note" (printf "with a DOI; %d in all years" (int $r.crossref.total_all_years))) }}
   </div>
+
+  </div>
+  <div class="face back" hidden>
+  <h2><span class="num">1</span> Open access publishing <span class="turn" aria-hidden="true">numbers ↻</span></h2>
 
   {{ with $a.oa_status }}
   <p>Open access status of the journal articles:
@@ -54,16 +59,23 @@
   {{ end }}
   <p class="muted">The ORCID record lists {{ $r.orcid.in_year }} reviews completed in {{ $year }} ({{ $r.orcid.total_all_years }} in all years). Those are mostly confidential reviews, so they are not counted as open.</p>
   <p class="muted">“Journal articles” are works of type article or review whose primary location is a journal. OpenAlex does not record whether a journal used peer review.</p>
+
+  </div>
 </section>
 
-<section class="block data">
-  <h2><span class="num">2</span> Open data and software</h2>
+<section class="block card data" tabindex="0" role="button" aria-pressed="false" aria-label="Open data and software: click to turn between the numbers and the details">
+  <div class="face front">
+  <h2><span class="num">2</span> Open data and software <span class="turn" aria-hidden="true">details ↻</span></h2>
   <div class="stats">
     {{ partial "stat.html" (dict "n" $d.datasets "label" "datasets") }}
     {{ partial "stat.html" (dict "n" $d.software "label" "software releases") }}
     {{ partial "stat.html" (dict "n" $d.openly_licensed "label" "openly licensed" "note" "datasets, software, collections") }}
     {{ partial "stat.html" (dict "n" $d.records_total "label" "DataCite records" "note" "all types, versions merged") }}
   </div>
+
+  </div>
+  <div class="face back" hidden>
+  <h2><span class="num">2</span> Open data and software <span class="turn" aria-hidden="true">numbers ↻</span></h2>
   {{ with $d.types }}
   <p>Types of research outputs:
     {{ $first := true }}{{ range $k, $v := . }}{{ if not $first }}, {{ end }}{{ $first = false }}{{ $k }} {{ $v }}{{ end }}.</p>
@@ -88,16 +100,23 @@
   {{ else }}
   <p>No datasets or software with this ORCID were registered at DataCite in {{ $year }}.</p>
   {{ end }}
+
+  </div>
 </section>
 
-<section class="block social">
-  <h2><span class="num">3</span> Open social media</h2>
+<section class="block card social" tabindex="0" role="button" aria-pressed="false" aria-label="Open social media: click to turn between the numbers and the details">
+  <div class="face front">
+  <h2><span class="num">3</span> Open social media <span class="turn" aria-hidden="true">details ↻</span></h2>
   {{ with $s.accounts }}
+  <div class="stats">
+    {{ partial "stat.html" (dict "n" $s.posts_total "label" "posts" "note" "bridged mirrors not counted") }}
+    {{ with $s.videos_total }}{{ partial "stat.html" (dict "n" . "label" "videos") }}{{ end }}
+    {{ partial "stat.html" (dict "n" (len .) "label" "accounts" "note" "on open platforms") }}
+  </div>
   <div class="accounts">
   {{ range . }}
     <div class="account">
       <h3><a href="{{ .url }}">{{ .handle }}</a></h3>
-      <p class="muted">{{ if eq .platform "fediverse" }}Fediverse (Mastodon API){{ else }}{{ .platform }}{{ end }}{{ if .bridged }}, bridged with Bridgy Fed: a mirror of a fediverse account, not counted in the total{{ end }} · found in {{ delimit .sources " and " }}</p>
       <div class="stats small">
         {{ with .posts }}{{ partial "stat.html" (dict "n" . "label" "posts") }}{{ end }}
         {{ with .videos }}{{ partial "stat.html" (dict "n" . "label" "videos") }}{{ end }}
@@ -106,6 +125,24 @@
         {{ with .boosts_made }}{{ partial "stat.html" (dict "n" . "label" "boosts made") }}{{ end }}
         {{ with .followers }}{{ partial "stat.html" (dict "n" . "label" "followers" "note" "now") }}{{ end }}
       </div>
+    </div>
+  {{ end }}
+  </div>
+  {{ else }}
+  <p>No accounts on open platforms were found.</p>
+  {{ end }}
+
+  </div>
+  <div class="face back" hidden>
+  <h2><span class="num">3</span> Open social media <span class="turn" aria-hidden="true">numbers ↻</span></h2>
+  {{ with $s.accounts }}
+  <div class="accounts">
+  {{ range . }}
+    <div class="account">
+      <h3><a href="{{ .url }}">{{ .handle }}</a></h3>
+      <p class="muted">{{ if eq .platform "fediverse" }}Fediverse (Mastodon API){{ else }}{{ .platform }}{{ end }}{{ if .bridged }}, bridged with Bridgy Fed: a mirror of a fediverse account, not counted in the total{{ end }} · found in {{ delimit .sources " and " }}</p>
+      {{ with .replies }}<p>{{ . }} of the posts were replies.</p>{{ end }}
+      {{ with .boosts_received }}<p>Posts were boosted {{ . }} times.</p>{{ end }}
       {{ with .top_post }}{{ if .url }}
       <blockquote class="toot"><p>{{ .text }}</p>
         <footer><a href="{{ .url }}">Top post of {{ $year }}</a>, {{ .date }} · {{ .favourites }} favourites · {{ .boosts }} boosts</footer></blockquote>
@@ -113,9 +150,10 @@
     </div>
   {{ end }}
   </div>
-  {{ else }}
-  <p>No accounts on open platforms were found. Accounts are found through the Mastodon address, Fediverse address, PeerTube channel and Bluesky handle in Wikidata, and through the profile links in the ORCID record.</p>
   {{ end }}
+  <p class="muted">Accounts are found through the Mastodon address, Fediverse address, PeerTube channel and Bluesky handle in Wikidata, and through the profile links in the ORCID record. Followers are the number on the day the page was made.</p>
+
+  </div>
 </section>
 
 <section class="block sources">
@@ -128,4 +166,5 @@
   The figures are those that the sources gave on the date of the page; works missing from a source are missing here too.</p>
 </section>
 {{ end }}
+<script src="{{ "js/flip.js" | relURL }}" defer></script>
 {{ end }}
