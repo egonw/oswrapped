@@ -1,21 +1,22 @@
 /* Open Science Wrapped: a winter solstice theme, day and night.
-   Every colour is a variable; [data-theme] on <html> picks the set. */
-:root, [data-theme="day"] {
+   Every colour is a variable; [data-theme] on <html> picks the set.
+   Night is the default, also without JavaScript. */
+[data-theme="day"] {
   --ink: #16233b; --muted: #55627a;
   --panel: rgb(255 255 255 / .86); --panel-turned: rgb(253 254 255 / .93);
   --tile: #eef4fa; --line: #d8e3ee; --shadow: 0 2px 10px rgb(30 60 100 / .10);
-  --c1: #e2532f; --c2: #2a6df4; --c3: #7c3aed; --c4: #138a5e;
+  --c1: #e2532f; --c2: #2a6df4; --c3: #7c3aed; --c4: #138a5e; --c5: #0a7f94;
   --gold: #a87400; --bronze: #95562a;
   --sky-top: #3f86cf; --sky-mid: #8cc2ea; --sky-low: #dcecf7;
   --sun: #ffe9a8; --sun-core: #fff6d6; --sun-show: 1; --stars-show: 0;
   --hill1: #c4d8ec; --hill2: #e1edf8; --hill3: #f9fcff; --tree: #3d6b5d;
   --toggle-bg: rgb(255 255 255 / .7);
 }
-[data-theme="night"] {
+[data-theme="night"], :root:not([data-theme="day"]) {
   --ink: #e6ecf8; --muted: #9eabc6;
   --panel: rgb(13 22 46 / .84); --panel-turned: rgb(17 28 58 / .92);
   --tile: rgb(255 255 255 / .06); --line: rgb(255 255 255 / .12); --shadow: 0 2px 14px rgb(0 0 0 / .35);
-  --c1: #ff8a66; --c2: #7ea6ff; --c3: #b997ff; --c4: #47d39c;
+  --c1: #ff8a66; --c2: #7ea6ff; --c3: #b997ff; --c4: #47d39c; --c5: #4fd3e6;
   --gold: #f2c14e; --bronze: #d99a6c;
   --sky-top: #02061a; --sky-mid: #0b1638; --sky-low: #1f3364;
   --sun-show: 0; --stars-show: 1;
@@ -69,6 +70,7 @@ footer.site { text-align: center; color: var(--ink); font-size: 14px; padding: 3
 .block.articles { border-top-color: var(--c1); }
 .block.data { border-top-color: var(--c4); }
 .block.social { border-top-color: var(--c3); }
+.block.outreach { border-top-color: var(--c5); }
 .block.sources { border-top-color: var(--muted); }
 .block h2 { font-size: 28px; margin: 0 0 18px; display: flex; align-items: center; gap: 12px; }
 .num { display: inline-grid; place-items: center; width: 40px; height: 40px; border-radius: 50%; background: var(--ink); color: var(--hill3); font-size: 20px; flex: none; }
@@ -81,6 +83,7 @@ footer.site { text-align: center; color: var(--ink); font-size: 14px; padding: 3
 .articles .stat .n { color: var(--c1); }
 .data .stat .n { color: var(--c4); }
 .social .stat .n { color: var(--c3); }
+.outreach .stat .n { color: var(--c5); }
 .stat .label { font-weight: 600; margin-top: 6px; }
 .stat .note { color: var(--muted); font-size: 14px; }
 .stats.small { grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); }

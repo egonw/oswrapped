@@ -621,6 +621,251 @@
       }
     ]
   },
+  "outreach": {
+    "presentations": 3,
+    "presentation_list": [
+      {
+        "doi": "10.5281/zenodo.18654361",
+        "title": "WikiPathways: semantic integration of multiomics data",
+        "type": "Presentation",
+        "publisher": "Zenodo",
+        "license": "cc-by-4.0",
+        "version": null,
+        "views": 318,
+        "downloads": 266,
+        "citations": 0,
+        "releases": 1,
+        "sources": [
+          "Zenodo"
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.18431229",
+        "title": "Bridging chemistry and biology with RDF, ontologies, cheminformatics, and open science",
+        "type": "Presentation",
+        "publisher": "Zenodo",
+        "license": "cc-by-4.0",
+        "version": null,
+        "views": 517,
+        "downloads": 107,
+        "citations": 0,
+        "releases": 1,
+        "sources": [
+          "Zenodo"
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.22955266",
+        "title": "Research Software Management and Interoperability",
+        "type": "Presentation",
+        "publisher": "Zenodo",
+        "license": "cc-by-4.0",
+        "version": null,
+        "views": 20,
+        "downloads": 19,
+        "citations": 0,
+        "releases": 1,
+        "sources": [
+          "Zenodo"
+        ]
+      }
+    ],
+    "posters": 5,
+    "poster_list": [
+      {
+        "doi": "10.5281/zenodo.23364232",
+        "title": "FAIR4ChemNL and WP4: FAIR data community, education and outreach",
+        "type": "Poster",
+        "publisher": "Zenodo",
+        "license": "cc-by-4.0",
+        "version": null,
+        "views": 118,
+        "downloads": 26,
+        "citations": 0,
+        "releases": 1,
+        "sources": [
+          "Zenodo"
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.23650107",
+        "title": "Assisting toxicological risk assessments of chemicals with VHP4Safety",
+        "type": "Poster",
+        "publisher": "Zenodo",
+        "license": "cc-by-4.0",
+        "version": null,
+        "views": 146,
+        "downloads": 16,
+        "citations": 0,
+        "releases": 1,
+        "sources": [
+          "Zenodo"
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.23650109",
+        "title": "Semantic modelling of Adverse Outcome Pathways and the implementation in reproducible workflows",
+        "type": "Poster",
+        "publisher": "Zenodo",
+        "license": "cc-by-4.0",
+        "version": null,
+        "views": 17,
+        "downloads": 14,
+        "citations": 0,
+        "releases": 1,
+        "sources": [
+          "Zenodo"
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.23650103",
+        "title": "A workflow to extend Adverse Outcome Pathway knowledge and find supporting experimental data",
+        "type": "Poster",
+        "publisher": "Zenodo",
+        "license": "cc-by-4.0",
+        "version": null,
+        "views": 19,
+        "downloads": 13,
+        "citations": 0,
+        "releases": 1,
+        "sources": [
+          "Zenodo"
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.23650128",
+        "title": "Making the AOP-Wiki knowledge graph usable and reproducible across disciplines",
+        "type": "Poster",
+        "publisher": "Zenodo",
+        "license": "cc-by-4.0",
+        "version": null,
+        "views": 20,
+        "downloads": 9,
+        "citations": 0,
+        "releases": 1,
+        "sources": [
+          "Zenodo"
+        ]
+      }
+    ],
+    "nanopubs": {
+      "total": 12,
+      "types": {
+        "citations (CiTO)": 7,
+        "creative works": 6,
+        "assertion templates": 2,
+        "event observations": 1,
+        "comments": 1,
+        "scholarly works": 1,
+        "event participations": 1
+      },
+      "latest": [
+        {
+          "uri": "https://w3id.org/np/RAX0aDTJHPCK-UtSbhwH17UWwfDHR1LC1Q220SRjXT0JI",
+          "date": "2026-10-20",
+          "label": "OpenAlex User Meeting Paris 2026 has observer: Egon Willighagen",
+          "types": [
+            "https://w3id.org/kpxl/gen/terms/hasObserver"
+          ]
+        },
+        {
+          "uri": "https://w3id.org/np/RAsyWOaZ7W23n9z0IfCozt89ZHJ1ydUyo5XRQgLQxV_Gg",
+          "date": "2026-10-11",
+          "label": "Citations to: doi:10.1186/s13326-015-0005-5",
+          "types": [
+            "http://purl.org/spar/cito/cites",
+            "https://schema.org/CreativeWork"
+          ]
+        },
+        {
+          "uri": "https://w3id.org/np/RABnZlrmyDUWAjF_s1W8zeWRU_TUj2xoV6MrsPRbJq-e0",
+          "date": "2026-10-11",
+          "label": "Citations to: doi:10.1186/s13326-015-0005-5",
+          "types": [
+            "http://purl.org/spar/cito/cites",
+            "https://schema.org/CreativeWork"
+          ]
+        },
+        {
+          "uri": "https://w3id.org/np/RAiTfCYCViuGzC_g3oe1xqtAwv4_I0SeOVwG9wIELTrD4",
+          "date": "2026-10-11",
+          "label": "Declare citations with CiTO #2",
+          "types": [
+            "https://w3id.org/np/o/ntemplate/AssertionTemplate"
+          ]
+        },
+        {
+          "uri": "https://w3id.org/np/RAf72IKOxCXSniTMuLsaUQ50jdC6Qy0hFU5VlchF5CMTU",
+          "date": "2026-08-30",
+          "label": "Citations for: doi:10.1186/s13321-026-01208-3",
+          "types": [
+            "http://purl.org/spar/cito/cites",
+            "https://schema.org/CreativeWork"
+          ]
+        },
+        {
+          "uri": "https://w3id.org/np/RAnnByIDqhQuapkdDE57B9h-ccIkhFWa1UvqtaviSMEGE",
+          "date": "2026-08-11",
+          "label": "Citations for: doi:10.1186/s13321-025-01065-6",
+          "types": [
+            "http://purl.org/spar/cito/cites",
+            "https://schema.org/CreativeWork"
+          ]
+        },
+        {
+          "uri": "https://w3id.org/np/RAy4W6r6RCMiidvukUbzoETO2QnYMF3f0N6OcWg00AbWc",
+          "date": "2026-08-11",
+          "label": "Citations for: doi:10.3389/fimmu.2023.1282859",
+          "types": [
+            "http://purl.org/spar/cito/cites",
+            "https://schema.org/CreativeWork"
+          ]
+        },
+        {
+          "uri": "https://w3id.org/np/RASN5WXau6pPIMm9qSOnkdyPKxH0o4vWp5XP0tPMBJ2Cg",
+          "date": "2026-08-11",
+          "label": "Declare citations with CiTO",
+          "types": [
+            "https://w3id.org/np/o/ntemplate/AssertionTemplate"
+          ]
+        },
+        {
+          "uri": "https://w3id.org/np/RAQwWFPK8WQvRVNEArBLxCmN8wTwh2X1d0xQ8dw6DJTV8",
+          "date": "2026-08-11",
+          "label": "Citations for: doi:10.3389/fimmu.2023.1282859",
+          "types": [
+            "http://purl.org/spar/cito/cites",
+            "https://schema.org/CreativeWork"
+          ]
+        },
+        {
+          "uri": "https://w3id.org/np/RAw5X6vbZb5r1Swtvzru8rkOb9yJLQbKOtRFWoX1MIdCs",
+          "date": "2026-07-26",
+          "label": "Comment on: RAZ9TJjD22",
+          "types": [
+            "http://www.w3.org/2000/01/rdf-schema#comment"
+          ]
+        },
+        {
+          "uri": "https://w3id.org/np/RAChMVPy7StrYoSxgAN3YgMxBoQKqng7qA2QNws6WmBI4",
+          "date": "2026-06-27",
+          "label": "Citations for: doi:10.1126/science.zwsaifa",
+          "types": [
+            "http://purl.org/spar/cito/cites",
+            "http://purl.org/spar/fabio/ScholarlyWork"
+          ]
+        },
+        {
+          "uri": "https://w3id.org/np/RAl_aA-w4UQ2IA9pSClThiX-PnYzIInmUSBmOBG6x2LNc",
+          "date": "2026-03-23",
+          "label": "Egon Willighagen is participant in swat4hcls/2026",
+          "types": [
+            "http://www.wikidata.org/entity/P1344"
+          ]
+        }
+      ]
+    }
+  },
   "social": {
     "accounts": [
       {

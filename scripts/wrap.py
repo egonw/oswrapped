@@ -317,7 +317,8 @@ def zenodo_items(orcid, year):
 
 
 def datasets_section(orcid, year):
-    """Section B: datasets and software, from DataCite and Zenodo."""
+    """Section B: datasets and software, from DataCite and Zenodo.
+    Also returns all the merged research outputs, for section D."""
     items = datacite_items(orcid, year)
     by_doi = {d: i for i in items for d in i["dois"]}
     for z in zenodo_items(orcid, year):
@@ -352,7 +353,86 @@ def datasets_section(orcid, year):
         "licenses": dict(Counter(i["license"] or "none given" for i in data_like).most_common()),
         "sources": dict(Counter(s for i in items for s in i["sources"])),
         "list": sorted(data_like, key=lambda i: (i["type"], -i["downloads"])),
-    }
+    }, items
+
+
+# ---------------------------------------------------------------- talks, posters, nanopubs
+
+# Nanopub Query, through the Nanopub Router, which sends each request to a
+# healthy query instance (see https://github.com/knowledgepixels/nanopub-skill).
+NANOPUB_META = "https://router.knowledgepixels.com/query/repo/meta"
+
+# The nanopubs of a user: signed by the ORCID, or, when unsigned by anyone,
+# with the ORCID as creator. Invalidated (superseded or retracted) nanopubs and
+# retractions are left out. This is the logic of the published query
+# "Get latest nanopublications by user" (RApT0O5Trs4SmBIKkhx7WsTktpeO3rNnD-yQSrRx0dJgk),
+# without its limit of 100 and for one year.
+NANOPUB_QUERY = """prefix npa: <http://purl.org/nanopub/admin/>
+prefix npx: <http://purl.org/nanopub/x/>
+prefix xsd: <http://www.w3.org/2001/XMLSchema#>
+prefix dct: <http://purl.org/dc/terms/>
+prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+select ?np ?date ?label ?type where {{
+  graph npa:graph {{
+    ?np npa:hasValidSignatureForPublicKey ?pubkey .
+    ?np dct:created ?date .
+    filter(?date >= "{year}-01-01T00:00:00Z"^^xsd:dateTime && ?date < "{next}-01-01T00:00:00Z"^^xsd:dateTime)
+    filter not exists {{ ?npx npx:invalidates ?np ; npa:hasValidSignatureForPublicKey ?pubkey . }}
+    filter not exists {{ ?np npx:hasNanopubType npx:retracts . }}
+    optional {{ ?np rdfs:label ?label }}
+    optional {{ ?np npx:hasNanopubType ?type }}
+  }}
+  {{ graph npa:graph {{ ?np npx:signedBy <https://orcid.org/{orcid}> . }} }}
+  union
+  {{ filter not exists {{ graph npa:graph {{ ?np npx:signedBy ?anyuser . }} }}
+    graph npa:graph {{ ?np dct:creator <https://orcid.org/{orcid}> . }} }}
+}} order by desc(?date)"""
+
+# Readable names for common nanopub types; others are shown by their local name.
+NANOPUB_TYPES = {
+    "http://purl.org/spar/cito/cites": "citations (CiTO)",
+    "http://www.w3.org/2000/01/rdf-schema#comment": "comments",
+    "http://www.wikidata.org/entity/P1344": "event participations",
+    "https://w3id.org/kpxl/gen/terms/hasObserver": "event observations",
+    "https://w3id.org/np/o/ntemplate/AssertionTemplate": "assertion templates",
+    "https://schema.org/CreativeWork": "creative works",
+    "http://purl.org/spar/fabio/ScholarlyWork": "scholarly works",
+    "http://purl.org/nanopub/x/declaredBy": "introductions",
+}
+
+
+def nanopubs(orcid, year):
+    query = NANOPUB_QUERY.format(year=year, next=year + 1, orcid=orcid)
+    try:
+        data = get_json(NANOPUB_META, {"query": query},
+                        headers={"Accept": "application/sparql-results+json"})
+    except (requests.RequestException, ValueError) as e:
+        log(f"[{orcid}] Nanopub Query failed: {e}")
+        return None
+    rows = ((data or {}).get("results") or {}).get("bindings", [])
+    pubs, types = {}, Counter()
+    for r in rows:
+        uri = r["np"]["value"]
+        p = pubs.setdefault(uri, {"uri": uri, "date": r["date"]["value"][:10],
+                                  "label": (r.get("label") or {}).get("value"), "types": []})
+        t = (r.get("type") or {}).get("value")
+        if t and t not in p["types"]:
+            p["types"].append(t)
+    for p in pubs.values():
+        for t in p["types"]:
+            types[NANOPUB_TYPES.get(t) or re.split(r"[/#]", t)[-1]] += 1
+    return {"total": len(pubs), "types": dict(types.most_common()),
+            "latest": list(pubs.values())[:15]}
+
+
+def outreach_section(orcid, year, outputs):
+    """Section D: presentation slide decks and posters on Zenodo, and nanopubs."""
+    zenodo = [i for i in outputs if "Zenodo" in i["sources"]]
+    slides = sorted((i for i in zenodo if i["type"] == "Presentation"), key=lambda i: -i["downloads"])
+    posters = sorted((i for i in zenodo if i["type"] == "Poster"), key=lambda i: -i["downloads"])
+    return {"presentations": len(slides), "presentation_list": slides,
+            "posters": len(posters), "poster_list": posters,
+            "nanopubs": nanopubs(orcid, year)}
 
 
 # ---------------------------------------------------------------- accounts
@@ -629,7 +709,9 @@ def make_wrap(orcid, year):
     log(f"[{orcid}] Crossref and ORCID peer reviews")
     reviews = {"crossref": crossref_reviews(orcid, year), "orcid": orcid_reviews(orcid, year)}
     log(f"[{orcid}] DataCite and Zenodo")
-    data = datasets_section(orcid, year)
+    data, outputs = datasets_section(orcid, year)
+    log(f"[{orcid}] Nanopublications")
+    outreach = outreach_section(orcid, year, outputs)
     log(f"[{orcid}] Social media")
     social = social_section(accounts, year)
     return {
@@ -641,6 +723,7 @@ def make_wrap(orcid, year):
         "articles": articles_section(works, year),
         "reviews": reviews,
         "data": data,
+        "outreach": outreach,
         "social": social,
     }
 
