@@ -27,7 +27,7 @@ wrap:
 previews:
 	$(PYTHON) scripts/preview.py $(FORCE_FLAG)
 
-# Today's sunspots from NASA's SDO, for the day sky (also done when a wrap is made)
+# Today's sunspots from NASA's SDO, for the day sky (the GitHub Action does this daily)
 sunspots:
 	$(PYTHON) scripts/sunspots.py
 

@@ -1,0 +1,45 @@
+# Once a day: find the sunspots in NASA's latest SDO/HMI image of the sun
+# (scripts/sunspots.py), commit data/sunspots.json when they changed, and
+# start "Make wraps and deploy" so the site shows them. A push by this
+# workflow does not start other workflows, but a workflow_dispatch does.
+name: Update sunspots
+
+on:
+  schedule:
+    - cron: "23 6 * * *"   # every day at 06:23 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: sunspots
+  cancel-in-progress: true
+
+jobs:
+  sunspots:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests pillow numpy
+      - name: Find today's sunspots
+        run: make sunspots
+      - name: Commit and deploy when they changed
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/sunspots.json
+          if git diff --cached --quiet; then
+            echo "No change in the sunspots."
+            exit 0
+          fi
+          git commit -m "Update sunspots from NASA SDO/HMI"
+          git pull --rebase
+          git push
+          gh workflow run wrap.yml --ref "${GITHUB_REF_NAME}"

@@ -7,7 +7,8 @@ their positions to data/sunspots.json. The sun on the site draws them, in
 the style of the site. Positions and sizes are relative to the disk:
 x and y from -1 to 1 (x to the right, y down, north up), r in solar radii.
 
-Runs by itself (make sunspots) and from wrap.py when a new wrap is made.
+Runs by itself (make sunspots), and once a day in the GitHub Action
+.github/workflows/sunspots.yml.
 Needs Pillow and numpy (Debian: python3-pil, python3-numpy).
 
 Image courtesy of NASA/SDO and the AIA, EVE, and HMI science teams.
