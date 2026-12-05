@@ -26,6 +26,9 @@ import numpy as np
 import requests
 from PIL import Image
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from wrap import USER_AGENT  # noqa: E402
+
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "data" / "sunspots.json"
 IMAGE = "https://sdo.gsfc.nasa.gov/assets/img/latest/latest_1024_HMIIF.jpg"
@@ -91,7 +94,7 @@ def find_spots(img):
 
 def update():
     """Fetch the latest image and write data/sunspots.json. Returns the data."""
-    resp = requests.get(IMAGE, timeout=60, headers={"User-Agent": "OpenScienceWrapped/0.1"})
+    resp = requests.get(IMAGE, timeout=60, headers={"User-Agent": USER_AGENT})
     resp.raise_for_status()
     observed = None
     if resp.headers.get("Last-Modified"):

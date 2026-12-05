@@ -26,6 +26,7 @@ import os
 import re
 import sys
 import time
+import tomllib
 from collections import Counter
 from pathlib import Path
 from urllib.parse import quote, urlparse
@@ -36,7 +37,10 @@ ROOT = Path(__file__).resolve().parent.parent
 CACHE_DIR = Path(os.environ.get("WRAP_CACHE_DIR", ROOT / ".cache"))
 CACHE_HOURS = 24
 ORCID_RE = re.compile(r"^\d{4}-\d{4}-\d{4}-\d{3}[\dX]$")
-USER_AGENT = "OpenScienceWrapped/0.1 (+https://github.com/)"
+# Web services (Wikimedia in particular) ask scripts to say who runs them: the
+# User-Agent names the project's repository, the "repo" setting in hugo.toml.
+REPO = tomllib.loads((ROOT / "hugo.toml").read_text()).get("params", {}).get("repo", "")
+USER_AGENT = f"OpenScienceWrapped/0.1 (+{REPO})" if REPO else "OpenScienceWrapped/0.1"
 if os.environ.get("CONTACT_EMAIL"):
     USER_AGENT += f" mailto:{os.environ['CONTACT_EMAIL']}"
 
