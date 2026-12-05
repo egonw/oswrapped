@@ -1,33 +1,82 @@
-:root {
-  --ink: #1d1b2e; --paper: #fbf8f2; --muted: #6b6878;
-  --c1: #ff5a36; --c2: #2a6df4; --c3: #8a3ffc; --c4: #1f9d6b;
-  --radius: 14px;
+/* Open Science Wrapped: a winter solstice theme, day and night.
+   Every colour is a variable; [data-theme] on <html> picks the set. */
+:root, [data-theme="day"] {
+  --ink: #16233b; --muted: #55627a;
+  --panel: rgb(255 255 255 / .86); --panel-turned: rgb(253 254 255 / .93);
+  --tile: #eef4fa; --line: #d8e3ee; --shadow: 0 2px 10px rgb(30 60 100 / .10);
+  --c1: #e2532f; --c2: #2a6df4; --c3: #7c3aed; --c4: #138a5e;
+  --gold: #a87400; --bronze: #95562a;
+  --sky-top: #3f86cf; --sky-mid: #8cc2ea; --sky-low: #dcecf7;
+  --sun: #ffe9a8; --sun-core: #fff6d6; --sun-show: 1; --stars-show: 0;
+  --hill1: #c4d8ec; --hill2: #e1edf8; --hill3: #f9fcff; --tree: #3d6b5d;
+  --toggle-bg: rgb(255 255 255 / .7);
 }
-* { box-sizing: border-box; }
-body { margin: 0; font: 17px/1.55 system-ui, -apple-system, "Segoe UI", sans-serif; color: var(--ink); background: var(--paper); }
-a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 2px; }
-main { max-width: 980px; margin: 0 auto; padding: 0 20px 40px; }
-header.site { padding: 14px 20px; font-size: 18px; letter-spacing: .02em; }
-header.site a { text-decoration: none; }
-footer.site { text-align: center; color: var(--muted); font-size: 14px; padding: 30px 20px; }
+[data-theme="night"] {
+  --ink: #e6ecf8; --muted: #9eabc6;
+  --panel: rgb(13 22 46 / .84); --panel-turned: rgb(17 28 58 / .92);
+  --tile: rgb(255 255 255 / .06); --line: rgb(255 255 255 / .12); --shadow: 0 2px 14px rgb(0 0 0 / .35);
+  --c1: #ff8a66; --c2: #7ea6ff; --c3: #b997ff; --c4: #47d39c;
+  --gold: #f2c14e; --bronze: #d99a6c;
+  --sky-top: #02061a; --sky-mid: #0b1638; --sky-low: #1f3364;
+  --sun-show: 0; --stars-show: 1;
+  --hill1: #22365e; --hill2: #2f4775; --hill3: #4a6391; --tree: #0d1a2e;
+  --toggle-bg: rgb(13 22 46 / .7);
+}
 
+* { box-sizing: border-box; }
+html { background: var(--sky-low); }
+body { margin: 0; font: 17px/1.55 system-ui, -apple-system, "Segoe UI", sans-serif; color: var(--ink); min-height: 100vh; }
+a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 2px; }
+main { max-width: 980px; margin: 0 auto; padding: 0 20px 40px; position: relative; }
+header.site { padding: 14px 20px; font-size: 18px; letter-spacing: .02em; display: flex; align-items: center; justify-content: space-between; position: relative; }
+header.site a { text-decoration: none; }
+footer.site { text-align: center; color: var(--ink); font-size: 14px; padding: 30px 20px 120px; position: relative; text-shadow: 0 0 8px var(--hill3); }
+
+/* ---- the scene ---- */
+.scene { position: fixed; inset: 0; z-index: -1; overflow: hidden;
+  background: linear-gradient(to bottom, var(--sky-top) 0%, var(--sky-mid) 45%, var(--sky-low) 75%); }
+.scene svg.sky { position: absolute; inset: 0; width: 100%; height: 100%; }
+/* The solstice sun: low above the hills, to the right of the content. */
+.scene svg.sun { position: absolute; width: min(34vw, 420px); aspect-ratio: 1; right: max(2vw, calc((100vw - 980px) / 2 - 300px)); bottom: 24vh; }
+.scene .sun { opacity: var(--sun-show); transition: opacity .6s; }
+.scene .stars { opacity: var(--stars-show); transition: opacity .6s; }
+.scene .hill { transition: fill .6s; }
+.scene .h1 { fill: var(--hill1); }
+.scene .h2 { fill: var(--hill2); }
+.scene .h3 { fill: var(--hill3); }
+.scene .trees { fill: var(--tree); transition: fill .6s; }
+.scene, html { transition: background-color .6s; }
+@keyframes twinkle { 0%, 100% { opacity: 1; } 50% { opacity: .25; } }
+.scene .tw1 { animation: twinkle 3.1s ease-in-out infinite; }
+.scene .tw2 { animation: twinkle 4.3s ease-in-out infinite 1s; }
+.scene .tw3 { animation: twinkle 5.7s ease-in-out infinite 2s; }
+
+.theme-toggle { font: inherit; font-size: 14px; font-weight: 600; color: var(--ink); background: var(--toggle-bg);
+  border: 1px solid var(--line); border-radius: 99px; padding: 4px 12px; cursor: pointer; backdrop-filter: blur(6px); }
+.theme-toggle:hover { border-color: var(--ink); }
+[data-theme="day"] .to-day, [data-theme="night"] .to-night { display: none; }
+
+/* ---- page ---- */
 .hero { padding: 48px 0 24px; }
 .hero h1 { font-size: clamp(36px, 7vw, 68px); line-height: 1.05; margin: 0 0 12px; letter-spacing: -.02em; }
 .kicker { text-transform: uppercase; letter-spacing: .14em; font-weight: 700; color: var(--c1); margin: 0 0 8px; }
+[data-theme="day"] .kicker { color: #fff; text-shadow: 0 1px 6px rgb(20 60 110 / .45); }
 .lede { font-size: 21px; max-width: 46em; }
-.ids { color: var(--muted); }
+.ids { color: var(--ink); opacity: .85; }
 
-.block { border-radius: var(--radius); padding: 28px 28px 20px; margin: 26px 0; background: #fff; border-top: 8px solid var(--c2); box-shadow: 0 1px 3px rgb(0 0 0 / .06); }
+.block { border-radius: 14px; padding: 28px 28px 20px; margin: 26px 0; background: var(--panel);
+  border-top: 8px solid var(--c2); box-shadow: var(--shadow); backdrop-filter: blur(8px); }
 .block.articles { border-top-color: var(--c1); }
 .block.data { border-top-color: var(--c4); }
 .block.social { border-top-color: var(--c3); }
 .block.sources { border-top-color: var(--muted); }
 .block h2 { font-size: 28px; margin: 0 0 18px; display: flex; align-items: center; gap: 12px; }
-.num { display: inline-grid; place-items: center; width: 40px; height: 40px; border-radius: 50%; background: var(--ink); color: #fff; font-size: 20px; }
+.num { display: inline-grid; place-items: center; width: 40px; height: 40px; border-radius: 50%; background: var(--ink); color: var(--hill3); font-size: 20px; flex: none; }
+[data-theme="night"] .num { color: #0d162e; }
 .block h3 { margin: 22px 0 8px; }
 
 .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 14px; margin-bottom: 14px; }
-.stat { background: var(--paper); border-radius: 10px; padding: 14px 16px; display: flex; flex-direction: column; }
+.stat { background: var(--tile); border-radius: 10px; padding: 14px 16px; display: flex; flex-direction: column; }
 .stat .n { font-size: 44px; font-weight: 800; line-height: 1; letter-spacing: -.02em; }
 .articles .stat .n { color: var(--c1); }
 .data .stat .n { color: var(--c4); }
@@ -41,15 +90,15 @@ footer.site { text-align: center; color: var(--muted); font-size: 14px; padding:
 .works li { margin: 6px 0; }
 .venue { color: var(--muted); font-style: italic; }
 .muted { color: var(--muted); font-size: 15px; }
-.badge { display: inline-block; font-size: 13px; padding: 1px 8px; border-radius: 99px; background: var(--paper); border: 1px solid #e4dfd3; white-space: nowrap; }
+.badge { display: inline-block; font-size: 13px; padding: 1px 8px; border-radius: 99px; background: var(--tile); border: 1px solid var(--line); white-space: nowrap; }
 .oa { font-weight: 600; }
-.oa-gold, .oa-diamond { color: #b07d00; } .oa-green { color: var(--c4); } .oa-hybrid { color: var(--c2); } .oa-bronze { color: #9a5b2b; }
+.oa-gold, .oa-diamond { color: var(--gold); } .oa-green { color: var(--c4); } .oa-hybrid { color: var(--c2); } .oa-bronze { color: var(--bronze); }
 details { margin: 10px 0; } summary { cursor: pointer; font-weight: 600; }
 
 .accounts { display: grid; gap: 18px; }
-.account { border: 1px solid #ece7dc; border-radius: 10px; padding: 14px 18px; }
+.account { border: 1px solid var(--line); border-radius: 10px; padding: 14px 18px; }
 .account h3 { margin: 0; }
-.toot { margin: 10px 0 0; padding: 10px 16px; border-left: 4px solid var(--c3); background: var(--paper); border-radius: 0 8px 8px 0; }
+.toot { margin: 10px 0 0; padding: 10px 16px; border-left: 4px solid var(--c3); background: var(--tile); border-radius: 0 8px 8px 0; }
 .toot p { margin: 0 0 6px; } .toot footer { font-size: 14px; color: var(--muted); }
 
 .wraps { list-style: none; padding: 0; columns: 2 280px; }
@@ -57,19 +106,20 @@ details { margin: 10px 0; } summary { cursor: pointer; font-weight: 600; }
 .orcid { color: var(--muted); font-size: 14px; font-variant-numeric: tabular-nums; }
 code { font-size: 90%; }
 
-/* Section cards that turn between numbers (front) and details (back). */
+/* ---- section cards that turn between numbers (front) and details (back) ---- */
 main:has(.card) { perspective: 1600px; }
 .card { cursor: pointer; transition: transform 180ms ease-in, box-shadow 150ms; transform-origin: center; }
-.card:hover { box-shadow: 0 4px 14px rgb(0 0 0 / .10); }
+.card:hover { box-shadow: 0 6px 20px rgb(0 0 0 / .18); }
 .card:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
 .card.to-edge { transform: rotateY(90deg); }
 .card.from-edge { transform: rotateY(-90deg); transition: none; }
 .card.turning:not(.to-edge) { transition-timing-function: ease-out; }
 .card .face[hidden] { display: none; }
-.card .back { animation: none; }
-.card.flipped { background: #fffdf8; }
-.turn { margin-left: auto; font-size: 14px; font-weight: 600; color: var(--muted); border: 1px solid #e4dfd3; border-radius: 99px; padding: 2px 10px; white-space: nowrap; }
+.card.flipped { background: var(--panel-turned); }
+.turn { margin-left: auto; font-size: 14px; font-weight: 600; color: var(--muted); border: 1px solid var(--line); border-radius: 99px; padding: 2px 10px; white-space: nowrap; }
 .card:hover .turn { color: var(--ink); border-color: var(--ink); }
-.card a, .card summary { cursor: pointer; }
 .card .front .stats { margin-bottom: 4px; }
-@media (prefers-reduced-motion: reduce) { .card { transition: none; } }
+
+@media (prefers-reduced-motion: reduce) {
+  .card, .scene *, .scene, html { transition: none !important; animation: none !important; }
+}
