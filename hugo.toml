@@ -1,4 +1,4 @@
-baseURL = "https://example.org/"
+baseURL = "https://egonw.github.io/oswrapped/"
 locale = "en"
 title = "Open Science Wrapped"
 disableKinds = ["taxonomy", "term", "RSS", "sitemap"]

@@ -14,7 +14,7 @@ Making wraps
     make wrap ORCID=0000-0001-7542-0286      # one ORCID
     make wraps FORCE=1                       # replace wraps that already exist
     make wraps YEAR=2025                     # another year (default 2026)
-    make serve                               # preview at http://localhost:1313/
+    make serve                               # preview at http://localhost:1313/oswrapped/
     make build                               # write the site to public/
 
 `scripts/wrap.py` (Python 3, `requests`) writes the figures to
