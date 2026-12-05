@@ -72,6 +72,12 @@ footer.site { text-align: center; color: var(--ink); font-size: 14px; padding: 3
 .block.social { border-top-color: var(--c3); }
 .block.outreach { border-top-color: var(--c5); }
 .block.sources { border-top-color: var(--muted); }
+.block.request { border-top-color: var(--c5); }
+.block.request li { margin: 4px 0; }
+.button { display: inline-block; font-weight: 700; text-decoration: none; padding: 9px 18px; border-radius: 99px;
+  background: var(--c5); color: #fff; margin-right: 10px; }
+[data-theme="night"] .button, :root:not([data-theme="day"]) .button { color: #08142c; }
+.button:hover { filter: brightness(1.1); }
 .block h2 { font-size: 28px; margin: 0 0 18px; display: flex; align-items: center; gap: 12px; }
 .num { display: inline-grid; place-items: center; width: 40px; height: 40px; border-radius: 50%; background: var(--ink); color: var(--hill3); font-size: 20px; flex: none; }
 [data-theme="night"] .num { color: #0d162e; }

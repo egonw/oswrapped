@@ -44,6 +44,16 @@ Sources
   ORCID, or with it as creator
 * Mastodon-compatible servers, PeerTube servers and the public Bluesky API
 
+Requests
+--------
+
+People can ask for their own wrap with the issue form
+`.github/ISSUE_TEMPLATE/wrap-request.yml` (linked from the home page; the
+`repo` setting in `hugo.toml` gives the repository). It asks for the ORCID,
+optional social media accounts and consent to a public page, and labels the
+issue `wrap request`. Add the ORCID to `ORCID.txt` (and any accounts to
+`accounts.txt`) and push: the GitHub Action makes the wrap.
+
 GitHub Action
 -------------
 

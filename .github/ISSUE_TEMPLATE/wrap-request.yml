@@ -1,0 +1,38 @@
+name: Request my Open Science Wrapped
+description: Add your ORCID to get your own Open Science Wrapped page.
+title: "Wrap request: "
+labels: ["wrap request"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for your interest! Your Open Science Wrapped is made only from open sources, found
+        with your ORCID: OpenAlex, Crossref, ORCID, DataCite, Zenodo, Wikidata, the nanopublication
+        network, and the public pages of your accounts on open social media platforms.
+        Once your ORCID is added, your page appears at `https://egonw.github.io/oswrapped/wraps/<year>/<your ORCID>/`.
+  - type: input
+    id: orcid
+    attributes:
+      label: ORCID
+      description: Your ORCID iD, for example 0000-0001-7542-0286 or https://orcid.org/0000-0001-7542-0286.
+      placeholder: 0000-0000-0000-0000
+    validations:
+      required: true
+  - type: textarea
+    id: accounts
+    attributes:
+      label: Social media accounts (optional)
+      description: |
+        Accounts on open platforms (Mastodon or another fediverse server, PeerTube, Bluesky) are
+        found through Wikidata and the websites in your ORCID record. Give here, one per line, the
+        address of any account that is in neither, for example https://mastodon.social/@name.
+      placeholder: https://mastodon.social/@name
+    validations:
+      required: false
+  - type: checkboxes
+    id: consent
+    attributes:
+      label: Your page is public
+      options:
+        - label: I am the person with this ORCID, and I agree that my Open Science Wrapped is published on a public web page.
+          required: true
