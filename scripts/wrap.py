@@ -8,6 +8,11 @@ For each ORCID this writes two files:
 
 A wrap that already exists is left alone, unless --force is given.
 
+Answers of web services are cached for a day (see WRAP_CACHE_DIR). With
+--fresh, cached answers from before the run are not used: everything is asked
+again, once per run (--fresh-since gives the start of the run, as seconds
+since 1970, so that several runs share it, as "make wrap FRESH=1" does).
+
 With --only, only the named parts of the wrap are collected (again), each
 from its own source, and the rest of the wrap is kept as it is; the wrap is
 started if it does not exist yet. A part whose source fails is listed under
@@ -20,6 +25,7 @@ Usage:
   scripts/wrap.py [--year 2026] [--force] ORCID [ORCID ...]
   scripts/wrap.py [--year 2026] [--force] --file ORCID.txt
   scripts/wrap.py [--year 2026] --only nanopubs ORCID [ORCID ...]
+  scripts/wrap.py [--year 2026] --force --fresh ORCID [ORCID ...]
 
 Environment variables (all optional):
   OPENALEX_KEY     OpenAlex API key, for a larger daily budget
@@ -51,6 +57,9 @@ import requests
 ROOT = Path(__file__).resolve().parent.parent
 CACHE_DIR = Path(os.environ.get("WRAP_CACHE_DIR", ROOT / ".cache"))
 CACHE_HOURS = 24
+# Cached answers written before this time (seconds since 1970) are not used:
+# set by --fresh and --fresh-since.
+FRESH_SINCE = 0
 ORCID_RE = re.compile(r"^\d{4}-\d{4}-\d{4}-\d{3}[\dX]$")
 # Web services (Wikimedia in particular) ask scripts to say who runs them: the
 # User-Agent names the project's repository, the "repo" setting in hugo.toml.
@@ -70,11 +79,20 @@ def log(*args):
 # ---------------------------------------------------------------- web access
 
 
+def cached(path):
+    """Whether the cached answer in path can be used: less than CACHE_HOURS
+    old, and not from before FRESH_SINCE."""
+    if not path.exists():
+        return False
+    mtime = path.stat().st_mtime
+    return time.time() - mtime < CACHE_HOURS * 3600 and mtime >= FRESH_SINCE
+
+
 def get_json(url, params=None, headers=None, cache=True):
     """GET a JSON document, with a disk cache. Returns None on 404."""
     key_src = url + json.dumps(params or {}, sort_keys=True)
     path = CACHE_DIR / (hashlib.sha256(key_src.encode()).hexdigest() + ".json")
-    if cache and path.exists() and time.time() - path.stat().st_mtime < CACHE_HOURS * 3600:
+    if cache and cached(path):
         return json.loads(path.read_text())
     for attempt in range(5):
         resp = session.get(url, params=params, headers=headers or {}, timeout=60)
@@ -99,7 +117,7 @@ def post_json(url, payload, headers=None, cache=True):
     """POST a JSON document (GraphQL) and return the JSON answer, with the disk cache of get_json."""
     key_src = "POST " + url + json.dumps(payload, sort_keys=True)
     path = CACHE_DIR / (hashlib.sha256(key_src.encode()).hexdigest() + ".json")
-    if cache and path.exists() and time.time() - path.stat().st_mtime < CACHE_HOURS * 3600:
+    if cache and cached(path):
         return json.loads(path.read_text())
     for attempt in range(5):
         resp = session.post(url, json=payload, headers=headers or {}, timeout=60)
@@ -1727,9 +1745,18 @@ def main():
     ap.add_argument("--file", help="file with one ORCID per line")
     ap.add_argument("--year", type=int, default=2026)
     ap.add_argument("--force", action="store_true", help="replace wraps that already exist")
+    ap.add_argument("--fresh", action="store_true",
+                    help="do not use cached answers from before this run")
+    ap.add_argument("--fresh-since", type=float, metavar="SECONDS",
+                    help="do not use cached answers from before this time (seconds since 1970); implies --fresh")
     ap.add_argument("--only", metavar="PART[,PART]",
                     help="collect only these parts of the wraps (again): " + ", ".join(PARTS))
     args = ap.parse_args()
+    global FRESH_SINCE
+    if args.fresh_since is not None:
+        FRESH_SINCE = args.fresh_since
+    elif args.fresh:
+        FRESH_SINCE = time.time()
     parts = [p.strip() for p in (args.only or "").split(",") if p.strip()]
     unknown = [p for p in parts if p not in PARTS]
     if unknown:

@@ -16,6 +16,7 @@ Making wraps
     make wraps YEAR=2025                     # another year (default 2026)
     make wrap ORCID=0000-0001-7542-0286 ONLY=nanopubs   # collect one source (again)
     make wraps ONLY=gbif                     # the same, for every wrap that exists
+    make wrap ORCID=0000-0001-7542-0286 FORCE=1 FRESH=1   # again, without cached answers
     make serve                               # preview at http://localhost:1313/oswrapped/
     make build                               # write the site to public/
 
@@ -82,6 +83,12 @@ the sunspots come from. Image courtesy of NASA/SDO and the AIA, EVE, and HMI
 science teams.
 
 Web service answers are cached for a day in `.cache/` (`make clean-cache`).
+`FORCE=1` does not change that: it replaces the wrap, but with the answers in
+the cache. Add `FRESH=1` (`scripts/wrap.py --fresh`) to ask the web services
+again, for example after someone added their GitHub account to Wikidata:
+answers cached before the run are then not used, and the new answers are
+cached for the rest of the run (and the day). It goes with `FORCE=1` and with
+`ONLY=`, e.g. `make wrap ORCID=... ONLY=repositories FRESH=1`.
 
 Optional environment variables: `OPENALEX_KEY` (a larger OpenAlex budget),
 `OPENCITATIONS_TOKEN` (an [OpenCitations access token](https://opencitations.net/accesstoken)),

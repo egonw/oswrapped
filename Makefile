@@ -5,6 +5,8 @@
 #   add FORCE=1 to replace wraps that already exist, YEAR=2025 for another year
 #   make wrap ORCID=... ONLY=nanopubs  collect only that part of the wrap (again)
 #   make wraps ONLY=gbif               the same for every wrap that exists
+#   add FRESH=1 to ask the web services again instead of using answers cached
+#   before the run (e.g. after someone added their GitHub account to Wikidata)
 #
 # A wrap is collected source by source (SOURCES): when one fails, the others
 # are kept, and the failed ones are listed under "missing" in the wrap's JSON.
@@ -17,8 +19,14 @@
 YEAR ?= 2026
 FORCE ?=
 ONLY ?=
+FRESH ?=
 PYTHON ?= python3
 FORCE_FLAG = $(if $(filter 1 yes true,$(FORCE)),--force,)
+# FRESH: cached answers from before the start of the run are not used. The
+# start is fixed once (and passed on by "make wraps"), so that the separate
+# runs of wrap.py share the answers they fetch.
+FRESH_SINCE := $(if $(filter 1 yes true,$(FRESH)),$(shell date +%s),)
+FRESH_FLAG = $(if $(FRESH_SINCE),--fresh-since $(FRESH_SINCE),)
 # The parts of a wrap, by source, in the order they are collected (see the README)
 SOURCES = person openalex biohackrxiv orcid reviews datacite-zenodo opencitations repositories nanopubs wikimedia gbif social rogue-scholar
 comma := ,
@@ -32,14 +40,14 @@ wraps:
 	  if [ -n "$(ONLY)" ] && [ ! -e data/wraps/$(YEAR)/$$o.json ]; then \
 	    echo "[$$o] no wrap for $(YEAR) yet, skipped (ONLY= updates wraps that exist)"; continue; \
 	  fi; \
-	  $(MAKE) --no-print-directory wrap ORCID=$$o || failed="$$failed $$o"; \
+	  $(MAKE) --no-print-directory wrap ORCID=$$o FRESH_SINCE=$(FRESH_SINCE) || failed="$$failed $$o"; \
 	done; \
 	$(PYTHON) scripts/preview.py; \
 	if [ -n "$$failed" ]; then echo "Not complete:$$failed"; exit 1; fi
 
 # Each source is a separate step: a failing one does not stop the others.
 wrap:
-	@test -n "$(ORCID)" || (echo "Usage: make wrap ORCID=0000-0000-0000-0000 [FORCE=1] [ONLY=nanopubs]"; exit 2)
+	@test -n "$(ORCID)" || (echo "Usage: make wrap ORCID=0000-0000-0000-0000 [FORCE=1] [ONLY=nanopubs] [FRESH=1]"; exit 2)
 	@echo "$(ORCID)" | grep -Eq '^[0-9]{4}-[0-9]{4}-[0-9]{4}-[0-9]{3}[0-9X]$$' || (echo "[$(ORCID)] not a valid ORCID"; exit 2)
 	@if [ -n "$(ONLY)" ]; then \
 	  parts="$(subst $(comma), ,$(ONLY))"; \
@@ -55,7 +63,7 @@ wrap:
 	fi; \
 	failed=; \
 	for p in $$parts; do \
-	  $(PYTHON) scripts/wrap.py --year $(YEAR) --only $$p $(ORCID) || failed="$$failed $$p"; \
+	  $(PYTHON) scripts/wrap.py --year $(YEAR) --only $$p $(FRESH_FLAG) $(ORCID) || failed="$$failed $$p"; \
 	done; \
 	$(PYTHON) scripts/preview.py --force $(ORCID); \
 	if [ -n "$$failed" ]; then \
