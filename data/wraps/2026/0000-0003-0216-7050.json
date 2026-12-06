@@ -1,0 +1,394 @@
+{
+  "orcid": "0000-0003-0216-7050",
+  "year": 2026,
+  "name": "Lenka Fiala",
+  "wikidata": "Q89311642",
+  "generated": "2026-12-06",
+  "created": "2026-12-06T18:31:40Z",
+  "articles": {
+    "works_total": 29,
+    "journal_articles": 6,
+    "cc_by_journal_articles": 2,
+    "cc_by_list": [
+      {
+        "title": "‘Replication games’ test the robustness of social-science studies",
+        "doi": "10.1038/d41586-026-00684-9",
+        "openalex": "https://openalex.org/W7147547276",
+        "venue": "Nature",
+        "year": 2026,
+        "license": "cc-by"
+      },
+      {
+        "title": "Reproducibility and robustness of research conducted with administrative data: lessons learnt from the CBS Replication Games",
+        "doi": "10.23889/ijpds.v11i5.3650",
+        "openalex": "https://openalex.org/W7167516823",
+        "venue": "International Journal for Population Data Science",
+        "year": 2026,
+        "license": "cc-by"
+      }
+    ],
+    "oa_status": {
+      "green": 2,
+      "hybrid": 2,
+      "closed": 1,
+      "gold": 1
+    },
+    "preprints": 13,
+    "preprint_list": [
+      {
+        "title": "Protocol for the development of a tool (INSPECT-IPD) to identify problematic randomised controlled trials when individual participant data are available",
+        "doi": "10.64898/2026.02.06.26345217",
+        "openalex": "https://openalex.org/W7128356990",
+        "venue": "medRxiv",
+        "year": 2026,
+        "license": "cc-by"
+      },
+      {
+        "title": "I4R: Early Childhood Interventions",
+        "doi": null,
+        "openalex": "https://openalex.org/W7128874208",
+        "venue": "OSF Preprints (OSF Preprints)",
+        "year": 2026,
+        "license": null
+      },
+      {
+        "title": "I4R: Tropical Diseases",
+        "doi": "10.17605/osf.io/9qnx3",
+        "openalex": "https://openalex.org/W7133493570",
+        "venue": "OSF Preprints (OSF Preprints)",
+        "year": 2026,
+        "license": null
+      },
+      {
+        "title": "Non-Robustness in Log-Like Specifications",
+        "doi": "10.31222/osf.io/juda7_v2",
+        "openalex": "https://openalex.org/W7137022550",
+        "venue": "MetArXiv (OSF Preprints)",
+        "year": 2026,
+        "license": "cc-by"
+      },
+      {
+        "title": "What Happens to Workers at Firms that Automate?",
+        "doi": null,
+        "openalex": "https://openalex.org/W7159554511",
+        "venue": "OSF Preprints (OSF Preprints)",
+        "year": 2026,
+        "license": null
+      },
+      {
+        "title": "Reproduction of \"Self-orienting in human and machine learning\"",
+        "doi": "10.17605/osf.io/9qa3x",
+        "openalex": "https://openalex.org/W7165036868",
+        "venue": null,
+        "year": 2026,
+        "license": null
+      },
+      {
+        "title": "A mother’s voice - replication",
+        "doi": "10.17605/osf.io/5ckgz",
+        "openalex": "https://openalex.org/W7204578433",
+        "venue": null,
+        "year": 2026,
+        "license": null
+      },
+      {
+        "title": "A comment on “A Mother's Voice: Impacts of Spousal Communication Training on Child Health Investments”",
+        "doi": "10.31235/osf.io/7qgtj",
+        "openalex": "https://openalex.org/W7216278260",
+        "venue": "SocArXiv (OSF Preprints)",
+        "year": 2026,
+        "license": "cc-by"
+      },
+      {
+        "title": "Maternal Risk Preferences and Early Childhood Investments and Developmental Outcomes Across Rural India",
+        "doi": "10.21203/rs.3.rs-11165670/v1",
+        "openalex": "https://openalex.org/W7222482331",
+        "venue": "Research Square",
+        "year": 2026,
+        "license": "cc-by"
+      },
+      {
+        "title": "Housing Lock: Dutch Evidence on the Impact of Negative Home Equity on Household Mobility",
+        "doi": null,
+        "openalex": "https://openalex.org/W7222906934",
+        "venue": "OSF Preprints (OSF Preprints)",
+        "year": 2026,
+        "license": null
+      },
+      {
+        "title": "Increasing the Retirement Age: Policy Effects and Underlying Mechanisms",
+        "doi": null,
+        "openalex": "https://openalex.org/W7223192613",
+        "venue": "OSF Preprints (OSF Preprints)",
+        "year": 2026,
+        "license": null
+      },
+      {
+        "title": "Comment on \"Empowerment contributes to exploration behaviour in a creative video game\"",
+        "doi": "10.5281/zenodo.24409713",
+        "openalex": "https://openalex.org/W7237349557",
+        "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+        "year": 2026,
+        "license": "cc-by"
+      },
+      {
+        "title": "Reproduction of \"Trusting young children to help causes them to cheat less\"",
+        "doi": null,
+        "openalex": "https://openalex.org/W7245708961",
+        "venue": "OSF Preprints (OSF Preprints)",
+        "year": 2026,
+        "license": null
+      }
+    ],
+    "citations_in_year": 159,
+    "most_cited_in_year": [
+      {
+        "title": "Reproducibility and robustness of economics and political science research",
+        "doi": "10.1038/s41586-026-10251-x",
+        "openalex": "https://openalex.org/W7147329468",
+        "venue": "Nature",
+        "year": 2026,
+        "license": null,
+        "citations": 48
+      },
+      {
+        "title": "Investigating the analytical robustness of the social and behavioural sciences",
+        "doi": "10.1038/s41586-025-09844-9",
+        "openalex": "https://openalex.org/W7128546758",
+        "venue": "Nature",
+        "year": 2026,
+        "license": null,
+        "citations": 44
+      },
+      {
+        "title": "AI-assisted teams outperform AI-led teams but not human-only teams in assessing research reproducibility in quantitative social science",
+        "doi": "10.1073/pnas.2524747123",
+        "openalex": "https://openalex.org/W7162657887",
+        "venue": "Proceedings of the National Academy of Sciences",
+        "year": 2026,
+        "license": "cc-by-nc-nd",
+        "citations": 28
+      },
+      {
+        "title": "Competition and moral behavior: A meta-analysis of forty-five crowd-sourced experimental designs",
+        "doi": "10.1073/pnas.2215572120",
+        "openalex": "https://openalex.org/W4378783670",
+        "venue": "Proceedings of the National Academy of Sciences",
+        "year": 2023,
+        "license": "cc-by",
+        "citations": 16
+      },
+      {
+        "title": "CHARITABLE GIVING, EMOTIONS, AND THE DEFAULT EFFECT",
+        "doi": "10.1111/ecin.12459",
+        "openalex": "https://openalex.org/W2192127639",
+        "venue": "Economic Inquiry",
+        "year": 2017,
+        "license": null,
+        "citations": 7
+      }
+    ],
+    "blog_posts_left_out": 0
+  },
+  "openalex": "A5124359171",
+  "methods": {
+    "protocols": [],
+    "registrations": [
+      {
+        "doi": "10.17605/osf.io/4j2cw",
+        "title": "Robustness Preregistration for IURS",
+        "type": "StudyRegistration",
+        "publisher": "OSF Registries",
+        "license": "cc0-1.0",
+        "views": 0,
+        "downloads": 0,
+        "citations": 0,
+        "releases": 1,
+        "sources": [
+          "DataCite"
+        ]
+      }
+    ],
+    "workflows": [],
+    "plans": []
+  },
+  "biohackrxiv": [],
+  "reviews": {
+    "orcid": {
+      "total_all_years": 5,
+      "in_year": 2
+    },
+    "crossref": {
+      "total_all_years": 0,
+      "in_year": []
+    },
+    "received": [],
+    "written": []
+  },
+  "data": {
+    "records_total": 9,
+    "types": {
+      "Text": 3,
+      "JournalArticle": 2,
+      "StudyRegistration": 1,
+      "Dataset": 1,
+      "Other": 1,
+      "Presentation": 1
+    },
+    "datasets": 1,
+    "open_datasets": 1,
+    "software": 0,
+    "software_releases": 0,
+    "licenses": {
+      "cc-by-4.0": 1
+    },
+    "sources": {
+      "DataCite": 6,
+      "Zenodo": 3
+    },
+    "list": [
+      {
+        "doi": "10.5281/zenodo.24520346",
+        "title": "A comment on \"How do goal orientations and motivational climate interact to affect short-term performance and self-confidence in sport? A test of the matching hypothesis across three studies\"",
+        "type": "Dataset",
+        "publisher": "Zenodo",
+        "reviews_of": [],
+        "license": "cc-by-4.0",
+        "version": null,
+        "views": 18,
+        "downloads": 16,
+        "citations": 0,
+        "releases": 3,
+        "sources": [
+          "Zenodo"
+        ]
+      }
+    ]
+  },
+  "outreach": {
+    "presentations": 1,
+    "presentation_list": [
+      {
+        "doi": "10.5281/zenodo.18823102",
+        "title": "Slides for Reproducibility Speedrun",
+        "type": "Presentation",
+        "publisher": "Zenodo",
+        "reviews_of": [],
+        "license": "cc-by-4.0",
+        "version": null,
+        "views": 174,
+        "downloads": 32,
+        "citations": 0,
+        "releases": 1,
+        "sources": [
+          "Zenodo"
+        ]
+      }
+    ],
+    "posters": 0,
+    "poster_list": [],
+    "nanopubs": {
+      "total": 0,
+      "types": {},
+      "latest": []
+    }
+  },
+  "citations": {
+    "data": {
+      "outputs": 1,
+      "citations": 0,
+      "self_citations": 0,
+      "cited": []
+    },
+    "software": {
+      "outputs": 0,
+      "citations": 0,
+      "self_citations": 0,
+      "cited": []
+    }
+  },
+  "repositories": {
+    "accounts": [],
+    "repositories": 0,
+    "with_citation_cff": 0,
+    "list": []
+  },
+  "knowledge": {
+    "usernames": [],
+    "wikidata_edits": 0,
+    "wikidata_capped": false,
+    "wikipedia_edits": 0,
+    "wikipedias": [],
+    "commons": [],
+    "citations": {
+      "pages": [
+        {
+          "wiki": "de",
+          "title": "Michael Kirchler",
+          "url": "https://de.wikipedia.org/wiki/Michael_Kirchler"
+        },
+        {
+          "wiki": "en",
+          "title": "Michael Kirchler",
+          "url": "https://en.wikipedia.org/wiki/Michael_Kirchler"
+        },
+        {
+          "wiki": "en",
+          "title": "Public goods game",
+          "url": "https://en.wikipedia.org/wiki/Public_goods_game"
+        },
+        {
+          "wiki": "fr",
+          "title": "Jeu des biens publics",
+          "url": "https://fr.wikipedia.org/wiki/Jeu_des_biens_publics"
+        }
+      ],
+      "works_searched": 39,
+      "wikipedias": [
+        "da",
+        "de",
+        "en",
+        "fr",
+        "pt"
+      ]
+    },
+    "commons_open": 0,
+    "gbif": {
+      "occurrences": 0,
+      "identifications": 0
+    }
+  },
+  "social": {
+    "accounts": [
+      {
+        "handle": "fialalenka.bsky.social",
+        "platform": "Bluesky",
+        "url": "https://bsky.app/profile/fialalenka.bsky.social",
+        "followers": 1971,
+        "posts": 19,
+        "favourites_received": 55,
+        "boosts_made": 64,
+        "top_post": {
+          "url": "https://bsky.app/profile/fialalenka.bsky.social/post/3myunipwxlc22",
+          "score": 20,
+          "favourites": 12,
+          "boosts": 8,
+          "date": "2026-10-27",
+          "text": "@unjournal.bsky.social and @i4replication.bsky.social are joining forces to talk about the future of open science practices. Join our webinar on November 13!\nshorturl.at/u55q4"
+        },
+        "bridged": false,
+        "sources": [
+          "ORCID"
+        ]
+      }
+    ],
+    "posts_total": 19,
+    "videos_total": 0
+  },
+  "blogs": {
+    "blogs": [],
+    "posts_total": 0,
+    "citations": 0,
+    "self_citations": 0
+  }
+}
