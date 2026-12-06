@@ -6,3 +6,4 @@
 0000-0003-2408-7588 https://fediscience.org/@rupdecat
 0000-0002-5291-4301 https://chaos.social/@fuzzyleapfrog
 0000-0002-4918-9137 https://bsky.app/profile/freddie2310.bsky.social
+0000-0001-7498-6202 https://fediscience.org/@tschfflr
