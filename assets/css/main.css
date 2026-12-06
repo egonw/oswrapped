@@ -29,6 +29,11 @@ html { background: var(--sky-low); }
 body { margin: 0; font: 17px/1.55 system-ui, -apple-system, "Segoe UI", sans-serif; color: var(--ink); min-height: 100vh; }
 a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 2px; }
 main { max-width: 980px; margin: 0 auto; padding: 0 20px 40px; position: relative; }
+/* Clicks pass through the see-through parts of the page (main itself and the
+   title area) to the link on the sun behind them; panels, links and buttons
+   keep theirs. */
+main, main > .hero { pointer-events: none; }
+main > :not(.hero), main > .hero a, main > .hero button { pointer-events: auto; }
 header.site { padding: 14px 20px; font-size: 18px; letter-spacing: .02em; display: flex; align-items: center; justify-content: space-between; position: relative; }
 header.site a { text-decoration: none; }
 footer.site { text-align: center; color: var(--ink); font-size: 14px; padding: 30px 20px 120px; position: relative; text-shadow: 0 0 8px var(--hill3); }
