@@ -1,0 +1,385 @@
+{
+  "orcid": "0000-0003-0443-9902",
+  "year": 2026,
+  "name": "Adriano Rutz",
+  "wikidata": "Q97455964",
+  "generated": "2026-12-06",
+  "articles": {
+    "works_total": 9,
+    "journal_articles": 2,
+    "cc_by_journal_articles": 1,
+    "cc_by_list": [
+      {
+        "title": "MultiMS2: A curated multi-modal, multi-energy spectral library for metabolomics",
+        "doi": "10.1093/gigascience/giag069",
+        "openalex": "https://openalex.org/W7164340859",
+        "venue": "GigaScience",
+        "year": 2026,
+        "license": "cc-by"
+      }
+    ],
+    "oa_status": {
+      "hybrid": 1,
+      "gold": 1
+    },
+    "preprints": 3,
+    "preprint_list": [
+      {
+        "title": "LipidOracle: Ambiguity-aware lipid annotation across fragmentation methods",
+        "doi": "10.26434/chemrxiv.15009711/v1",
+        "openalex": "https://openalex.org/W7215078897",
+        "venue": "ChemRxiv",
+        "year": 2026,
+        "license": "cc-by"
+      },
+      {
+        "title": "ChEBI-N - Enrichment Analysis with the ChEBI Ontology",
+        "doi": "10.64898/2026.10.14.758784",
+        "openalex": "https://openalex.org/W7223004956",
+        "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+        "year": 2026,
+        "license": "cc-by-nc-nd"
+      },
+      {
+        "title": "The Digital Botanical Gardens Initiative",
+        "doi": "10.3897/arphapreprints.e222636",
+        "openalex": "https://openalex.org/W7225702531",
+        "venue": null,
+        "year": 2026,
+        "license": "cc-by"
+      }
+    ],
+    "citations_in_year": 722,
+    "most_cited_in_year": [
+      {
+        "title": "MIBiG 4.0: advancing biosynthetic gene cluster curation through global collaboration",
+        "doi": "10.1093/nar/gkae1115",
+        "openalex": "https://openalex.org/W4405220977",
+        "venue": "Nucleic Acids Research",
+        "year": 2024,
+        "license": "cc-by",
+        "citations": 213
+      },
+      {
+        "title": "The LOTUS initiative for open knowledge management in natural products research",
+        "doi": "10.7554/elife.70780",
+        "openalex": "https://openalex.org/W4281658583",
+        "venue": "eLife",
+        "year": 2022,
+        "license": "cc-by",
+        "citations": 174
+      },
+      {
+        "title": "microbeMASST: a taxonomically informed mass spectrometry search tool for microbial metabolomics data",
+        "doi": "10.1038/s41564-023-01575-9",
+        "openalex": "https://openalex.org/W4391543451",
+        "venue": "Nature Microbiology",
+        "year": 2024,
+        "license": "cc-by",
+        "citations": 63
+      },
+      {
+        "title": "Discovery of metabolites prevails amid in-source fragmentation",
+        "doi": "10.1038/s42255-025-01239-4",
+        "openalex": "https://openalex.org/W4408034498",
+        "venue": "Nature Metabolism",
+        "year": 2025,
+        "license": null,
+        "citations": 32
+      },
+      {
+        "title": "Taxonomically Informed Scoring Enhances Confidence in Natural Products Annotation",
+        "doi": "10.3389/fpls.2019.01329",
+        "openalex": "https://openalex.org/W2982110451",
+        "venue": "Frontiers in Plant Science",
+        "year": 2019,
+        "license": "cc-by",
+        "citations": 24
+      }
+    ]
+  },
+  "reviews": {
+    "crossref": {
+      "total_all_years": 1,
+      "in_year": []
+    },
+    "orcid": {
+      "total_all_years": 22,
+      "in_year": 3
+    },
+    "received": [],
+    "written": []
+  },
+  "data": {
+    "records_total": 8,
+    "types": {
+      "Software": 6,
+      "Dataset": 2
+    },
+    "datasets": 2,
+    "open_datasets": 2,
+    "software": 6,
+    "software_releases": 53,
+    "licenses": {
+      "mit-license": 3,
+      "cc-by-4.0": 2,
+      "cc-zero": 1,
+      "apache2.0": 1,
+      "agpl-3.0-or-later": 1
+    },
+    "sources": {
+      "Zenodo": 8
+    },
+    "list": [
+      {
+        "doi": "10.5281/zenodo.5794106",
+        "title": "The LOTUS Initiative for Open Natural Products Research: frozen dataset union wikidata (with metadata)",
+        "type": "Dataset",
+        "publisher": "Zenodo",
+        "reviews_of": [],
+        "license": "cc-by-4.0",
+        "version": null,
+        "views": 34692,
+        "downloads": 23395,
+        "citations": 0,
+        "releases": 1,
+        "sources": [
+          "Zenodo"
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.6007176",
+        "title": "The LOTUS Initiative for Open Natural Products Research: biological and chemical trees",
+        "type": "Dataset",
+        "publisher": "Zenodo",
+        "reviews_of": [],
+        "license": "cc-by-4.0",
+        "version": null,
+        "views": 2615,
+        "downloads": 1100,
+        "citations": 0,
+        "releases": 1,
+        "sources": [
+          "Zenodo"
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.4390079",
+        "title": "Unifying the Identification of Biomedical Entities with the Bioregistry",
+        "type": "Software",
+        "publisher": "Zenodo",
+        "reviews_of": [],
+        "license": "mit-license",
+        "version": "v0.15.15",
+        "views": 11274,
+        "downloads": 3534,
+        "citations": 0,
+        "releases": 33,
+        "sources": [
+          "Zenodo"
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.13294303",
+        "title": "mite_data",
+        "type": "Software",
+        "publisher": "Zenodo",
+        "reviews_of": [],
+        "license": "cc-zero",
+        "version": "1.33",
+        "views": 4810,
+        "downloads": 1080,
+        "citations": 0,
+        "releases": 12,
+        "sources": [
+          "Zenodo"
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.3859772",
+        "title": "matchms",
+        "type": "Software",
+        "publisher": "Zenodo",
+        "reviews_of": [],
+        "license": "apache2.0",
+        "version": "1.0.0",
+        "views": 15285,
+        "downloads": 953,
+        "citations": 0,
+        "releases": 3,
+        "sources": [
+          "Zenodo"
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.5797920",
+        "title": "tima: Taxonomically Informed Metabolite Annotation",
+        "type": "Software",
+        "publisher": "Zenodo",
+        "reviews_of": [],
+        "license": "agpl-3.0-or-later",
+        "version": "2.13.0",
+        "views": 4117,
+        "downloads": 740,
+        "citations": 0,
+        "releases": 1,
+        "sources": [
+          "Zenodo"
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.13941744",
+        "title": "mite_extras",
+        "type": "Software",
+        "publisher": "Zenodo",
+        "reviews_of": [],
+        "license": "mit-license",
+        "version": "1.6.7",
+        "views": 2872,
+        "downloads": 725,
+        "citations": 0,
+        "releases": 2,
+        "sources": [
+          "Zenodo"
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.13294150",
+        "title": "mite_schema",
+        "type": "Software",
+        "publisher": "Zenodo",
+        "reviews_of": [],
+        "license": "mit-license",
+        "version": "1.9.0",
+        "views": 2216,
+        "downloads": 513,
+        "citations": 0,
+        "releases": 2,
+        "sources": [
+          "Zenodo"
+        ]
+      }
+    ]
+  },
+  "outreach": {
+    "presentations": 0,
+    "presentation_list": [],
+    "posters": 0,
+    "poster_list": [],
+    "nanopubs": null
+  },
+  "methods": {
+    "registrations": [],
+    "protocols": [],
+    "workflows": [],
+    "plans": []
+  },
+  "knowledge": {
+    "usernames": [
+      "AdrianoRutz"
+    ],
+    "wikidata_edits": 28375,
+    "wikidata_capped": false,
+    "wikipedia_edits": 128,
+    "wikipedias": [
+      {
+        "wiki": "fr",
+        "host": "fr.wikipedia.org",
+        "edits": 57
+      },
+      {
+        "wiki": "en",
+        "host": "en.wikipedia.org",
+        "edits": 49
+      },
+      {
+        "wiki": "it",
+        "host": "it.wikipedia.org",
+        "edits": 13
+      },
+      {
+        "wiki": "de",
+        "host": "de.wikipedia.org",
+        "edits": 9
+      }
+    ],
+    "commons": [],
+    "citations": {
+      "pages": [
+        {
+          "wiki": "en",
+          "title": "Biocuration",
+          "url": "https://en.wikipedia.org/wiki/Biocuration"
+        },
+        {
+          "wiki": "en",
+          "title": "Phytochemical",
+          "url": "https://en.wikipedia.org/wiki/Phytochemical"
+        },
+        {
+          "wiki": "en",
+          "title": "Metabolic gene cluster",
+          "url": "https://en.wikipedia.org/wiki/Metabolic_gene_cluster"
+        },
+        {
+          "wiki": "en",
+          "title": "Natural product",
+          "url": "https://en.wikipedia.org/wiki/Natural_product"
+        },
+        {
+          "wiki": "fr",
+          "title": "Métabolite secondaire",
+          "url": "https://fr.wikipedia.org/wiki/M%C3%A9tabolite_secondaire"
+        },
+        {
+          "wiki": "fr",
+          "title": "Composé phytochimique",
+          "url": "https://fr.wikipedia.org/wiki/Compos%C3%A9_phytochimique"
+        },
+        {
+          "wiki": "fr",
+          "title": "Produit naturel",
+          "url": "https://fr.wikipedia.org/wiki/Produit_naturel"
+        }
+      ],
+      "works_searched": 74,
+      "wikipedias": [
+        "da",
+        "de",
+        "en",
+        "fr",
+        "pt"
+      ]
+    },
+    "commons_open": 0
+  },
+  "social": {
+    "accounts": [
+      {
+        "handle": "adafede@mastodon.online",
+        "url": "https://mastodon.online/@adafede",
+        "platform": "fediverse",
+        "followers": 171,
+        "posts": 5,
+        "replies": 5,
+        "boosts_made": 74,
+        "favourites_received": 6,
+        "boosts_received": 0,
+        "top_post": {
+          "url": "https://mastodon.online/@adafede/116691040043799989",
+          "score": 4,
+          "favourites": 4,
+          "boosts": 0,
+          "date": "2026-06-04",
+          "text": "@ jonny      https://  en.wikipedia.org/wiki/List_of_  longest-living_organisms  ,   https://  en.wikipedia.org/wiki/Largest_  organisms  , then in terms of weird biologic processes:   https://  en.wikipedia.org/wiki/Cryptobi  osis  ,   https://  en.wikipedia.org/wiki/Apparent  _"
+        },
+        "sources": [
+          "Wikidata",
+          "ORCID"
+        ]
+      }
+    ],
+    "posts_total": 5,
+    "videos_total": 0
+  }
+}
