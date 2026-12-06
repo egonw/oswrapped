@@ -222,12 +222,12 @@
     "written": []
   },
   "data": {
-    "records_total": 44,
+    "records_total": 43,
     "types": {
       "Dataset": 13,
       "Software": 11,
-      "Poster": 7,
       "Text": 6,
+      "Poster": 6,
       "Presentation": 3,
       "Collection": 1,
       "Other": 1,
@@ -250,7 +250,7 @@
       "gpl-3.0": 1
     },
     "sources": {
-      "DataCite": 12,
+      "DataCite": 11,
       "Zenodo": 32
     },
     "list": [
@@ -706,7 +706,7 @@
         ]
       }
     ],
-    "posters": 5,
+    "posters": 6,
     "poster_list": [
       {
         "doi": "10.5281/zenodo.23364232",
@@ -786,6 +786,20 @@
         "releases": 1,
         "sources": [
           "Zenodo"
+        ]
+      },
+      {
+        "doi": "10.6084/m9.figshare.32229222",
+        "title": "Evaluating Key Event-Geneset Mapping Strategies to Link Liver Fibrosis Adverse Outcome Pathways with Transcriptomics",
+        "type": "Poster",
+        "publisher": "figshare",
+        "license": "cc-by-4.0",
+        "views": 0,
+        "downloads": 0,
+        "citations": 2,
+        "releases": 1,
+        "sources": [
+          "DataCite"
         ]
       }
     ],

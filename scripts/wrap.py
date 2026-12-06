@@ -349,14 +349,22 @@ def datacite_items(orcid, year):
     """DataCite records of the year, with versions merged into one item."""
     recs = {r["attributes"]["doi"].lower(): r["attributes"] for r in datacite_records(orcid, year)}
     # Merge versions into the record they are a version of (figshare .vN, Zenodo).
+    # Figshare's version DOIs only say they are a previous version of the item DOI.
+    def parent(doi):
+        rels = recs[doi].get("relatedIdentifiers") or []
+        for kinds in (("IsVersionOf", "IsIdenticalTo"), ("IsPreviousVersionOf",)):
+            for rel in rels:
+                other = (rel.get("relatedIdentifier") or "").lower()
+                if rel.get("relationType") in kinds and other in recs and other != doi:
+                    return other
+        return None
+
     merged = {}
     for doi, a in recs.items():
-        target = doi
-        for rel in a.get("relatedIdentifiers") or []:
-            if rel.get("relationType") in ("IsVersionOf", "IsIdenticalTo") \
-                    and (rel.get("relatedIdentifier") or "").lower() in recs:
-                target = rel["relatedIdentifier"].lower()
-                break
+        target, seen = doi, {doi}
+        while (up := parent(target)) and up not in seen:
+            target = up
+            seen.add(up)
         m = merged.setdefault(target, {"doi": target, "attrs": recs[target], "dois": set(),
                                        "views": 0, "downloads": 0, "citations": 0})
         m["dois"].add(doi)
@@ -694,10 +702,10 @@ def nanopubs(orcid, year, strict=False):
 
 
 def outreach_section(orcid, year, outputs, with_nanopubs=True):
-    """Section D: presentation slide decks and posters on Zenodo, and nanopubs."""
-    zenodo = [i for i in outputs if "Zenodo" in i["sources"]]
-    slides = sorted((i for i in zenodo if i["type"] == "Presentation"), key=lambda i: -i["downloads"])
-    posters = sorted((i for i in zenodo if i["type"] == "Poster"), key=lambda i: -i["downloads"])
+    """Section D: presentation slide decks and posters on Zenodo or any other
+    repository that registers its DOIs at DataCite (Figshare, OSF, ...), and nanopubs."""
+    slides = sorted((i for i in outputs if i["type"] == "Presentation"), key=lambda i: -(i.get("downloads") or 0))
+    posters = sorted((i for i in outputs if i["type"] == "Poster"), key=lambda i: -(i.get("downloads") or 0))
     out = {"presentations": len(slides), "presentation_list": slides,
            "posters": len(posters), "poster_list": posters}
     if with_nanopubs:

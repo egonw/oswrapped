@@ -128,7 +128,8 @@ that was stopped half-way shows what it still lacks.
   channel (P12622) and Bluesky handle (P12361)
 * `accounts.txt`: accounts added by hand (ORCID, then the profile address), for
   accounts that are in neither Wikidata nor ORCID
-* Zenodo: presentation slide decks and posters
+* DataCite and Zenodo: presentation slide decks and posters (Zenodo, Figshare
+  and other repositories that register their DOIs at DataCite)
 * Open methods: preregistrations and study registrations (such as OSF
   Registries), workflows (such as WorkflowHub), computational notebooks and data
   management plans from DataCite and Zenodo; protocols.io protocols from

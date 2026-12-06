@@ -171,8 +171,8 @@
   <div class="face front">
   <h2>{{ $num = add $num 1 }}<span class="num">{{ $num }}</span> Presentations, posters and nanopublications <span class="turn" aria-hidden="true">details ↻</span></h2>
   <div class="stats">
-    {{ partial "stat.html" (dict "n" .presentations "label" "presentation slide decks" "note" "on Zenodo") }}
-    {{ partial "stat.html" (dict "n" .posters "label" "posters" "note" "on Zenodo") }}
+    {{ partial "stat.html" (dict "n" .presentations "label" "presentation slide decks" "note" "on Zenodo, Figshare and more") }}
+    {{ partial "stat.html" (dict "n" .posters "label" "posters" "note" "on Zenodo, Figshare and more") }}
     {{ partial "stat.html" (dict "n" (cond (ne $np nil) (index (or $np dict) "total") nil) "label" "nanopublications" "note" "signed or created with the ORCID") }}
   </div>
   </div>
@@ -186,8 +186,8 @@
   <h3>Posters</h3>
   <ul class="works">{{ range . }}<li>{{ partial "output.html" . }}</li>{{ end }}</ul>
   {{ end }}
-  {{ if not (isset . "presentations") }}<p>Zenodo could not be asked for presentations and posters when this page was made.</p>
-  {{ else if not (or .presentation_list .poster_list) }}<p>No presentations or posters with this ORCID were published on Zenodo in {{ $year }}.</p>{{ end }}
+  {{ if not (isset . "presentations") }}<p>DataCite and Zenodo could not be asked for presentations and posters when this page was made.</p>
+  {{ else if not (or .presentation_list .poster_list) }}<p>No presentations or posters with this ORCID were published on Zenodo or other DataCite repositories in {{ $year }}.</p>{{ end }}
   <h3>Nanopublications</h3>
   {{ with $np }}
   {{ with .types }}
@@ -205,7 +205,7 @@
   {{ else }}
   <p>The nanopublication network could not be asked when this page was made.</p>
   {{ end }}
-  <p class="muted">Slide decks and posters are the Zenodo records of type presentation and poster with this ORCID, published in {{ $year }}. Nanopublications are those signed with this ORCID, or with it as creator when nobody signed them, made in {{ $year }}; superseded and retracted ones are not counted.</p>
+  <p class="muted">Slide decks and posters are the records of type presentation and poster with this ORCID on Zenodo and in other repositories that register their DOIs at DataCite, such as Figshare,, published in {{ $year }}. Nanopublications are those signed with this ORCID, or with it as creator when nobody signed them, made in {{ $year }}; superseded and retracted ones are not counted.</p>
   </div>
 </section>
 {{ end }}
@@ -362,7 +362,7 @@
   Social media accounts come from <a href="https://www.wikidata.org/">Wikidata</a> (CC0) and ORCID, and their figures come from the public APIs of the fediverse servers (Mastodon, PeerTube) and of <a href="https://bsky.app/">Bluesky</a>.
   Preregistrations, workflows, notebooks and data management plans come from DataCite and Zenodo, and protocols from OpenAlex.
   Edits come from the MediaWiki API of <a href="https://www.wikidata.org/">Wikidata</a> and the Wikipedias and from <a href="https://xtools.wmcloud.org/">XTools</a>, uploads from <a href="https://commons.wikimedia.org/">Wikimedia Commons</a>, citations from Wikipedia's search, and biodiversity records from <a href="https://www.gbif.org/">GBIF</a>.
-  Presentation slide decks and posters come from <a href="https://zenodo.org/">Zenodo</a>, and nanopublications from the nanopublication network, asked through <a href="https://query.knowledgepixels.com/">Nanopub Query</a>.
+  Presentation slide decks and posters come from <a href="https://zenodo.org/">Zenodo</a> and DataCite, and nanopublications from the nanopublication network, asked through <a href="https://query.knowledgepixels.com/">Nanopub Query</a>.
   The figures are those that the sources gave on the date of the page; works missing from a source are missing here too.
   The <a href="{{ "about/" | relURL }}">About page</a> lists all sources and the APIs used.</p>
 </section>
