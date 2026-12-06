@@ -1,0 +1,160 @@
+{
+  "orcid": "0000-0002-4751-4637",
+  "year": 2026,
+  "name": "Lars G. Willighagen",
+  "wikidata": "Q45907528",
+  "generated": "2026-12-06",
+  "missing": [
+    "reviews",
+    "datacite-zenodo"
+  ],
+  "articles": {
+    "works_total": 5,
+    "journal_articles": 0,
+    "cc_by_journal_articles": 0,
+    "cc_by_list": [],
+    "oa_status": {},
+    "preprints": 0,
+    "preprint_list": [],
+    "citations_in_year": 305,
+    "most_cited_in_year": [
+      {
+        "title": "WikiPathways 2024: next generation pathway database",
+        "doi": "10.1093/nar/gkad960",
+        "openalex": "https://openalex.org/W4388539880",
+        "venue": "Nucleic Acids Research",
+        "year": 2023,
+        "license": "cc-by",
+        "citations": 293
+      },
+      {
+        "title": "Library of Identification Resources: a FAIR overview of taxonomic keys",
+        "doi": "10.3897/bdj.13.e161726",
+        "openalex": "https://openalex.org/W4413707846",
+        "venue": "Biodiversity Data Journal",
+        "year": 2025,
+        "license": "cc-by",
+        "citations": 4
+      },
+      {
+        "title": "Citation.js: a format-independent, modular bibliography tool for the browser and command line",
+        "doi": "10.7717/peerj-cs.214",
+        "openalex": "https://openalex.org/W2913439650",
+        "venue": "PeerJ Computer Science",
+        "year": 2019,
+        "license": "cc-by",
+        "citations": 3
+      },
+      {
+        "title": "Comparative morphology of the larval stages of Cholevinae (Coleoptera: Leiodidae), with special reference to those in the Netherlands",
+        "doi": "10.1163/22119434-bja10033",
+        "openalex": "https://openalex.org/W4408356513",
+        "venue": "Tijdschrift voor Entomologie",
+        "year": 2025,
+        "license": "cc-by",
+        "citations": 2
+      },
+      {
+        "title": "Updates to taxonomic coverage and search result scoring",
+        "doi": "10.59350/7h3xm-zw533",
+        "openalex": "https://openalex.org/W4415400346",
+        "venue": null,
+        "year": 2025,
+        "license": "cc-by",
+        "citations": 1
+      }
+    ]
+  },
+  "methods": {
+    "protocols": []
+  },
+  "reviews": {
+    "orcid": {
+      "total_all_years": 0,
+      "in_year": 0
+    }
+  },
+  "outreach": {
+    "nanopubs": {
+      "total": 0,
+      "types": {},
+      "latest": []
+    }
+  },
+  "knowledge": {
+    "usernames": [],
+    "wikidata_edits": 0,
+    "wikidata_capped": false,
+    "wikipedia_edits": 0,
+    "wikipedias": [],
+    "commons": [],
+    "citations": {
+      "pages": [
+        {
+          "wiki": "en",
+          "title": "WikiPathways",
+          "url": "https://en.wikipedia.org/wiki/WikiPathways"
+        }
+      ],
+      "works_searched": 120,
+      "wikipedias": [
+        "da",
+        "de",
+        "en",
+        "fr",
+        "pt"
+      ]
+    },
+    "commons_open": 0
+  },
+  "social": {
+    "accounts": [
+      {
+        "handle": "larsgw@mastodon.social",
+        "url": "https://mastodon.social/@larsgw",
+        "platform": "fediverse",
+        "followers": 160,
+        "posts": 62,
+        "replies": 34,
+        "boosts_made": 34,
+        "favourites_received": 63,
+        "boosts_received": 20,
+        "top_post": {
+          "url": "https://mastodon.social/@larsgw/116917740879113195",
+          "score": 8,
+          "favourites": 5,
+          "boosts": 3,
+          "date": "2026-07-14",
+          "text": "Crossref has added first-class support for blogs in v5.5.0!    https://  gitlab.com/crossref/schema/-/r  eleases/0.6.0"
+        },
+        "sources": [
+          "Wikidata",
+          "ORCID"
+        ]
+      },
+      {
+        "handle": "larswillighagen.bsky.social",
+        "platform": "Bluesky",
+        "url": "https://bsky.app/profile/larswillighagen.bsky.social",
+        "followers": 38,
+        "posts": 14,
+        "favourites_received": 14,
+        "boosts_made": 10,
+        "top_post": {
+          "url": "https://bsky.app/profile/larswillighagen.bsky.social/post/3mwvdtuka5k22",
+          "score": 5,
+          "favourites": 5,
+          "boosts": 0,
+          "date": "2026-10-02",
+          "text": "The reverse happens too, which is pretty annoying on a website where many US users already think the rest of the website is fully American too"
+        },
+        "bridged": false,
+        "sources": [
+          "Wikidata"
+        ]
+      }
+    ],
+    "posts_total": 76,
+    "videos_total": 0
+  }
+}
