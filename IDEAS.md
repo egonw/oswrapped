@@ -29,22 +29,3 @@ linked to it, such as their works or their Wikidata item.
   websites in the ORCID record, and from Wikidata. Then use the Software
   Heritage API (origin search and visits).
 * **Codeberg:** as an open forge, its own public API could also count commits.
-
-3. Open funding: OpenAIRE Graph
--------------------------------
-
-* **Panel:** a new "Open funding" panel, above social media.
-* **What:** EU projects and other grants linked to the person's works of the
-  year, and which outputs came from each project.
-* **How:** the [OpenAIRE Graph](https://graph.openaire.eu/) API, by ORCID or by
-  the DOIs of the works.
-
-4. Workflows: WorkflowHub
--------------------------
-
-* **Panel:** 4, Open methods.
-* **What:** most WorkflowHub workflows already show up in that panel, because
-  they get DataCite DOIs. Asking [WorkflowHub](https://workflowhub.eu/) itself
-  by ORCID would also find workflows that were never given a DOI.
-* **How:** the WorkflowHub API (people by ORCID, then their workflows),
-  without counting twice a workflow that DataCite already found.
