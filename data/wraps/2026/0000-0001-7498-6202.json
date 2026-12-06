@@ -1,0 +1,257 @@
+{
+  "orcid": "0000-0001-7498-6202",
+  "year": 2026,
+  "name": "Tatjana Scheffler",
+  "wikidata": "Q136436492",
+  "generated": "2026-12-06",
+  "created": "2026-12-06T22:23:12Z",
+  "articles": {
+    "works_total": 12,
+    "journal_articles": 2,
+    "cc_by_journal_articles": 1,
+    "cc_by_list": [
+      {
+        "title": "Title Pending",
+        "doi": "10.16995/glossa.27177",
+        "openalex": "https://openalex.org/W7223957823",
+        "venue": "Glossa a journal of general linguistics",
+        "year": 2026,
+        "license": "cc-by"
+      }
+    ],
+    "oa_status": {
+      "diamond": 2
+    },
+    "preprints": 3,
+    "preprint_list": [
+      {
+        "title": "2025EmojiSequences",
+        "doi": null,
+        "openalex": "https://openalex.org/W7168440078",
+        "venue": "OSF Preprints (OSF Preprints)",
+        "year": 2026,
+        "license": "cc-by"
+      },
+      {
+        "title": "Meaning Change in Face-Emojis in German Social Media Data",
+        "doi": null,
+        "openalex": "https://openalex.org/W7172241739",
+        "venue": "OSF Preprints (OSF Preprints)",
+        "year": 2026,
+        "license": "cc-by"
+      },
+      {
+        "title": "Modeling variability in German question tags via commitment updates",
+        "doi": null,
+        "openalex": "https://openalex.org/W7223718463",
+        "venue": "OSF Preprints (OSF Preprints)",
+        "year": 2026,
+        "license": "cc-by"
+      }
+    ],
+    "citations_in_year": 136,
+    "most_cited_in_year": [
+      {
+        "title": "Using Large Language Models to Perform MIPVU-Inspired Automatic Metaphor Detection",
+        "doi": "10.18653/v1/2025.analogyangle-1.2",
+        "openalex": "https://openalex.org/W4412889287",
+        "venue": null,
+        "year": 2025,
+        "license": "cc-by",
+        "citations": 13
+      },
+      {
+        "title": "The processing of emoji-word substitutions: A self-paced-reading study",
+        "doi": "10.1016/j.chb.2021.107076",
+        "openalex": "https://openalex.org/W3208646071",
+        "venue": "Computers in Human Behavior",
+        "year": 2021,
+        "license": "cc-by",
+        "citations": 9
+      },
+      {
+        "title": "Affective, semantic, frequency, and descriptive norms for 107 face emojis",
+        "doi": "10.3758/s13428-024-02444-x",
+        "openalex": "https://openalex.org/W4401611752",
+        "venue": "Behavior Research Methods",
+        "year": 2024,
+        "license": "cc-by",
+        "citations": 9
+      },
+      {
+        "title": "Metaphors in Online Religious Communication: A Detailed Dataset and Cross-Genre Metaphor Detection",
+        "doi": "10.63317/477unyvwd6rs",
+        "openalex": "https://openalex.org/W7131851863",
+        "venue": "Language Resources and Evaluation Conference (LREC)",
+        "year": 2024,
+        "license": "cc-by-nc",
+        "citations": 8
+      },
+      {
+        "title": "When is a Metaphor Actually Novel? Annotating Metaphor Novelty in the Context of Automatic Metaphor Detection",
+        "doi": "10.18653/v1/2024.law-1.9",
+        "openalex": "https://openalex.org/W7126369702",
+        "venue": "Linguistic Annotation Workshop",
+        "year": 2024,
+        "license": "cc-by",
+        "citations": 8
+      }
+    ],
+    "blog_posts_left_out": 0
+  },
+  "openalex": "A5026766545",
+  "methods": {
+    "protocols": [],
+    "registrations": [],
+    "workflows": [],
+    "plans": []
+  },
+  "biohackrxiv": [],
+  "reviews": {
+    "orcid": {
+      "total_all_years": 3,
+      "in_year": 2
+    },
+    "crossref": {
+      "total_all_years": 0,
+      "in_year": []
+    },
+    "received": [],
+    "written": []
+  },
+  "data": {
+    "records_total": 1,
+    "types": {
+      "Text": 1
+    },
+    "datasets": 0,
+    "open_datasets": 0,
+    "software": 0,
+    "software_releases": 0,
+    "licenses": {},
+    "sources": {
+      "DataCite": 1
+    },
+    "list": []
+  },
+  "outreach": {
+    "presentations": 0,
+    "presentation_list": [],
+    "posters": 0,
+    "poster_list": [],
+    "nanopubs": {
+      "total": 0,
+      "types": {},
+      "latest": []
+    }
+  },
+  "citations": {
+    "data": {
+      "outputs": 0,
+      "citations": 0,
+      "self_citations": 0,
+      "cited": []
+    },
+    "software": {
+      "outputs": 0,
+      "citations": 0,
+      "self_citations": 0,
+      "cited": []
+    }
+  },
+  "repositories": {
+    "accounts": [
+      {
+        "forge": "github",
+        "user": "TScheffler",
+        "sources": [
+          "Wikidata"
+        ]
+      }
+    ],
+    "repositories": 0,
+    "with_citation_cff": 0,
+    "list": []
+  },
+  "knowledge": {
+    "usernames": [],
+    "wikidata_edits": 0,
+    "wikidata_capped": false,
+    "wikipedia_edits": 0,
+    "wikipedias": [],
+    "commons": [],
+    "citations": {
+      "pages": [
+        {
+          "wiki": "de",
+          "title": "Mittelhochdeutsche Begriffsdatenbank",
+          "url": "https://de.wikipedia.org/wiki/Mittelhochdeutsche_Begriffsdatenbank"
+        },
+        {
+          "wiki": "en",
+          "title": "Emoji",
+          "url": "https://en.wikipedia.org/wiki/Emoji"
+        },
+        {
+          "wiki": "en",
+          "title": "Cleft sentence",
+          "url": "https://en.wikipedia.org/wiki/Cleft_sentence"
+        },
+        {
+          "wiki": "pt",
+          "title": "Emoji",
+          "url": "https://pt.wikipedia.org/wiki/Emoji"
+        }
+      ],
+      "works_searched": 72,
+      "wikipedias": [
+        "da",
+        "de",
+        "en",
+        "fr",
+        "pt"
+      ]
+    },
+    "commons_open": 0,
+    "gbif": {
+      "occurrences": 0,
+      "identifications": 0
+    }
+  },
+  "social": {
+    "accounts": [
+      {
+        "handle": "tschfflr@fediscience.org",
+        "url": "https://fediscience.org/@tschfflr",
+        "platform": "fediverse",
+        "followers": 1779,
+        "posts": 1439,
+        "replies": 1002,
+        "boosts_made": 961,
+        "favourites_received": 5260,
+        "boosts_received": 1198,
+        "top_post": {
+          "url": "https://fediscience.org/@tschfflr/116214685137895475",
+          "score": 289,
+          "favourites": 177,
+          "boosts": 112,
+          "date": "2026-03-12",
+          "text": "JETZT ist der Zeitpunkt: Zum Ausgleich der Spritpreise und zur Verbesserung der CO2-Bilanz: Führt das 9€-Ticket wieder ein! Das würde Millionen in Deutschland sofort entlasten und den Benzinbedarf senken  # 9EuroTicket    # Ölpreis"
+        },
+        "sources": [
+          "Wikidata",
+          "added by hand",
+          "ORCID"
+        ]
+      }
+    ],
+    "posts_total": 1439,
+    "videos_total": 0
+  },
+  "blogs": {
+    "blogs": [],
+    "posts_total": 0,
+    "citations": 0,
+    "self_citations": 0
+  }
+}
