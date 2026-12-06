@@ -19,6 +19,7 @@
   <p class="ids">
     <a href="https://orcid.org/{{ $w.orcid }}">ORCID {{ $w.orcid }}</a>
     {{ with $w.wikidata }} · <a href="https://www.wikidata.org/wiki/{{ . }}">Wikidata {{ . }}</a>{{ end }}
+    {{ with $w.openalex }} · <a href="https://openalex.org/authors/{{ . }}">OpenAlex {{ . }}</a>{{ end }}
   </p>
   {{ $bits := slice }}
   {{ with $w.articles }}{{ $bits = $bits | append (printf "had %v works in OpenAlex, received %s citations" .works_total (lang.FormatNumber 0 .citations_in_year)) }}{{ end }}

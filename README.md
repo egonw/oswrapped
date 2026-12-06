@@ -99,7 +99,7 @@ sources, so a code may ask more than its own source; those are named too.
 | Code | Replaces | Asks |
 |------|----------|------|
 | `person` | the name, the Wikidata item and the date the wrap was made (`name`, `wikidata`, `generated`) | ORCID, Wikidata |
-| `openalex` | open access publishing (`articles`), protocols (`methods.protocols`) | OpenAlex |
+| `openalex` | the OpenAlex author id (`openalex`), open access publishing (`articles`), protocols (`methods.protocols`) | OpenAlex |
 | `biohackrxiv` | BioHackrXiv preprints that OpenAlex misses (`biohackrxiv`, added to `articles.preprint_list`) | BioHackrXiv index, Crossref (the dates) |
 | `orcid` | ORCID peer review records (`reviews.orcid`) | ORCID |
 | `reviews` | open peer review written and received (`reviews.crossref`, `.written`, `.received`) | Crossref, OpenAlex, DataCite, Zenodo |

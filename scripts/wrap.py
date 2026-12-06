@@ -99,6 +99,17 @@ OA_FIELDS = ("id,doi,title,type,publication_year,cited_by_count,counts_by_year,"
              "primary_location,open_access")
 
 
+def openalex_author(orcid):
+    """The OpenAlex author id (A...) of an ORCID, or None."""
+    params = {"select": "id"}
+    if os.environ.get("OPENALEX_KEY"):
+        params["api_key"] = os.environ["OPENALEX_KEY"]
+    if os.environ.get("CONTACT_EMAIL"):
+        params["mailto"] = os.environ["CONTACT_EMAIL"]
+    data = get_json(f"https://api.openalex.org/authors/orcid:{orcid}", params) or {}
+    return (data.get("id") or "").rsplit("/", 1)[-1] or None
+
+
 def openalex_works(orcid):
     """All works of an ORCID in OpenAlex (page paging: cursor paging needs a key)."""
     params = {"filter": f"author.orcid:{orcid}", "per_page": 200,
@@ -1082,6 +1093,7 @@ def make_wrap(orcid, year):
         "year": year,
         "name": person_name(person, wd, orcid),
         "wikidata": wd["item"],
+        "openalex": openalex_author(orcid),
         "generated": today(),
         "created": now(),
         "articles": articles_section(works, year),
@@ -1113,11 +1125,12 @@ def update_person(wrap):
 
 
 def update_openalex(wrap):
-    """OpenAlex: the articles section and the protocols of open methods."""
+    """OpenAlex: the author id, the articles section and the protocols of open methods."""
     works = openalex_works(wrap["orcid"])
     articles = articles_section(works, wrap["year"])
     protocols = methods_section(works, [], wrap["year"])["protocols"]
     wrap["articles"] = articles
+    wrap["openalex"] = openalex_author(wrap["orcid"])
     wrap.setdefault("methods", {})["protocols"] = protocols
     merge_biohackrxiv(wrap)
     return True
