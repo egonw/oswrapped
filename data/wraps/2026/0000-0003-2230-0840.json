@@ -1,0 +1,254 @@
+{
+  "orcid": "0000-0003-2230-0840",
+  "year": 2026,
+  "name": "Marvin Martens",
+  "wikidata": "Q42369611",
+  "generated": "2026-12-06",
+  "missing": [
+    "reviews",
+    "datacite-zenodo"
+  ],
+  "articles": {
+    "works_total": 33,
+    "journal_articles": 5,
+    "cc_by_journal_articles": 5,
+    "cc_by_list": [
+      {
+        "title": "Quantitative adverse outcome pathway modeling of cisplatin-induced nephrotoxicity: developing in vitro and in vivo models for predictive extrapolation",
+        "doi": "10.1093/toxsci/kfaf177",
+        "openalex": "https://openalex.org/W7120961376",
+        "venue": "Toxicological Sciences",
+        "year": 2026,
+        "license": "cc-by"
+      },
+      {
+        "title": "The Environmental Health Language Collaborative (EHLC) Adverse Outcome Pathway (AOP) Standards Workshop Report",
+        "doi": "10.12688/f1000research.175826.1",
+        "openalex": "https://openalex.org/W7131646997",
+        "venue": "F1000Research",
+        "year": 2026,
+        "license": "cc-by"
+      },
+      {
+        "title": "Promoting co-creation and flexibility in transdisciplinary research projects on alternatives - the agile approach of the virtual human platform for safety assessment project",
+        "doi": "10.1016/j.namjnl.2026.100154",
+        "openalex": "https://openalex.org/W7225449940",
+        "venue": "NAM journal.",
+        "year": 2026,
+        "license": "cc-by"
+      },
+      {
+        "title": "The Secretome of a Cachexia-Inducing Lung Tumor Impairs Mitochondrial Function and Skeletal Muscle Differentiation",
+        "doi": "10.3390/cancers18132130",
+        "openalex": "https://openalex.org/W7166691898",
+        "venue": "Cancers",
+        "year": 2026,
+        "license": "cc-by"
+      },
+      {
+        "title": "AI-supported digital infrastructures in human health chemical risk assessment: recommendations from a joint VHP4Safety/ONTOX workshop",
+        "doi": "10.1007/s00204-026-04576-9",
+        "openalex": "https://openalex.org/W7239345166",
+        "venue": "Archives of Toxicology",
+        "year": 2026,
+        "license": "cc-by"
+      }
+    ],
+    "oa_status": {
+      "gold": 3,
+      "hybrid": 2
+    },
+    "preprints": 4,
+    "preprint_list": [
+      {
+        "title": "INTOXICOM Workshop Report: Advancing FAIR toxicology research output across Europe: ELIXIR & FAIRsharing studies",
+        "doi": "10.37044/osf.io/64dfv_v1",
+        "openalex": "https://openalex.org/W7160328509",
+        "venue": "BioHackrXiv (OSF Preprints)",
+        "year": 2026,
+        "license": "cc-by"
+      },
+      {
+        "title": "PlantMetWiki: a FAIR knowledge graph for plant metabolic pathway cross-species representation and integration",
+        "doi": "10.64898/2026.07.22.733699",
+        "openalex": "https://openalex.org/W7171374821",
+        "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+        "year": 2026,
+        "license": "cc-by"
+      },
+      {
+        "title": "Ontology-Driven Annotation of Key Events Enables Transcriptomics-Based Assessment of Adverse Outcome Pathway Networks",
+        "doi": "10.64898/2026.10.06.756965",
+        "openalex": "https://openalex.org/W7221584922",
+        "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+        "year": 2026,
+        "license": "cc-by-nc-nd"
+      },
+      {
+        "title": "10 years of FAIR implementation in Toxicology",
+        "doi": "10.26434/chemrxiv.15013000/v1",
+        "openalex": "https://openalex.org/W7241628867",
+        "venue": "ChemRxiv",
+        "year": 2026,
+        "license": "cc-by"
+      }
+    ],
+    "citations_in_year": 708,
+    "most_cited_in_year": [
+      {
+        "title": "WikiPathways 2024: next generation pathway database",
+        "doi": "10.1093/nar/gkad960",
+        "openalex": "https://openalex.org/W4388539880",
+        "venue": "Nucleic Acids Research",
+        "year": 2023,
+        "license": "cc-by",
+        "citations": 293
+      },
+      {
+        "title": "WikiPathways: connecting communities",
+        "doi": "10.1093/nar/gkaa1024",
+        "openalex": "https://openalex.org/W3102147110",
+        "venue": "Nucleic Acids Research",
+        "year": 2020,
+        "license": "cc-by",
+        "citations": 98
+      },
+      {
+        "title": "Adverse outcome pathways: opportunities, limitations and open questions",
+        "doi": "10.1007/s00204-017-2045-3",
+        "openalex": "https://openalex.org/W2765128648",
+        "venue": "Archives of Toxicology",
+        "year": 2017,
+        "license": null,
+        "citations": 59
+      },
+      {
+        "title": "WikiPathways: a multifaceted pathway database bridging metabolomics to other omics research",
+        "doi": "10.1093/nar/gkx1064",
+        "openalex": "https://openalex.org/W2767914218",
+        "venue": "Nucleic Acids Research",
+        "year": 2017,
+        "license": "cc-by",
+        "citations": 53
+      },
+      {
+        "title": "The FAIR AOP roadmap for 2025: Advancing findability, accessibility, interoperability, and re-usability of adverse outcome pathways",
+        "doi": "10.1016/j.comtox.2025.100368",
+        "openalex": "https://openalex.org/W4412538684",
+        "venue": "Computational Toxicology",
+        "year": 2025,
+        "license": "cc-by",
+        "citations": 26
+      }
+    ]
+  },
+  "methods": {
+    "protocols": []
+  },
+  "reviews": {
+    "orcid": {
+      "total_all_years": 2,
+      "in_year": 0
+    }
+  },
+  "outreach": {
+    "nanopubs": {
+      "total": 0,
+      "types": {},
+      "latest": []
+    }
+  },
+  "knowledge": {
+    "usernames": [],
+    "wikidata_edits": 0,
+    "wikidata_capped": false,
+    "wikipedia_edits": 0,
+    "wikipedias": [],
+    "commons": [],
+    "citations": {
+      "pages": [
+        {
+          "wiki": "de",
+          "title": "Andreas Dräger (Bioinformatiker)",
+          "url": "https://de.wikipedia.org/wiki/Andreas_Dr%C3%A4ger_%28Bioinformatiker%29"
+        },
+        {
+          "wiki": "en",
+          "title": "WikiPathways",
+          "url": "https://en.wikipedia.org/wiki/WikiPathways"
+        },
+        {
+          "wiki": "en",
+          "title": "Fluoroacetic acid",
+          "url": "https://en.wikipedia.org/wiki/Fluoroacetic_acid"
+        },
+        {
+          "wiki": "en",
+          "title": "Adverse outcome pathway",
+          "url": "https://en.wikipedia.org/wiki/Adverse_outcome_pathway"
+        },
+        {
+          "wiki": "en",
+          "title": "Andreas Dräger",
+          "url": "https://en.wikipedia.org/wiki/Andreas_Dr%C3%A4ger"
+        },
+        {
+          "wiki": "en",
+          "title": "Wikipedia and the COVID-19 pandemic",
+          "url": "https://en.wikipedia.org/wiki/Wikipedia_and_the_COVID-19_pandemic"
+        },
+        {
+          "wiki": "fr",
+          "title": "Modélisation des réseaux biologiques",
+          "url": "https://fr.wikipedia.org/wiki/Mod%C3%A9lisation_des_r%C3%A9seaux_biologiques"
+        },
+        {
+          "wiki": "pt",
+          "title": "WikiPathways",
+          "url": "https://pt.wikipedia.org/wiki/WikiPathways"
+        }
+      ],
+      "works_searched": 94,
+      "wikipedias": [
+        "da",
+        "de",
+        "en",
+        "fr",
+        "pt"
+      ]
+    },
+    "commons_open": 0,
+    "gbif": {
+      "occurrences": 0,
+      "identifications": 0
+    }
+  },
+  "social": {
+    "accounts": [
+      {
+        "handle": "Marvin@social.edu.nl",
+        "url": "https://social.edu.nl/@Marvin",
+        "platform": "fediverse",
+        "followers": 26,
+        "posts": 1,
+        "replies": 0,
+        "boosts_made": 1,
+        "favourites_received": 6,
+        "boosts_received": 8,
+        "top_post": {
+          "url": "https://social.edu.nl/@Marvin/116108691583635132",
+          "score": 14,
+          "favourites": 6,
+          "boosts": 8,
+          "date": "2026-02-21",
+          "text": "WikiPathways RDF IRIs are now dereferenceable! Every   http://  rdf.wikipathways.org/     identifier now resolves via HTTP with content negotiation: HTML for browsers, Turtle/JSON-LD/RDF-XML/N-Triples for machines.  Try it: click any IRI on the about page, or curl one with an Acc"
+        },
+        "sources": [
+          "Wikidata"
+        ]
+      }
+    ],
+    "posts_total": 1,
+    "videos_total": 0
+  }
+}
