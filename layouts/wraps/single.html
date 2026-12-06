@@ -250,6 +250,9 @@
     {{ partial "stat.html" (dict "n" .wikipedia_edits "label" "Wikipedia edits" "note" (printf "in %d %s" (len .wikipedias) (cond (eq (len .wikipedias) 1) "language" "languages"))) }}
     {{ partial "stat.html" (dict "n" .commons_open "label" (cond (eq .commons_open 1) "openly licensed file" "openly licensed files") "note" "uploaded to Wikimedia Commons") }}
     {{ with .citations }}{{ partial "stat.html" (dict "n" (len .pages) "label" (cond (eq (len .pages) 1) "Wikipedia page cites your work" "Wikipedia pages cite your work") "note" (printf "in %d Wikipedias, any year" (len .wikipedias))) }}{{ end }}
+    {{ with .gbif }}{{ if or .occurrences .identifications }}
+    {{ partial "stat.html" (dict "n" .occurrences "label" (cond (eq .occurrences 1) "biodiversity record on GBIF" "biodiversity records on GBIF") "note" (printf "and %s %s" (lang.FormatNumber 0 .identifications) (cond (eq .identifications 1) "identification" "identifications"))) }}
+    {{ end }}{{ end }}
   </div>
   </div>
   <div class="face back" hidden>
@@ -284,7 +287,16 @@
     {{ end }}
   {{ end }}
   {{ end }}{{ end }}
-  <p class="muted">Edits are counted with <a href="https://xtools.wmcloud.org/">XTools</a> or, for very active accounts, from the contributions in the MediaWiki API{{ if .wikidata_capped }} (stopped at 100,000 for Wikidata){{ end }}. Commons files count when their licence is CC0, CC BY, CC BY-SA or public domain. Citations are pages in the {{ with .citations }}{{ delimit .wikipedias ", " }}{{ end }} Wikipedias that hold the DOI of one of the {{ with .citations }}{{ .works_searched }}{{ end }} most cited works, found with Wikipedia's search, as in Scholia.</p>
+  {{ with .gbif }}{{ if or .occurrences .identifications }}
+  {{ $orcidURL := printf "https://orcid.org/%s" $w.orcid }}
+  <h3>Biodiversity records on GBIF</h3>
+  <p>In {{ $year }}, {{ $w.name }} recorded
+    <a href="https://www.gbif.org/occurrence/search?recorded_by_id={{ $orcidURL }}&amp;year={{ $year }}">{{ lang.FormatNumber 0 .occurrences }} {{ cond (eq .occurrences 1) "occurrence" "occurrences" }}</a>
+    and identified
+    <a href="https://www.gbif.org/occurrence/search?identified_by_id={{ $orcidURL }}&amp;year={{ $year }}">{{ lang.FormatNumber 0 .identifications }} {{ cond (eq .identifications 1) "occurrence" "occurrences" }}</a>
+    shared openly through the Global Biodiversity Information Facility.</p>
+  {{ end }}{{ end }}
+  <p class="muted">Edits are counted with <a href="https://xtools.wmcloud.org/">XTools</a> or, for very active accounts, from the contributions in the MediaWiki API{{ if .wikidata_capped }} (stopped at 100,000 for Wikidata){{ end }}. Commons files count when their licence is CC0, CC BY, CC BY-SA or public domain. Citations are pages in the {{ with .citations }}{{ delimit .wikipedias ", " }}{{ end }} Wikipedias that hold the DOI of one of the {{ with .citations }}{{ .works_searched }}{{ end }} most cited works, found with Wikipedia's search, as in Scholia.{{ with .gbif }} GBIF records are occurrences of {{ $year }} with this ORCID as the person who recorded them or who identified the species.{{ end }}</p>
   </div>
 </section>
 {{ end }}
@@ -349,7 +361,7 @@
   Datasets, software, licences, usage and citations of data come from <a href="https://datacite.org/">DataCite</a> (CC0) and <a href="https://zenodo.org/">Zenodo</a> (CC0 metadata).
   Social media accounts come from <a href="https://www.wikidata.org/">Wikidata</a> (CC0) and ORCID, and their figures come from the public APIs of the fediverse servers (Mastodon, PeerTube) and of <a href="https://bsky.app/">Bluesky</a>.
   Preregistrations, workflows, notebooks and data management plans come from DataCite and Zenodo, and protocols from OpenAlex.
-  Edits come from the MediaWiki API of <a href="https://www.wikidata.org/">Wikidata</a> and the Wikipedias and from <a href="https://xtools.wmcloud.org/">XTools</a>, uploads from <a href="https://commons.wikimedia.org/">Wikimedia Commons</a>, and citations from Wikipedia's search.
+  Edits come from the MediaWiki API of <a href="https://www.wikidata.org/">Wikidata</a> and the Wikipedias and from <a href="https://xtools.wmcloud.org/">XTools</a>, uploads from <a href="https://commons.wikimedia.org/">Wikimedia Commons</a>, citations from Wikipedia's search, and biodiversity records from <a href="https://www.gbif.org/">GBIF</a>.
   Presentation slide decks and posters come from <a href="https://zenodo.org/">Zenodo</a>, and nanopublications from the nanopublication network, asked through <a href="https://query.knowledgepixels.com/">Nanopub Query</a>.
   The figures are those that the sources gave on the date of the page; works missing from a source are missing here too.
   The <a href="{{ "about/" | relURL }}">About page</a> lists all sources and the APIs used.</p>

@@ -139,6 +139,8 @@ that was stopped half-way shows what it still lacks.
   and Wikipedia pages that hold the DOI of one of the 150 most cited works (the
   Danish, German, English, French and Portuguese Wikipedias, as in Scholia).
   The Wikimedia usernames come from the Wikidata item (property P4174).
+  Also biodiversity records on GBIF: occurrences of the year with the ORCID
+  as recorder (`recordedByID`) or identifier (`identifiedByID`).
 * Mastodon-compatible servers, PeerTube servers and the public Bluesky API
 
 Requests
