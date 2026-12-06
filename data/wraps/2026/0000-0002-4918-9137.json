@@ -1,0 +1,234 @@
+{
+  "orcid": "0000-0002-4918-9137",
+  "year": 2026,
+  "name": "Frederique Bordignon",
+  "wikidata": "Q132352569",
+  "generated": "2026-12-06",
+  "created": "2026-12-06T15:16:46Z",
+  "articles": {
+    "works_total": 13,
+    "journal_articles": 2,
+    "cc_by_journal_articles": 1,
+    "cc_by_list": [
+      {
+        "title": "The Limited Communication of Corrections to Users of Scholarly Platforms",
+        "doi": "10.1002/leap.2103",
+        "openalex": "https://openalex.org/W7220703641",
+        "venue": "Learned Publishing",
+        "year": 2026,
+        "license": "cc-by"
+      }
+    ],
+    "oa_status": {
+      "green": 1,
+      "hybrid": 1
+    },
+    "preprints": 1,
+    "preprint_list": [
+      {
+        "title": "“PubPeer is okay, but …”: researchers' perceptions of post-publication reviews",
+        "doi": "10.31222/osf.io/nh3eg_v1",
+        "openalex": "https://openalex.org/W7162642150",
+        "venue": "MetArXiv (OSF Preprints)",
+        "year": 2026,
+        "license": "cc-by"
+      }
+    ],
+    "citations_in_year": 107,
+    "most_cited_in_year": [
+      {
+        "title": "Promoting narrative CVs to improve research evaluation? A review of opinion pieces and experiments",
+        "doi": "10.1093/reseval/rvad013",
+        "openalex": "https://openalex.org/W4366367922",
+        "venue": "Research Evaluation",
+        "year": 2023,
+        "license": null,
+        "citations": 18
+      },
+      {
+        "title": "Technology hype: Dealing with bold expectations and overpromising",
+        "doi": "10.14512/tatup.32.3.10",
+        "openalex": "https://openalex.org/W4389794168",
+        "venue": "TATuP - Zeitschrift für Technikfolgenabschätzung in Theorie und Praxis",
+        "year": 2023,
+        "license": "cc-by",
+        "citations": 11
+      },
+      {
+        "title": "Over‐promotion and caution in abstracts of preprints during the COVID ‐19 crisis",
+        "doi": "10.1002/leap.1411",
+        "openalex": "https://openalex.org/W3185872250",
+        "venue": "Learned Publishing",
+        "year": 2021,
+        "license": null,
+        "citations": 8
+      },
+      {
+        "title": "Dataset of search queries to map scientific publications to the UN sustainable development goals",
+        "doi": "10.1016/j.dib.2021.106731",
+        "openalex": "https://openalex.org/W3120920648",
+        "venue": "Data in Brief",
+        "year": 2021,
+        "license": "cc-by",
+        "citations": 8
+      },
+      {
+        "title": "Self-correction of science: a comparative study of negative citations and post-publication peer review",
+        "doi": "10.1007/s11192-020-03536-z",
+        "openalex": "https://openalex.org/W3033593507",
+        "venue": "Scientometrics",
+        "year": 2020,
+        "license": null,
+        "citations": 7
+      }
+    ]
+  },
+  "methods": {
+    "protocols": [],
+    "registrations": [],
+    "workflows": [],
+    "plans": []
+  },
+  "biohackrxiv": [],
+  "reviews": {
+    "orcid": {
+      "total_all_years": 31,
+      "in_year": 0
+    },
+    "crossref": {
+      "total_all_years": 0,
+      "in_year": []
+    },
+    "received": [],
+    "written": []
+  },
+  "data": {
+    "records_total": 3,
+    "types": {
+      "Dataset": 3
+    },
+    "datasets": 3,
+    "open_datasets": 3,
+    "software": 0,
+    "software_releases": 0,
+    "licenses": {
+      "cc-by-4.0": 3
+    },
+    "sources": {
+      "Zenodo": 3
+    },
+    "list": [
+      {
+        "doi": "10.5281/zenodo.20413422",
+        "title": "Data for \" \"PubPeer is okay, but …\": researchers' perceptions of post-publication reviews\"",
+        "type": "Dataset",
+        "publisher": "Zenodo",
+        "reviews_of": [],
+        "license": "cc-by-4.0",
+        "version": null,
+        "views": 260,
+        "downloads": 237,
+        "citations": 0,
+        "releases": 2,
+        "sources": [
+          "Zenodo"
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.21095549",
+        "title": "Dataset - Scholarly web",
+        "type": "Dataset",
+        "publisher": "Zenodo",
+        "reviews_of": [],
+        "license": "cc-by-4.0",
+        "version": null,
+        "views": 160,
+        "downloads": 56,
+        "citations": 0,
+        "releases": 2,
+        "sources": [
+          "Zenodo"
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.20410076",
+        "title": "A taxonomy-based dataset of online venues for scholarly communication",
+        "type": "Dataset",
+        "publisher": "Zenodo",
+        "reviews_of": [],
+        "license": "cc-by-4.0",
+        "version": null,
+        "views": 192,
+        "downloads": 52,
+        "citations": 0,
+        "releases": 2,
+        "sources": [
+          "Zenodo"
+        ]
+      }
+    ]
+  },
+  "outreach": {
+    "presentations": 0,
+    "presentation_list": [],
+    "posters": 0,
+    "poster_list": [],
+    "nanopubs": {
+      "total": 0,
+      "types": {},
+      "latest": []
+    }
+  },
+  "knowledge": {
+    "usernames": [],
+    "wikidata_edits": 0,
+    "wikidata_capped": false,
+    "wikipedia_edits": 0,
+    "wikipedias": [],
+    "commons": [],
+    "citations": {
+      "pages": [],
+      "works_searched": 45,
+      "wikipedias": [
+        "da",
+        "de",
+        "en",
+        "fr",
+        "pt"
+      ]
+    },
+    "commons_open": 0,
+    "gbif": {
+      "occurrences": 0,
+      "identifications": 0
+    }
+  },
+  "social": {
+    "accounts": [
+      {
+        "handle": "freddie2310.bsky.social",
+        "platform": "Bluesky",
+        "url": "https://bsky.app/profile/freddie2310.bsky.social",
+        "followers": 767,
+        "posts": 20,
+        "favourites_received": 26,
+        "boosts_made": 519,
+        "top_post": {
+          "url": "https://bsky.app/profile/freddie2310.bsky.social/post/3mj2645auo22q",
+          "score": 10,
+          "favourites": 6,
+          "boosts": 4,
+          "date": "2026-04-09",
+          "text": "🚀 Happy to announce the Concordancer is now available in Cortext Manager! @umr-lisis.bsky.social \n➟ Search any word or expression in a corpus and view it in context\n➟ Use it with the Sctfc Doc Parser for citation context analysis\n\ndocs.cortext.net/concordancer/\nFunded by @nanobub"
+        },
+        "bridged": false,
+        "sources": [
+          "added by hand",
+          "ORCID"
+        ]
+      }
+    ],
+    "posts_total": 20,
+    "videos_total": 0
+  }
+}
