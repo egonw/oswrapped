@@ -562,7 +562,21 @@ def wikipedia_citations(works):
     return {"pages": pages, "works_searched": len(dois), "wikipedias": WIKIPEDIAS}
 
 
-def knowledge_section(wd, works, year):
+def gbif_data(orcid, year):
+    """GBIF occurrences counts and identifications based on ORCID."""
+    stats = {"occurrences": 0, "identifications": 0}
+    # Occurrences
+    params = {"recordedById": f"https://orcid.org/{orcid}", "year": f"{year}", "limit": "0"}
+    data = get_json(f"https://api.gbif.org/v1/occurrence/search", dict(params, format="json", formatversion=2))
+    stats["occurrences"] = data.get("count") or 0
+    # Identifications
+    params = {"identifiedById": f"https://orcid.org/{orcid}", "year": f"{year}", "limit": "0"}
+    data = get_json(f"https://api.gbif.org/v1/occurrence/search", dict(params, format="json", formatversion=2))
+    stats["identifications"] = data.get("count") or 0
+    return stats
+
+
+def knowledge_section(orcid, wd, works, year):
     """Section: open knowledge. Edits to Wikidata and Wikipedia, openly licensed
     uploads to Wikimedia Commons, and Wikipedia pages that cite the person's
     works. The Wikimedia usernames come from the Wikidata item (P4174)."""
@@ -600,6 +614,10 @@ def knowledge_section(wd, works, year):
         out["citations"] = wikipedia_citations(works)
     except (requests.RequestException, ValueError) as e:
         log(f"Wikipedia citations not found: {e}")
+    try:
+        out["gbif"] = gbif_data(orcid, year)
+    except (requests.RequestException, ValueError) as e:
+        log(f"GBIF API not available: {e}")
     return out
 
 
@@ -971,7 +989,7 @@ def make_wrap(orcid, year):
     methods = methods_section(works, outputs, year)
     log(f"[{orcid}] Wikidata, Wikipedia and Wikimedia Commons")
     try:
-        knowledge = knowledge_section(wd, works, year)
+        knowledge = knowledge_section(orcid, wd, works, year)
     except (requests.RequestException, ValueError) as e:
         log(f"[{orcid}] Wikimedia could not be asked: {e}")
         knowledge = None
@@ -1064,7 +1082,7 @@ def update_wikimedia(wrap):
     DOIs searched for in Wikipedia come from OpenAlex."""
     wd = wikidata_person(wrap["orcid"])
     works = openalex_works(wrap["orcid"])
-    wrap["knowledge"] = knowledge_section(wd, works, wrap["year"])
+    wrap["knowledge"] = knowledge_section(wrap["orcid"], wd, works, wrap["year"])
     return True
 
 

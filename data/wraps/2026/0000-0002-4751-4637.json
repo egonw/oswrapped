@@ -82,11 +82,24 @@
     }
   },
   "knowledge": {
-    "usernames": [],
-    "wikidata_edits": 0,
+    "usernames": [
+      "Lagewi"
+    ],
+    "wikidata_edits": 1007,
     "wikidata_capped": false,
-    "wikipedia_edits": 0,
-    "wikipedias": [],
+    "wikipedia_edits": 8,
+    "wikipedias": [
+      {
+        "wiki": "en",
+        "host": "en.wikipedia.org",
+        "edits": 7
+      },
+      {
+        "wiki": "nl",
+        "host": "nl.wikipedia.org",
+        "edits": 1
+      }
+    ],
     "commons": [],
     "citations": {
       "pages": [
@@ -105,7 +118,11 @@
         "pt"
       ]
     },
-    "commons_open": 0
+    "commons_open": 0,
+    "gbif": {
+      "occurrences": 1258,
+      "identifications": 1441
+    }
   },
   "social": {
     "accounts": [
