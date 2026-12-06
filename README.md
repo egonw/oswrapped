@@ -74,8 +74,11 @@ slowly moving northern lights or the Milky Way. By day the sun has today's
 sunspots: `scripts/sunspots.py` (`make sunspots`; run every day by the GitHub
 Action `.github/workflows/sunspots.yml`, which then redeploys the site) finds them in NASA's latest SDO/HMI image of the sun and writes their
 positions to `data/sunspots.json` (needs Pillow and numpy: Debian packages
-`python3-pil` and `python3-numpy`). Image courtesy of NASA/SDO and the AIA,
-EVE, and HMI science teams.
+`python3-pil` and `python3-numpy`). It also finds that image in SDO's archive
+(the "latest" image is replaced every 15 minutes, the archive copy stays),
+so by day a click on the sun, and the credit in the footer, open the image
+the sunspots come from. Image courtesy of NASA/SDO and the AIA, EVE, and HMI
+science teams.
 
 Web service answers are cached for a day in `.cache/` (`make clean-cache`).
 

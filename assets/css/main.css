@@ -38,7 +38,16 @@ footer.site { text-align: center; color: var(--ink); font-size: 14px; padding: 3
   background: linear-gradient(to bottom, var(--sky-top) 0%, var(--sky-mid) 45%, var(--sky-low) 75%); }
 .scene svg.sky { position: absolute; inset: 0; width: 100%; height: 100%; }
 /* The solstice sun: low above the hills, to the right of the content. */
-.scene svg.sun { position: absolute; width: min(34vw, 420px); aspect-ratio: 1; right: max(2vw, calc((100vw - 980px) / 2 - 300px)); bottom: 24vh; }
+:root { --sun-size: min(34vw, 420px); --sun-right: max(2vw, calc((100vw - 980px) / 2 - 300px)); --sun-bottom: 24vh; }
+.scene svg.sun { position: absolute; width: var(--sun-size); aspect-ratio: 1; right: var(--sun-right); bottom: var(--sun-bottom); }
+/* A link over the sun's disk (30% of the sun's width, see SUN_R in scripts/scene.py)
+   to NASA's image of the sunspots; by day only. Page content above it stays on top. */
+.sun-link { display: none; position: fixed; z-index: 0; border-radius: 50%; aspect-ratio: 1;
+  width: calc(var(--sun-size) * .3); right: calc(var(--sun-right) + var(--sun-size) * .35);
+  bottom: calc(var(--sun-bottom) + var(--sun-size) * .35); cursor: pointer; transition: box-shadow .3s; }
+[data-theme="day"] .sun-link { display: block; }
+.sun-link:hover { box-shadow: 0 0 0 4px rgb(255 255 255 / .5), 0 0 40px 10px rgb(255 240 190 / .7); }
+.sun-link:focus-visible { outline: 3px solid var(--ink); outline-offset: 4px; }
 .scene .sun { opacity: var(--sun-show); transition: opacity .6s; }
 .scene .stars { opacity: var(--stars-show); transition: opacity .6s; }
 .scene .hill { transition: fill .6s; }
