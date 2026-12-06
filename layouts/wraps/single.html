@@ -12,6 +12,8 @@
 {{ $num := 0 }}
 {{- /* Accounts bridged with Bridgy Fed only mirror another account: not shown (older wraps may have them). */ -}}
 {{ $accounts := slice }}{{ range $s.accounts }}{{ if not .bridged }}{{ $accounts = $accounts | append . }}{{ end }}{{ end }}
+{{- /* Blog posts archived by Rogue Scholar (absent in older wraps). */ -}}
+{{ $b := $w.blogs }}{{ $blogs := slice }}{{ with $b }}{{ $blogs = or .blogs slice }}{{ end }}
 
 <section class="hero">
   <p class="kicker">Open Science Wrapped {{ $year }}</p>
@@ -26,6 +28,7 @@
   {{ with $w.data }}{{ $bits = $bits | append (printf "shared %v research outputs through DataCite and Zenodo" .records_total) }}{{ end }}
   {{ with $w.outreach }}{{ with .nanopubs }}{{ with .total }}{{ $bits = $bits | append (printf "published %v nanopublications" .) }}{{ end }}{{ end }}{{ end }}
   {{ with $w.social }}{{ $bits = $bits | append (printf "wrote %s posts on open platforms" (lang.FormatNumber 0 .posts_total)) }}{{ end }}
+  {{ with $b }}{{ with .posts_total }}{{ $bits = $bits | append (printf "wrote %s blog posts archived by Rogue Scholar" (lang.FormatNumber 0 .)) }}{{ end }}{{ end }}
   {{ with $bits }}<p class="lede">In {{ $year }}, {{ $w.name }} {{ delimit . ", " " and " }}.</p>{{ end }}
   {{ with $missing }}<p class="muted">Not all sources could be asked when this page was made, so some figures are missing (–):
     {{ range $i, $m := . }}{{ if $i }}, {{ end }}{{ or (index $sourceNames $m) $m }}{{ end }}.</p>{{ end }}
@@ -79,6 +82,7 @@
     <ul class="works">{{ range . }}<li>{{ partial "work.html" . }}</li>{{ end }}</ul>
   </details>
   {{ end }}
+  {{ with $a.blog_posts_left_out }}<p class="muted">{{ . }} blog {{ cond (eq . 1) "post" "posts" }} archived by Rogue Scholar {{ cond (eq . 1) "is" "are" }} left out here and counted under open social media.</p>{{ end }}
 
   <h3>Open peer review</h3>
   {{ if isset $r "written" }}
@@ -345,14 +349,29 @@
 <section class="block card social" tabindex="0" role="button" aria-pressed="false" aria-label="Open social media: click to turn between the numbers and the details">
   <div class="face front">
   <h2>{{ $num = add $num 1 }}<span class="num">{{ $num }}</span> Open social media <span class="turn" aria-hidden="true">details ↻</span></h2>
-  {{ with $accounts }}
+  {{ if or $accounts $blogs }}
   <div class="stats">
+    {{ with $accounts }}
     {{ partial "stat.html" (dict "n" $s.posts_total "label" "posts") }}
     {{ with $s.videos_total }}{{ partial "stat.html" (dict "n" . "label" "videos") }}{{ end }}
     {{ partial "stat.html" (dict "n" (len .) "label" (cond (eq (len .) 1) "account" "accounts") "note" "on open platforms") }}
+    {{ end }}
+    {{ with $blogs }}
+    {{ partial "stat.html" (dict "n" $b.posts_total "label" "blog posts" "note" "archived by Rogue Scholar") }}
+    {{ partial "stat.html" (dict "n" $b.citations "label" "citations" "note" (printf "in %s to blog posts" $year)) }}
+    {{ end }}
   </div>
   <div class="accounts">
-  {{ range . }}
+  {{ range $blogs }}
+    <div class="account">
+      <h3><a href="{{ .url }}">{{ .handle }}</a></h3>
+      <div class="stats small">
+        {{ partial "stat.html" (dict "n" .posts "label" "blog posts") }}
+        {{ with .citations }}{{ partial "stat.html" (dict "n" . "label" "citations" "note" (printf "in %s" $year)) }}{{ end }}
+      </div>
+    </div>
+  {{ end }}
+  {{ range $accounts }}
     <div class="account">
       <h3><a href="{{ .url }}">{{ .handle }}</a></h3>
       <div class="stats small">
@@ -373,9 +392,21 @@
   </div>
   <div class="face back" hidden>
   <h2><span class="num">{{ $num }}</span> Open social media <span class="turn" aria-hidden="true">numbers ↻</span></h2>
-  {{ with $accounts }}
+  {{ if or $accounts $blogs }}
   <div class="accounts">
-  {{ range . }}
+  {{ range $blogs }}
+    <div class="account">
+      <h3><a href="{{ .url }}">{{ .handle }}</a></h3>
+      <p class="muted">Blog archived by Rogue Scholar, with a DOI for each post</p>
+      {{ with .self_citations }}<p>{{ . }} of the citations were self-citations.</p>{{ end }}
+      {{ with .cited }}
+      <ol class="works">
+        {{ range . }}<li><a href="https://doi.org/{{ .doi }}">{{ .title }}</a> <span class="badge">{{ .citations }} {{ cond (eq .citations 1) "citation" "citations" }} in {{ $year }}</span> <span class="muted">({{ .date }})</span></li>{{ end }}
+      </ol>
+      {{ end }}
+    </div>
+  {{ end }}
+  {{ range $accounts }}
     <div class="account">
       <h3><a href="{{ .url }}">{{ .handle }}</a></h3>
       <p class="muted">{{ if eq .platform "fediverse" }}Fediverse (Mastodon API){{ else }}{{ .platform }}{{ end }}{{ $found := slice }}{{ range .sources }}{{ if ne . "added by hand" }}{{ $found = $found | append . }}{{ end }}{{ end }}{{ with $found }} · found in {{ delimit . " and " }}{{ end }}{{ if in .sources "added by hand" }} · added by hand{{ end }}</p>
@@ -389,7 +420,8 @@
   {{ end }}
   </div>
   {{ end }}
-  <p class="muted">Accounts are found through the Mastodon address, Fediverse address, PeerTube channel and Bluesky handle in Wikidata, and through the profile links in the ORCID record; a few were added by hand. Accounts bridged with Bridgy Fed are left out, because they only mirror another account. Followers are the number on the day the page was made.</p>
+  <p class="muted">Accounts are found through the Mastodon address, Fediverse address, PeerTube channel and Bluesky handle in Wikidata, and through the profile links in the ORCID record; a few were added by hand. Accounts bridged with Bridgy Fed are left out, because they only mirror another account. Followers are the number on the day the page was made.
+  Blog posts are those with this ORCID among the authors on <a href="https://rogue-scholar.org/">Rogue Scholar</a>. Their citations are those made in {{ $year }} to posts of any year: dated in {{ $year }} by OpenCitations, or counted for {{ $year }} by OpenAlex when that has more.</p>
 
   </div>
 </section>
@@ -400,7 +432,7 @@
   Works, open access status, licences and citations come from <a href="https://openalex.org/">OpenAlex</a> (CC0), and BioHackrXiv preprints also from the <a href="https://index.biohackrxiv.org/">BioHackrXiv index</a>, with their dates from Crossref.
   Open peer reviews come from <a href="https://www.crossref.org/">Crossref</a> (open metadata), <a href="https://prereview.org/">PREreview</a> and Zenodo, DataCite and OpenAlex, and the review counts and profile links come from the public record at <a href="https://orcid.org/{{ $w.orcid }}">ORCID</a> (CC0).
   Datasets, software, licences and usage come from <a href="https://datacite.org/">DataCite</a> (CC0) and <a href="https://zenodo.org/">Zenodo</a> (CC0 metadata), and the citations of data and software from <a href="https://opencitations.net/">OpenCitations</a> (CC0) and OpenAlex. Code repositories come from the public APIs of <a href="https://github.com/">GitHub</a>, <a href="https://gitlab.com/">GitLab</a> and <a href="https://codeberg.org/">Codeberg</a>.
-  Social media accounts come from <a href="https://www.wikidata.org/">Wikidata</a> (CC0) and ORCID, and their figures come from the public APIs of the fediverse servers (Mastodon, PeerTube) and of <a href="https://bsky.app/">Bluesky</a>.
+  Social media accounts come from <a href="https://www.wikidata.org/">Wikidata</a> (CC0) and ORCID, and their figures come from the public APIs of the fediverse servers (Mastodon, PeerTube) and of <a href="https://bsky.app/">Bluesky</a>. Blog posts come from <a href="https://rogue-scholar.org/">Rogue Scholar</a>, and the citations to them from OpenCitations and OpenAlex; they are left out of the works from OpenAlex.
   Preregistrations, workflows, notebooks and data management plans come from DataCite and Zenodo, and protocols from OpenAlex.
   Edits come from the MediaWiki API of <a href="https://www.wikidata.org/">Wikidata</a> and the Wikipedias and from <a href="https://xtools.wmcloud.org/">XTools</a>, uploads from <a href="https://commons.wikimedia.org/">Wikimedia Commons</a>, citations from Wikipedia's search, and biodiversity records from <a href="https://www.gbif.org/">GBIF</a>.
   Presentation slide decks and posters come from <a href="https://zenodo.org/">Zenodo</a> and DataCite, and nanopublications from the nanopublication network, asked through <a href="https://query.knowledgepixels.com/">Nanopub Query</a>.

@@ -7,7 +7,7 @@
   "generated": "2026-12-06",
   "created": "2026-12-06T11:06:59Z",
   "articles": {
-    "works_total": 8,
+    "works_total": 6,
     "journal_articles": 1,
     "cc_by_journal_articles": 0,
     "cc_by_list": [],
@@ -72,7 +72,8 @@
         "license": "cc-by",
         "citations": 23
       }
-    ]
+    ],
+    "blog_posts_left_out": 2
   },
   "methods": {
     "protocols": [],
@@ -464,5 +465,21 @@
         ]
       }
     ]
+  },
+  "blogs": {
+    "blogs": [
+      {
+        "platform": "Rogue Scholar",
+        "handle": "bjoern.brembs.blog",
+        "url": "https://bjoern.brembs.net",
+        "posts": 4,
+        "citations": 0,
+        "self_citations": 0,
+        "cited": []
+      }
+    ],
+    "posts_total": 4,
+    "citations": 0,
+    "self_citations": 0
   }
 }

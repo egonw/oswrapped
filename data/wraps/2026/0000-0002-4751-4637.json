@@ -7,7 +7,7 @@
   "generated": "2026-12-06",
   "created": "2026-12-06T10:49:46Z",
   "articles": {
-    "works_total": 5,
+    "works_total": 3,
     "journal_articles": 0,
     "cc_by_journal_articles": 0,
     "cc_by_list": [],
@@ -61,7 +61,8 @@
         "license": "cc-by",
         "citations": 1
       }
-    ]
+    ],
+    "blog_posts_left_out": 2
   },
   "methods": {
     "protocols": [],
@@ -373,5 +374,21 @@
     "licenses": {},
     "sources": {},
     "list": []
+  },
+  "blogs": {
+    "blogs": [
+      {
+        "platform": "Rogue Scholar",
+        "handle": "Syntaxus baccata",
+        "url": "https://larsgw.blogspot.com/",
+        "posts": 5,
+        "citations": 0,
+        "self_citations": 0,
+        "cited": []
+      }
+    ],
+    "posts_total": 5,
+    "citations": 0,
+    "self_citations": 0
   }
 }

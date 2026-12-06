@@ -7,7 +7,7 @@
   "generated": "2026-12-06",
   "created": "2026-12-05T18:19:51Z",
   "articles": {
-    "works_total": 83,
+    "works_total": 66,
     "journal_articles": 9,
     "cc_by_journal_articles": 8,
     "cc_by_list": [
@@ -148,7 +148,7 @@
         "license": "cc-by"
       }
     ],
-    "citations_in_year": 2074,
+    "citations_in_year": 2072,
     "most_cited_in_year": [
       {
         "title": "Artificial intelligence for natural product drug discovery",
@@ -195,7 +195,8 @@
         "license": "cc-by",
         "citations": 98
       }
-    ]
+    ],
+    "blog_posts_left_out": 17
   },
   "reviews": {
     "crossref": {
@@ -2827,5 +2828,36 @@
         "mirrors": []
       }
     ]
+  },
+  "blogs": {
+    "blogs": [
+      {
+        "platform": "Rogue Scholar",
+        "handle": "chem-bla-ics",
+        "url": "https://chem-bla-ics.linkedchemistry.info",
+        "posts": 33,
+        "citations": 4,
+        "self_citations": 0,
+        "cited": [
+          {
+            "doi": "10.59350/8zeka-ahq74",
+            "title": "CiTO annotations with Zotero 8 and Google Docs",
+            "date": "2026-04-15",
+            "citations": 2,
+            "self_citations": 0
+          },
+          {
+            "doi": "10.59350/krw9n-dv417",
+            "title": "One Million IUPAC names #4: a lot is happening",
+            "date": "2025-08-09",
+            "citations": 2,
+            "self_citations": 0
+          }
+        ]
+      }
+    ],
+    "posts_total": 33,
+    "citations": 4,
+    "self_citations": 0
   }
 }

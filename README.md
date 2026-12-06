@@ -103,7 +103,7 @@ sources, so a code may ask more than its own source; those are named too.
 | Code | Replaces | Asks |
 |------|----------|------|
 | `person` | the name, the Wikidata item and the date the wrap was made (`name`, `wikidata`, `generated`) | ORCID, Wikidata |
-| `openalex` | the OpenAlex author id (`openalex`), open access publishing (`articles`), protocols (`methods.protocols`) | OpenAlex |
+| `openalex` | the OpenAlex author id (`openalex`), open access publishing (`articles`), protocols (`methods.protocols`) | OpenAlex, Rogue Scholar (the DOIs of blog posts, left out) |
 | `biohackrxiv` | BioHackrXiv preprints that OpenAlex misses (`biohackrxiv`, added to `articles.preprint_list`) | BioHackrXiv index, Crossref (the dates) |
 | `orcid` | ORCID peer review records (`reviews.orcid`) | ORCID |
 | `reviews` | open peer review written and received (`reviews.crossref`, `.written`, `.received`) | Crossref, OpenAlex, DataCite, Zenodo |
@@ -114,6 +114,7 @@ sources, so a code may ask more than its own source; those are named too.
 | `wikimedia` | open knowledge (`knowledge`), except GBIF | Wikidata, Wikipedia, Wikimedia Commons, XTools, OpenAlex (the DOIs to search for) |
 | `gbif` | biodiversity records (`knowledge.gbif`) | GBIF |
 | `social` | open social media (`social`) | Wikidata, ORCID, `accounts.txt`, Mastodon, PeerTube, Bluesky |
+| `rogue-scholar` | blog posts and the citations to them in the year, shown with open social media (`blogs`) | Rogue Scholar, OpenCitations, OpenAlex (its yearly counts) |
 
 The reviews that come from DataCite and Zenodo records are not updated by
 `datacite-zenodo`; use `reviews` for those. A wrap that `make wrap` starts
@@ -155,6 +156,11 @@ that was stopped half-way shows what it still lacks.
   Also biodiversity records on GBIF: occurrences of the year with the ORCID
   as recorder (`recordedByID`) or identifier (`identifiedByID`).
 * Mastodon-compatible servers, PeerTube servers and the public Bluesky API
+* Rogue Scholar (InvenioRDM API, by ORCID): blog posts, per blog, and the
+  citations made in the year to them (OpenCitations by creation date, or the
+  yearly counts of OpenAlex when those are higher). Works with the DOI of one
+  of these posts are left out of the OpenAlex works (`openalex` asks Rogue
+  Scholar for the DOIs too), so that a post is not also counted as an article
 
 Requests
 --------

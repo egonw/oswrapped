@@ -146,7 +146,8 @@
         "license": "cc-by",
         "citations": 26
       }
-    ]
+    ],
+    "blog_posts_left_out": 0
   },
   "methods": {
     "protocols": [],
@@ -786,5 +787,11 @@
         ]
       }
     ]
+  },
+  "blogs": {
+    "blogs": [],
+    "posts_total": 0,
+    "citations": 0,
+    "self_citations": 0
   }
 }

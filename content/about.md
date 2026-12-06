@@ -36,6 +36,7 @@ asked. All of these APIs are public; OpenCitations asks for a free access token,
 | Mastodon and other fediverse servers | Panel 7: posts, replies, boosts and favourites in the year, followers, and the top post. | Mastodon API of the person's server, `api/v1/accounts/lookup` and `accounts/{id}/statuses` |
 | [PeerTube](https://joinpeertube.org/) servers | Panel 7: videos in the year and their views. | PeerTube REST API of the server, `api/v1/accounts/{name}/videos` and `video-channels/{name}/videos` |
 | [Bluesky](https://bsky.app/) | Panel 7: posts, replies, reposts and likes in the year, and followers. | AT Protocol public API, `public.api.bsky.app/xrpc`: `app.bsky.actor.getProfile` and `app.bsky.feed.getAuthorFeed` |
+| [Rogue Scholar](https://rogue-scholar.org/) (CC BY) | Panel 7: blog posts of the year with the ORCID among the authors, per blog, and the citations made in the year to posts of any year (from OpenCitations, or OpenAlex when that has more). These posts are left out of the works of panel 1, also when OpenAlex has them. | InvenioRDM REST API, `api/records?q=metadata.creators.person_or_org.identifiers.identifier:"{orcid}"` |
 
 Social media accounts added by hand, in the file `accounts.txt` or with a wrap
 request, are asked through the same APIs. Accounts bridged with Bridgy Fed are

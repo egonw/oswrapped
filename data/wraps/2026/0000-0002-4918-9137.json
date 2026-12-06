@@ -81,7 +81,8 @@
         "license": null,
         "citations": 7
       }
-    ]
+    ],
+    "blog_posts_left_out": 0
   },
   "methods": {
     "protocols": [],
@@ -258,5 +259,11 @@
     "with_citation_cff": 0,
     "list": []
   },
-  "openalex": "A5046036033"
+  "openalex": "A5046036033",
+  "blogs": {
+    "blogs": [],
+    "posts_total": 0,
+    "citations": 0,
+    "self_citations": 0
+  }
 }

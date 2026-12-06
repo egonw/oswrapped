@@ -12,7 +12,7 @@ With --only, only the named parts of the wrap are collected (again), each
 from its own source, and the rest of the wrap is kept as it is; the wrap is
 started if it does not exist yet. A part whose source fails is listed under
 "missing" in the wrap. The codes are person, openalex, biohackrxiv, orcid, reviews,
-datacite-zenodo, opencitations, repositories, nanopubs, wikimedia, gbif and social (several with commas); the
+datacite-zenodo, opencitations, repositories, nanopubs, wikimedia, gbif, social and rogue-scholar (several with commas); the
 README says which parts and sources each covers. "make wrap" runs them one by
 one, so that one failing source does not lose the others.
 
@@ -200,8 +200,17 @@ def is_protocol(w):
     return (w.get("doi") or "").replace("https://doi.org/", "").lower().startswith(PROTOCOL_PREFIXES)
 
 
-def articles_section(works, year):
-    """Section A: journal articles, preprints, citations in the year."""
+def bare_doi(doi):
+    return (doi or "").replace("https://doi.org/", "").lower()
+
+
+def articles_section(works, year, blog_dois=()):
+    """Section A: journal articles, preprints, citations in the year. Works
+    with a DOI of a blog post on Rogue Scholar (blog_dois) are left out: they
+    are counted with open social media."""
+    blog_dois = set(blog_dois)
+    blog_works = [w for w in works if bare_doi(w.get("doi")) in blog_dois]
+    works = [w for w in works if bare_doi(w.get("doi")) not in blog_dois]
     in_year = dedupe([w for w in works if w.get("publication_year") == year])
 
     def source_type(w):
@@ -228,6 +237,7 @@ def articles_section(works, year):
         "preprint_list": [work_summary(w) for w in preprints],
         "citations_in_year": sum(cites_in(w, year) for w in works),
         "most_cited_in_year": top,
+        "blog_posts_left_out": len([w for w in blog_works if w.get("publication_year") == year]),
     }
 
 
@@ -615,6 +625,94 @@ def citations_section(orcid, year, data_list):
         sec["cited"].sort(key=lambda i: (-i["citations"], i["title"]))
         sec["cited"] = sec["cited"][:10]
     return out
+
+
+# ---------------------------------------------------------------- Rogue Scholar
+
+# Rogue Scholar (an InvenioRDM repository) archives blogs and gives each post a
+# DOI and its authors' ORCIDs. Its search API finds the posts by ORCID.
+ROGUE_SCHOLAR = "https://rogue-scholar.org/api/records"
+
+
+def rogue_scholar_post(r):
+    m = r.get("metadata") or {}
+    cf = r.get("custom_fields") or {}
+    entries = (((r.get("parent") or {}).get("communities") or {}).get("entries")) or []
+    blog = next((e.get("metadata") or {} for e in entries
+                 if (((e.get("metadata") or {}).get("type")) or {}).get("id") == "blog"), {})
+    doi = bare_doi(((r.get("pids") or {}).get("doi") or {}).get("identifier"))
+    return {"doi": doi or None,
+            "title": m.get("title") or "(untitled)",
+            "date": m.get("publication_date") or "",
+            "blog": blog.get("title") or (cf.get("journal:journal") or {}).get("title") or "Rogue Scholar",
+            "blog_url": blog.get("website") or (r.get("links") or {}).get("self_html"),
+            "cited": (cf.get("pidbox:citation_count") or 0) > 0}
+
+
+def rogue_scholar_posts(orcid):
+    """All blog posts in Rogue Scholar with the ORCID among the authors, of any year."""
+    params = {"q": f'metadata.creators.person_or_org.identifiers.identifier:"{orcid}"',
+              "size": 100, "sort": "newest", "page": 1}
+    posts = []
+    while True:
+        data = get_json(ROGUE_SCHOLAR, params)
+        if data is None:
+            break
+        hits = data.get("hits") or {}
+        posts.extend(rogue_scholar_post(r) for r in hits.get("hits") or [])
+        total = hits.get("total")
+        total = total.get("value", 0) if isinstance(total, dict) else (total or 0)
+        if not hits.get("hits") or len(posts) >= min(total, 10000):
+            break
+        params = dict(params, page=params["page"] + 1)
+    return posts
+
+
+def rogue_scholar_dois(orcid):
+    return {p["doi"] for p in rogue_scholar_posts(orcid) if p["doi"]}
+
+
+def blogs_section(orcid, year, works):
+    """Blog posts archived by Rogue Scholar: per blog, the posts of the year and
+    the citations made in the year to its posts of any year. As for data and
+    software (citations_section), each post counts the citations dated in the
+    year by OpenCitations, or those of the year in OpenAlex when that has more.
+    Only posts that Rogue Scholar or OpenAlex knows to be cited are looked up."""
+    posts = rogue_scholar_posts(orcid)
+    openalex = Counter()
+    dois = {p["doi"] for p in posts if p["doi"]}
+    for w in works:
+        doi = bare_doi(w.get("doi"))
+        if doi in dois:
+            openalex[doi] = max(openalex[doi], cites_in(w, year))
+    blogs = {}
+    for p in posts:
+        b = blogs.setdefault(p["blog"], {"platform": "Rogue Scholar", "handle": p["blog"], "url": p["blog_url"],
+                                         "posts": 0, "citations": 0, "self_citations": 0, "cited": []})
+        if p["date"].startswith(str(year)):
+            b["posts"] += 1
+        if not p["doi"] or not (p["cited"] or openalex[p["doi"]]):
+            continue
+        citing = {}
+        for c in opencitations_citations(p["doi"]):
+            if (c.get("creation") or "").startswith(str(year)):
+                citing[c.get("citing")] = c.get("author_sc") == "yes"
+        n = max(len(citing), openalex[p["doi"]])
+        if n:
+            own = sum(citing.values())
+            b["citations"] += n
+            b["self_citations"] += own
+            b["cited"].append({"doi": p["doi"], "title": p["title"], "date": p["date"],
+                               "citations": n, "self_citations": own})
+    out = [b for b in blogs.values() if b["posts"] or b["citations"]]
+    for b in out:
+        b["cited"].sort(key=lambda i: (-i["citations"], i["title"]))
+        b["cited"] = b["cited"][:3]
+    out.sort(key=lambda b: (-b["posts"], -b["citations"], b["handle"]))
+    return {"blogs": out,
+            "posts_total": sum(b["posts"] for b in out),
+            "citations": sum(b["citations"] for b in out),
+            "self_citations": sum(b["self_citations"] for b in out)}
 
 
 # ---------------------------------------------------------------- open methods
@@ -1316,6 +1414,13 @@ def make_wrap(orcid, year):
     accounts, person = find_accounts(orcid, wd)
     log(f"[{orcid}] OpenAlex")
     works = openalex_works(orcid)
+    log(f"[{orcid}] Rogue Scholar")
+    try:
+        blogs = blogs_section(orcid, year, works)
+        blog_dois = rogue_scholar_dois(orcid)
+    except (requests.RequestException, ValueError) as e:
+        log(f"[{orcid}] Rogue Scholar could not be asked: {e}")
+        blogs, blog_dois = None, set()
     log(f"[{orcid}] Crossref and ORCID peer reviews")
     reviews = {"crossref": crossref_reviews(orcid, year), "orcid": orcid_reviews(orcid, year),
                "received": reviews_received(orcid, works, year)}
@@ -1361,7 +1466,7 @@ def make_wrap(orcid, year):
         "openalex": openalex_author(orcid),
         "generated": today(),
         "created": now(),
-        "articles": articles_section(works, year),
+        "articles": articles_section(works, year, blog_dois),
         "biohackrxiv": bhx,
         "reviews": reviews,
         "data": data,
@@ -1370,8 +1475,11 @@ def make_wrap(orcid, year):
         "methods": methods,
         "knowledge": knowledge,
         "social": social,
+        "blogs": blogs,
         "repositories": repositories,
     }
+    if blogs is None:   # the blog posts could not be left out of the articles
+        wrap["missing"] = ["openalex", "rogue-scholar"]
     merge_biohackrxiv(wrap)
     return wrap
 
@@ -1392,9 +1500,10 @@ def update_person(wrap):
 
 
 def update_openalex(wrap):
-    """OpenAlex: the author id, the articles section and the protocols of open methods."""
+    """OpenAlex: the author id, the articles section and the protocols of open
+    methods; Rogue Scholar for the blog posts, which are left out of the articles."""
     works = openalex_works(wrap["orcid"])
-    articles = articles_section(works, wrap["year"])
+    articles = articles_section(works, wrap["year"], rogue_scholar_dois(wrap["orcid"]))
     protocols = methods_section(works, [], wrap["year"])["protocols"]
     wrap["articles"] = articles
     wrap["openalex"] = openalex_author(wrap["orcid"])
@@ -1493,6 +1602,14 @@ def update_social(wrap):
     return True
 
 
+def update_rogue_scholar(wrap):
+    """Rogue Scholar: blog posts and the citations to them in the year
+    (OpenCitations, and OpenAlex for its yearly counts)."""
+    works = openalex_works(wrap["orcid"])
+    wrap["blogs"] = blogs_section(wrap["orcid"], wrap["year"], works)
+    return True
+
+
 PARTS = {
     "person": update_person,
     "openalex": update_openalex,
@@ -1506,6 +1623,7 @@ PARTS = {
     "wikimedia": update_wikimedia,
     "gbif": update_gbif,
     "social": update_social,
+    "rogue-scholar": update_rogue_scholar,
 }
 
 
@@ -1522,7 +1640,8 @@ SERVICES = {"api.openalex.org": "OpenAlex", "api.crossref.org": "Crossref", "pub
             "www.wikidata.org": "Wikidata", "commons.wikimedia.org": "Wikimedia Commons",
             "meta.wikimedia.org": "Wikimedia", "xtools.wmcloud.org": "XTools", "api.gbif.org": "GBIF",
             "public.api.bsky.app": "Bluesky", "api.opencitations.net": "OpenCitations",
-            "api.github.com": "GitHub", "gitlab.com": "GitLab", "codeberg.org": "Codeberg", "index.biohackrxiv.org": "BioHackrXiv"}
+            "api.github.com": "GitHub", "gitlab.com": "GitLab", "codeberg.org": "Codeberg", "index.biohackrxiv.org": "BioHackrXiv",
+            "rogue-scholar.org": "Rogue Scholar"}
 
 
 def describe_failure(e):

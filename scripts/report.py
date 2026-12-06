@@ -27,6 +27,7 @@ PARTS = {
     "wikimedia": "edits to Wikidata and Wikipedia, and uploads to Wikimedia Commons",
     "gbif": "biodiversity records on GBIF",
     "social": "posts on open social media",
+    "rogue-scholar": "blog posts archived by Rogue Scholar, and the citations to them",
 }
 
 

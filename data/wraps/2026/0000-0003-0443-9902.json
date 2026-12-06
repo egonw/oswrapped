@@ -98,7 +98,8 @@
         "license": "cc-by",
         "citations": 24
       }
-    ]
+    ],
+    "blog_posts_left_out": 0
   },
   "reviews": {
     "crossref": {
@@ -1061,5 +1062,21 @@
         "mirrors": []
       }
     ]
+  },
+  "blogs": {
+    "blogs": [
+      {
+        "platform": "Rogue Scholar",
+        "handle": "Adriano Rutz",
+        "url": "https://adafede.github.io",
+        "posts": 1,
+        "citations": 0,
+        "self_citations": 0,
+        "cited": []
+      }
+    ],
+    "posts_total": 1,
+    "citations": 0,
+    "self_citations": 0
   }
 }
