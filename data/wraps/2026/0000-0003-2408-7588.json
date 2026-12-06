@@ -466,5 +466,228 @@
       "self_citations": 0,
       "cited": []
     }
+  },
+  "repositories": {
+    "accounts": [
+      {
+        "forge": "github",
+        "user": "cmeesters",
+        "sources": [
+          "Wikidata",
+          "ORCID"
+        ]
+      }
+    ],
+    "repositories": 23,
+    "with_citation_cff": 2,
+    "list": [
+      {
+        "forge": "GitHub",
+        "name": "snakemake/snakemake-hpc-teaching-material",
+        "url": "https://github.com/snakemake/snakemake-hpc-teaching-material",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 166,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "Nanopublication/nanopub-py",
+        "url": "https://github.com/Nanopublication/nanopub-py",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 4,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "snakemake/snakemake-report-plugin-nanopub",
+        "url": "https://github.com/snakemake/snakemake-report-plugin-nanopub",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 169,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "snakemake/snakemake-executor-plugin-slurm",
+        "url": "https://github.com/snakemake/snakemake-executor-plugin-slurm",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 67,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "SaranjeetKaur/nanopub_101",
+        "url": "https://github.com/SaranjeetKaur/nanopub_101",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 54,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "snakemake/snakemake-nanopub-course",
+        "url": "https://github.com/snakemake/snakemake-nanopub-course",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 40,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "snakemake/mastodon-release-post-action",
+        "url": "https://github.com/snakemake/mastodon-release-post-action",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 26,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "snakemake/snakemake-executor-plugin-slurm-jobstep",
+        "url": "https://github.com/snakemake/snakemake-executor-plugin-slurm-jobstep",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 15,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "snakemake-workflows/rna-longseq-de-isoform",
+        "url": "https://github.com/snakemake-workflows/rna-longseq-de-isoform",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 12,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "snakemake/snakemake-infrastructure-profiles",
+        "url": "https://github.com/snakemake/snakemake-infrastructure-profiles",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 12,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "koesterlab/locosopa",
+        "url": "https://github.com/koesterlab/locosopa",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 7,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "snakemake/snakemake",
+        "url": "https://github.com/snakemake/snakemake",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 6,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "cmeesters/Snakemake-Fediwall",
+        "url": "https://github.com/cmeesters/Snakemake-Fediwall",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 5,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "cmeesters/rwikipathwayoverlay",
+        "url": "https://github.com/cmeesters/rwikipathwayoverlay",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 3,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "bioconda/bioconda-recipes",
+        "url": "https://github.com/bioconda/bioconda-recipes",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 2,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "snakemake/snakemake-report-plugin-rocrate",
+        "url": "https://github.com/snakemake/snakemake-report-plugin-rocrate",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 2,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "snakemake/snakemake-software-deployment-plugin-conda",
+        "url": "https://github.com/snakemake/snakemake-software-deployment-plugin-conda",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 2,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "cmeesters/nanopub-cito-creator",
+        "url": "https://github.com/cmeesters/nanopub-cito-creator",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 1,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "conda-forge/staged-recipes",
+        "url": "https://github.com/conda-forge/staged-recipes",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 1,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "snakemake/snakedeploy",
+        "url": "https://github.com/snakemake/snakedeploy",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 1,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "snakemake/snakemake-hackathon",
+        "url": "https://github.com/snakemake/snakemake-hackathon",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 1,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "snakemake/snakemake-interface-report-plugins",
+        "url": "https://github.com/snakemake/snakemake-interface-report-plugins",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 1,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "snakemake/snakemake-software-deployment-plugin-envmodules",
+        "url": "https://github.com/snakemake/snakemake-software-deployment-plugin-envmodules",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 1,
+        "mirrors": []
+      }
+    ]
   }
 }

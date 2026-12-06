@@ -563,5 +563,503 @@
       "self_citations": 0,
       "cited": []
     }
+  },
+  "repositories": {
+    "accounts": [
+      {
+        "forge": "github",
+        "user": "adafede",
+        "sources": [
+          "Wikidata",
+          "ORCID"
+        ]
+      },
+      {
+        "forge": "gitlab",
+        "user": "adafede",
+        "sources": [
+          "Wikidata"
+        ]
+      },
+      {
+        "forge": "codeberg",
+        "user": "adafede",
+        "sources": [
+          "Wikidata"
+        ]
+      }
+    ],
+    "repositories": 52,
+    "with_citation_cff": 20,
+    "list": [
+      {
+        "forge": "GitHub",
+        "name": "taxonomicallyinformedannotation/tima",
+        "url": "https://github.com/taxonomicallyinformedannotation/tima",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 1154,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "spectra-to-knowledge/SpectraToQueries",
+        "url": "https://github.com/spectra-to-knowledge/SpectraToQueries",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 276,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "Adafede/CentroidR",
+        "url": "https://github.com/Adafede/CentroidR",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 255,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "Adafede/sapid",
+        "url": "https://github.com/Adafede/sapid",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 245,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "Adafede/cascade",
+        "url": "https://github.com/Adafede/cascade",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 231,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "Adafede/SpectRalLibRaRies",
+        "url": "https://github.com/Adafede/SpectRalLibRaRies",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 214,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "Adafede/EthnoBotaPhyWR",
+        "url": "https://github.com/Adafede/EthnoBotaPhyWR",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 208,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "Adafede/mztab-m-rs",
+        "url": "https://github.com/Adafede/mztab-m-rs",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 170,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "Adafede/rusti-graben",
+        "url": "https://github.com/Adafede/rusti-graben",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 115,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "zamboni-lab/MultiMS2",
+        "url": "https://github.com/zamboni-lab/MultiMS2",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 45,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "Adafede/wd-curation-r",
+        "url": "https://github.com/Adafede/wd-curation-r",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 42,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "Adafede/sparql-examples",
+        "url": "https://github.com/Adafede/sparql-examples",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 37,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "mite-standard/mite_extras",
+        "url": "https://github.com/mite-standard/mite_extras",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 36,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "ontology-tools/chebin",
+        "url": "https://github.com/ontology-tools/chebin",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 32,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "matchms/matchms",
+        "url": "https://github.com/matchms/matchms",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 26,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "HUPO-PSI/mzTab-M",
+        "url": "https://github.com/HUPO-PSI/mzTab-M",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 8,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "iomega/spec2vec",
+        "url": "https://github.com/iomega/spec2vec",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 2,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "Adafede/wd-labels-to-iupac",
+        "url": "https://github.com/Adafede/wd-labels-to-iupac",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 1,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "mite-standard/mite_data",
+        "url": "https://github.com/mite-standard/mite_data",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 1,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "mite-standard/mite_schema",
+        "url": "https://github.com/mite-standard/mite_schema",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 1,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "Adafede/dioxus",
+        "url": "https://github.com/Adafede/dioxus",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 1571,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "Adafede/marimo",
+        "url": "https://github.com/Adafede/marimo",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 882,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "Adafede/adafede.github.io",
+        "url": "https://github.com/Adafede/adafede.github.io",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 489,
+        "mirrors": []
+      },
+      {
+        "forge": "Codeberg",
+        "name": "adafede/pages",
+        "url": "https://codeberg.org/adafede/pages",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 274,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "zamboni-lab/smartclass",
+        "url": "https://github.com/zamboni-lab/smartclass",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 118,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "Adafede/my-presentations",
+        "url": "https://github.com/Adafede/my-presentations",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 64,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "spectra-to-knowledge/miadb-visualization",
+        "url": "https://github.com/spectra-to-knowledge/miadb-visualization",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 60,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "Adafede/wd-np-up-to-date",
+        "url": "https://github.com/Adafede/wd-np-up-to-date",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 35,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "Adafede/my-queries",
+        "url": "https://github.com/Adafede/my-queries",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 25,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "Adafede/thesis-manuscript",
+        "url": "https://github.com/Adafede/thesis-manuscript",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 23,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "rformassspectrometry/MsCoreUtils",
+        "url": "https://github.com/rformassspectrometry/MsCoreUtils",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 23,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "zamboni-lab/lipidoracle-smiles",
+        "url": "https://github.com/zamboni-lab/lipidoracle-smiles",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 21,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "zamboni-lab/ion-type-analysis",
+        "url": "https://github.com/zamboni-lab/ion-type-analysis",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 19,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "Adafede/pre-commit-uv-pep723-upgrade",
+        "url": "https://github.com/Adafede/pre-commit-uv-pep723-upgrade",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 15,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "taxonomicallyinformedannotation/tima-example-files",
+        "url": "https://github.com/taxonomicallyinformedannotation/tima-example-files",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 14,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "Adafede/wd-taxon-names",
+        "url": "https://github.com/Adafede/wd-taxon-names",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 13,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "commons-research/ontology-weaver",
+        "url": "https://github.com/commons-research/ontology-weaver",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 10,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "sneumann/mzR",
+        "url": "https://github.com/sneumann/mzR",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 10,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "zamboni-lab/bop-dist",
+        "url": "https://github.com/zamboni-lab/bop-dist",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 10,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "flomehl/ET02_metabolomique_et_sante_humaine",
+        "url": "https://github.com/flomehl/ET02_metabolomique_et_sante_humaine",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 8,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "rformassspectrometry/RuSirius",
+        "url": "https://github.com/rformassspectrometry/RuSirius",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 8,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "taxonomicallyinformedannotation/tima-shinylive",
+        "url": "https://github.com/taxonomicallyinformedannotation/tima-shinylive",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 8,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "samwho/obsidian-wikidata-importer",
+        "url": "https://github.com/samwho/obsidian-wikidata-importer",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 5,
+        "mirrors": []
+      },
+      {
+        "forge": "Codeberg",
+        "name": "adafede/_cargo-index",
+        "url": "https://codeberg.org/adafede/_cargo-index",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 2,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "Adafede/adafede.r-universe.dev",
+        "url": "https://github.com/Adafede/adafede.r-universe.dev",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 2,
+        "mirrors": []
+      },
+      {
+        "forge": "Codeberg",
+        "name": "adafede/crapulopedia",
+        "url": "https://codeberg.org/adafede/crapulopedia",
+        "fork": true,
+        "citation_cff": false,
+        "contributions": 2,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "mzmine/mzmine",
+        "url": "https://github.com/mzmine/mzmine",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 2,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "Adafede/chemrof",
+        "url": "https://github.com/Adafede/chemrof",
+        "fork": true,
+        "citation_cff": false,
+        "contributions": 1,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "chemkg/chemrof",
+        "url": "https://github.com/chemkg/chemrof",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 1,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "earth-metabolome-initiative/smarts-evolution",
+        "url": "https://github.com/earth-metabolome-initiative/smarts-evolution",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 1,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "taxonomicallyinformedannotation/tima-isdb-neg",
+        "url": "https://github.com/taxonomicallyinformedannotation/tima-isdb-neg",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 1,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "taxonomicallyinformedannotation/tima-isdb-pos",
+        "url": "https://github.com/taxonomicallyinformedannotation/tima-isdb-pos",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 1,
+        "mirrors": []
+      }
+    ]
   }
 }

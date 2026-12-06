@@ -251,5 +251,11 @@
       "self_citations": 0,
       "cited": []
     }
+  },
+  "repositories": {
+    "accounts": [],
+    "repositories": 0,
+    "with_citation_cff": 0,
+    "list": []
   }
 }

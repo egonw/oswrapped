@@ -190,5 +190,181 @@
       "self_citations": 0,
       "cited": []
     }
+  },
+  "repositories": {
+    "accounts": [
+      {
+        "forge": "github",
+        "user": "larsgw",
+        "sources": [
+          "Wikidata",
+          "ORCID"
+        ]
+      },
+      {
+        "forge": "gitlab",
+        "user": "larsgw",
+        "sources": [
+          "Wikidata"
+        ]
+      }
+    ],
+    "repositories": 17,
+    "with_citation_cff": 2,
+    "list": [
+      {
+        "forge": "GitHub",
+        "name": "cdli-gh/framework-api-client",
+        "url": "https://github.com/cdli-gh/framework-api-client",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 2,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "Nanopublication/nanopub-py",
+        "url": "https://github.com/Nanopublication/nanopub-py",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 1,
+        "mirrors": []
+      },
+      {
+        "forge": "GitLab",
+        "name": "cdli/framework",
+        "url": "https://gitlab.com/cdli/framework",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 135,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "larsgw/biodiversity-matcher",
+        "url": "https://github.com/larsgw/biodiversity-matcher",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 17,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "larsgw/citation.js",
+        "url": "https://github.com/larsgw/citation.js",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 13,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "larsgw/sync-fetch",
+        "url": "https://github.com/larsgw/sync-fetch",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 11,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "larsgw/abbreviso-bundle",
+        "url": "https://github.com/larsgw/abbreviso-bundle",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 4,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "CatalogueOfLife/checklistbank",
+        "url": "https://github.com/CatalogueOfLife/checklistbank",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 2,
+        "mirrors": []
+      },
+      {
+        "forge": "GitLab",
+        "name": "cdli/cdli-docs",
+        "url": "https://gitlab.com/cdli/cdli-docs",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 2,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "egonw/oswrapped",
+        "url": "https://github.com/egonw/oswrapped",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 2,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "gbif/portal16",
+        "url": "https://github.com/gbif/portal16",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 2,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "larsgw/larsgw.github.io",
+        "url": "https://github.com/larsgw/larsgw.github.io",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 2,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "cdli-gh/jtf-signlist",
+        "url": "https://github.com/cdli-gh/jtf-signlist",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 1,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "digitalbazaar/jsonld.js",
+        "url": "https://github.com/digitalbazaar/jsonld.js",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 1,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "Micelio/gbif_parquet",
+        "url": "https://github.com/Micelio/gbif_parquet",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 1,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "ShareTraitProject/.github",
+        "url": "https://github.com/ShareTraitProject/.github",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 1,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "xemlock/php-latex",
+        "url": "https://github.com/xemlock/php-latex",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 1,
+        "mirrors": []
+      }
+    ]
   }
 }
