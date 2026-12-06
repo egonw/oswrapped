@@ -8,7 +8,7 @@
 
 {{- $a := or $w.articles dict -}}
 {{- $cc := $a.cc_by_journal_articles -}}{{- $pre := $a.preprints -}}
-{{- $out = $out | append (dict "text" (cond (eq $cc nil) "–" (lang.FormatNumber 0 (or $cc 0))) "label" "CC-BY journal articles"
+{{- $out = $out | append (dict "text" (cond (eq $cc nil) "–" (lang.FormatNumber 0 (or $cc 0))) "label" (cond (eq $cc 1) "CC-BY journal article" "CC-BY journal articles")
      "note" (printf "and %s %s" (cond (eq $pre nil) "–" (lang.FormatNumber 0 (or $pre 0))) (cond (eq $pre 1) "preprint" "preprints"))) -}}
 
 {{- $d := or $w.data dict -}}

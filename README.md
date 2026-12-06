@@ -24,8 +24,10 @@ Making wraps
 `FORCE=1` is given (or it lacks a part, see below), so the committed JSON is
 the record of that year.
 `scripts/preview.py` (run by the same make commands, or `make previews`) draws
-for each wrap a 1200×630 preview card with its key numbers in the night-sky
-style, `static/previews/<year>/<orcid>.svg`, and converts it to PNG with
+for each wrap a 1200×630 preview card in the night-sky style: the person's two
+highlights in large (as in the boxes on the front page) and the key numbers
+of the other four panels below them. It writes the card to
+`static/previews/<year>/<orcid>.svg` and converts it to PNG with
 `rsvg-convert` (Debian package `librsvg2-bin`), because social media do not
 show SVG. Cards are kept like wraps, unless `FORCE=1`.
 
