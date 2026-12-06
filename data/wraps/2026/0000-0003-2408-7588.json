@@ -1,0 +1,435 @@
+{
+  "orcid": "0000-0003-2408-7588",
+  "year": 2026,
+  "name": "Christian Meesters",
+  "wikidata": "Q130758826",
+  "generated": "2026-12-06",
+  "articles": {
+    "works_total": 7,
+    "journal_articles": 0,
+    "cc_by_journal_articles": 0,
+    "cc_by_list": [],
+    "oa_status": {},
+    "preprints": 0,
+    "preprint_list": [],
+    "citations_in_year": 880,
+    "most_cited_in_year": [
+      {
+        "title": "Sustainable data analysis with Snakemake",
+        "doi": "10.12688/f1000research.29032.3",
+        "openalex": "https://openalex.org/W3122109253",
+        "venue": "F1000Research",
+        "year": 2021,
+        "license": "cc-by",
+        "citations": 645
+      },
+      {
+        "title": "Estimating reliability: A comparison of Cronbach's α, McDonald's ωt and the greatest lower bound",
+        "doi": "10.1016/j.ssaho.2022.100368",
+        "openalex": "https://openalex.org/W4311221106",
+        "venue": "Social Sciences & Humanities Open",
+        "year": 2022,
+        "license": "cc-by-nc-nd",
+        "citations": 169
+      },
+      {
+        "title": "Genome-wide Association Study Identifies Genetic Variation in Neurocan as a Susceptibility Factor for Bipolar Disorder",
+        "doi": "10.1016/j.ajhg.2011.01.017",
+        "openalex": "https://openalex.org/W2058335733",
+        "venue": "The American Journal of Human Genetics",
+        "year": 2011,
+        "license": null,
+        "citations": 9
+      },
+      {
+        "title": "A chemical inhibitor of jasmonate signaling targets JAR1 in Arabidopsis thaliana",
+        "doi": "10.1038/nchembio.1591",
+        "openalex": "https://openalex.org/W1972444108",
+        "venue": "Nature Chemical Biology",
+        "year": 2014,
+        "license": null,
+        "citations": 9
+      },
+      {
+        "title": "Research data management for bioimaging: the 2021 NFDI4BIOIMAGE community survey",
+        "doi": "10.12688/f1000research.121714.2",
+        "openalex": "https://openalex.org/W4281717542",
+        "venue": "F1000Research",
+        "year": 2022,
+        "license": "cc-by",
+        "citations": 8
+      }
+    ]
+  },
+  "methods": {
+    "protocols": [],
+    "registrations": [],
+    "workflows": [],
+    "plans": []
+  },
+  "reviews": {
+    "orcid": {
+      "total_all_years": 0,
+      "in_year": 0
+    },
+    "crossref": {
+      "total_all_years": 0,
+      "in_year": []
+    },
+    "received": [],
+    "written": []
+  },
+  "data": {
+    "records_total": 7,
+    "types": {
+      "Text": 2,
+      "Software": 1,
+      "Presentation": 1,
+      "InteractiveResource": 1,
+      "Poster": 1,
+      "Dataset": 1
+    },
+    "datasets": 1,
+    "open_datasets": 1,
+    "software": 1,
+    "software_releases": 2,
+    "licenses": {
+      "cc-by-sa-4.0": 1,
+      "cc-by-4.0": 1
+    },
+    "sources": {
+      "Zenodo": 7
+    },
+    "list": [
+      {
+        "doi": "10.5281/zenodo.18801920",
+        "title": "Testing data set for a Snakemake differential and splicing isoform detection workflow based on ONT RNA-longseq data",
+        "type": "Dataset",
+        "publisher": "Zenodo",
+        "reviews_of": [],
+        "license": "cc-by-4.0",
+        "version": null,
+        "views": 53,
+        "downloads": 9,
+        "citations": 0,
+        "releases": 1,
+        "sources": [
+          "Zenodo"
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.17534901",
+        "title": "Teaching Reproducible Data Analysis for HPC Users -- The Snakemake Teaching Alliance",
+        "type": "Software",
+        "publisher": "Zenodo",
+        "reviews_of": [],
+        "license": "cc-by-sa-4.0",
+        "version": "v1.5.0",
+        "views": 49,
+        "downloads": 27,
+        "citations": 0,
+        "releases": 2,
+        "sources": [
+          "Zenodo"
+        ]
+      }
+    ]
+  },
+  "outreach": {
+    "presentations": 1,
+    "presentation_list": [
+      {
+        "doi": "10.5281/zenodo.21159947",
+        "title": "Software Provenance using the Nanopub Plugin for the Snakemake Workflow Management System",
+        "type": "Presentation",
+        "publisher": "Zenodo",
+        "reviews_of": [],
+        "license": "cc-by-4.0",
+        "version": null,
+        "views": 52,
+        "downloads": 24,
+        "citations": 0,
+        "releases": 1,
+        "sources": [
+          "Zenodo"
+        ]
+      }
+    ],
+    "posters": 1,
+    "poster_list": [
+      {
+        "doi": "10.5281/zenodo.18860611",
+        "title": "Reproducibility Practices in Scientific Computing: A Community Survey",
+        "type": "Poster",
+        "publisher": "Zenodo",
+        "reviews_of": [],
+        "license": "cc-by-4.0",
+        "version": null,
+        "views": 860,
+        "downloads": 239,
+        "citations": 0,
+        "releases": 1,
+        "sources": [
+          "Zenodo"
+        ]
+      }
+    ],
+    "nanopubs": {
+      "total": 81,
+      "types": {
+        "ActivatedViewDisplay": 9,
+        "ViewDisplay": 9,
+        "plansToAttend": 8,
+        "event participations": 7,
+        "Dataset": 7,
+        "comments": 6,
+        "Message": 4,
+        "assertion templates": 4,
+        "In-Person-Event": 3,
+        "OSCEvent": 3,
+        "grlc-query": 3,
+        "hasRead": 3,
+        "Statement": 2,
+        "SocialMediaPosting": 2,
+        "Collection": 2,
+        "event observations": 2,
+        "SoftwareSourceCode": 2,
+        "SIO_000284": 1,
+        "Question": 1,
+        "MaintainedResource": 1,
+        "Software": 1,
+        "Q604733": 1,
+        "ReadAction": 1,
+        "Q189756": 1,
+        "citations (CiTO)": 1,
+        "scholarly works": 1,
+        "FAIR-Training-Material": 1,
+        "approvesOf": 1,
+        "SpaceMemberRole": 1,
+        "hasRole": 1,
+        "Group": 1,
+        "Space": 1,
+        "image": 1
+      },
+      "latest": [
+        {
+          "uri": "https://w3id.org/np/RA8IW2lesZpdPBtwiLKtJl6YXwvITiwyUhGu1VZvqvE2Q",
+          "date": "2026-12-02",
+          "label": "Comment on: RAzIYq6_HY",
+          "types": [
+            "http://www.w3.org/2000/01/rdf-schema#comment"
+          ]
+        },
+        {
+          "uri": "https://w3id.org/np/RAEypFzLDa0xxTreIQaK-7bIJk6ccBZJ-AzxSTTDRTnlY",
+          "date": "2026-12-02",
+          "label": "There is no good alternative either.",
+          "types": [
+            "http://semanticscience.org/resource/SIO_000284",
+            "https://schema.org/Statement"
+          ]
+        },
+        {
+          "uri": "https://w3id.org/np/RAzU6Qa0dDtcdi0jDLuAsnXTe-bymdfgad4AwTbG80uyc",
+          "date": "2026-12-02",
+          "label": "yep, it's working",
+          "types": [
+            "https://schema.org/Statement"
+          ]
+        },
+        {
+          "uri": "https://w3id.org/np/RAwVYxfdf9Nd6MAysL9oysOdg4MnmGM7oS3j891rKVwJg",
+          "date": "2026-11-20",
+          "label": "How can we make a community (i.e. a scientific sub-domain, e.g. users of a certain method) adopt ...",
+          "types": [
+            "https://schema.org/Question"
+          ]
+        },
+        {
+          "uri": "https://w3id.org/np/RAvL--2gEqL7OH-7-V9Nvav5OnNi3yIUgED9QHGZQLzyI",
+          "date": "2026-11-02",
+          "label": "Snakemake Hackathon 2027",
+          "types": [
+            "https://w3id.org/fair/3pff/In-Person-Event",
+            "https://w3id.org/np/RApotRhDip5_Jc5gsSLvEf-wGuYkh5nhcadX_y4ni8Gc4/OSCEvent"
+          ]
+        },
+        {
+          "uri": "https://w3id.org/np/RA3ucsfFh5oL1X3JGtZbCe3C7sbsk4V5DtnKiaDOLjv-k",
+          "date": "2026-10-29",
+          "label": "Plan to attend: Nano Session #36",
+          "types": [
+            "https://w3id.org/kpxl/gen/terms/plansToAttend"
+          ]
+        },
+        {
+          "uri": "https://w3id.org/np/RAzz2e4AwNyTiChj3ILMsAGcBzlHAeoZ2l8M_F9WNCjxo",
+          "date": "2026-10-20",
+          "label": "Empowering Life Scientists: What HPC Support Should Look Like",
+          "types": [
+            "https://schema.org/SocialMediaPosting"
+          ]
+        },
+        {
+          "uri": "https://w3id.org/np/RAIUi74wbMoaSznucbl5YgMTVHP9igvI0oP0-RcGOVBzs",
+          "date": "2026-10-20",
+          "label": "The 2nd Snakemake Hackathon",
+          "types": [
+            "https://schema.org/SocialMediaPosting"
+          ]
+        },
+        {
+          "uri": "https://w3id.org/np/RA5d1_LOj8DCYWAH5v_UXtYI0CJrhCQBvN6QPqkp8chGY",
+          "date": "2026-09-08",
+          "label": "Comment on: RA4Tq346HF",
+          "types": [
+            "http://www.w3.org/2000/01/rdf-schema#comment"
+          ]
+        },
+        {
+          "uri": "https://w3id.org/np/RA5Hcl8TmQX-x_9Cq8tBsOLN7t3FENYHsEf4fyW6HA2P4",
+          "date": "2026-09-07",
+          "label": "Will not be able to attend - family business again. Yet, I really like to know, where the templat...",
+          "types": [
+            "http://schema.org/Message"
+          ]
+        },
+        {
+          "uri": "https://w3id.org/np/RAlY_3i_o_N3RxYyK768V2xqwkdVzg7HbGs1KZQKPL7ac",
+          "date": "2026-08-29",
+          "label": "Snakemake Workflow Catalog",
+          "types": [
+            "http://purl.org/dc/dcmitype/Collection",
+            "https://w3id.org/kpxl/gen/terms/MaintainedResource"
+          ]
+        },
+        {
+          "uri": "https://w3id.org/np/RAxZrXRoEWukf-htPfccpYWXl5cGZ0UPJCeyiliTX3Qcc",
+          "date": "2026-08-22",
+          "label": "Software: snakemake-report-plugin-nanopub",
+          "types": [
+            "http://purl.org/dc/dcmitype/Software"
+          ]
+        },
+        {
+          "uri": "https://w3id.org/np/RASupe59FA10izXlZT9lXo72q8o7I9qMGkWIKJayNIDBk",
+          "date": "2026-07-03",
+          "label": "Presentation: Software provenance with Snakemake",
+          "types": [
+            "http://www.wikidata.org/entity/Q604733"
+          ]
+        },
+        {
+          "uri": "https://w3id.org/np/RAsl3P0Rn_Mpj9k4zhTixr4AV9jRrZkNpUcbTbSnBTZ94",
+          "date": "2026-06-30",
+          "label": "Christian Meesters displays view: Past events view",
+          "types": [
+            "https://w3id.org/kpxl/gen/terms/ActivatedViewDisplay",
+            "https://w3id.org/kpxl/gen/terms/ViewDisplay"
+          ]
+        },
+        {
+          "uri": "https://w3id.org/np/RAm8KFHmfnHXr0vpu4lcj3W8D5bfoYcBAQTA72KiwGjlI",
+          "date": "2026-06-30",
+          "label": "Christian Meesters displays view: User posts view",
+          "types": [
+            "https://w3id.org/kpxl/gen/terms/ActivatedViewDisplay",
+            "https://w3id.org/kpxl/gen/terms/ViewDisplay"
+          ]
+        }
+      ]
+    }
+  },
+  "knowledge": {
+    "usernames": [],
+    "wikidata_edits": 0,
+    "wikidata_capped": false,
+    "wikipedia_edits": 0,
+    "wikipedias": [],
+    "commons": [],
+    "citations": {
+      "pages": [
+        {
+          "wiki": "en",
+          "title": "Neurocan",
+          "url": "https://en.wikipedia.org/wiki/Neurocan"
+        },
+        {
+          "wiki": "en",
+          "title": "Genomic library",
+          "url": "https://en.wikipedia.org/wiki/Genomic_library"
+        },
+        {
+          "wiki": "fr",
+          "title": "Banque génomique",
+          "url": "https://fr.wikipedia.org/wiki/Banque_g%C3%A9nomique"
+        }
+      ],
+      "works_searched": 43,
+      "wikipedias": [
+        "da",
+        "de",
+        "en",
+        "fr",
+        "pt"
+      ]
+    },
+    "commons_open": 0,
+    "gbif": {
+      "occurrences": 0,
+      "identifications": 0
+    }
+  },
+  "social": {
+    "accounts": [
+      {
+        "handle": "rupdecat@mastodon.m1234.de",
+        "url": "https://mastodon.m1234.de/@rupdecat",
+        "platform": "fediverse",
+        "followers": 94,
+        "posts": 207,
+        "replies": 100,
+        "boosts_made": 1027,
+        "favourites_received": 276,
+        "boosts_received": 39,
+        "top_post": {
+          "url": "https://mastodon.m1234.de/@rupdecat/117093534798508551",
+          "score": 23,
+          "favourites": 20,
+          "boosts": 3,
+          "date": "2026-08-14",
+          "text": "@ wonka      @ jensclasen      Ich möchte am liebsten durch die Lande fahren und unter jedes &quot;Nie wieder Grün!&quot; auf dem Acker ein &quot;Immer noch?&quot; hängen. Genauso groß.  Nur habe ich dafür weder Zeit noch Geld."
+        },
+        "sources": [
+          "Wikidata"
+        ]
+      },
+      {
+        "handle": "rupdecat@fediscience.org",
+        "url": "https://fediscience.org/@rupdecat",
+        "platform": "fediverse",
+        "followers": 829,
+        "posts": 728,
+        "replies": 520,
+        "boosts_made": 1099,
+        "favourites_received": 1297,
+        "boosts_received": 334,
+        "top_post": {
+          "url": "https://fediscience.org/@rupdecat/116403710623723374",
+          "score": 50,
+          "favourites": 35,
+          "boosts": 15,
+          "date": "2026-04-14",
+          "text": "During the  # OSR26UK   I had interesting discussions about  # bullying   in academics and that institutions often stay silent, protecting the bully rather than the victim(s).  Now, I learned that there is a word for it: “organizational betrayal”. And tons of research about the i"
+        },
+        "sources": [
+          "Wikidata",
+          "added by hand",
+          "ORCID"
+        ]
+      }
+    ],
+    "posts_total": 935,
+    "videos_total": 0
+  }
+}
