@@ -8,11 +8,13 @@ For each ORCID this writes two files:
 
 A wrap that already exists is left alone, unless --force is given.
 
-With --only, an existing wrap is updated instead: only the named parts are
-collected again, from their own source, and the rest of the wrap is kept as
-it is. Use it when one source failed, e.g. --only nanopubs. The codes are
-openalex, orcid, reviews, datacite-zenodo, nanopubs, wikimedia and social
-(several with commas); the README says which parts and sources each covers.
+With --only, only the named parts of the wrap are collected (again), each
+from its own source, and the rest of the wrap is kept as it is; the wrap is
+started if it does not exist yet. A part whose source fails is listed under
+"missing" in the wrap. The codes are person, openalex, orcid, reviews,
+datacite-zenodo, nanopubs, wikimedia and social (several with commas); the
+README says which parts and sources each covers. "make wrap" runs them one by
+one, so that one failing source does not lose the others.
 
 Usage:
   scripts/wrap.py [--year 2026] [--force] ORCID [ORCID ...]
@@ -940,6 +942,10 @@ def social_section(accounts, year):
 # ---------------------------------------------------------------- main
 
 
+def today():
+    return datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d")
+
+
 def person_name(person, wd, orcid):
     name = person.get("name") or {}
     given = ((name.get("given-names") or {}).get("value") or "").strip()
@@ -976,7 +982,7 @@ def make_wrap(orcid, year):
         "year": year,
         "name": person_name(person, wd, orcid),
         "wikidata": wd["item"],
-        "generated": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d"),
+        "generated": today(),
         "articles": articles_section(works, year),
         "reviews": reviews,
         "data": data,
@@ -992,6 +998,16 @@ def make_wrap(orcid, year):
 # source and asks only the sources those parts need (see the README). Each
 # function updates the wrap in place; it raises, or returns False, when a
 # source failed, and then the wrap is left as it was.
+def update_person(wrap):
+    """ORCID and Wikidata: the name and Wikidata item; also sets the date the wrap was made."""
+    wd = wikidata_person(wrap["orcid"])
+    person = orcid_person(wrap["orcid"])
+    wrap["name"] = person_name(person, wd, wrap["orcid"])
+    wrap["wikidata"] = wd["item"]
+    wrap["generated"] = today()
+    return True
+
+
 def update_openalex(wrap):
     """OpenAlex: the articles section and the protocols of open methods."""
     works = openalex_works(wrap["orcid"])
@@ -1061,6 +1077,7 @@ def update_social(wrap):
 
 
 PARTS = {
+    "person": update_person,
     "openalex": update_openalex,
     "orcid": update_orcid_reviews,
     "reviews": update_reviews,
@@ -1071,13 +1088,26 @@ PARTS = {
 }
 
 
-def update_wrap(orcid, data_file, parts):
-    """Collect only the given parts of an existing wrap again; True if all worked."""
-    if not data_file.exists():
-        log(f"[{orcid}] no wrap to update in {data_file.relative_to(ROOT)}")
-        return False
-    wrap = json.loads(data_file.read_text())
-    ok = True
+def write_page(orcid, year, name, page_file):
+    """The stub page that Hugo renders with the wrap's data."""
+    name = name.replace('"', '\\"')
+    page_file.parent.mkdir(parents=True, exist_ok=True)
+    page_file.write_text(f'---\ntitle: "{name}"\norcid: "{orcid}"\nyear: {year}\n---\n')
+
+
+def update_wrap(orcid, year, data_file, page_file, parts):
+    """Collect the given parts of a wrap (again); the wrap is started when it
+    does not exist yet. A part whose source fails is kept as it was and listed
+    under "missing" in the wrap. Returns True if all parts worked."""
+    if data_file.exists():
+        wrap = json.loads(data_file.read_text())
+    else:
+        # Started without the person's details: the part "person" adds them.
+        wrap = {"orcid": orcid, "year": year, "name": orcid, "wikidata": None,
+                "generated": today()}
+    # A new wrap lacks every part until it is collected, so that a run that
+    # stopped half-way leaves a list of what is still to do.
+    missing = set(wrap.get("missing") or ([] if data_file.exists() else PARTS))
     for part in parts:
         log(f"[{orcid}] {part}")
         try:
@@ -1085,12 +1115,20 @@ def update_wrap(orcid, data_file, parts):
         except (requests.RequestException, ValueError) as e:
             log(f"[{orcid}] {part}: {e}")
             done = False
-        if not done:
-            log(f"[{orcid}] {part} failed again, kept as it was")
-            ok = False
+        if done:
+            missing.discard(part)
+        else:
+            log(f"[{orcid}] {part} failed, kept as it was")
+            missing.add(part)
+    if missing:
+        wrap["missing"] = sorted(missing, key=list(PARTS).index)
+    else:
+        wrap.pop("missing", None)
+    data_file.parent.mkdir(parents=True, exist_ok=True)
     data_file.write_text(json.dumps(wrap, indent=2, ensure_ascii=False) + "\n")
+    write_page(orcid, year, wrap["name"], page_file)
     log(f"[{orcid}] updated {data_file.relative_to(ROOT)}")
-    return ok
+    return not (missing & set(parts))
 
 
 def read_orcids(path):
@@ -1109,7 +1147,7 @@ def main():
     ap.add_argument("--year", type=int, default=2026)
     ap.add_argument("--force", action="store_true", help="replace wraps that already exist")
     ap.add_argument("--only", metavar="PART[,PART]",
-                    help="in existing wraps, collect only these parts again: " + ", ".join(PARTS))
+                    help="collect only these parts of the wraps (again): " + ", ".join(PARTS))
     args = ap.parse_args()
     parts = [p.strip() for p in (args.only or "").split(",") if p.strip()]
     unknown = [p for p in parts if p not in PARTS]
@@ -1133,7 +1171,7 @@ def main():
         data_file = ROOT / "data" / "wraps" / str(args.year) / f"{orcid}.json"
         page_file = ROOT / "content" / "wraps" / str(args.year) / f"{orcid}.md"
         if parts:
-            if not update_wrap(orcid, data_file, parts):
+            if not update_wrap(orcid, args.year, data_file, page_file, parts):
                 failed += 1
             continue
         if data_file.exists() and not args.force:
@@ -1148,15 +1186,10 @@ def main():
             data_file.parent.mkdir(parents=True, exist_ok=True)
             data_file.write_text(json.dumps(wrap, indent=2, ensure_ascii=False) + "\n")
             log(f"[{orcid}] written {data_file.relative_to(ROOT)}")
-            name = wrap["name"].replace('"', '\\"')
-            page_file.parent.mkdir(parents=True, exist_ok=True)
-            page_file.write_text(f'---\ntitle: "{name}"\norcid: "{orcid}"\nyear: {args.year}\n---\n')
+            write_page(orcid, args.year, wrap["name"], page_file)
         if not page_file.exists():
             # Data was kept but the stub page is missing: recreate it from the data.
-            wrap = json.loads(data_file.read_text())
-            name = wrap["name"].replace('"', '\\"')
-            page_file.parent.mkdir(parents=True, exist_ok=True)
-            page_file.write_text(f'---\ntitle: "{name}"\norcid: "{orcid}"\nyear: {args.year}\n---\n')
+            write_page(orcid, args.year, json.loads(data_file.read_text())["name"], page_file)
     return 1 if failed else 0
 
 

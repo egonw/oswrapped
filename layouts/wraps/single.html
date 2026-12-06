@@ -2,7 +2,14 @@
 {{ $year := printf "%v" .Params.year }}
 {{ $w := index hugo.Data.wraps $year .Params.orcid }}
 {{ if not $w }}<p>No data for this wrap. Run <code>make wrap ORCID={{ .Params.orcid }}</code>.</p>{{ else }}
-{{ $a := $w.articles }}{{ $r := $w.reviews }}{{ $d := $w.data }}{{ $s := $w.social }}
+{{- /* A part of the wrap can be missing when its source could not be asked
+       ("missing" lists the codes of those sources): its numbers show as –. */ -}}
+{{ $a := or $w.articles dict }}{{ $r := or $w.reviews dict }}{{ $d := or $w.data dict }}{{ $s := or $w.social dict }}
+{{ $missing := or $w.missing slice }}
+{{ $sourceNames := dict "person" "ORCID and Wikidata (name)" "openalex" "OpenAlex" "orcid" "ORCID (peer review records)"
+     "reviews" "open peer review (Crossref and others)" "datacite-zenodo" "DataCite and Zenodo"
+     "nanopubs" "Nanopub Query" "wikimedia" "Wikimedia" "social" "social media" }}
+{{ $num := 0 }}
 {{- /* Accounts bridged with Bridgy Fed only mirror another account: not shown (older wraps may have them). */ -}}
 {{ $accounts := slice }}{{ range $s.accounts }}{{ if not .bridged }}{{ $accounts = $accounts | append . }}{{ end }}{{ end }}
 
@@ -13,31 +20,41 @@
     <a href="https://orcid.org/{{ $w.orcid }}">ORCID {{ $w.orcid }}</a>
     {{ with $w.wikidata }} · <a href="https://www.wikidata.org/wiki/{{ . }}">Wikidata {{ . }}</a>{{ end }}
   </p>
-  <p class="lede">In {{ $year }}, {{ $w.name }} had {{ $a.works_total }} works in OpenAlex, received {{ lang.FormatNumber 0 $a.citations_in_year }} citations, shared {{ $d.records_total }} research outputs through DataCite and Zenodo{{ with $w.outreach }}{{ with .nanopubs }}{{ with .total }}, published {{ . }} nanopublications{{ end }}{{ end }}{{ end }} and wrote {{ lang.FormatNumber 0 $s.posts_total }} posts on open platforms.</p>
+  {{ $bits := slice }}
+  {{ with $w.articles }}{{ $bits = $bits | append (printf "had %v works in OpenAlex, received %s citations" .works_total (lang.FormatNumber 0 .citations_in_year)) }}{{ end }}
+  {{ with $w.data }}{{ $bits = $bits | append (printf "shared %v research outputs through DataCite and Zenodo" .records_total) }}{{ end }}
+  {{ with $w.outreach }}{{ with .nanopubs }}{{ with .total }}{{ $bits = $bits | append (printf "published %v nanopublications" .) }}{{ end }}{{ end }}{{ end }}
+  {{ with $w.social }}{{ $bits = $bits | append (printf "wrote %s posts on open platforms" (lang.FormatNumber 0 .posts_total)) }}{{ end }}
+  {{ with $bits }}<p class="lede">In {{ $year }}, {{ $w.name }} {{ delimit . ", " " and " }}.</p>{{ end }}
+  {{ with $missing }}<p class="muted">Not all sources could be asked when this page was made, so some figures are missing (–):
+    {{ range $i, $m := . }}{{ if $i }}, {{ end }}{{ or (index $sourceNames $m) $m }}{{ end }}.</p>{{ end }}
 </section>
 
 <section class="block card articles" tabindex="0" role="button" aria-pressed="false" aria-label="Open access publishing: click to turn between the numbers and the details">
   <div class="face front">
-  <h2><span class="num">1</span> Open access publishing <span class="turn" aria-hidden="true">details ↻</span></h2>
+  <h2>{{ $num = add $num 1 }}<span class="num">{{ $num }}</span> Open access publishing <span class="turn" aria-hidden="true">details ↻</span></h2>
   <div class="stats">
-    {{ partial "stat.html" (dict "n" $a.cc_by_journal_articles "label" "CC-BY journal articles" "note" (printf "of %d articles in journals" (int $a.journal_articles))) }}
+    {{ partial "stat.html" (dict "n" $a.cc_by_journal_articles "label" "CC-BY journal articles" "note" (cond (ne $w.articles nil) (printf "of %d articles in journals" (int $a.journal_articles)) "articles in journals")) }}
     {{ $oaAll := 0 }}{{ $oaOpen := 0 }}
     {{ range $k, $v := $a.oa_status }}{{ $oaAll = add $oaAll $v }}{{ if not (in (slice "closed" "unknown") $k) }}{{ $oaOpen = add $oaOpen $v }}{{ end }}{{ end }}
-    <div class="stat"><span class="n">{{ if $oaAll }}{{ math.Round (mul 100 (div (float $oaOpen) $oaAll)) }}%{{ else }}–{{ end }}</span><span class="label">open access</span><span class="note">{{ $oaOpen }} of {{ $oaAll }} journal articles</span></div>
+    <div class="stat"><span class="n">{{ if $oaAll }}{{ math.Round (mul 100 (div (float $oaOpen) $oaAll)) }}%{{ else }}–{{ end }}</span><span class="label">open access</span><span class="note">{{ if $w.articles }}{{ $oaOpen }} of {{ $oaAll }} {{ end }}journal articles</span></div>
     {{ partial "stat.html" (dict "n" $a.preprints "label" "preprints") }}
     {{ partial "stat.html" (dict "n" $a.citations_in_year "label" (printf "citations in %s" $year) "note" "to all works, any year") }}
     {{ if isset $r "written" }}
     {{ partial "stat.html" (dict "n" (len $r.written) "label" (cond (eq (len $r.written) 1) "open review written" "open reviews written") "note" "Crossref, PREreview, Zenodo, DataCite, OpenAlex") }}
     {{ $nrec := 0 }}{{ range $r.received }}{{ $nrec = add $nrec (len .reviews) }}{{ end }}
     {{ partial "stat.html" (dict "n" (len $r.received) "label" (cond (eq (len $r.received) 1) "work with open reviews" "works with open reviews") "note" (printf "%d open %s received" $nrec (cond (eq $nrec 1) "review" "reviews"))) }}
-    {{ else }}
+    {{ else if $r.crossref }}
     {{ partial "stat.html" (dict "n" (len $r.crossref.in_year) "label" "open peer reviews" "note" (printf "with a DOI; %d in all years" (int $r.crossref.total_all_years))) }}
+    {{ else }}
+    {{ partial "stat.html" (dict "n" nil "label" "open reviews written") }}
+    {{ partial "stat.html" (dict "n" nil "label" "works with open reviews") }}
     {{ end }}
   </div>
 
   </div>
   <div class="face back" hidden>
-  <h2><span class="num">1</span> Open access publishing <span class="turn" aria-hidden="true">numbers ↻</span></h2>
+  <h2><span class="num">{{ $num }}</span> Open access publishing <span class="turn" aria-hidden="true">numbers ↻</span></h2>
 
   {{ with $a.oa_status }}
   <p>Open access status of the journal articles:
@@ -82,14 +99,16 @@
   <p>None of the works of {{ $year }} has open reviews linked at Crossref or on PREreview.</p>
   {{ end }}
   <p class="muted">Reviews written are open reviews with this ORCID: registered at Crossref (Peer Community In, F1000Research, Copernicus and others), published on Zenodo (PREreview and others) or at DataCite, or works of type peer review in OpenAlex; a review in more than one is counted once. Reviews received are open reviews of the works of {{ $year }}, linked to them at Crossref or written on PREreview.</p>
-  {{ else }}
+  {{ else if $r.crossref }}
   {{ with $r.crossref.in_year }}
   <ul class="works">{{ range . }}<li><a href="https://doi.org/{{ .doi }}">{{ .title | plainify }}</a> <span class="venue">{{ .publisher }}</span></li>{{ end }}</ul>
   {{ else }}
   <p>No open peer reviews with a DOI and this ORCID were registered at Crossref in {{ $year }}{{ if gt (int $r.crossref.total_all_years) 0 }} (there are {{ $r.crossref.total_all_years }} in earlier years){{ end }}.</p>
   {{ end }}
+  {{ else }}
+  <p>The open peer reviews could not be collected when this page was made.</p>
   {{ end }}
-  <p class="muted">The ORCID record lists {{ $r.orcid.in_year }} reviews completed in {{ $year }} ({{ $r.orcid.total_all_years }} in all years). Those are mostly confidential reviews, so they are not counted as open.</p>
+  {{ with $r.orcid }}<p class="muted">The ORCID record lists {{ .in_year }} reviews completed in {{ $year }} ({{ .total_all_years }} in all years). Those are mostly confidential reviews, so they are not counted as open.</p>{{ end }}
   <p class="muted">“Journal articles” are works of type article or review whose primary location is a journal. OpenAlex does not record whether a journal used peer review.</p>
 
   </div>
@@ -107,16 +126,16 @@
 {{ $shown := $openData | append $software }}
 <section class="block card data" tabindex="0" role="button" aria-pressed="false" aria-label="Open data and software: click to turn between the numbers and the details">
   <div class="face front">
-  <h2><span class="num">2</span> Open data and software <span class="turn" aria-hidden="true">details ↻</span></h2>
+  <h2>{{ $num = add $num 1 }}<span class="num">{{ $num }}</span> Open data and software <span class="turn" aria-hidden="true">details ↻</span></h2>
   <div class="stats">
-    {{ partial "stat.html" (dict "n" (len $openData) "label" "openly licensed datasets" "note" "CC0, CC BY, CC BY-SA, ODC, PDDL") }}
-    {{ partial "stat.html" (dict "n" (or $d.software_releases $d.software) "label" "software releases" "note" (printf "of %d software packages" (int $d.software))) }}
+    {{ partial "stat.html" (dict "n" (cond (ne $w.data nil) (len $openData) nil) "label" "openly licensed datasets" "note" "CC0, CC BY, CC BY-SA, ODC, PDDL") }}
+    {{ partial "stat.html" (dict "n" (or $d.software_releases $d.software) "label" "software releases" "note" (cond (ne $w.data nil) (printf "of %d software packages" (int $d.software)) "software packages")) }}
     {{ partial "stat.html" (dict "n" $d.records_total "label" "research outputs" "note" "DataCite and Zenodo, all types, versions merged") }}
   </div>
 
   </div>
   <div class="face back" hidden>
-  <h2><span class="num">2</span> Open data and software <span class="turn" aria-hidden="true">numbers ↻</span></h2>
+  <h2><span class="num">{{ $num }}</span> Open data and software <span class="turn" aria-hidden="true">numbers ↻</span></h2>
   {{ with $shown }}
   {{ $best := index (sort . "downloads" "desc") 0 }}
   {{ if or $best.downloads $best.views }}
@@ -138,7 +157,7 @@
   <ul class="works">{{ range . }}<li>{{ partial "output.html" . }}</li>{{ end }}</ul>
   {{ end }}
   {{ else }}
-  <p>No openly licensed datasets or software with this ORCID were registered at DataCite in {{ $year }}.</p>
+  <p>{{ if $w.data }}No openly licensed datasets or software with this ORCID were registered at DataCite in {{ $year }}.{{ else }}DataCite and Zenodo could not be asked when this page was made.{{ end }}</p>
   {{ end }}
   <p class="muted">Datasets and software come from DataCite and Zenodo, found by ORCID; a record in both is listed once. Datasets count when their licence is CC0, CC BY, CC BY-SA, an Open Data Commons licence, PDDL or Zenodo's “other (open)”; datasets without a licence or with an NC or ND licence are left out. Releases are the versions published in {{ $year }}; views and downloads are for all versions since the first was published.</p>
 
@@ -150,7 +169,7 @@
 {{ $np := .nanopubs }}
 <section class="block card outreach" tabindex="0" role="button" aria-pressed="false" aria-label="Presentations, posters and nanopublications: click to turn between the numbers and the details">
   <div class="face front">
-  <h2><span class="num">3</span> Presentations, posters and nanopublications <span class="turn" aria-hidden="true">details ↻</span></h2>
+  <h2>{{ $num = add $num 1 }}<span class="num">{{ $num }}</span> Presentations, posters and nanopublications <span class="turn" aria-hidden="true">details ↻</span></h2>
   <div class="stats">
     {{ partial "stat.html" (dict "n" .presentations "label" "presentation slide decks" "note" "on Zenodo") }}
     {{ partial "stat.html" (dict "n" .posters "label" "posters" "note" "on Zenodo") }}
@@ -158,7 +177,7 @@
   </div>
   </div>
   <div class="face back" hidden>
-  <h2><span class="num">3</span> Presentations, posters and nanopublications <span class="turn" aria-hidden="true">numbers ↻</span></h2>
+  <h2><span class="num">{{ $num }}</span> Presentations, posters and nanopublications <span class="turn" aria-hidden="true">numbers ↻</span></h2>
   {{ with .presentation_list }}
   <h3>Presentation slide decks</h3>
   <ul class="works">{{ range . }}<li>{{ partial "output.html" . }}</li>{{ end }}</ul>
@@ -167,7 +186,8 @@
   <h3>Posters</h3>
   <ul class="works">{{ range . }}<li>{{ partial "output.html" . }}</li>{{ end }}</ul>
   {{ end }}
-  {{ if not (or .presentation_list .poster_list) }}<p>No presentations or posters with this ORCID were published on Zenodo in {{ $year }}.</p>{{ end }}
+  {{ if not (isset . "presentations") }}<p>Zenodo could not be asked for presentations and posters when this page was made.</p>
+  {{ else if not (or .presentation_list .poster_list) }}<p>No presentations or posters with this ORCID were published on Zenodo in {{ $year }}.</p>{{ end }}
   <h3>Nanopublications</h3>
   {{ with $np }}
   {{ with .types }}
@@ -191,18 +211,20 @@
 {{ end }}
 
 {{ with $w.methods }}
+{{ $noDZ := not (isset . "registrations") }}{{ $noOA := not (isset . "protocols") }}
 <section class="block card methods" tabindex="0" role="button" aria-pressed="false" aria-label="Open methods: click to turn between the numbers and the details">
   <div class="face front">
-  <h2><span class="num">4</span> Open methods <span class="turn" aria-hidden="true">details ↻</span></h2>
+  <h2>{{ $num = add $num 1 }}<span class="num">{{ $num }}</span> Open methods <span class="turn" aria-hidden="true">details ↻</span></h2>
   <div class="stats">
-    {{ partial "stat.html" (dict "n" (len .registrations) "label" (cond (eq (len .registrations) 1) "preregistration" "preregistrations") "note" "and other study registrations") }}
-    {{ partial "stat.html" (dict "n" (len .protocols) "label" (cond (eq (len .protocols) 1) "protocol" "protocols") "note" "on protocols.io") }}
-    {{ partial "stat.html" (dict "n" (len .workflows) "label" (cond (eq (len .workflows) 1) "workflow" "workflows") "note" "and computational notebooks") }}
-    {{ partial "stat.html" (dict "n" (len .plans) "label" (cond (eq (len .plans) 1) "data management plan" "data management plans") "note" "published with a DOI") }}
+    {{ $nreg := len (or .registrations slice) }}{{ $nprot := len (or .protocols slice) }}{{ $nwf := len (or .workflows slice) }}{{ $nplan := len (or .plans slice) }}
+    {{ partial "stat.html" (dict "n" (cond $noDZ nil $nreg) "label" (cond (eq $nreg 1) "preregistration" "preregistrations") "note" "and other study registrations") }}
+    {{ partial "stat.html" (dict "n" (cond $noOA nil $nprot) "label" (cond (eq $nprot 1) "protocol" "protocols") "note" "on protocols.io") }}
+    {{ partial "stat.html" (dict "n" (cond $noDZ nil $nwf) "label" (cond (eq $nwf 1) "workflow" "workflows") "note" "and computational notebooks") }}
+    {{ partial "stat.html" (dict "n" (cond $noDZ nil $nplan) "label" (cond (eq $nplan 1) "data management plan" "data management plans") "note" "published with a DOI") }}
   </div>
   </div>
   <div class="face back" hidden>
-  <h2><span class="num">4</span> Open methods <span class="turn" aria-hidden="true">numbers ↻</span></h2>
+  <h2><span class="num">{{ $num }}</span> Open methods <span class="turn" aria-hidden="true">numbers ↻</span></h2>
   {{ with .registrations }}<h3>Preregistrations and study registrations</h3>
   <ul class="works">{{ range . }}<li>{{ partial "output.html" . }}</li>{{ end }}</ul>{{ end }}
   {{ with .protocols }}<h3>Protocols</h3>
@@ -211,7 +233,8 @@
   <ul class="works">{{ range . }}<li>{{ partial "output.html" . }}</li>{{ end }}</ul>{{ end }}
   {{ with .plans }}<h3>Data management plans</h3>
   <ul class="works">{{ range . }}<li>{{ partial "output.html" . }}</li>{{ end }}</ul>{{ end }}
-  {{ if not (or .registrations .protocols .workflows .plans) }}<p>No preregistrations, protocols, workflows or data management plans with this ORCID were published in {{ $year }}.</p>{{ end }}
+  {{ if or $noDZ $noOA }}<p>{{ cond $noDZ "DataCite and Zenodo" "OpenAlex" }} could not be asked when this page was made.</p>{{ end }}
+  {{ if not (or .registrations .protocols .workflows .plans $noDZ $noOA) }}<p>No preregistrations, protocols, workflows or data management plans with this ORCID were published in {{ $year }}.</p>{{ end }}
   <p class="muted">Preregistrations (for example on OSF Registries), workflows (for example on WorkflowHub), computational notebooks and data management plans are the records of those types at DataCite and Zenodo with this ORCID, published in {{ $year }}. Protocols are the works on protocols.io in OpenAlex; they are not counted as preprints.</p>
   </div>
 </section>
@@ -221,7 +244,7 @@
 {{ $k := . }}
 <section class="block card knowledge" tabindex="0" role="button" aria-pressed="false" aria-label="Open knowledge: click to turn between the numbers and the details">
   <div class="face front">
-  <h2><span class="num">5</span> Open knowledge <span class="turn" aria-hidden="true">details ↻</span></h2>
+  <h2>{{ $num = add $num 1 }}<span class="num">{{ $num }}</span> Open knowledge <span class="turn" aria-hidden="true">details ↻</span></h2>
   <div class="stats">
     <div class="stat"><span class="n">{{ if .wikidata_capped }}{{ div .wikidata_edits 1000 }}k+{{ else }}{{ lang.FormatNumber 0 .wikidata_edits }}{{ end }}</span><span class="label">Wikidata edits</span>{{ if .wikidata_capped }}<span class="note">counting stopped at {{ lang.FormatNumber 0 .wikidata_edits }}</span>{{ end }}</div>
     {{ partial "stat.html" (dict "n" .wikipedia_edits "label" "Wikipedia edits" "note" (printf "in %d %s" (len .wikipedias) (cond (eq (len .wikipedias) 1) "language" "languages"))) }}
@@ -230,7 +253,7 @@
   </div>
   </div>
   <div class="face back" hidden>
-  <h2><span class="num">5</span> Open knowledge <span class="turn" aria-hidden="true">numbers ↻</span></h2>
+  <h2><span class="num">{{ $num }}</span> Open knowledge <span class="turn" aria-hidden="true">numbers ↻</span></h2>
   {{ if not .usernames }}
   <p>The Wikidata item of this ORCID has no Wikimedia username, so edits and uploads could not be found. Add one to the item (property “Wikimedia username”, P4174) to see them here.</p>
   {{ else }}
@@ -268,7 +291,7 @@
 
 <section class="block card social" tabindex="0" role="button" aria-pressed="false" aria-label="Open social media: click to turn between the numbers and the details">
   <div class="face front">
-  <h2><span class="num">{{ add 4 (cond (ne $w.methods nil) 1 0) (cond (ne $w.knowledge nil) 1 0) }}</span> Open social media <span class="turn" aria-hidden="true">details ↻</span></h2>
+  <h2>{{ $num = add $num 1 }}<span class="num">{{ $num }}</span> Open social media <span class="turn" aria-hidden="true">details ↻</span></h2>
   {{ with $accounts }}
   <div class="stats">
     {{ partial "stat.html" (dict "n" $s.posts_total "label" "posts") }}
@@ -291,12 +314,12 @@
   {{ end }}
   </div>
   {{ else }}
-  <p>No accounts on open platforms were found.</p>
+  <p>{{ if $w.social }}No accounts on open platforms were found.{{ else }}The social media accounts could not be asked when this page was made.{{ end }}</p>
   {{ end }}
 
   </div>
   <div class="face back" hidden>
-  <h2><span class="num">{{ add 4 (cond (ne $w.methods nil) 1 0) (cond (ne $w.knowledge nil) 1 0) }}</span> Open social media <span class="turn" aria-hidden="true">numbers ↻</span></h2>
+  <h2><span class="num">{{ $num }}</span> Open social media <span class="turn" aria-hidden="true">numbers ↻</span></h2>
   {{ with $accounts }}
   <div class="accounts">
   {{ range . }}

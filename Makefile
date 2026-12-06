@@ -3,7 +3,11 @@
 #   make wraps                       make the missing wraps for every ORCID in ORCID.txt
 #   make wrap ORCID=0000-0000-0000-0000   make the wrap of one ORCID
 #   add FORCE=1 to replace wraps that already exist, YEAR=2025 for another year
-#   make wrap ORCID=... ONLY=nanopubs  collect only that part of an existing wrap again
+#   make wrap ORCID=... ONLY=nanopubs  collect only that part of the wrap (again)
+#
+# A wrap is collected source by source (SOURCES): when one fails, the others
+# are kept, and the failed ones are listed under "missing" in the wrap's JSON.
+# Running make wrap or make wraps again collects only what is missing.
 #   make previews                    make the missing preview cards for social media
 #   make sunspots                    update the sunspots of the day sky from NASA's SDO
 #   make serve / make build          preview / build the Hugo site
@@ -13,22 +17,46 @@ FORCE ?=
 ONLY ?=
 PYTHON ?= python3
 FORCE_FLAG = $(if $(filter 1 yes true,$(FORCE)),--force,)
+# The parts of a wrap, by source, in the order they are collected (see the README)
+SOURCES = person openalex orcid reviews datacite-zenodo nanopubs wikimedia social
+comma := ,
+DATA = data/wraps/$(YEAR)/$(ORCID).json
 
 .PHONY: wraps wrap previews sunspots scene serve build clean-cache
 
 wraps:
-	$(PYTHON) scripts/wrap.py --year $(YEAR) $(FORCE_FLAG) --file ORCID.txt
-	$(PYTHON) scripts/preview.py $(FORCE_FLAG)
+	@failed=; \
+	for o in $$(sed -e 's/#.*//' -e 's|https://orcid.org/||' ORCID.txt); do \
+	  $(MAKE) --no-print-directory wrap ORCID=$$o || failed="$$failed $$o"; \
+	done; \
+	$(PYTHON) scripts/preview.py; \
+	if [ -n "$$failed" ]; then echo "Not complete:$$failed"; exit 1; fi
 
+# Each source is a separate step: a failing one does not stop the others.
 wrap:
 	@test -n "$(ORCID)" || (echo "Usage: make wrap ORCID=0000-0000-0000-0000 [FORCE=1] [ONLY=nanopubs]"; exit 2)
-ifneq ($(ONLY),)
-	$(PYTHON) scripts/wrap.py --year $(YEAR) --only $(ONLY) $(ORCID)
-	$(PYTHON) scripts/preview.py --force $(ORCID)
-else
-	$(PYTHON) scripts/wrap.py --year $(YEAR) $(FORCE_FLAG) $(ORCID)
-	$(PYTHON) scripts/preview.py $(FORCE_FLAG) $(ORCID)
-endif
+	@echo "$(ORCID)" | grep -Eq '^[0-9]{4}-[0-9]{4}-[0-9]{4}-[0-9]{3}[0-9X]$$' || (echo "[$(ORCID)] not a valid ORCID"; exit 2)
+	@if [ -n "$(ONLY)" ]; then \
+	  parts="$(subst $(comma), ,$(ONLY))"; \
+	elif [ -e $(DATA) ] && [ -z "$(FORCE_FLAG)" ]; then \
+	  parts=$$($(PYTHON) -c 'import json, sys; print(" ".join(json.load(open(sys.argv[1])).get("missing") or []))' $(DATA)); \
+	  if [ -z "$$parts" ]; then \
+	    echo "[$(ORCID)] wrap for $(YEAR) exists, kept (use FORCE=1 to replace)"; \
+	    $(PYTHON) scripts/preview.py $(ORCID); exit 0; \
+	  fi; \
+	  echo "[$(ORCID)] wrap for $(YEAR) exists; collecting what is missing: $$parts"; \
+	else \
+	  parts="$(SOURCES)"; \
+	fi; \
+	failed=; \
+	for p in $$parts; do \
+	  $(PYTHON) scripts/wrap.py --year $(YEAR) --only $$p $(ORCID) || failed="$$failed $$p"; \
+	done; \
+	$(PYTHON) scripts/preview.py --force $(ORCID); \
+	if [ -n "$$failed" ]; then \
+	  echo "[$(ORCID)] failed:$$failed. The rest is kept; run the same make command again to retry."; \
+	  exit 1; \
+	fi
 
 # Preview cards (Open Graph images) that are missing; needs rsvg-convert (librsvg2-bin)
 previews:

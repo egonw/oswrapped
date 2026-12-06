@@ -14,28 +14,41 @@ Making wraps
     make wrap ORCID=0000-0001-7542-0286      # one ORCID
     make wraps FORCE=1                       # replace wraps that already exist
     make wraps YEAR=2025                     # another year (default 2026)
-    make wrap ORCID=0000-0001-7542-0286 ONLY=nanopubs   # collect one source again
+    make wrap ORCID=0000-0001-7542-0286 ONLY=nanopubs   # collect one source (again)
     make serve                               # preview at http://localhost:1313/oswrapped/
     make build                               # write the site to public/
 
 `scripts/wrap.py` (Python 3, `requests`) writes the figures to
 `data/wraps/<year>/<orcid>.json` and a stub page to
 `content/wraps/<year>/<orcid>.md`. A wrap that exists is never changed unless
-`FORCE=1` is given, so the committed JSON is the record of that year.
+`FORCE=1` is given (or it lacks a part, see below), so the committed JSON is
+the record of that year.
 `scripts/preview.py` (run by the same make commands, or `make previews`) draws
 for each wrap a 1200×630 preview card with its key numbers in the night-sky
 style, `static/previews/<year>/<orcid>.svg`, and converts it to PNG with
 `rsvg-convert` (Debian package `librsvg2-bin`), because social media do not
 show SVG. Cards are kept like wraps, unless `FORCE=1`.
 
-When one source failed while a wrap was made (the log says so, and the wrap
-then lacks those figures), that source can be asked again on its own with
-`ONLY=<code>` (`scripts/wrap.py --only <code>`; several codes with commas,
-e.g. `ONLY=nanopubs,social`). This updates the existing JSON in place: only
-the parts from that source are replaced, everything else (including the
-`generated` date) is kept, and the preview card is drawn again. If the source
-fails again, the wrap stays as it was. The codes are listed under
-[Sources](#sources).
+`make wrap` collects a wrap source by source, each a separate run of
+`scripts/wrap.py --only <code>` (the codes are listed under
+[Sources](#sources), and in `SOURCES` in the `Makefile`). The JSON is written
+after every source, so when one fails (a server is down, a rate limit), the
+others go on and what they collected is kept. A source that failed is listed
+under `"missing"` in the JSON, its figures show as – on the page, with a note
+that names it, and `make wrap` ends with an error that names it. Running
+`make wrap` or `make wraps` again then collects only what is missing; a wrap
+without missing parts is kept as before.
+
+`ONLY=<code>` collects just that source (again), also in a complete wrap;
+several codes go with commas, e.g. `ONLY=nanopubs,social`. Only the parts
+from that source are replaced and everything else is kept. If the source
+fails again, its parts stay as they were. The preview card is drawn again
+after every `make wrap` that collected something. With `FORCE=1` every
+source is collected again; a source that fails then keeps its earlier
+figures.
+
+`scripts/wrap.py ORCID` without `--only` still collects a whole wrap in one
+go, as before, but writes nothing when one of the main sources fails.
 
 Every wrap page has metadata for search engines and social media: a
 description with the key numbers, a canonical address, Open Graph and Twitter
@@ -66,12 +79,13 @@ Sources
 The site's About page (`content/about.md`) lists the same sources for visitors,
 with the API asked for each. Keep the two in step when a source is added.
 
-Codes for `ONLY=` / `--only`, with the parts of the wrap each replaces. Some
-parts combine sources, so a code may ask more than its own source; those are
-named too.
+The codes of the sources, for `ONLY=` and `--only`, in the order `make wrap`
+collects them, with the parts of the wrap each replaces. Some parts combine
+sources, so a code may ask more than its own source; those are named too.
 
 | Code | Replaces | Asks |
 |------|----------|------|
+| `person` | the name, the Wikidata item and the date the wrap was made (`name`, `wikidata`, `generated`) | ORCID, Wikidata |
 | `openalex` | open access publishing (`articles`), protocols (`methods.protocols`) | OpenAlex |
 | `orcid` | ORCID peer review records (`reviews.orcid`) | ORCID |
 | `reviews` | open peer review written and received (`reviews.crossref`, `.written`, `.received`) | Crossref, OpenAlex, DataCite, Zenodo |
@@ -80,9 +94,10 @@ named too.
 | `wikimedia` | open knowledge (`knowledge`) | Wikidata, Wikipedia, Wikimedia Commons, XTools, OpenAlex (the DOIs to search for) |
 | `social` | open social media (`social`) | Wikidata, ORCID, `accounts.txt`, Mastodon, PeerTube, Bluesky |
 
-The name, Wikidata item and the reviews that come from DataCite and Zenodo
-records are not updated by `datacite-zenodo`; use `reviews` for those, or
-`FORCE=1` for the whole wrap.
+The reviews that come from DataCite and Zenodo records are not updated by
+`datacite-zenodo`; use `reviews` for those. A wrap that `make wrap` starts
+lists every code as missing until that source has been collected, so a run
+that was stopped half-way is finished by the next one.
 
 * OpenAlex: works, CC-BY journal articles, preprints, open access status,
   citations received in the year (`counts_by_year`)
@@ -144,8 +159,12 @@ GitHub Action
 
 `.github/workflows/wrap.yml` runs on every push to `main`/`master` and by
 hand (Actions > "Make wraps and deploy" > Run workflow, with optional ORCID,
-force, year and "only": source codes, as `ONLY=` above, which need an ORCID). It runs `make wraps`, commits new wraps, builds the site and
-deploys it to GitHub Pages (Settings > Pages > Source = "GitHub Actions").
+force, year and "only": source codes, as `ONLY=` above, which need an ORCID).
+It runs `make wraps`, commits new wraps, builds the site and deploys it to
+GitHub Pages (Settings > Pages > Source = "GitHub Actions"). When a source
+fails, the step "Make wraps" is marked as failed, but the wraps are still
+committed and deployed with what was collected; the next run (any push, or
+Run workflow) collects what is missing.
 Set `baseURL` in `hugo.toml` if the site is not built by the workflow.
 
 License

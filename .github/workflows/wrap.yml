@@ -50,7 +50,10 @@ jobs:
       - run: pip install requests
       - name: Install rsvg-convert and fonts for the preview cards
         run: sudo apt-get update && sudo apt-get install -y --no-install-recommends librsvg2-bin fonts-noto-core
+      # A source that fails marks this step as failed, but what was collected
+      # is still committed and deployed; the next run collects what is missing.
       - name: Make wraps
+        continue-on-error: true
         run: |
           YEAR="${{ inputs.year || '2026' }}"
           FORCE="${{ inputs.force && '1' || '' }}"
