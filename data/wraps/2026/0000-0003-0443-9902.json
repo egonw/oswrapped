@@ -266,7 +266,149 @@
     "presentation_list": [],
     "posters": 0,
     "poster_list": [],
-    "nanopubs": null
+    "nanopubs": {
+      "total": 35,
+      "types": {
+        "ViewDisplay": 16,
+        "ActivatedViewDisplay": 15,
+        "event participations": 4,
+        "plansToAttend": 3,
+        "seeAlso": 3,
+        "image": 2,
+        "DeactivatedViewDisplay": 1,
+        "hasDefaultLicense": 1,
+        "P823": 1
+      },
+      "latest": [
+        {
+          "uri": "https://w3id.org/np/RAiIofVIVEa3ZsDE_yEEIELNB4gln7lILPXYa-IgvmVsY",
+          "date": "2026-04-14",
+          "label": "Adriano Rutz displays view: Papers for given author",
+          "types": [
+            "https://w3id.org/kpxl/gen/terms/ActivatedViewDisplay",
+            "https://w3id.org/kpxl/gen/terms/ViewDisplay"
+          ]
+        },
+        {
+          "uri": "https://w3id.org/np/RAVeXflXyYkKPWHTOQ9xranJLbyIykQ761TkLD3ddX_BI",
+          "date": "2026-04-14",
+          "label": "Adriano Rutz displays view: Introduction paragraph view",
+          "types": [
+            "https://w3id.org/kpxl/gen/terms/ActivatedViewDisplay",
+            "https://w3id.org/kpxl/gen/terms/ViewDisplay"
+          ]
+        },
+        {
+          "uri": "https://w3id.org/np/RAcLXVObChIbX2UckZF7XthH22kfQF-LI7m7KQI9K85NE",
+          "date": "2026-04-14",
+          "label": "Adriano Rutz displays view: View of co-authors of given user",
+          "types": [
+            "https://w3id.org/kpxl/gen/terms/ActivatedViewDisplay",
+            "https://w3id.org/kpxl/gen/terms/ViewDisplay"
+          ]
+        },
+        {
+          "uri": "https://w3id.org/np/RAjgFCz-dLjQwLT5fOMkUNKUEqAQoyP1qRyBZjxIT7op0",
+          "date": "2026-04-14",
+          "label": "Adriano Rutz displays view: User posts view",
+          "types": [
+            "https://w3id.org/kpxl/gen/terms/ActivatedViewDisplay",
+            "https://w3id.org/kpxl/gen/terms/ViewDisplay"
+          ]
+        },
+        {
+          "uri": "https://w3id.org/np/RACl2MfMiFe9BXy9UfdmC43O93MicupbEHViwaS3sqbCw",
+          "date": "2026-04-14",
+          "label": "Adriano Rutz displays view: Affiliations view",
+          "types": [
+            "https://w3id.org/kpxl/gen/terms/ActivatedViewDisplay",
+            "https://w3id.org/kpxl/gen/terms/ViewDisplay"
+          ]
+        },
+        {
+          "uri": "https://w3id.org/np/RAC1C7QSAz9BIWyNszBcOY7coKY8z2IPES8hRIoRvCtbM",
+          "date": "2026-04-14",
+          "label": "Adriano Rutz displays view: Presentations by speaker view",
+          "types": [
+            "https://w3id.org/kpxl/gen/terms/ActivatedViewDisplay",
+            "https://w3id.org/kpxl/gen/terms/ViewDisplay"
+          ]
+        },
+        {
+          "uri": "https://w3id.org/np/RA-4lfhcyHRjdZJPPRWQWeUvhRjath2Uu1_5Yrjw2P3Hc",
+          "date": "2026-04-14",
+          "label": "Adriano Rutz displays view: Past events view",
+          "types": [
+            "https://w3id.org/kpxl/gen/terms/ActivatedViewDisplay",
+            "https://w3id.org/kpxl/gen/terms/ViewDisplay"
+          ]
+        },
+        {
+          "uri": "https://w3id.org/np/RAZxx29J-bJ_7q8ie_FhXCDUXCI6qib5JNQ4yhrg1dny4",
+          "date": "2026-04-14",
+          "label": "approves of RA7GpmVl-m",
+          "types": []
+        },
+        {
+          "uri": "https://w3id.org/np/RA20Qx6CUvKrkFtiGHXVmeB8KwacAYLYZQ1P1z7qlR5Ck",
+          "date": "2026-04-14",
+          "label": "Adriano Rutz is participant in Nano Session #30",
+          "types": [
+            "http://www.wikidata.org/entity/P1344"
+          ]
+        },
+        {
+          "uri": "https://w3id.org/np/RAvtNGqrdYDaPFebXkcLz0OqE-lnWztUcc7h-Lc8s2fm8",
+          "date": "2026-04-14",
+          "label": "Plan to attend: Nano Session #30",
+          "types": [
+            "https://w3id.org/kpxl/gen/terms/plansToAttend"
+          ]
+        },
+        {
+          "uri": "https://w3id.org/np/RAuUG_Vi_AJbj99j8EbdJKgbVjUFEZG7SmUaFhQy-XNcI",
+          "date": "2026-03-17",
+          "label": "Adriano Rutz is participant in Nano Session #29",
+          "types": [
+            "http://www.wikidata.org/entity/P1344"
+          ]
+        },
+        {
+          "uri": "https://w3id.org/np/RAQTGfJnC4i-Lt242c13OTp_QI5qTtLu1N-FC8o_gF-mI",
+          "date": "2026-03-13",
+          "label": "Adriano Rutz displays view: View of received thanks",
+          "types": [
+            "https://w3id.org/kpxl/gen/terms/ActivatedViewDisplay",
+            "https://w3id.org/kpxl/gen/terms/ViewDisplay"
+          ]
+        },
+        {
+          "uri": "https://w3id.org/np/RAAzdFsaCG4FkWkrVL3o2RLgCz5JMSg-zAb8GeJxHXxV4",
+          "date": "2026-03-13",
+          "label": null,
+          "types": [
+            "http://www.w3.org/2000/01/rdf-schema#seeAlso"
+          ]
+        },
+        {
+          "uri": "https://w3id.org/np/RAnuBbWO70x1kGwOdwOnO-4hQhR8Yu-q1O1-M4U4GmdK0",
+          "date": "2026-03-13",
+          "label": null,
+          "types": [
+            "http://www.w3.org/2000/01/rdf-schema#seeAlso"
+          ]
+        },
+        {
+          "uri": "https://w3id.org/np/RAA-OVQjnBIWczgNUHiz3ks8RLLqskiy5nKWtBKKmj-HA",
+          "date": "2026-03-13",
+          "label": "Adriano Rutz displays view: show my latest nanopublications",
+          "types": [
+            "https://w3id.org/kpxl/gen/terms/ActivatedViewDisplay",
+            "https://w3id.org/kpxl/gen/terms/ViewDisplay"
+          ]
+        }
+      ]
+    }
   },
   "methods": {
     "registrations": [],
