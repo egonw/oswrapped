@@ -967,6 +967,12 @@ def today():
     return datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d")
 
 
+def now():
+    """The time a wrap is started, in UTC: "created", never changed afterwards
+    (the front page shows the latest wraps by it)."""
+    return datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+
+
 def person_name(person, wd, orcid):
     name = person.get("name") or {}
     given = ((name.get("given-names") or {}).get("value") or "").strip()
@@ -1010,6 +1016,7 @@ def make_wrap(orcid, year):
         "name": person_name(person, wd, orcid),
         "wikidata": wd["item"],
         "generated": today(),
+        "created": now(),
         "articles": articles_section(works, year),
         "reviews": reviews,
         "data": data,
@@ -1180,7 +1187,7 @@ def update_wrap(orcid, year, data_file, page_file, parts):
     else:
         # Started without the person's details: the part "person" adds them.
         wrap = {"orcid": orcid, "year": year, "name": orcid, "wikidata": None,
-                "generated": today()}
+                "generated": today(), "created": now()}
     # A new wrap lacks every part until it is collected, so that a run that
     # stopped half-way leaves a list of what is still to do.
     missing = set(wrap.get("missing") or ([] if data_file.exists() else PARTS))
@@ -1262,6 +1269,9 @@ def main():
                 log(f"[{orcid}] failed: {e}")
                 failed += 1
                 continue
+            if data_file.exists():
+                # Replaced with --force: it keeps the time it was first made.
+                wrap["created"] = json.loads(data_file.read_text()).get("created") or wrap["created"]
             data_file.parent.mkdir(parents=True, exist_ok=True)
             data_file.write_text(json.dumps(wrap, indent=2, ensure_ascii=False) + "\n")
             log(f"[{orcid}] written {data_file.relative_to(ROOT)}")

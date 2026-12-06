@@ -1,10 +1,11 @@
-{{- /* The six latest wraps (by the date they were made), in two rows of three, as boxes with the name,
+{{- /* The six latest wraps (by "created", the time the wrap was started; older
+       wraps without it by "generated", the date it was made), in two rows of three, as boxes with the name,
        the ORCID and two highlights, and a link to the page with all wraps
        (content/wraps/_index.md, layouts/wraps/list.html). */ -}}
 {{ $latest := slice }}
 {{ range where site.RegularPages "Section" "wraps" }}{{ $p := . }}
   {{ with index hugo.Data.wraps (printf "%v" .Params.year) .Params.orcid }}
-    {{ $latest = $latest | append (dict "page" $p "w" . "date" (printf "%s %v" (or .generated "") .year)) }}
+    {{ $latest = $latest | append (dict "page" $p "w" . "date" (or .created (printf "%sT00:00:00Z" (or .generated "")))) }}
   {{ end }}
 {{ end }}
 {{ with $latest }}
