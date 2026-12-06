@@ -567,11 +567,11 @@ def gbif_data(orcid, year):
     stats = {"occurrences": 0, "identifications": 0}
     # Occurrences
     params = {"recordedById": f"https://orcid.org/{orcid}", "year": f"{year}", "limit": "0"}
-    data = get_json(f"https://api.gbif.org/v1/occurrence/search", dict(params, format="json", formatversion=2))
+    data = get_json(f"https://api.gbif.org/v1/occurrence/search", params)
     stats["occurrences"] = data.get("count") or 0
     # Identifications
     params = {"identifiedById": f"https://orcid.org/{orcid}", "year": f"{year}", "limit": "0"}
-    data = get_json(f"https://api.gbif.org/v1/occurrence/search", dict(params, format="json", formatversion=2))
+    data = get_json(f"https://api.gbif.org/v1/occurrence/search", params)
     stats["identifications"] = data.get("count") or 0
     return stats
 
