@@ -1,0 +1,345 @@
+{
+  "orcid": "0000-0001-7824-7650",
+  "year": 2026,
+  "name": "Björn Brembs",
+  "wikidata": "Q879571",
+  "generated": "2026-12-06",
+  "missing": [
+    "reviews",
+    "datacite-zenodo"
+  ],
+  "articles": {
+    "works_total": 8,
+    "journal_articles": 1,
+    "cc_by_journal_articles": 0,
+    "cc_by_list": [],
+    "oa_status": {
+      "diamond": 1
+    },
+    "preprints": 1,
+    "preprint_list": [
+      {
+        "title": "The VIT^L Research Framework: How a new way of sharing research can make science easier to check and build on",
+        "doi": "10.62329/rdxj2446",
+        "openalex": "https://openalex.org/W7241969341",
+        "venue": null,
+        "year": 2026,
+        "license": "cc-by"
+      }
+    ],
+    "citations_in_year": 577,
+    "most_cited_in_year": [
+      {
+        "title": "Redefine statistical significance",
+        "doi": "10.1038/s41562-017-0189-z",
+        "openalex": "https://openalex.org/W2736848882",
+        "venue": "Nature Human Behaviour",
+        "year": 2017,
+        "license": null,
+        "citations": 297
+      },
+      {
+        "title": "Deep impact: unintended consequences of journal rank",
+        "doi": "10.3389/fnhum.2013.00291",
+        "openalex": "https://openalex.org/W2103948822",
+        "venue": "Frontiers in Human Neuroscience",
+        "year": 2013,
+        "license": "cc-by",
+        "citations": 39
+      },
+      {
+        "title": "Replacing academic journals",
+        "doi": "10.1098/rsos.230206",
+        "openalex": "https://openalex.org/W4384830769",
+        "venue": "Royal Society Open Science",
+        "year": 2023,
+        "license": "cc-by",
+        "citations": 24
+      },
+      {
+        "title": "Prestigious Science Journals Struggle to Reach Even Average Reliability",
+        "doi": "10.3389/fnhum.2018.00037",
+        "openalex": "https://openalex.org/W2794258166",
+        "venue": "Frontiers in Human Neuroscience",
+        "year": 2018,
+        "license": "cc-by",
+        "citations": 23
+      },
+      {
+        "title": "Current market rates for scholarly publishing services",
+        "doi": "10.12688/f1000research.27468.2",
+        "openalex": "https://openalex.org/W3120523561",
+        "venue": "F1000Research",
+        "year": 2021,
+        "license": "cc-by",
+        "citations": 23
+      }
+    ]
+  },
+  "methods": {
+    "protocols": []
+  },
+  "reviews": {
+    "orcid": {
+      "total_all_years": 131,
+      "in_year": 0
+    }
+  },
+  "outreach": {
+    "nanopubs": {
+      "total": 0,
+      "types": {},
+      "latest": []
+    }
+  },
+  "knowledge": {
+    "usernames": [],
+    "wikidata_edits": 0,
+    "wikidata_capped": false,
+    "wikipedia_edits": 0,
+    "wikipedias": [],
+    "commons": [],
+    "citations": {
+      "pages": [
+        {
+          "wiki": "de",
+          "title": "Björn Brembs",
+          "url": "https://de.wikipedia.org/wiki/Bj%C3%B6rn_Brembs"
+        },
+        {
+          "wiki": "de",
+          "title": "Impact Factor",
+          "url": "https://de.wikipedia.org/wiki/Impact_Factor"
+        },
+        {
+          "wiki": "de",
+          "title": "Mastodon (soziales Netzwerk)",
+          "url": "https://de.wikipedia.org/wiki/Mastodon_%28soziales_Netzwerk%29"
+        },
+        {
+          "wiki": "en",
+          "title": "SCImago Journal Rank",
+          "url": "https://en.wikipedia.org/wiki/SCImago_Journal_Rank"
+        },
+        {
+          "wiki": "en",
+          "title": "Mendeley",
+          "url": "https://en.wikipedia.org/wiki/Mendeley"
+        },
+        {
+          "wiki": "en",
+          "title": "Scopus",
+          "url": "https://en.wikipedia.org/wiki/Scopus"
+        },
+        {
+          "wiki": "en",
+          "title": "Journal ranking",
+          "url": "https://en.wikipedia.org/wiki/Journal_ranking"
+        },
+        {
+          "wiki": "en",
+          "title": "Impact factor",
+          "url": "https://en.wikipedia.org/wiki/Impact_factor"
+        },
+        {
+          "wiki": "en",
+          "title": "Web of Science",
+          "url": "https://en.wikipedia.org/wiki/Web_of_Science"
+        },
+        {
+          "wiki": "en",
+          "title": "Operant conditioning chamber",
+          "url": "https://en.wikipedia.org/wiki/Operant_conditioning_chamber"
+        },
+        {
+          "wiki": "en",
+          "title": "Science (journal)",
+          "url": "https://en.wikipedia.org/wiki/Science_%28journal%29"
+        },
+        {
+          "wiki": "en",
+          "title": "Google Scholar",
+          "url": "https://en.wikipedia.org/wiki/Google_Scholar"
+        },
+        {
+          "wiki": "en",
+          "title": "Grey literature",
+          "url": "https://en.wikipedia.org/wiki/Grey_literature"
+        },
+        {
+          "wiki": "en",
+          "title": "Citation impact",
+          "url": "https://en.wikipedia.org/wiki/Citation_impact"
+        },
+        {
+          "wiki": "en",
+          "title": "Rankings of academic publishers",
+          "url": "https://en.wikipedia.org/wiki/Rankings_of_academic_publishers"
+        },
+        {
+          "wiki": "en",
+          "title": "Statistical significance",
+          "url": "https://en.wikipedia.org/wiki/Statistical_significance"
+        },
+        {
+          "wiki": "en",
+          "title": "Academic journal",
+          "url": "https://en.wikipedia.org/wiki/Academic_journal"
+        },
+        {
+          "wiki": "en",
+          "title": "Nature (journal)",
+          "url": "https://en.wikipedia.org/wiki/Nature_%28journal%29"
+        },
+        {
+          "wiki": "en",
+          "title": "Citation",
+          "url": "https://en.wikipedia.org/wiki/Citation"
+        },
+        {
+          "wiki": "en",
+          "title": "P-value",
+          "url": "https://en.wikipedia.org/wiki/P-value"
+        },
+        {
+          "wiki": "en",
+          "title": "Bogdanov affair",
+          "url": "https://en.wikipedia.org/wiki/Bogdanov_affair"
+        },
+        {
+          "wiki": "en",
+          "title": "John Ioannidis",
+          "url": "https://en.wikipedia.org/wiki/John_Ioannidis"
+        },
+        {
+          "wiki": "en",
+          "title": "Elsevier",
+          "url": "https://en.wikipedia.org/wiki/Elsevier"
+        },
+        {
+          "wiki": "en",
+          "title": "Pain in invertebrates",
+          "url": "https://en.wikipedia.org/wiki/Pain_in_invertebrates"
+        },
+        {
+          "wiki": "en",
+          "title": "Replication crisis",
+          "url": "https://en.wikipedia.org/wiki/Replication_crisis"
+        },
+        {
+          "wiki": "en",
+          "title": "Peer Community in",
+          "url": "https://en.wikipedia.org/wiki/Peer_Community_in"
+        },
+        {
+          "wiki": "en",
+          "title": "Phototaxis",
+          "url": "https://en.wikipedia.org/wiki/Phototaxis"
+        },
+        {
+          "wiki": "en",
+          "title": "Economics of open science",
+          "url": "https://en.wikipedia.org/wiki/Economics_of_open_science"
+        },
+        {
+          "wiki": "en",
+          "title": "FOX proteins",
+          "url": "https://en.wikipedia.org/wiki/FOX_proteins"
+        },
+        {
+          "wiki": "en",
+          "title": "Drosophila melanogaster",
+          "url": "https://en.wikipedia.org/wiki/Drosophila_melanogaster"
+        },
+        {
+          "wiki": "en",
+          "title": "Jon Tennant",
+          "url": "https://en.wikipedia.org/wiki/Jon_Tennant"
+        },
+        {
+          "wiki": "en",
+          "title": "Open science",
+          "url": "https://en.wikipedia.org/wiki/Open_science"
+        },
+        {
+          "wiki": "en",
+          "title": "Open access",
+          "url": "https://en.wikipedia.org/wiki/Open_access"
+        },
+        {
+          "wiki": "en",
+          "title": "Scholarly peer review",
+          "url": "https://en.wikipedia.org/wiki/Scholarly_peer_review"
+        },
+        {
+          "wiki": "fr",
+          "title": "Économie de la science ouverte",
+          "url": "https://fr.wikipedia.org/wiki/%C3%89conomie_de_la_science_ouverte"
+        },
+        {
+          "wiki": "pt",
+          "title": "SCImago Journal Rank",
+          "url": "https://pt.wikipedia.org/wiki/SCImago_Journal_Rank"
+        },
+        {
+          "wiki": "pt",
+          "title": "Scopus (base de dados bibliográfica)",
+          "url": "https://pt.wikipedia.org/wiki/Scopus_%28base_de_dados_bibliogr%C3%A1fica%29"
+        },
+        {
+          "wiki": "pt",
+          "title": "Caixa de Skinner",
+          "url": "https://pt.wikipedia.org/wiki/Caixa_de_Skinner"
+        },
+        {
+          "wiki": "pt",
+          "title": "Nature",
+          "url": "https://pt.wikipedia.org/wiki/Nature"
+        },
+        {
+          "wiki": "pt",
+          "title": "Elsevier",
+          "url": "https://pt.wikipedia.org/wiki/Elsevier"
+        }
+      ],
+      "works_searched": 150,
+      "wikipedias": [
+        "da",
+        "de",
+        "en",
+        "fr",
+        "pt"
+      ]
+    },
+    "commons_open": 0
+  },
+  "social": {
+    "accounts": [
+      {
+        "handle": "brembs@mastodon.social",
+        "url": "https://mastodon.social/@brembs",
+        "platform": "fediverse",
+        "followers": 4456,
+        "posts": 730,
+        "replies": 500,
+        "boosts_made": 466,
+        "favourites_received": 2239,
+        "boosts_received": 1530,
+        "top_post": {
+          "url": "https://mastodon.social/@brembs/116849057395859759",
+          "score": 470,
+          "favourites": 233,
+          "boosts": 237,
+          "date": "2026-07-02",
+          "text": ""
+        },
+        "sources": [
+          "Wikidata",
+          "ORCID"
+        ]
+      }
+    ],
+    "posts_total": 730,
+    "videos_total": 0
+  }
+}
