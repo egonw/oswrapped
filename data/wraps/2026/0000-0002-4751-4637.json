@@ -6,10 +6,6 @@
   "openalex": "A5090914801",
   "generated": "2026-12-06",
   "created": "2026-12-06T10:49:46Z",
-  "missing": [
-    "reviews",
-    "datacite-zenodo"
-  ],
   "articles": {
     "works_total": 5,
     "journal_articles": 0,
@@ -68,40 +64,40 @@
     ]
   },
   "methods": {
-    "protocols": []
+    "protocols": [],
+    "registrations": [],
+    "workflows": [],
+    "plans": []
   },
   "reviews": {
     "orcid": {
       "total_all_years": 0,
       "in_year": 0
-    }
+    },
+    "crossref": {
+      "total_all_years": 0,
+      "in_year": []
+    },
+    "received": [],
+    "written": []
   },
   "outreach": {
     "nanopubs": {
       "total": 0,
       "types": {},
       "latest": []
-    }
+    },
+    "presentations": 0,
+    "presentation_list": [],
+    "posters": 0,
+    "poster_list": []
   },
   "knowledge": {
-    "usernames": [
-      "Lagewi"
-    ],
-    "wikidata_edits": 1007,
+    "usernames": [],
+    "wikidata_edits": 0,
     "wikidata_capped": false,
-    "wikipedia_edits": 8,
-    "wikipedias": [
-      {
-        "wiki": "en",
-        "host": "en.wikipedia.org",
-        "edits": 7
-      },
-      {
-        "wiki": "nl",
-        "host": "nl.wikipedia.org",
-        "edits": 1
-      }
-    ],
+    "wikipedia_edits": 0,
+    "wikipedias": [],
     "commons": [],
     "citations": {
       "pages": [
@@ -366,5 +362,16 @@
         "mirrors": []
       }
     ]
+  },
+  "data": {
+    "records_total": 0,
+    "types": {},
+    "datasets": 0,
+    "open_datasets": 0,
+    "software": 0,
+    "software_releases": 0,
+    "licenses": {},
+    "sources": {},
+    "list": []
   }
 }

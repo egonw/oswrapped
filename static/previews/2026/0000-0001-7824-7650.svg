@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="Open Science Wrapped 2026 of Björn Brembs: 40 Wikipedia pages cite their work; 730 posts on open social media; 0 CC-BY journal articles (and 1 preprint); 0 openly licensed datasets (and – software releases); 0 nanopublications (0 slide decks and 0 posters); 0 open methods (protocols, workflows, registrations)">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="Open Science Wrapped 2026 of Björn Brembs: 40 Wikipedia pages cite their work; 730 posts on open social media; 0 CC-BY journal articles (and 1 preprint); 1 openly licensed dataset (and 1 software release); 0 nanopublications (0 slide decks and 0 posters); 0 open methods (protocols, workflows, registrations)">
   <defs>
     <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0" stop-color="#02061a"/><stop offset=".55" stop-color="#0b1638"/><stop offset="1" stop-color="#1f3364"/>
@@ -27,9 +27,9 @@
   <text x="80" y="518" font-family="'Noto Sans', 'DejaVu Sans', 'Liberation Sans', Arial, sans-serif" font-size="16" font-weight="400" fill="#9eabc6" text-anchor="start">and 1 preprint</text>
   <rect x="334" y="398" width="258" height="136" rx="14" fill="#111c3a" fill-opacity=".9"/>
   <rect x="334" y="398" width="258" height="6" rx="3" fill="#47d39c"/>
-  <text x="354" y="460" font-family="'Noto Sans', 'DejaVu Sans', 'Liberation Sans', Arial, sans-serif" font-size="48" font-weight="800" fill="#47d39c" text-anchor="start">0</text>
-  <text x="354" y="492" font-family="'Noto Sans', 'DejaVu Sans', 'Liberation Sans', Arial, sans-serif" font-size="16" font-weight="600" fill="#e6ecf8" text-anchor="start">openly licensed datasets</text>
-  <text x="354" y="518" font-family="'Noto Sans', 'DejaVu Sans', 'Liberation Sans', Arial, sans-serif" font-size="16" font-weight="400" fill="#9eabc6" text-anchor="start">and – software releases</text>
+  <text x="354" y="460" font-family="'Noto Sans', 'DejaVu Sans', 'Liberation Sans', Arial, sans-serif" font-size="48" font-weight="800" fill="#47d39c" text-anchor="start">1</text>
+  <text x="354" y="492" font-family="'Noto Sans', 'DejaVu Sans', 'Liberation Sans', Arial, sans-serif" font-size="16" font-weight="600" fill="#e6ecf8" text-anchor="start">openly licensed dataset</text>
+  <text x="354" y="518" font-family="'Noto Sans', 'DejaVu Sans', 'Liberation Sans', Arial, sans-serif" font-size="16" font-weight="400" fill="#9eabc6" text-anchor="start">and 1 software release</text>
   <rect x="608" y="398" width="258" height="136" rx="14" fill="#111c3a" fill-opacity=".9"/>
   <rect x="608" y="398" width="258" height="6" rx="3" fill="#4fd3e6"/>
   <text x="628" y="460" font-family="'Noto Sans', 'DejaVu Sans', 'Liberation Sans', Arial, sans-serif" font-size="48" font-weight="800" fill="#4fd3e6" text-anchor="start">0</text>

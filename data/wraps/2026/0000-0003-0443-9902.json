@@ -51,7 +51,7 @@
         "license": "cc-by"
       }
     ],
-    "citations_in_year": 722,
+    "citations_in_year": 723,
     "most_cited_in_year": [
       {
         "title": "MIBiG 4.0: advancing biosynthetic gene cluster curation through global collaboration",
@@ -141,8 +141,8 @@
         "reviews_of": [],
         "license": "cc-by-4.0",
         "version": null,
-        "views": 34692,
-        "downloads": 23395,
+        "views": 34707,
+        "downloads": 23446,
         "citations": 0,
         "releases": 1,
         "sources": [
@@ -157,7 +157,7 @@
         "reviews_of": [],
         "license": "cc-by-4.0",
         "version": null,
-        "views": 2615,
+        "views": 2618,
         "downloads": 1100,
         "citations": 0,
         "releases": 1,
@@ -173,8 +173,8 @@
         "reviews_of": [],
         "license": "mit-license",
         "version": "v0.15.15",
-        "views": 11274,
-        "downloads": 3534,
+        "views": 11291,
+        "downloads": 3538,
         "citations": 0,
         "releases": 33,
         "sources": [
@@ -189,8 +189,8 @@
         "reviews_of": [],
         "license": "cc-zero",
         "version": "1.33",
-        "views": 4810,
-        "downloads": 1080,
+        "views": 4818,
+        "downloads": 1081,
         "citations": 0,
         "releases": 12,
         "sources": [
@@ -205,7 +205,7 @@
         "reviews_of": [],
         "license": "apache2.0",
         "version": "1.0.0",
-        "views": 15285,
+        "views": 15291,
         "downloads": 953,
         "citations": 0,
         "releases": 3,
@@ -221,8 +221,8 @@
         "reviews_of": [],
         "license": "agpl-3.0-or-later",
         "version": "2.13.0",
-        "views": 4117,
-        "downloads": 740,
+        "views": 4122,
+        "downloads": 741,
         "citations": 0,
         "releases": 1,
         "sources": [
@@ -237,7 +237,7 @@
         "reviews_of": [],
         "license": "mit-license",
         "version": "1.6.7",
-        "views": 2872,
+        "views": 2878,
         "downloads": 725,
         "citations": 0,
         "releases": 2,
@@ -508,10 +508,10 @@
         "url": "https://mastodon.online/@adafede",
         "platform": "fediverse",
         "followers": 171,
-        "posts": 5,
+        "posts": 6,
         "replies": 5,
         "boosts_made": 74,
-        "favourites_received": 6,
+        "favourites_received": 8,
         "boosts_received": 0,
         "top_post": {
           "url": "https://mastodon.online/@adafede/116691040043799989",
@@ -527,7 +527,7 @@
         ]
       }
     ],
-    "posts_total": 5,
+    "posts_total": 6,
     "videos_total": 0
   },
   "biohackrxiv": [],

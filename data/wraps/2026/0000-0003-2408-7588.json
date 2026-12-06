@@ -23,7 +23,7 @@
         "source": "BioHackrXiv"
       }
     ],
-    "citations_in_year": 880,
+    "citations_in_year": 884,
     "most_cited_in_year": [
       {
         "title": "Sustainable data analysis with Snakemake",
@@ -32,7 +32,7 @@
         "venue": "F1000Research",
         "year": 2021,
         "license": "cc-by",
-        "citations": 645
+        "citations": 648
       },
       {
         "title": "Estimating reliability: A comparison of Cronbach's α, McDonald's ωt and the greatest lower bound",
@@ -41,7 +41,7 @@
         "venue": "Social Sciences & Humanities Open",
         "year": 2022,
         "license": "cc-by-nc-nd",
-        "citations": 169
+        "citations": 170
       },
       {
         "title": "Genome-wide Association Study Identifies Genetic Variation in Neurocan as a Susceptibility Factor for Bipolar Disorder",
@@ -400,7 +400,7 @@
         "followers": 94,
         "posts": 207,
         "replies": 100,
-        "boosts_made": 1027,
+        "boosts_made": 1029,
         "favourites_received": 276,
         "boosts_received": 39,
         "top_post": {
@@ -420,11 +420,11 @@
         "url": "https://fediscience.org/@rupdecat",
         "platform": "fediverse",
         "followers": 829,
-        "posts": 728,
+        "posts": 729,
         "replies": 520,
         "boosts_made": 1099,
-        "favourites_received": 1297,
-        "boosts_received": 334,
+        "favourites_received": 1300,
+        "boosts_received": 335,
         "top_post": {
           "url": "https://fediscience.org/@rupdecat/116403710623723374",
           "score": 50,
@@ -440,7 +440,7 @@
         ]
       }
     ],
-    "posts_total": 935,
+    "posts_total": 936,
     "videos_total": 0
   },
   "biohackrxiv": [

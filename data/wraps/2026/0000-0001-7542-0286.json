@@ -4,7 +4,7 @@
   "name": "Egon Willighagen",
   "wikidata": "Q20895241",
   "openalex": "A5060194743",
-  "generated": "2026-12-05",
+  "generated": "2026-12-06",
   "created": "2026-12-05T18:19:51Z",
   "articles": {
     "works_total": 83,
@@ -1473,7 +1473,1359 @@
       ]
     }
   },
-  "missing": [
-    "repositories"
-  ]
+  "repositories": {
+    "accounts": [
+      {
+        "forge": "github",
+        "user": "egonw",
+        "sources": [
+          "Wikidata",
+          "ORCID"
+        ]
+      },
+      {
+        "forge": "codeberg",
+        "user": "egonw",
+        "sources": [
+          "Wikidata"
+        ]
+      },
+      {
+        "forge": "gitlab",
+        "user": "egonw",
+        "sources": [
+          "ORCID"
+        ]
+      }
+    ],
+    "repositories": 143,
+    "with_citation_cff": 44,
+    "list": [
+      {
+        "forge": "GitHub",
+        "name": "wikipathways/wikipathways-database",
+        "url": "https://github.com/wikipathways/wikipathways-database",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 340,
+        "mirrors": [
+          "https://codeberg.org/wikipathways/wikipathways-database"
+        ]
+      },
+      {
+        "forge": "GitHub",
+        "name": "egonw/bacting",
+        "url": "https://github.com/egonw/bacting",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 97,
+        "mirrors": [
+          "https://codeberg.org/egonw/bacting"
+        ]
+      },
+      {
+        "forge": "GitHub",
+        "name": "VHP4Safety/virtual-human-platform",
+        "url": "https://github.com/VHP4Safety/virtual-human-platform",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 88,
+        "mirrors": [
+          "https://codeberg.org/VHP4Safety/virtual-human-platform"
+        ]
+      },
+      {
+        "forge": "GitHub",
+        "name": "bridgedb/BridgeDb",
+        "url": "https://github.com/bridgedb/BridgeDb",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 81,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "wikipathways/wikipathways-data-release",
+        "url": "https://github.com/wikipathways/wikipathways-data-release",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 42,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "BlueObelisk/cmlxom",
+        "url": "https://github.com/BlueObelisk/cmlxom",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 36,
+        "mirrors": [
+          "https://codeberg.org/BlueObelisk/cmlxom"
+        ]
+      },
+      {
+        "forge": "GitHub",
+        "name": "cdk/cdk-scaffold",
+        "url": "https://github.com/cdk/cdk-scaffold",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 36,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "egonw/polymers",
+        "url": "https://github.com/egonw/polymers",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 33,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "BlueObelisk/euclid",
+        "url": "https://github.com/BlueObelisk/euclid",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 32,
+        "mirrors": [
+          "https://codeberg.org/BlueObelisk/euclid"
+        ]
+      },
+      {
+        "forge": "GitHub",
+        "name": "egonw/bacting-bioclipse",
+        "url": "https://github.com/egonw/bacting-bioclipse",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 31,
+        "mirrors": [
+          "https://codeberg.org/egonw/bacting-bioclipse"
+        ]
+      },
+      {
+        "forge": "GitHub",
+        "name": "cdk/cdk",
+        "url": "https://github.com/cdk/cdk",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 30,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "egonw/jqudt",
+        "url": "https://github.com/egonw/jqudt",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 26,
+        "mirrors": [
+          "https://codeberg.org/egonw/jqudt"
+        ]
+      },
+      {
+        "forge": "GitHub",
+        "name": "enanomapper/nanojava",
+        "url": "https://github.com/enanomapper/nanojava",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 25,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "egonw/ons-wikidata",
+        "url": "https://github.com/egonw/ons-wikidata",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 24,
+        "mirrors": [
+          "https://codeberg.org/egonw/ons-wikidata"
+        ]
+      },
+      {
+        "forge": "GitHub",
+        "name": "JChemPaint/jchempaint",
+        "url": "https://github.com/JChemPaint/jchempaint",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 21,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "TGX-UM/tgx-outputs",
+        "url": "https://github.com/TGX-UM/tgx-outputs",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 19,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "cdk/cdk-iordf",
+        "url": "https://github.com/cdk/cdk-iordf",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 18,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "egonw/org.pathvisio.io.rdf",
+        "url": "https://github.com/egonw/org.pathvisio.io.rdf",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 18,
+        "mirrors": [
+          "https://codeberg.org/egonw/org.pathvisio.io.rdf"
+        ]
+      },
+      {
+        "forge": "GitHub",
+        "name": "WDscholia/scholia",
+        "url": "https://github.com/WDscholia/scholia",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 13,
+        "mirrors": []
+      },
+      {
+        "forge": "Codeberg",
+        "name": "chemistry-development-kit/cdk-scaffold",
+        "url": "https://codeberg.org/chemistry-development-kit/cdk-scaffold",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 12,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "bridgedb/BridgeDbWebservice",
+        "url": "https://github.com/bridgedb/BridgeDbWebservice",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 11,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "wikipathways/fdp",
+        "url": "https://github.com/wikipathways/fdp",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 11,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "TGX-UM/bop-hub",
+        "url": "https://github.com/TGX-UM/bop-hub",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 7,
+        "mirrors": []
+      },
+      {
+        "forge": "Codeberg",
+        "name": "bridgedb/create-bridgedb-metabolites",
+        "url": "https://codeberg.org/bridgedb/create-bridgedb-metabolites",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 6,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "bridgedb/tiwid",
+        "url": "https://github.com/bridgedb/tiwid",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 6,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "wikipathways/SPARQLQueries",
+        "url": "https://github.com/wikipathways/SPARQLQueries",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 6,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "Beilstein-Institut/BChemXtract",
+        "url": "https://github.com/Beilstein-Institut/BChemXtract",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 5,
+        "mirrors": []
+      },
+      {
+        "forge": "Codeberg",
+        "name": "egonw/scholia",
+        "url": "https://codeberg.org/egonw/scholia",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 5,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "wikipathways/sparql-examples",
+        "url": "https://github.com/wikipathways/sparql-examples",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 5,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "BlueObelisk/oscar4",
+        "url": "https://github.com/BlueObelisk/oscar4",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 4,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "egonw/create-bridgedb-metabolites",
+        "url": "https://github.com/egonw/create-bridgedb-metabolites",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 4,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "egonw/nanojava",
+        "url": "https://github.com/egonw/nanojava",
+        "fork": true,
+        "citation_cff": true,
+        "contributions": 4,
+        "mirrors": [
+          "https://codeberg.org/egonw/nanojava"
+        ]
+      },
+      {
+        "forge": "Codeberg",
+        "name": "egonw/GPML2RDF",
+        "url": "https://codeberg.org/egonw/GPML2RDF",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 3,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "WDscholia/sparql-examples",
+        "url": "https://github.com/WDscholia/sparql-examples",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 3,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "wikipathways/GPML2RDF",
+        "url": "https://github.com/wikipathways/GPML2RDF",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 3,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "BlueObelisk/bodr",
+        "url": "https://github.com/BlueObelisk/bodr",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 2,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "bridgedb/create-bridgedb-genedb",
+        "url": "https://github.com/bridgedb/create-bridgedb-genedb",
+        "fork": true,
+        "citation_cff": true,
+        "contributions": 2,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "egonw/molinorg",
+        "url": "https://github.com/egonw/molinorg",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 2,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "FAIRplus/the-fair-cookbook",
+        "url": "https://github.com/FAIRplus/the-fair-cookbook",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 2,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "ad-freiburg/scholia",
+        "url": "https://github.com/ad-freiburg/scholia",
+        "fork": true,
+        "citation_cff": true,
+        "contributions": 1,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "BZdrazil/jcheminf-editorial-2026",
+        "url": "https://github.com/BZdrazil/jcheminf-editorial-2026",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 1,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "DataSciBurgoon/aop-ontology",
+        "url": "https://github.com/DataSciBurgoon/aop-ontology",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 1,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "enanomapper/ontologies",
+        "url": "https://github.com/enanomapper/ontologies",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 1,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "NFDI4Chem/nmrxiv",
+        "url": "https://github.com/NFDI4Chem/nmrxiv",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 1,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "egonw/blog2",
+        "url": "https://github.com/egonw/blog2",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 508,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "egonw/blog",
+        "url": "https://github.com/egonw/blog",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 417,
+        "mirrors": [
+          "https://codeberg.org/egonw/blog"
+        ]
+      },
+      {
+        "forge": "GitHub",
+        "name": "BlueObelisk/iupac-names",
+        "url": "https://github.com/BlueObelisk/iupac-names",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 231,
+        "mirrors": [
+          "https://codeberg.org/BlueObelisk/iupac-names"
+        ]
+      },
+      {
+        "forge": "GitHub",
+        "name": "biohackrxiv/bhxiv-index",
+        "url": "https://github.com/biohackrxiv/bhxiv-index",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 194,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "wikipathways/wikipathways-collection",
+        "url": "https://github.com/wikipathways/wikipathways-collection",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 119,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "wikipathways/wikipathways.github.io",
+        "url": "https://github.com/wikipathways/wikipathways.github.io",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 85,
+        "mirrors": []
+      },
+      {
+        "forge": "Codeberg",
+        "name": "egonw/wikipathways-collection",
+        "url": "https://codeberg.org/egonw/wikipathways-collection",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 69,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "egonw/oswrapped",
+        "url": "https://github.com/egonw/oswrapped",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 53,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "wikipathways/SARS-CoV-2-WikiPathways",
+        "url": "https://github.com/wikipathways/SARS-CoV-2-WikiPathways",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 52,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "TGX-UM/INTOXICOM_Workshop_4",
+        "url": "https://github.com/TGX-UM/INTOXICOM_Workshop_4",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 41,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "VHP4Safety/ui-casestudy-config",
+        "url": "https://github.com/VHP4Safety/ui-casestudy-config",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 33,
+        "mirrors": [
+          "https://codeberg.org/VHP4Safety/ui-casestudy-config"
+        ]
+      },
+      {
+        "forge": "GitHub",
+        "name": "VHP4Safety/cloud",
+        "url": "https://github.com/VHP4Safety/cloud",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 32,
+        "mirrors": [
+          "https://codeberg.org/VHP4Safety/cloud"
+        ]
+      },
+      {
+        "forge": "GitHub",
+        "name": "VHP4Safety/vhp-www",
+        "url": "https://github.com/VHP4Safety/vhp-www",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 31,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "bridgedb/datasources",
+        "url": "https://github.com/bridgedb/datasources",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 30,
+        "mirrors": [
+          "https://codeberg.org/bridgedb/datasources"
+        ]
+      },
+      {
+        "forge": "GitHub",
+        "name": "FAIR4ChemNL/training-material",
+        "url": "https://github.com/FAIR4ChemNL/training-material",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 26,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "wikipathways/wikipathways-news",
+        "url": "https://github.com/wikipathways/wikipathways-news",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 24,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "FAIR4ChemNL/chemrepos",
+        "url": "https://github.com/FAIR4ChemNL/chemrepos",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 23,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "HendrikBorgelt/Draft_for_IUPAC_CIAAW-Isotopic-Abundances-and-Atomic-Weights",
+        "url": "https://github.com/HendrikBorgelt/Draft_for_IUPAC_CIAAW-Isotopic-Abundances-and-Atomic-Weights",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 23,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "TGX-UM/INTOXICOM_Workshop_3",
+        "url": "https://github.com/TGX-UM/INTOXICOM_Workshop_3",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 19,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "TGX-UM/INTOXICOM_Workshop_2",
+        "url": "https://github.com/TGX-UM/INTOXICOM_Workshop_2",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 18,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "egonw/metabolomics-practical",
+        "url": "https://github.com/egonw/metabolomics-practical",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 16,
+        "mirrors": [
+          "https://codeberg.org/egonw/metabolomics-practical"
+        ]
+      },
+      {
+        "forge": "GitHub",
+        "name": "FAIR4ChemNL/fair4chemnl-lp",
+        "url": "https://github.com/FAIR4ChemNL/fair4chemnl-lp",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 15,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "biohackrxiv/bhxiv-metadata",
+        "url": "https://github.com/biohackrxiv/bhxiv-metadata",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 14,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "BlueObelisk/pybacting",
+        "url": "https://github.com/BlueObelisk/pybacting",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 14,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "Sara-Morsy/ExpoPortal",
+        "url": "https://github.com/Sara-Morsy/ExpoPortal",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 13,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "sec2pri/mapping_preprocessing",
+        "url": "https://github.com/sec2pri/mapping_preprocessing",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 13,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "TGX-UM/INTOXICOM_Workshop_5",
+        "url": "https://github.com/TGX-UM/INTOXICOM_Workshop_5",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 13,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "biohackrxiv/publication-template",
+        "url": "https://github.com/biohackrxiv/publication-template",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 12,
+        "mirrors": []
+      },
+      {
+        "forge": "Codeberg",
+        "name": "egonw/egonw-cv",
+        "url": "https://codeberg.org/egonw/egonw-cv",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 12,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "egonw/6ppd_transformations",
+        "url": "https://github.com/egonw/6ppd_transformations",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 10,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "egonw/fairify-recipies",
+        "url": "https://github.com/egonw/fairify-recipies",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 9,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "VHP4Safety/vhp4safety-docs",
+        "url": "https://github.com/VHP4Safety/vhp4safety-docs",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 8,
+        "mirrors": [
+          "https://codeberg.org/VHP4Safety/vhp4safety-docs"
+        ]
+      },
+      {
+        "forge": "GitHub",
+        "name": "wikipathways/WpVocabularies",
+        "url": "https://github.com/wikipathways/WpVocabularies",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 8,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "biohackrxiv/fediwall",
+        "url": "https://github.com/biohackrxiv/fediwall",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 7,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "egonw/egonw.github.com",
+        "url": "https://github.com/egonw/egonw.github.com",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 7,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "VHP4Safety/newwww-subdomain",
+        "url": "https://github.com/VHP4Safety/newwww-subdomain",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 7,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "bridgedb/docker",
+        "url": "https://github.com/bridgedb/docker",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 6,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "CyTargetLinker/cytargetlinker.github.io",
+        "url": "https://github.com/CyTargetLinker/cytargetlinker.github.io",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 6,
+        "mirrors": []
+      },
+      {
+        "forge": "Codeberg",
+        "name": "egonw/bacting-mcp-server",
+        "url": "https://codeberg.org/egonw/bacting-mcp-server",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 6,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "FAIR4ChemNL/fair4chemnl.github.io",
+        "url": "https://github.com/FAIR4ChemNL/fair4chemnl.github.io",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 6,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "BiGCAT-UM/PRA3006-SPARQL",
+        "url": "https://github.com/BiGCAT-UM/PRA3006-SPARQL",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 5,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "bridgedb/data",
+        "url": "https://github.com/bridgedb/data",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 5,
+        "mirrors": [
+          "https://codeberg.org/bridgedb/data"
+        ]
+      },
+      {
+        "forge": "GitHub",
+        "name": "egonw/80Ways",
+        "url": "https://github.com/egonw/80Ways",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 5,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "egonw/biohackeu26-project19",
+        "url": "https://github.com/egonw/biohackeu26-project19",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 5,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "egonw/pmc-iupac-names",
+        "url": "https://github.com/egonw/pmc-iupac-names",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 5,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "egonw/wikidata-chemistry",
+        "url": "https://github.com/egonw/wikidata-chemistry",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 5,
+        "mirrors": [
+          "https://codeberg.org/egonw/wikidata-chemistry"
+        ]
+      },
+      {
+        "forge": "GitHub",
+        "name": "elixir-metabolomics-community/2026-groningen-semantic-metabolomics-workshop",
+        "url": "https://github.com/elixir-metabolomics-community/2026-groningen-semantic-metabolomics-workshop",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 5,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "enanomapper/tutorials",
+        "url": "https://github.com/enanomapper/tutorials",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 5,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "oscmaastricht/osfl-fediwall",
+        "url": "https://github.com/oscmaastricht/osfl-fediwall",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 5,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "PathVisio/homology.mapper",
+        "url": "https://github.com/PathVisio/homology.mapper",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 5,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "pathway-lod/gpml-to-rdf",
+        "url": "https://github.com/pathway-lod/gpml-to-rdf",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 5,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "wikipathways/pathvisio-releases",
+        "url": "https://github.com/wikipathways/pathvisio-releases",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 5,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "wikipathways/sandbox-wp-db",
+        "url": "https://github.com/wikipathways/sandbox-wp-db",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 5,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "biohackrxiv/biohackrxiv.github.io",
+        "url": "https://github.com/biohackrxiv/biohackrxiv.github.io",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 4,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "egonw/wikimania2026-static",
+        "url": "https://github.com/egonw/wikimania2026-static",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 4,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "wikipathways/webservice",
+        "url": "https://github.com/wikipathways/webservice",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 4,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "biohackrxiv/bhxiv-gen-pdf",
+        "url": "https://github.com/biohackrxiv/bhxiv-gen-pdf",
+        "fork": true,
+        "citation_cff": false,
+        "contributions": 3,
+        "mirrors": []
+      },
+      {
+        "forge": "Codeberg",
+        "name": "egonw/pybacting",
+        "url": "https://codeberg.org/egonw/pybacting",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 3,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "SyNUM-lab/PinPath",
+        "url": "https://github.com/SyNUM-lab/PinPath",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 3,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "TGX-UM/.github",
+        "url": "https://github.com/TGX-UM/.github",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 3,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "wikipathways/classic",
+        "url": "https://github.com/wikipathways/classic",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 3,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "wikipathways/news-subdomain",
+        "url": "https://github.com/wikipathways/news-subdomain",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 3,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "wikipathways/sandbox-wp.gh.io",
+        "url": "https://github.com/wikipathways/sandbox-wp.gh.io",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 3,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "wikipathways/WikiPathwaysCurator",
+        "url": "https://github.com/wikipathways/WikiPathwaysCurator",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 3,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "aschetti/INOSC-starter-kit",
+        "url": "https://github.com/aschetti/INOSC-starter-kit",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 2,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "BlueObelisk/chemicaltagger",
+        "url": "https://github.com/BlueObelisk/chemicaltagger",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 2,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "bridgedb/bridgedb.github.io",
+        "url": "https://github.com/bridgedb/bridgedb.github.io",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 2,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "CyTargetLinker/cytargetlinker",
+        "url": "https://github.com/CyTargetLinker/cytargetlinker",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 2,
+        "mirrors": []
+      },
+      {
+        "forge": "Codeberg",
+        "name": "egonw/human.json",
+        "url": "https://codeberg.org/egonw/human.json",
+        "fork": true,
+        "citation_cff": false,
+        "contributions": 2,
+        "mirrors": []
+      },
+      {
+        "forge": "Codeberg",
+        "name": "egonw/pages",
+        "url": "https://codeberg.org/egonw/pages",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 2,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "egonw/QueryServiceDays2026",
+        "url": "https://github.com/egonw/QueryServiceDays2026",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 2,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "egonw/SWAT4HCLS26_hack6_scholia",
+        "url": "https://github.com/egonw/SWAT4HCLS26_hack6_scholia",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 2,
+        "mirrors": []
+      },
+      {
+        "forge": "Codeberg",
+        "name": "egonw/WikiPathwaysCurator",
+        "url": "https://codeberg.org/egonw/WikiPathwaysCurator",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 2,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "FAIR4ChemNL/.github",
+        "url": "https://github.com/FAIR4ChemNL/.github",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 2,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "Knowledge-Graph-Hub/kg-registry",
+        "url": "https://github.com/Knowledge-Graph-Hub/kg-registry",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 2,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "NanoCommons/tutorials",
+        "url": "https://github.com/NanoCommons/tutorials",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 2,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "nathanlesage/academics-on-mastodon",
+        "url": "https://github.com/nathanlesage/academics-on-mastodon",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 2,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "wikipathways/wikipathways-assets",
+        "url": "https://github.com/wikipathways/wikipathways-assets",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 2,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "arthurpsmith/author-disambiguator",
+        "url": "https://github.com/arthurpsmith/author-disambiguator",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 1,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "bio-tools/biotoolsRegistry",
+        "url": "https://github.com/bio-tools/biotoolsRegistry",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 1,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "citation-js/site",
+        "url": "https://github.com/citation-js/site",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 1,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "CyTargetLinker/linkset-automation",
+        "url": "https://github.com/CyTargetLinker/linkset-automation",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 1,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "dan2097/jna-inchi",
+        "url": "https://github.com/dan2097/jna-inchi",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 1,
+        "mirrors": []
+      },
+      {
+        "forge": "Codeberg",
+        "name": "egonw/bridgedb-ansible",
+        "url": "https://codeberg.org/egonw/bridgedb-ansible",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 1,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "egonw/specifications",
+        "url": "https://github.com/egonw/specifications",
+        "fork": true,
+        "citation_cff": false,
+        "contributions": 1,
+        "mirrors": []
+      },
+      {
+        "forge": "Codeberg",
+        "name": "egonw/wikipathways-citedin",
+        "url": "https://codeberg.org/egonw/wikipathways-citedin",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 1,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "fair-software/fair-software-recommendations",
+        "url": "https://github.com/fair-software/fair-software-recommendations",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 1,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "inutano/bhxiv-gen-pdf",
+        "url": "https://github.com/inutano/bhxiv-gen-pdf",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 1,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "JonathanMELIUS/BioMartScript",
+        "url": "https://github.com/JonathanMELIUS/BioMartScript",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 1,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "KarolisCremers/swatbh25-interactive-experience-for-data-owners",
+        "url": "https://github.com/KarolisCremers/swatbh25-interactive-experience-for-data-owners",
+        "fork": true,
+        "citation_cff": false,
+        "contributions": 1,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "marvinm2/sandbox-wp-db",
+        "url": "https://github.com/marvinm2/sandbox-wp-db",
+        "fork": true,
+        "citation_cff": false,
+        "contributions": 1,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "mhausenblas/5stardata.info",
+        "url": "https://github.com/mhausenblas/5stardata.info",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 1,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "openjournals/inara",
+        "url": "https://github.com/openjournals/inara",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 1,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "pgroth/pgroth.github.com",
+        "url": "https://github.com/pgroth/pgroth.github.com",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 1,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "PhilReedData/bhde-training-schema-report",
+        "url": "https://github.com/PhilReedData/bhde-training-schema-report",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 1,
+        "mirrors": []
+      },
+      {
+        "forge": "Codeberg",
+        "name": "robida/human.json",
+        "url": "https://codeberg.org/robida/human.json",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 1,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "SWAT4HCLS/SWAT4HCLS26_app",
+        "url": "https://github.com/SWAT4HCLS/SWAT4HCLS26_app",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 1,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "VHP4Safety/AOP-Suite",
+        "url": "https://github.com/VHP4Safety/AOP-Suite",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 1,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "xmetdb/xmetdb-server",
+        "url": "https://github.com/xmetdb/xmetdb-server",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 1,
+        "mirrors": []
+      }
+    ]
+  }
 }

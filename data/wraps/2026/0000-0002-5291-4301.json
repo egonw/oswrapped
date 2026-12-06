@@ -192,10 +192,10 @@
         "url": "https://chaos.social/@fuzzyleapfrog",
         "platform": "fediverse",
         "followers": 4805,
-        "posts": 2002,
-        "replies": 1561,
-        "boosts_made": 398,
-        "favourites_received": 21941,
+        "posts": 2001,
+        "replies": 1560,
+        "boosts_made": 399,
+        "favourites_received": 21940,
         "boosts_received": 5484,
         "top_post": {
           "url": "https://chaos.social/@fuzzyleapfrog/116501024312288726",
@@ -211,7 +211,7 @@
         ]
       }
     ],
-    "posts_total": 2002,
+    "posts_total": 2001,
     "videos_total": 0
   },
   "citations": {
@@ -233,5 +233,6 @@
     "repositories": 0,
     "with_citation_cff": 0,
     "list": []
-  }
+  },
+  "biohackrxiv": []
 }

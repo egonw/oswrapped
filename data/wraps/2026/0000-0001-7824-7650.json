@@ -6,10 +6,6 @@
   "openalex": "A5004432486",
   "generated": "2026-12-06",
   "created": "2026-12-06T11:06:59Z",
-  "missing": [
-    "reviews",
-    "datacite-zenodo"
-  ],
   "articles": {
     "works_total": 8,
     "journal_articles": 1,
@@ -38,7 +34,7 @@
         "venue": "Nature Human Behaviour",
         "year": 2017,
         "license": null,
-        "citations": 297
+        "citations": 296
       },
       {
         "title": "Deep impact: unintended consequences of journal rank",
@@ -79,20 +75,49 @@
     ]
   },
   "methods": {
-    "protocols": []
+    "protocols": [],
+    "registrations": [],
+    "workflows": [],
+    "plans": []
   },
   "reviews": {
     "orcid": {
       "total_all_years": 131,
       "in_year": 0
-    }
+    },
+    "crossref": {
+      "total_all_years": 2,
+      "in_year": []
+    },
+    "received": [
+      {
+        "doi": "10.7554/elife.112880.1",
+        "title": "Pain is so close to pleasure: the same dopamine neurons can mediate approach and avoidance in Drosophila",
+        "venue": null,
+        "reviews": [
+          "10.7554/eLife.112880.1.sa4",
+          "10.7554/eLife.112880.1.sa1",
+          "10.7554/eLife.112880.1.sa0",
+          "10.7554/eLife.112880.1.sa3",
+          "10.7554/eLife.112880.1.sa2"
+        ],
+        "sources": [
+          "Crossref"
+        ]
+      }
+    ],
+    "written": []
   },
   "outreach": {
     "nanopubs": {
       "total": 0,
       "types": {},
       "latest": []
-    }
+    },
+    "presentations": 0,
+    "presentation_list": [],
+    "posters": 0,
+    "poster_list": []
   },
   "knowledge": {
     "usernames": [],
@@ -325,7 +350,7 @@
         "handle": "brembs@mastodon.social",
         "url": "https://mastodon.social/@brembs",
         "platform": "fediverse",
-        "followers": 4456,
+        "followers": 4457,
         "posts": 730,
         "replies": 500,
         "boosts_made": 466,
@@ -341,6 +366,7 @@
         },
         "sources": [
           "Wikidata",
+          "added by hand",
           "ORCID"
         ]
       }
@@ -384,6 +410,58 @@
         "citation_cff": false,
         "contributions": 2,
         "mirrors": []
+      }
+    ]
+  },
+  "data": {
+    "records_total": 2,
+    "types": {
+      "Software": 1,
+      "Dataset": 1
+    },
+    "datasets": 1,
+    "open_datasets": 1,
+    "software": 1,
+    "software_releases": 1,
+    "licenses": {
+      "cc-zero": 1,
+      "cc-by-4.0": 1
+    },
+    "sources": {
+      "Zenodo": 2
+    },
+    "list": [
+      {
+        "doi": "10.5281/zenodo.21722326",
+        "title": "Pain is so close to pleasure: the same dopamine neurons can mediate approach and avoidance in Drosophila",
+        "type": "Dataset",
+        "publisher": "Zenodo",
+        "reviews_of": [],
+        "license": "cc-by-4.0",
+        "version": null,
+        "views": 74,
+        "downloads": 12,
+        "citations": 0,
+        "releases": 2,
+        "sources": [
+          "Zenodo"
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.24156788",
+        "title": "Scripts and code for optogenetics experiments with drosophila",
+        "type": "Software",
+        "publisher": "Zenodo",
+        "reviews_of": [],
+        "license": "cc-zero",
+        "version": null,
+        "views": 6,
+        "downloads": 2,
+        "citations": 0,
+        "releases": 1,
+        "sources": [
+          "Zenodo"
+        ]
       }
     ]
   }
