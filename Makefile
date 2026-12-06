@@ -3,12 +3,14 @@
 #   make wraps                       make the missing wraps for every ORCID in ORCID.txt
 #   make wrap ORCID=0000-0000-0000-0000   make the wrap of one ORCID
 #   add FORCE=1 to replace wraps that already exist, YEAR=2025 for another year
+#   make wrap ORCID=... ONLY=nanopubs  collect only that part of an existing wrap again
 #   make previews                    make the missing preview cards for social media
 #   make sunspots                    update the sunspots of the day sky from NASA's SDO
 #   make serve / make build          preview / build the Hugo site
 
 YEAR ?= 2026
 FORCE ?=
+ONLY ?=
 PYTHON ?= python3
 FORCE_FLAG = $(if $(filter 1 yes true,$(FORCE)),--force,)
 
@@ -19,9 +21,14 @@ wraps:
 	$(PYTHON) scripts/preview.py $(FORCE_FLAG)
 
 wrap:
-	@test -n "$(ORCID)" || (echo "Usage: make wrap ORCID=0000-0000-0000-0000 [FORCE=1]"; exit 2)
+	@test -n "$(ORCID)" || (echo "Usage: make wrap ORCID=0000-0000-0000-0000 [FORCE=1] [ONLY=nanopubs]"; exit 2)
+ifneq ($(ONLY),)
+	$(PYTHON) scripts/wrap.py --year $(YEAR) --only $(ONLY) $(ORCID)
+	$(PYTHON) scripts/preview.py --force $(ORCID)
+else
 	$(PYTHON) scripts/wrap.py --year $(YEAR) $(FORCE_FLAG) $(ORCID)
 	$(PYTHON) scripts/preview.py $(FORCE_FLAG) $(ORCID)
+endif
 
 # Preview cards (Open Graph images) that are missing; needs rsvg-convert (librsvg2-bin)
 previews:

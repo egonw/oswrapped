@@ -8,9 +8,16 @@ For each ORCID this writes two files:
 
 A wrap that already exists is left alone, unless --force is given.
 
+With --only, an existing wrap is updated instead: only the named parts are
+collected again, from their own source, and the rest of the wrap is kept as
+it is. Use it when one source failed, e.g. --only nanopubs. The codes are
+openalex, orcid, reviews, datacite-zenodo, nanopubs, wikimedia and social
+(several with commas); the README says which parts and sources each covers.
+
 Usage:
   scripts/wrap.py [--year 2026] [--force] ORCID [ORCID ...]
   scripts/wrap.py [--year 2026] [--force] --file ORCID.txt
+  scripts/wrap.py [--year 2026] --only nanopubs ORCID [ORCID ...]
 
 Environment variables (all optional):
   OPENALEX_KEY     OpenAlex API key, for a larger daily budget
@@ -663,14 +670,16 @@ def nanopubs(orcid, year):
             "latest": list(pubs.values())[:15]}
 
 
-def outreach_section(orcid, year, outputs):
+def outreach_section(orcid, year, outputs, with_nanopubs=True):
     """Section D: presentation slide decks and posters on Zenodo, and nanopubs."""
     zenodo = [i for i in outputs if "Zenodo" in i["sources"]]
     slides = sorted((i for i in zenodo if i["type"] == "Presentation"), key=lambda i: -i["downloads"])
     posters = sorted((i for i in zenodo if i["type"] == "Poster"), key=lambda i: -i["downloads"])
-    return {"presentations": len(slides), "presentation_list": slides,
-            "posters": len(posters), "poster_list": posters,
-            "nanopubs": nanopubs(orcid, year)}
+    out = {"presentations": len(slides), "presentation_list": slides,
+           "posters": len(posters), "poster_list": posters}
+    if with_nanopubs:
+        out["nanopubs"] = nanopubs(orcid, year)
+    return out
 
 
 # ---------------------------------------------------------------- accounts
@@ -978,6 +987,112 @@ def make_wrap(orcid, year):
     }
 
 
+# Parts of a wrap that can be collected again on their own with --only. Each
+# code names a source; it updates the parts of the wrap that come from that
+# source and asks only the sources those parts need (see the README). Each
+# function updates the wrap in place; it raises, or returns False, when a
+# source failed, and then the wrap is left as it was.
+def update_openalex(wrap):
+    """OpenAlex: the articles section and the protocols of open methods."""
+    works = openalex_works(wrap["orcid"])
+    articles = articles_section(works, wrap["year"])
+    protocols = methods_section(works, [], wrap["year"])["protocols"]
+    wrap["articles"] = articles
+    wrap.setdefault("methods", {})["protocols"] = protocols
+    return True
+
+
+def update_orcid_reviews(wrap):
+    """ORCID: the peer review records."""
+    wrap.setdefault("reviews", {})["orcid"] = orcid_reviews(wrap["orcid"], wrap["year"])
+    return True
+
+
+def update_reviews(wrap):
+    """Open peer review written and received: Crossref, plus the OpenAlex works,
+    the DataCite and Zenodo records and the PREreview reviews they need."""
+    orcid, year = wrap["orcid"], wrap["year"]
+    works = openalex_works(orcid)
+    crossref = crossref_reviews(orcid, year)
+    received = reviews_received(orcid, works, year)
+    _, outputs = datasets_section(orcid, year)
+    written = reviews_written(crossref, outputs, works, year)
+    wrap.setdefault("reviews", {}).update(crossref=crossref, received=received, written=written)
+    return True
+
+
+def update_datacite_zenodo(wrap):
+    """DataCite and Zenodo: open data and software, slide decks and posters, and
+    open methods other than protocols."""
+    orcid, year = wrap["orcid"], wrap["year"]
+    data, outputs = datasets_section(orcid, year)
+    outreach = outreach_section(orcid, year, outputs, with_nanopubs=False)
+    methods = {k: v for k, v in methods_section([], outputs, year).items() if k != "protocols"}
+    wrap["data"] = data
+    wrap.setdefault("outreach", {}).update(outreach)
+    wrap.setdefault("methods", {}).update(methods)
+    return True
+
+
+def update_nanopubs(wrap):
+    """Nanopub Query: the nanopublications."""
+    np = nanopubs(wrap["orcid"], wrap["year"])
+    if np is None:
+        return False
+    wrap.setdefault("outreach", {})["nanopubs"] = np
+    return True
+
+
+def update_wikimedia(wrap):
+    """Wikidata, Wikipedia and Wikimedia Commons: the open knowledge section; the
+    DOIs searched for in Wikipedia come from OpenAlex."""
+    wd = wikidata_person(wrap["orcid"])
+    works = openalex_works(wrap["orcid"])
+    wrap["knowledge"] = knowledge_section(wd, works, wrap["year"])
+    return True
+
+
+def update_social(wrap):
+    """Social media: the accounts (from Wikidata, ORCID and accounts.txt) and their posts."""
+    wd = wikidata_person(wrap["orcid"])
+    accounts, _ = find_accounts(wrap["orcid"], wd)
+    wrap["social"] = social_section(accounts, wrap["year"])
+    return True
+
+
+PARTS = {
+    "openalex": update_openalex,
+    "orcid": update_orcid_reviews,
+    "reviews": update_reviews,
+    "datacite-zenodo": update_datacite_zenodo,
+    "nanopubs": update_nanopubs,
+    "wikimedia": update_wikimedia,
+    "social": update_social,
+}
+
+
+def update_wrap(orcid, data_file, parts):
+    """Collect only the given parts of an existing wrap again; True if all worked."""
+    if not data_file.exists():
+        log(f"[{orcid}] no wrap to update in {data_file.relative_to(ROOT)}")
+        return False
+    wrap = json.loads(data_file.read_text())
+    ok = True
+    for part in parts:
+        log(f"[{orcid}] {part}")
+        try:
+            done = PARTS[part](wrap)
+        except (requests.RequestException, ValueError) as e:
+            log(f"[{orcid}] {part}: {e}")
+            done = False
+        if not done:
+            log(f"[{orcid}] {part} failed again, kept as it was")
+            ok = False
+    data_file.write_text(json.dumps(wrap, indent=2, ensure_ascii=False) + "\n")
+    log(f"[{orcid}] updated {data_file.relative_to(ROOT)}")
+    return ok
+
+
 def read_orcids(path):
     out = []
     for line in Path(path).read_text().splitlines():
@@ -993,7 +1108,15 @@ def main():
     ap.add_argument("--file", help="file with one ORCID per line")
     ap.add_argument("--year", type=int, default=2026)
     ap.add_argument("--force", action="store_true", help="replace wraps that already exist")
+    ap.add_argument("--only", metavar="PART[,PART]",
+                    help="in existing wraps, collect only these parts again: " + ", ".join(PARTS))
     args = ap.parse_args()
+    parts = [p.strip() for p in (args.only or "").split(",") if p.strip()]
+    unknown = [p for p in parts if p not in PARTS]
+    if unknown:
+        ap.error(f"unknown part(s) {', '.join(unknown)}; known: {', '.join(PARTS)}")
+    if args.only is not None and not parts:
+        ap.error("--only needs at least one part")
 
     orcids = list(args.orcids)
     if args.file:
@@ -1009,6 +1132,10 @@ def main():
             continue
         data_file = ROOT / "data" / "wraps" / str(args.year) / f"{orcid}.json"
         page_file = ROOT / "content" / "wraps" / str(args.year) / f"{orcid}.md"
+        if parts:
+            if not update_wrap(orcid, data_file, parts):
+                failed += 1
+            continue
         if data_file.exists() and not args.force:
             log(f"[{orcid}] wrap for {args.year} exists, kept (use --force to replace)")
         else:

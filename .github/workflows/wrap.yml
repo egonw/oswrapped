@@ -17,6 +17,10 @@ on:
         description: "Replace wraps that already exist"
         type: boolean
         default: false
+      only:
+        description: "Only collect these parts of an existing wrap again, e.g. nanopubs (needs an ORCID)"
+        required: false
+        default: ""
       year:
         description: "Year"
         required: false
@@ -51,7 +55,7 @@ jobs:
           YEAR="${{ inputs.year || '2026' }}"
           FORCE="${{ inputs.force && '1' || '' }}"
           if [ -n "${{ inputs.orcid }}" ]; then
-            make wrap ORCID="${{ inputs.orcid }}" YEAR="$YEAR" FORCE="$FORCE"
+            make wrap ORCID="${{ inputs.orcid }}" YEAR="$YEAR" FORCE="$FORCE" ONLY="${{ inputs.only }}"
           else
             make wraps YEAR="$YEAR" FORCE="$FORCE"
           fi

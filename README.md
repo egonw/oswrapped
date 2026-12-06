@@ -14,6 +14,7 @@ Making wraps
     make wrap ORCID=0000-0001-7542-0286      # one ORCID
     make wraps FORCE=1                       # replace wraps that already exist
     make wraps YEAR=2025                     # another year (default 2026)
+    make wrap ORCID=0000-0001-7542-0286 ONLY=nanopubs   # collect one source again
     make serve                               # preview at http://localhost:1313/oswrapped/
     make build                               # write the site to public/
 
@@ -26,6 +27,15 @@ for each wrap a 1200×630 preview card with its key numbers in the night-sky
 style, `static/previews/<year>/<orcid>.svg`, and converts it to PNG with
 `rsvg-convert` (Debian package `librsvg2-bin`), because social media do not
 show SVG. Cards are kept like wraps, unless `FORCE=1`.
+
+When one source failed while a wrap was made (the log says so, and the wrap
+then lacks those figures), that source can be asked again on its own with
+`ONLY=<code>` (`scripts/wrap.py --only <code>`; several codes with commas,
+e.g. `ONLY=nanopubs,social`). This updates the existing JSON in place: only
+the parts from that source are replaced, everything else (including the
+`generated` date) is kept, and the preview card is drawn again. If the source
+fails again, the wrap stays as it was. The codes are listed under
+[Sources](#sources).
 
 Every wrap page has metadata for search engines and social media: a
 description with the key numbers, a canonical address, Open Graph and Twitter
@@ -55,6 +65,24 @@ Sources
 
 The site's About page (`content/about.md`) lists the same sources for visitors,
 with the API asked for each. Keep the two in step when a source is added.
+
+Codes for `ONLY=` / `--only`, with the parts of the wrap each replaces. Some
+parts combine sources, so a code may ask more than its own source; those are
+named too.
+
+| Code | Replaces | Asks |
+|------|----------|------|
+| `openalex` | open access publishing (`articles`), protocols (`methods.protocols`) | OpenAlex |
+| `orcid` | ORCID peer review records (`reviews.orcid`) | ORCID |
+| `reviews` | open peer review written and received (`reviews.crossref`, `.written`, `.received`) | Crossref, OpenAlex, DataCite, Zenodo |
+| `datacite-zenodo` | open data and software (`data`), slide decks and posters (`outreach`), open methods but protocols (`methods`) | DataCite, Zenodo |
+| `nanopubs` | nanopublications (`outreach.nanopubs`) | Nanopub Query |
+| `wikimedia` | open knowledge (`knowledge`) | Wikidata, Wikipedia, Wikimedia Commons, XTools, OpenAlex (the DOIs to search for) |
+| `social` | open social media (`social`) | Wikidata, ORCID, `accounts.txt`, Mastodon, PeerTube, Bluesky |
+
+The name, Wikidata item and the reviews that come from DataCite and Zenodo
+records are not updated by `datacite-zenodo`; use `reviews` for those, or
+`FORCE=1` for the whole wrap.
 
 * OpenAlex: works, CC-BY journal articles, preprints, open access status,
   citations received in the year (`counts_by_year`)
@@ -116,7 +144,7 @@ GitHub Action
 
 `.github/workflows/wrap.yml` runs on every push to `main`/`master` and by
 hand (Actions > "Make wraps and deploy" > Run workflow, with optional ORCID,
-force and year). It runs `make wraps`, commits new wraps, builds the site and
+force, year and "only": source codes, as `ONLY=` above, which need an ORCID). It runs `make wraps`, commits new wraps, builds the site and
 deploys it to GitHub Pages (Settings > Pages > Source = "GitHub Actions").
 Set `baseURL` in `hugo.toml` if the site is not built by the workflow.
 
