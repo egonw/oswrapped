@@ -110,7 +110,9 @@ def post_json(url, payload, headers=None, cache=True):
         break
     resp.raise_for_status()
     data = resp.json()
-    if cache:
+    # GraphQL reports errors (a refused token, for example) in a 200 answer:
+    # those are not cached, so that the next run asks again.
+    if cache and not data.get("errors"):
         CACHE_DIR.mkdir(parents=True, exist_ok=True)
         path.write_text(json.dumps(data))
     return data
