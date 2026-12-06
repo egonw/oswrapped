@@ -1432,5 +1432,45 @@
       "license": "cc-by",
       "source": "BioHackrXiv"
     }
-  ]
+  ],
+  "citations": {
+    "data": {
+      "outputs": 99,
+      "citations": 3,
+      "self_citations": 0,
+      "cited": [
+        {
+          "doi": "10.5281/zenodo.24215047",
+          "title": "FAIR implementation ecosystem for toxicology",
+          "citations": 1,
+          "self_citations": 0
+        },
+        {
+          "doi": "10.5281/zenodo.21264952",
+          "title": "Gene Ontology Biological Process Annotations for Previously Unannotated Key Events in Organ-Specific Adverse Outcome Pathway Networks",
+          "citations": 1,
+          "self_citations": 0
+        },
+        {
+          "doi": "10.6084/m9.figshare.4141593",
+          "title": "NanoWiki (release 4)",
+          "citations": 1,
+          "self_citations": 0
+        }
+      ]
+    },
+    "software": {
+      "outputs": 18,
+      "citations": 1,
+      "self_citations": 0,
+      "cited": [
+        {
+          "doi": "10.5281/zenodo.17802424",
+          "title": "SnapQuery",
+          "citations": 1,
+          "self_citations": 0
+        }
+      ]
+    }
+  }
 }

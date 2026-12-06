@@ -530,5 +530,38 @@
     "posts_total": 5,
     "videos_total": 0
   },
-  "biohackrxiv": []
+  "biohackrxiv": [],
+  "citations": {
+    "data": {
+      "outputs": 11,
+      "citations": 9,
+      "self_citations": 0,
+      "cited": [
+        {
+          "doi": "10.5281/zenodo.5607185",
+          "title": "ISDB: In Silico Spectral Database (of Natural Products)",
+          "citations": 4,
+          "self_citations": 0
+        },
+        {
+          "doi": "10.5281/zenodo.5794106",
+          "title": "The LOTUS Initiative for Open Natural Products Research: frozen dataset union wikidata (with metadata)",
+          "citations": 4,
+          "self_citations": 0
+        },
+        {
+          "doi": "10.5281/zenodo.6378223",
+          "title": "The LOTUS Initiative for Open Natural Products Research: metadata",
+          "citations": 1,
+          "self_citations": 0
+        }
+      ]
+    },
+    "software": {
+      "outputs": 8,
+      "citations": 0,
+      "self_citations": 0,
+      "cited": []
+    }
+  }
 }

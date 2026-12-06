@@ -7,7 +7,7 @@
 {{ $a := or $w.articles dict }}{{ $r := or $w.reviews dict }}{{ $d := or $w.data dict }}{{ $s := or $w.social dict }}
 {{ $missing := or $w.missing slice }}
 {{ $sourceNames := dict "person" "ORCID and Wikidata (name)" "openalex" "OpenAlex" "orcid" "ORCID (peer review records)"
-     "reviews" "open peer review (Crossref and others)" "datacite-zenodo" "DataCite and Zenodo"
+     "reviews" "open peer review (Crossref and others)" "datacite-zenodo" "DataCite and Zenodo" "opencitations" "OpenCitations" "biohackrxiv" "BioHackrXiv index" "gbif" "GBIF"
      "nanopubs" "Nanopub Query" "wikimedia" "Wikimedia" "social" "social media" }}
 {{ $num := 0 }}
 {{- /* Accounts bridged with Bridgy Fed only mirror another account: not shown (older wraps may have them). */ -}}
@@ -124,44 +124,72 @@
   {{ if and (eq .type "Dataset") .license (findRE $openRE .license) }}{{ $openData = $openData | append . }}{{ end }}
   {{ if eq .type "Software" }}{{ $software = $software | append . }}{{ end }}
 {{ end }}
-{{ $shown := $openData | append $software }}
-<section class="block card data" tabindex="0" role="button" aria-pressed="false" aria-label="Open data and software: click to turn between the numbers and the details">
+{{ $cit := $w.citations }}
+{{- /* Citations in the year of the data or software of any year: "–" when OpenCitations could not be asked. */ -}}
+{{ $citD := cond (ne $cit nil) (index (or $cit dict) "data") nil }}
+{{ $citS := cond (ne $cit nil) (index (or $cit dict) "software") nil }}
+<section class="block card data" tabindex="0" role="button" aria-pressed="false" aria-label="Open data: click to turn between the numbers and the details">
   <div class="face front">
-  <h2>{{ $num = add $num 1 }}<span class="num">{{ $num }}</span> Open data and software <span class="turn" aria-hidden="true">details ↻</span></h2>
+  <h2>{{ $num = add $num 1 }}<span class="num">{{ $num }}</span> Open data <span class="turn" aria-hidden="true">details ↻</span></h2>
   <div class="stats">
     {{ partial "stat.html" (dict "n" (cond (ne $w.data nil) (len $openData) nil) "label" "openly licensed datasets" "note" "CC0, CC BY, CC BY-SA, ODC, PDDL") }}
-    {{ partial "stat.html" (dict "n" (or $d.software_releases $d.software) "label" "software releases" "note" (cond (ne $w.data nil) (printf "of %d software packages" (int $d.software)) "software packages")) }}
+    {{ partial "stat.html" (dict "n" (cond (ne $citD nil) (index (or $citD dict) "citations") nil) "label" (printf "citations of their data in %s" $year) "note" (cond (ne $citD nil) (printf "to %d datasets of any year" (int (index (or $citD dict) "outputs"))) "datasets of any year")) }}
     {{ partial "stat.html" (dict "n" $d.records_total "label" "research outputs" "note" "DataCite and Zenodo, all types, versions merged") }}
   </div>
-
   </div>
   <div class="face back" hidden>
-  <h2><span class="num">{{ $num }}</span> Open data and software <span class="turn" aria-hidden="true">numbers ↻</span></h2>
-  {{ with $shown }}
+  <h2><span class="num">{{ $num }}</span> Open data <span class="turn" aria-hidden="true">numbers ↻</span></h2>
+  {{ with $openData }}
   {{ $best := index (sort . "downloads" "desc") 0 }}
   {{ if or $best.downloads $best.views }}
   <h3>Most used</h3>
   <p><a href="https://doi.org/{{ $best.doi }}">{{ $best.title }}</a> <span class="venue">{{ $best.type }}, {{ $best.publisher }}</span>
      <span class="badge">{{ lang.FormatNumber 0 $best.views }} views · {{ lang.FormatNumber 0 $best.downloads }} downloads</span></p>
   {{ end }}
-  {{ $cited := where . "citations" "gt" 0 }}
-  {{ with $cited }}
-  <h3>Cited</h3>
-  <ul class="works">{{ range . }}<li><a href="https://doi.org/{{ .doi }}">{{ .title }}</a> <span class="badge">{{ .citations }} citations</span></li>{{ end }}</ul>
   {{ end }}
+  {{ with $citD }}{{ with .cited }}
+  <h3>Cited in {{ $year }}</h3>
+  <ul class="works">{{ range . }}<li><a href="https://doi.org/{{ .doi }}">{{ .title }}</a> <span class="badge">{{ .citations }} {{ cond (eq .citations 1) "citation" "citations" }}{{ with .self_citations }}, {{ . }} self{{ end }}</span></li>{{ end }}</ul>
+  {{ end }}{{ end }}
   {{ with sort $openData "downloads" "desc" }}
-  <h3>Openly licensed datasets</h3>
+  <h3>Openly licensed datasets of {{ $year }}</h3>
   <ul class="works">{{ range . }}<li>{{ partial "output.html" . }}</li>{{ end }}</ul>
-  {{ end }}
-  {{ with sort $software "downloads" "desc" }}
-  <h3>Software</h3>
-  <ul class="works">{{ range . }}<li>{{ partial "output.html" . }}</li>{{ end }}</ul>
-  {{ end }}
   {{ else }}
-  <p>{{ if $w.data }}No openly licensed datasets or software with this ORCID were registered at DataCite in {{ $year }}.{{ else }}DataCite and Zenodo could not be asked when this page was made.{{ end }}</p>
+  <p>{{ if $w.data }}No openly licensed datasets with this ORCID were registered at DataCite in {{ $year }}.{{ else }}DataCite and Zenodo could not be asked when this page was made.{{ end }}</p>
   {{ end }}
-  <p class="muted">Datasets and software come from DataCite and Zenodo, found by ORCID; a record in both is listed once. Datasets count when their licence is CC0, CC BY, CC BY-SA, an Open Data Commons licence, PDDL or Zenodo's “other (open)”; datasets without a licence or with an NC or ND licence are left out. Releases are the versions published in {{ $year }}; views and downloads are for all versions since the first was published.</p>
+  <p class="muted">Datasets come from DataCite and Zenodo, found by ORCID; a record in both is listed once. Datasets count when their licence is CC0, CC BY, CC BY-SA, an Open Data Commons licence, PDDL or Zenodo's “other (open)”; datasets without a licence or with an NC or ND licence are left out. Views and downloads are for all versions since the first was published. Citations are those made in {{ $year }} to the datasets of this ORCID of any year (in OpenAlex, or at DataCite and Zenodo in {{ $year }}), as dated by <a href="https://opencitations.net/">OpenCitations</a>, or as counted by OpenAlex when it has more; “self” are those with an author in common, as OpenCitations sees it.</p>
+  </div>
+</section>
 
+<section class="block card software" tabindex="0" role="button" aria-pressed="false" aria-label="Open software: click to turn between the numbers and the details">
+  <div class="face front">
+  <h2>{{ $num = add $num 1 }}<span class="num">{{ $num }}</span> Open software <span class="turn" aria-hidden="true">details ↻</span></h2>
+  <div class="stats">
+    {{ partial "stat.html" (dict "n" (or $d.software_releases $d.software) "label" "software releases" "note" (cond (ne $w.data nil) (printf "of %d software packages" (int $d.software)) "software packages")) }}
+    {{ partial "stat.html" (dict "n" (cond (ne $citS nil) (index (or $citS dict) "citations") nil) "label" (printf "citations of their software in %s" $year) "note" (cond (ne $citS nil) (printf "to %d software packages of any year" (int (index (or $citS dict) "outputs"))) "software of any year")) }}
+  </div>
+  </div>
+  <div class="face back" hidden>
+  <h2><span class="num">{{ $num }}</span> Open software <span class="turn" aria-hidden="true">numbers ↻</span></h2>
+  {{ with $software }}
+  {{ $best := index (sort . "downloads" "desc") 0 }}
+  {{ if or $best.downloads $best.views }}
+  <h3>Most used</h3>
+  <p><a href="https://doi.org/{{ $best.doi }}">{{ $best.title }}</a> <span class="venue">{{ $best.publisher }}</span>
+     <span class="badge">{{ lang.FormatNumber 0 $best.views }} views · {{ lang.FormatNumber 0 $best.downloads }} downloads</span></p>
+  {{ end }}
+  {{ end }}
+  {{ with $citS }}{{ with .cited }}
+  <h3>Cited in {{ $year }}</h3>
+  <ul class="works">{{ range . }}<li><a href="https://doi.org/{{ .doi }}">{{ .title }}</a> <span class="badge">{{ .citations }} {{ cond (eq .citations 1) "citation" "citations" }}{{ with .self_citations }}, {{ . }} self{{ end }}</span></li>{{ end }}</ul>
+  {{ end }}{{ end }}
+  {{ with sort $software "downloads" "desc" }}
+  <h3>Software released in {{ $year }}</h3>
+  <ul class="works">{{ range . }}<li>{{ partial "output.html" . }}</li>{{ end }}</ul>
+  {{ else }}
+  <p>{{ if $w.data }}No software with this ORCID was registered at DataCite or Zenodo in {{ $year }}.{{ else }}DataCite and Zenodo could not be asked when this page was made.{{ end }}</p>
+  {{ end }}
+  <p class="muted">Software comes from DataCite and Zenodo (for example archived GitHub releases), found by ORCID; a record in both is listed once. Releases are the versions published in {{ $year }}; views and downloads are for all versions since the first was published. Citations are those made in {{ $year }} to the software of this ORCID of any year, counted as for open data.</p>
   </div>
 </section>
 
@@ -359,7 +387,7 @@
   <p>This page was made on {{ $w.generated }} from open sources only.
   Works, open access status, licences and citations come from <a href="https://openalex.org/">OpenAlex</a> (CC0), and BioHackrXiv preprints also from the <a href="https://index.biohackrxiv.org/">BioHackrXiv index</a>, with their dates from Crossref.
   Open peer reviews come from <a href="https://www.crossref.org/">Crossref</a> (open metadata), <a href="https://prereview.org/">PREreview</a> and Zenodo, DataCite and OpenAlex, and the review counts and profile links come from the public record at <a href="https://orcid.org/{{ $w.orcid }}">ORCID</a> (CC0).
-  Datasets, software, licences, usage and citations of data come from <a href="https://datacite.org/">DataCite</a> (CC0) and <a href="https://zenodo.org/">Zenodo</a> (CC0 metadata).
+  Datasets, software, licences and usage come from <a href="https://datacite.org/">DataCite</a> (CC0) and <a href="https://zenodo.org/">Zenodo</a> (CC0 metadata), and the citations of data and software from <a href="https://opencitations.net/">OpenCitations</a> (CC0) and OpenAlex.
   Social media accounts come from <a href="https://www.wikidata.org/">Wikidata</a> (CC0) and ORCID, and their figures come from the public APIs of the fediverse servers (Mastodon, PeerTube) and of <a href="https://bsky.app/">Bluesky</a>.
   Preregistrations, workflows, notebooks and data management plans come from DataCite and Zenodo, and protocols from OpenAlex.
   Edits come from the MediaWiki API of <a href="https://www.wikidata.org/">Wikidata</a> and the Wikipedias and from <a href="https://xtools.wmcloud.org/">XTools</a>, uploads from <a href="https://commons.wikimedia.org/">Wikimedia Commons</a>, citations from Wikipedia's search, and biodiversity records from <a href="https://www.gbif.org/">GBIF</a>.

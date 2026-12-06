@@ -176,5 +176,19 @@
     "posts_total": 76,
     "videos_total": 0
   },
-  "biohackrxiv": []
+  "biohackrxiv": [],
+  "citations": {
+    "data": {
+      "outputs": 12,
+      "citations": 0,
+      "self_citations": 0,
+      "cited": []
+    },
+    "software": {
+      "outputs": 0,
+      "citations": 0,
+      "self_citations": 0,
+      "cited": []
+    }
+  }
 }

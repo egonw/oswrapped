@@ -213,5 +213,19 @@
     ],
     "posts_total": 2002,
     "videos_total": 0
+  },
+  "citations": {
+    "data": {
+      "outputs": 0,
+      "citations": 0,
+      "self_citations": 0,
+      "cited": []
+    },
+    "software": {
+      "outputs": 0,
+      "citations": 0,
+      "self_citations": 0,
+      "cited": []
+    }
   }
 }

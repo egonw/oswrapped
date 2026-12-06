@@ -1,7 +1,7 @@
 # Make the missing wraps for the ORCIDs in ORCID.txt, commit them,
 # then build the Hugo site and deploy it to GitHub Pages.
 # Requires: Settings > Pages > Source = "GitHub Actions".
-# Optional secrets: OPENALEX_KEY; optional variable: CONTACT_EMAIL.
+# Optional secrets: OPENALEX_KEY, OPENCITATIONS_TOKEN; optional variable: CONTACT_EMAIL.
 # Started for a wrap request (.github/workflows/request.yml) with the issue:
 # when sources failed, the issue then gets a comment that says which.
 name: Make wraps and deploy
@@ -44,6 +44,7 @@ jobs:
     env:
       HUGO_VERSION: 0.170.1
       OPENALEX_KEY: ${{ secrets.OPENALEX_KEY }}
+      OPENCITATIONS_TOKEN: ${{ secrets.OPENCITATIONS_TOKEN }}
       CONTACT_EMAIL: ${{ vars.CONTACT_EMAIL }}
     steps:
       - uses: actions/checkout@v4

@@ -13,27 +13,28 @@ sources gave them on the date of the page. A work that is missing from a source
 is missing here too.
 
 The table lists each source, what the wraps take from it, and the API that is
-asked. All of these APIs are public and need no key.
+asked. All of these APIs are public; OpenCitations asks for a free access token.
 
 ## Data sources
 
 | Source | What it gives | API |
 |---|---|---|
-| [OpenAlex](https://openalex.org/) (CC0) | Panel 1: works, journal articles, preprints, licences, open access status and citations in the year. Panel 4: protocols (protocols.io). Panel 5: the most cited works, whose DOIs are looked up in Wikipedia. Also open peer reviews of the type `peer-review`. | REST API, `api.openalex.org/works`, filter `author.orcid` |
+| [OpenAlex](https://openalex.org/) (CC0) | Panel 1: works, journal articles, preprints, licences, open access status and citations in the year. Panel 5: protocols (protocols.io). Panel 6: the most cited works, whose DOIs are looked up in Wikipedia. Panels 2 and 3: the datasets and software of any year, and their citations in the year. Also open peer reviews of the type `peer-review`. | REST API, `api.openalex.org/works`, filter `author.orcid` |
 | [BioHackrXiv index](https://index.biohackrxiv.org/) | Panel 1: BioHackrXiv preprints of the ORCID that OpenAlex misses; their dates come from Crossref. | `index.biohackrxiv.org/api/v1/listAuthors.json` |
 | [Crossref](https://www.crossref.org/) (open metadata) | Panel 1: open peer reviews written with a DOI (F1000, eLife, PeerJ, Copernicus, ...), and works that received open reviews (relation `has-review`). | REST API, `api.crossref.org/works`, filters `type:peer-review,orcid` and `orcid,relation.type:has-review` |
-| [ORCID](https://orcid.org/) (CC0) | Panel 1: the number of verified peer reviews in the record. Panel 6: the websites and social media links of the record. | Public API v3.0, `pub.orcid.org/v3.0/{orcid}/peer-reviews` and `/person` |
+| [ORCID](https://orcid.org/) (CC0) | Panel 1: the number of verified peer reviews in the record. Panel 7: the websites and social media links of the record. | Public API v3.0, `pub.orcid.org/v3.0/{orcid}/peer-reviews` and `/person` |
 | [PREreview](https://prereview.org/) | Panel 1: reviews of preprints, written or received. | Zenodo REST API, community `prereview-reviews` |
-| [DataCite](https://datacite.org/) (CC0) | Panel 2: datasets, software, their licences, views, downloads and citations. Panel 3: presentation slide decks and posters from other repositories, such as Figshare. Panel 4: preregistrations, workflows, computational notebooks and data management plans. Panel 1: peer reviews with a DataCite DOI. | REST API, `api.datacite.org/dois`, query `creators.nameIdentifiers.nameIdentifier` |
-| [Zenodo](https://zenodo.org/) (CC0 metadata) | Panel 2: datasets and software releases, with views and downloads of all versions. Panel 3: presentation slide decks and posters. Panels 1 and 4: reviews, workflows and plans deposited there. | REST API, `zenodo.org/api/records`, query `creators.orcid` |
-| [Nanopublication network](https://nanopub.net/) | Panel 3: nanopublications signed or created with the ORCID, and their types. | SPARQL, [Nanopub Query](https://query.knowledgepixels.com/) (`query/repo/meta`) |
-| [Wikidata](https://www.wikidata.org/) (CC0) | The person's item (by ORCID, property P496). Panel 5: the Wikimedia username (P4174). Panel 6: the Mastodon (P4033), Fediverse (P14793), PeerTube (P12622) and Bluesky (P12361) accounts. | SPARQL, [Wikidata Query Service](https://query.wikidata.org/) |
-| [XTools](https://xtools.wmcloud.org/) | Panel 5: edits to Wikidata and the Wikipedias in the year. | REST API, `api/user/simple_editcount` |
-| [GBIF](https://www.gbif.org/) (CC0 and CC BY data) | Panel 5: occurrences of the year with the person's ORCID as recorder (`recordedByID`) or as identifier (`identifiedByID`). | REST API, `api.gbif.org/v1/occurrence/search` |
-| [Wikidata, Wikipedia](https://www.wikipedia.org/) and [Wikimedia Commons](https://commons.wikimedia.org/) | Panel 5: edits of very active accounts, the Wikipedias a person edits, uploads to Commons and their licences, and Wikipedia pages (da, de, en, fr, pt) that hold the DOI of one of the person's works. | MediaWiki Action API, `w/api.php`: `usercontribs`, `globaluserinfo`, `logevents`, `imageinfo` and `search` |
-| Mastodon and other fediverse servers | Panel 6: posts, replies, boosts and favourites in the year, followers, and the top post. | Mastodon API of the person's server, `api/v1/accounts/lookup` and `accounts/{id}/statuses` |
-| [PeerTube](https://joinpeertube.org/) servers | Panel 6: videos in the year and their views. | PeerTube REST API of the server, `api/v1/accounts/{name}/videos` and `video-channels/{name}/videos` |
-| [Bluesky](https://bsky.app/) | Panel 6: posts, replies, reposts and likes in the year, and followers. | AT Protocol public API, `public.api.bsky.app/xrpc`: `app.bsky.actor.getProfile` and `app.bsky.feed.getAuthorFeed` |
+| [DataCite](https://datacite.org/) (CC0) | Panels 2 and 3: datasets and software, their licences, views and downloads. Panel 4: presentation slide decks and posters from other repositories, such as Figshare. Panel 5: preregistrations, workflows, computational notebooks and data management plans. Panel 1: peer reviews with a DataCite DOI. | REST API, `api.datacite.org/dois`, query `creators.nameIdentifiers.nameIdentifier` |
+| [Zenodo](https://zenodo.org/) (CC0 metadata) | Panels 2 and 3: datasets and software releases, with views and downloads of all versions. Panel 4: presentation slide decks and posters. Panels 1 and 5: reviews, workflows and plans deposited there. | REST API, `zenodo.org/api/records`, query `creators.orcid` |
+| [OpenCitations](https://opencitations.net/) (CC0) | Panels 2 and 3: the citations made in the year to the person's datasets and software of any year, and which of them are self-citations. OpenAlex's count of the year is used when it is higher, as the OpenCitations Index is updated in releases. | REST API, `api.opencitations.net/index/v2/citations/doi:{doi}`, with a free [access token](https://opencitations.net/accesstoken) |
+| [Nanopublication network](https://nanopub.net/) | Panel 4: nanopublications signed or created with the ORCID, and their types. | SPARQL, [Nanopub Query](https://query.knowledgepixels.com/) (`query/repo/meta`) |
+| [Wikidata](https://www.wikidata.org/) (CC0) | The person's item (by ORCID, property P496). Panel 6: the Wikimedia username (P4174). Panel 7: the Mastodon (P4033), Fediverse (P14793), PeerTube (P12622) and Bluesky (P12361) accounts. | SPARQL, [Wikidata Query Service](https://query.wikidata.org/) |
+| [XTools](https://xtools.wmcloud.org/) | Panel 6: edits to Wikidata and the Wikipedias in the year. | REST API, `api/user/simple_editcount` |
+| [GBIF](https://www.gbif.org/) (CC0 and CC BY data) | Panel 6: occurrences of the year with the person's ORCID as recorder (`recordedByID`) or as identifier (`identifiedByID`). | REST API, `api.gbif.org/v1/occurrence/search` |
+| [Wikidata, Wikipedia](https://www.wikipedia.org/) and [Wikimedia Commons](https://commons.wikimedia.org/) | Panel 6: edits of very active accounts, the Wikipedias a person edits, uploads to Commons and their licences, and Wikipedia pages (da, de, en, fr, pt) that hold the DOI of one of the person's works. | MediaWiki Action API, `w/api.php`: `usercontribs`, `globaluserinfo`, `logevents`, `imageinfo` and `search` |
+| Mastodon and other fediverse servers | Panel 7: posts, replies, boosts and favourites in the year, followers, and the top post. | Mastodon API of the person's server, `api/v1/accounts/lookup` and `accounts/{id}/statuses` |
+| [PeerTube](https://joinpeertube.org/) servers | Panel 7: videos in the year and their views. | PeerTube REST API of the server, `api/v1/accounts/{name}/videos` and `video-channels/{name}/videos` |
+| [Bluesky](https://bsky.app/) | Panel 7: posts, replies, reposts and likes in the year, and followers. | AT Protocol public API, `public.api.bsky.app/xrpc`: `app.bsky.actor.getProfile` and `app.bsky.feed.getAuthorFeed` |
 
 Social media accounts added by hand, in the file `accounts.txt` or with a wrap
 request, are asked through the same APIs. Accounts bridged with Bridgy Fed are

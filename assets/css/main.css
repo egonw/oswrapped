@@ -5,7 +5,7 @@
   --ink: #16233b; --muted: #55627a;
   --panel: rgb(255 255 255 / .86); --panel-turned: rgb(253 254 255 / .93);
   --tile: #eef4fa; --line: #d8e3ee; --shadow: 0 2px 10px rgb(30 60 100 / .10);
-  --c1: #e2532f; --c2: #2a6df4; --c3: #7c3aed; --c4: #138a5e; --c5: #0a7f94; --c6: #a8650a; --c7: #b0306a;
+  --c1: #e2532f; --c2: #2a6df4; --c3: #7c3aed; --c4: #138a5e; --c5: #0a7f94; --c6: #a8650a; --c7: #b0306a; --c8: #5f7f0e;
   --gold: #a87400; --bronze: #95562a;
   --sky-top: #3f86cf; --sky-mid: #8cc2ea; --sky-low: #dcecf7;
   --sun: #ffe9a8; --sun-core: #fff6d6; --sun-limb: #ffd98a; --sun-show: 1; --stars-show: 0;
@@ -16,7 +16,7 @@
   --ink: #e6ecf8; --muted: #9eabc6;
   --panel: rgb(13 22 46 / .84); --panel-turned: rgb(17 28 58 / .92);
   --tile: rgb(255 255 255 / .06); --line: rgb(255 255 255 / .12); --shadow: 0 2px 14px rgb(0 0 0 / .35);
-  --c1: #ff8a66; --c2: #7ea6ff; --c3: #b997ff; --c4: #47d39c; --c5: #4fd3e6; --c6: #f6c453; --c7: #ff8fbf;
+  --c1: #ff8a66; --c2: #7ea6ff; --c3: #b997ff; --c4: #47d39c; --c5: #4fd3e6; --c6: #f6c453; --c7: #ff8fbf; --c8: #b5e655;
   --gold: #f2c14e; --bronze: #d99a6c;
   --sky-top: #02061a; --sky-mid: #0b1638; --sky-low: #1f3364;
   --sun-show: 0; --stars-show: 1;
@@ -113,6 +113,7 @@ footer.site { text-align: center; color: var(--ink); font-size: 14px; padding: 3
   border-top: 8px solid var(--c2); box-shadow: var(--shadow); backdrop-filter: blur(8px); }
 .block.articles { border-top-color: var(--c1); }
 .block.data { border-top-color: var(--c4); }
+.block.software { border-top-color: var(--c8); }
 .block.social { border-top-color: var(--c3); }
 .block.outreach { border-top-color: var(--c5); }
 .block.methods { border-top-color: var(--c6); }
@@ -135,6 +136,7 @@ footer.site { text-align: center; color: var(--ink); font-size: 14px; padding: 3
 .stat .n { font-size: 44px; font-weight: 800; line-height: 1; letter-spacing: -.02em; }
 .articles .stat .n { color: var(--c1); }
 .data .stat .n { color: var(--c4); }
+.software .stat .n { color: var(--c8); }
 .social .stat .n { color: var(--c3); }
 .outreach .stat .n { color: var(--c5); }
 .methods .stat .n { color: var(--c6); }

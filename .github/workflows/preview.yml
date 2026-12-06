@@ -42,6 +42,7 @@ jobs:
       GH_REPO: ${{ github.repository }}
       ISSUE: ${{ github.event.issue.number }}
       OPENALEX_KEY: ${{ secrets.OPENALEX_KEY }}
+      OPENCITATIONS_TOKEN: ${{ secrets.OPENCITATIONS_TOKEN }}
       CONTACT_EMAIL: ${{ vars.CONTACT_EMAIL }}
     steps:
       - uses: actions/checkout@v4

@@ -230,5 +230,26 @@
     ],
     "posts_total": 20,
     "videos_total": 0
+  },
+  "citations": {
+    "data": {
+      "outputs": 6,
+      "citations": 1,
+      "self_citations": 0,
+      "cited": [
+        {
+          "doi": "10.5281/zenodo.20410076",
+          "title": "A taxonomy-based dataset of online venues for scholarly communication",
+          "citations": 1,
+          "self_citations": 0
+        }
+      ]
+    },
+    "software": {
+      "outputs": 0,
+      "citations": 0,
+      "self_citations": 0,
+      "cited": []
+    }
   }
 }

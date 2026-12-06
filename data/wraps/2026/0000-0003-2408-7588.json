@@ -452,5 +452,19 @@
       "license": "cc-by",
       "source": "BioHackrXiv"
     }
-  ]
+  ],
+  "citations": {
+    "data": {
+      "outputs": 4,
+      "citations": 0,
+      "self_citations": 0,
+      "cited": []
+    },
+    "software": {
+      "outputs": 3,
+      "citations": 0,
+      "self_citations": 0,
+      "cited": []
+    }
+  }
 }

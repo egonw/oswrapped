@@ -5,7 +5,7 @@
        so that 20 nanopublications can beat 500 citations for one person and not
        for another, and very large counts (Wikidata edits) do not always win. The highest scores
        win, at most one per panel; figures of 0 are never shown. Returns a list
-       of dicts with text, label and colour (a panel colour: c1 to c7). */ -}}
+       of dicts with text, label and colour (a panel colour: c1 to c8). */ -}}
 {{- $w := .w -}}
 {{- $want := or .n 2 -}}
 {{- $openRE := `(?i)^(cc0|cc-zero|cc-by(-sa)?(-[0-9.]+)?(-[a-z]+)?$|odc-(by|odbl|pddl)|pddl|other-open$)` -}}
@@ -25,7 +25,11 @@
   {{- $open := 0 -}}
   {{- range .list }}{{ if and (eq .type "Dataset") .license (findRE $openRE .license) }}{{ $open = add $open 1 }}{{ end }}{{ end -}}
   {{- $c = $c | append (dict "panel" "data" "colour" "c4" "v" $open "ref" 3 "one" "openly licensed dataset" "many" "openly licensed datasets") -}}
-  {{- $c = $c | append (dict "panel" "data" "colour" "c4" "v" (or .software_releases .software 0) "ref" 5 "one" "software release" "many" "software releases") -}}
+  {{- $c = $c | append (dict "panel" "software" "colour" "c8" "v" (or .software_releases .software 0) "ref" 5 "one" "software release" "many" "software releases") -}}
+{{- end -}}
+{{- with $w.citations -}}
+  {{- with .data }}{{ $c = $c | append (dict "panel" "data" "colour" "c4" "v" (or .citations 0) "ref" 5 "one" (printf "citation of their data in %s" $year) "many" (printf "citations of their data in %s" $year)) }}{{ end -}}
+  {{- with .software }}{{ $c = $c | append (dict "panel" "software" "colour" "c8" "v" (or .citations 0) "ref" 5 "one" (printf "citation of their software in %s" $year) "many" (printf "citations of their software in %s" $year)) }}{{ end -}}
 {{- end -}}
 
 {{- with $w.outreach -}}

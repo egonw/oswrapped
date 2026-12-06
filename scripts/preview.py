@@ -43,7 +43,7 @@ FONT = "'Noto Sans', 'DejaVu Sans', 'Liberation Sans', Arial, sans-serif"
 C = {"sky_top": "#02061a", "sky_mid": "#0b1638", "sky_low": "#1f3364",
      "hill1": "#22365e", "hill2": "#2f4775", "hill3": "#4a6391", "tree": "#0d1a2e",
      "ink": "#e6ecf8", "muted": "#9eabc6", "tile": "#111c3a",
-     "c1": "#ff8a66", "c3": "#b997ff", "c4": "#47d39c", "c5": "#4fd3e6", "c6": "#f6c453", "c7": "#ff8fbf"}
+     "c1": "#ff8a66", "c3": "#b997ff", "c4": "#47d39c", "c5": "#4fd3e6", "c6": "#f6c453", "c7": "#ff8fbf", "c8": "#b5e655"}
 
 
 def stars():
@@ -176,7 +176,12 @@ def highlights(w, want=2):
         open_data = sum(1 for i in d.get("list", [])
                         if i.get("type") == "Dataset" and is_open_data_licence(i.get("license")))
         c += [("data", open_data, 3, "openly licensed dataset", "openly licensed datasets", "c4", False),
-              ("data", d.get("software_releases") or d.get("software"), 5, "software release", "software releases", "c4", False)]
+              ("software", d.get("software_releases") or d.get("software"), 5, "software release", "software releases", "c8", False)]
+    cit = w.get("citations") or {}
+    if cit.get("data"):
+        c.append(("data", cit["data"].get("citations"), 5, f"citation of their data in {year}", f"citations of their data in {year}", "c4", False))
+    if cit.get("software"):
+        c.append(("software", cit["software"].get("citations"), 5, f"citation of their software in {year}", f"citations of their software in {year}", "c8", False))
     if o:
         if o.get("nanopubs"):
             c.append(("outreach", o["nanopubs"].get("total"), 20, "nanopublication", "nanopublications", "c5", False))
@@ -223,7 +228,10 @@ def wrap_card(w):
     body += text(60, 82 + size + 12, name, size, C["ink"], 800)
     numbers = dict(zip(PANELS, key_numbers(w)))
     best = highlights(w)
-    rest = [p for p in PANELS if p not in {h[0] for h in best}]
+    # The key number of "data" also gives the software releases: a highlight of
+    # either takes its place. At most four small tiles.
+    covered = {"data" if h[0] == "software" else h[0] for h in best}
+    rest = [p for p in PANELS if p not in covered][:4]
     top, gap = 186, 16
 
     # The highlights, large; with none (an empty wrap), the six key numbers as before.

@@ -20,7 +20,7 @@ linked to it, such as their works or their Wikidata item.
 2. Archived software: Software Heritage and Codeberg
 ---------------------------------------------------
 
-* **Panel:** 2, Open data and software.
+* **Panel:** 3, Open software.
 * **What:** whether the person's code repositories are archived in
   [Software Heritage](https://www.softwareheritage.org/), and how many got new
   commits in the year. Today's panel shows whether software was released; this

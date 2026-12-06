@@ -17,8 +17,8 @@
   <text x="88" y="290" font-family="'Noto Sans', 'DejaVu Sans', 'Liberation Sans', Arial, sans-serif" font-size="92" font-weight="800" fill="#ff8fbf" text-anchor="start">70</text>
   <text x="88" y="338" font-family="'Noto Sans', 'DejaVu Sans', 'Liberation Sans', Arial, sans-serif" font-size="27" font-weight="600" fill="#e6ecf8" text-anchor="start">Wikipedia pages cite their work</text>
   <rect x="608" y="186" width="532" height="196" rx="14" fill="#111c3a" fill-opacity=".9"/>
-  <rect x="608" y="186" width="532" height="6" rx="3" fill="#47d39c"/>
-  <text x="636" y="290" font-family="'Noto Sans', 'DejaVu Sans', 'Liberation Sans', Arial, sans-serif" font-size="92" font-weight="800" fill="#47d39c" text-anchor="start">57</text>
+  <rect x="608" y="186" width="532" height="6" rx="3" fill="#b5e655"/>
+  <text x="636" y="290" font-family="'Noto Sans', 'DejaVu Sans', 'Liberation Sans', Arial, sans-serif" font-size="92" font-weight="800" fill="#b5e655" text-anchor="start">57</text>
   <text x="636" y="338" font-family="'Noto Sans', 'DejaVu Sans', 'Liberation Sans', Arial, sans-serif" font-size="30" font-weight="600" fill="#e6ecf8" text-anchor="start">software releases</text>
   <rect x="60" y="398" width="258" height="136" rx="14" fill="#111c3a" fill-opacity=".9"/>
   <rect x="60" y="398" width="258" height="6" rx="3" fill="#ff8a66"/>

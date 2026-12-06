@@ -12,7 +12,7 @@ With --only, only the named parts of the wrap are collected (again), each
 from its own source, and the rest of the wrap is kept as it is; the wrap is
 started if it does not exist yet. A part whose source fails is listed under
 "missing" in the wrap. The codes are person, openalex, biohackrxiv, orcid, reviews,
-datacite-zenodo, nanopubs, wikimedia, gbif and social (several with commas); the
+datacite-zenodo, opencitations, nanopubs, wikimedia, gbif and social (several with commas); the
 README says which parts and sources each covers. "make wrap" runs them one by
 one, so that one failing source does not lose the others.
 
@@ -23,6 +23,7 @@ Usage:
 
 Environment variables (all optional):
   OPENALEX_KEY     OpenAlex API key, for a larger daily budget
+  OPENCITATIONS_TOKEN  OpenCitations access token (https://opencitations.net/accesstoken)
   CONTACT_EMAIL    contact address for the OpenAlex and Crossref polite pools
   WRAP_CACHE_DIR   where web service answers are cached (default: .cache)
   WRAP_REPORT      a file to which the sources that failed are added, one per
@@ -518,6 +519,77 @@ def datasets_section(orcid, year):
         "sources": dict(Counter(s for i in items for s in i["sources"])),
         "list": sorted(data_like, key=lambda i: (i["type"], -i["downloads"])),
     }, items
+
+
+# ---------------------------------------------------------------- citations of data and software
+
+# The OpenCitations Index (Crossref, DataCite, PubMed and OpenAIRE citations),
+# which dates each citation by the citing work. An access token is optional
+# but asked for: OPENCITATIONS_TOKEN.
+OPENCITATIONS = "https://api.opencitations.net/index/v2"
+
+
+def opencitations_citations(doi):
+    """The citations of a DOI in the OpenCitations Index ([] when it has none)."""
+    token = os.environ.get("OPENCITATIONS_TOKEN")
+    return get_json(f"{OPENCITATIONS}/citations/doi:{doi}",
+                    headers={"authorization": token} if token else None) or []
+
+
+def output_key(doi):
+    """Figshare versions (….v2) count as the item they are a version of."""
+    return re.sub(r"(figshare\.[\w.]+?)\.v\d+$", r"\1", doi.lower())
+
+
+def citations_section(orcid, year, data_list):
+    """Citations made in the year to the datasets and the software of the ORCID,
+    of any year: the OpenAlex works of type dataset and software, and the
+    DataCite and Zenodo records of the year (data_list). Each output counts the
+    citations dated in the year by OpenCitations, or those of the year in
+    OpenAlex (counts_by_year) when that has more: the OpenCitations Index is
+    updated in releases and lags behind. Self-citations (an author in common)
+    are known from OpenCitations only; they are counted, and also on their own."""
+    works = openalex_works(orcid)
+    outputs = {}  # key -> (kind, doi, title)
+    openalex = Counter()  # key -> citations in the year in OpenAlex
+    for w in works:
+        kind = {"dataset": "data", "software": "software"}.get(w.get("type"))
+        doi = (w.get("doi") or "").replace("https://doi.org/", "").lower()
+        if kind and doi:
+            outputs.setdefault(output_key(doi), (kind, doi, w.get("title") or doi))
+            openalex[output_key(doi)] = max(openalex[output_key(doi)], cites_in(w, year))
+    for i in data_list or []:
+        kind = {"Dataset": "data", "Collection": "data", "Software": "software"}.get(i["type"])
+        if kind:
+            outputs[output_key(i["doi"])] = (kind, i["doi"].lower(), i["title"])
+    groups = {}
+    for key, (kind, doi, title) in outputs.items():
+        groups.setdefault(key, (kind, title, set()))[2].add(doi)
+    for w in works:   # the versions of figshare items in OpenAlex
+        doi = (w.get("doi") or "").replace("https://doi.org/", "").lower()
+        if doi and output_key(doi) in groups:
+            groups[output_key(doi)][2].add(doi)
+
+    out = {kind: {"outputs": 0, "citations": 0, "self_citations": 0, "cited": []}
+           for kind in ("data", "software")}
+    for key, (kind, title, dois) in groups.items():
+        citing = {}
+        for doi in sorted(dois):
+            for c in opencitations_citations(doi):
+                if (c.get("creation") or "").startswith(str(year)):
+                    citing[c.get("citing")] = c.get("author_sc") == "yes"
+        sec = out[kind]
+        sec["outputs"] += 1
+        own = sum(citing.values())
+        n = max(len(citing), openalex[key])
+        if n:
+            sec["citations"] += n
+            sec["self_citations"] += own
+            sec["cited"].append({"doi": key, "title": title, "citations": n, "self_citations": own})
+    for sec in out.values():
+        sec["cited"].sort(key=lambda i: (-i["citations"], i["title"]))
+        sec["cited"] = sec["cited"][:10]
+    return out
 
 
 # ---------------------------------------------------------------- open methods
@@ -1065,6 +1137,8 @@ def make_wrap(orcid, year):
     log(f"[{orcid}] DataCite and Zenodo")
     data, outputs = datasets_section(orcid, year)
     reviews["written"] = reviews_written(reviews["crossref"], outputs, works, year)
+    log(f"[{orcid}] OpenCitations")
+    citations = citations_section(orcid, year, data["list"])
     log(f"[{orcid}] Nanopublications")
     outreach = outreach_section(orcid, year, outputs)
     methods = methods_section(works, outputs, year)
@@ -1100,6 +1174,7 @@ def make_wrap(orcid, year):
         "biohackrxiv": bhx,
         "reviews": reviews,
         "data": data,
+        "citations": citations,
         "outreach": outreach,
         "methods": methods,
         "knowledge": knowledge,
@@ -1175,6 +1250,13 @@ def update_datacite_zenodo(wrap):
     return True
 
 
+def update_opencitations(wrap):
+    """OpenCitations (and OpenAlex for the DOIs): citations of data and software in the year."""
+    data_list = (wrap.get("data") or {}).get("list")
+    wrap["citations"] = citations_section(wrap["orcid"], wrap["year"], data_list)
+    return True
+
+
 def update_nanopubs(wrap):
     """Nanopub Query: the nanopublications."""
     np = nanopubs(wrap["orcid"], wrap["year"], strict=True)
@@ -1219,6 +1301,7 @@ PARTS = {
     "orcid": update_orcid_reviews,
     "reviews": update_reviews,
     "datacite-zenodo": update_datacite_zenodo,
+    "opencitations": update_opencitations,
     "nanopubs": update_nanopubs,
     "wikimedia": update_wikimedia,
     "gbif": update_gbif,
@@ -1238,7 +1321,7 @@ SERVICES = {"api.openalex.org": "OpenAlex", "api.crossref.org": "Crossref", "pub
             "api.datacite.org": "DataCite", "zenodo.org": "Zenodo", "query.wikidata.org": "Wikidata",
             "www.wikidata.org": "Wikidata", "commons.wikimedia.org": "Wikimedia Commons",
             "meta.wikimedia.org": "Wikimedia", "xtools.wmcloud.org": "XTools", "api.gbif.org": "GBIF",
-            "public.api.bsky.app": "Bluesky", "index.biohackrxiv.org": "BioHackrXiv"}
+            "public.api.bsky.app": "Bluesky", "api.opencitations.net": "OpenCitations", "index.biohackrxiv.org": "BioHackrXiv"}
 
 
 def describe_failure(e):
