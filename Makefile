@@ -7,7 +7,8 @@
 #
 # A wrap is collected source by source (SOURCES): when one fails, the others
 # are kept, and the failed ones are listed under "missing" in the wrap's JSON.
-# Running make wrap or make wraps again collects only what is missing.
+# A wrap that exists is kept as it is, also when it lacks parts: FORCE=1
+# collects every source again, ONLY=<code> just the ones given.
 #   make previews                    make the missing preview cards for social media
 #   make sunspots                    update the sunspots of the day sky from NASA's SDO
 #   make serve / make build          preview / build the Hugo site
@@ -39,12 +40,12 @@ wrap:
 	@if [ -n "$(ONLY)" ]; then \
 	  parts="$(subst $(comma), ,$(ONLY))"; \
 	elif [ -e $(DATA) ] && [ -z "$(FORCE_FLAG)" ]; then \
-	  parts=$$($(PYTHON) -c 'import json, sys; print(" ".join(json.load(open(sys.argv[1])).get("missing") or []))' $(DATA)); \
-	  if [ -z "$$parts" ]; then \
-	    echo "[$(ORCID)] wrap for $(YEAR) exists, kept (use FORCE=1 to replace)"; \
-	    $(PYTHON) scripts/preview.py $(ORCID); exit 0; \
+	  missing=$$($(PYTHON) -c 'import json, sys; print(",".join(json.load(open(sys.argv[1])).get("missing") or []))' $(DATA)); \
+	  echo "[$(ORCID)] wrap for $(YEAR) exists, kept (use FORCE=1 to replace)"; \
+	  if [ -n "$$missing" ]; then \
+	    echo "[$(ORCID)] it lacks: $$missing (collect with ONLY=$$missing, or FORCE=1)"; \
 	  fi; \
-	  echo "[$(ORCID)] wrap for $(YEAR) exists; collecting what is missing: $$parts"; \
+	  $(PYTHON) scripts/preview.py $(ORCID); exit 0; \
 	else \
 	  parts="$(SOURCES)"; \
 	fi; \

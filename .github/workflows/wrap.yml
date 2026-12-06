@@ -13,10 +13,6 @@ on:
         description: "Only this ORCID (empty: all ORCIDs in ORCID.txt)"
         required: false
         default: ""
-      force:
-        description: "Replace wraps that already exist"
-        type: boolean
-        default: false
       only:
         description: "Only collect these parts of an existing wrap again, e.g. nanopubs (needs an ORCID)"
         required: false
@@ -51,16 +47,16 @@ jobs:
       - name: Install rsvg-convert and fonts for the preview cards
         run: sudo apt-get update && sudo apt-get install -y --no-install-recommends librsvg2-bin fonts-noto-core
       # A source that fails marks this step as failed, but what was collected
-      # is still committed and deployed; the next run collects what is missing.
+      # is still committed and deployed. Never with FORCE: wraps that exist are
+      # kept, also when they lack parts (collect those with "only").
       - name: Make wraps
         continue-on-error: true
         run: |
           YEAR="${{ inputs.year || '2026' }}"
-          FORCE="${{ inputs.force && '1' || '' }}"
           if [ -n "${{ inputs.orcid }}" ]; then
-            make wrap ORCID="${{ inputs.orcid }}" YEAR="$YEAR" FORCE="$FORCE" ONLY="${{ inputs.only }}"
+            make wrap ORCID="${{ inputs.orcid }}" YEAR="$YEAR" ONLY="${{ inputs.only }}"
           else
-            make wraps YEAR="$YEAR" FORCE="$FORCE"
+            make wraps YEAR="$YEAR"
           fi
       - name: Commit new wraps
         run: |

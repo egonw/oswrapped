@@ -21,8 +21,7 @@ Making wraps
 `scripts/wrap.py` (Python 3, `requests`) writes the figures to
 `data/wraps/<year>/<orcid>.json` and a stub page to
 `content/wraps/<year>/<orcid>.md`. A wrap that exists is never changed unless
-`FORCE=1` is given (or it lacks a part, see below), so the committed JSON is
-the record of that year.
+`FORCE=1` is given, so the committed JSON is the record of that year.
 `scripts/preview.py` (run by the same make commands, or `make previews`) draws
 for each wrap a 1200×630 preview card in the night-sky style: the person's two
 highlights in large (as in the boxes on the front page) and the key numbers
@@ -37,9 +36,10 @@ show SVG. Cards are kept like wraps, unless `FORCE=1`.
 after every source, so when one fails (a server is down, a rate limit), the
 others go on and what they collected is kept. A source that failed is listed
 under `"missing"` in the JSON, its figures show as – on the page, with a note
-that names it, and `make wrap` ends with an error that names it. Running
-`make wrap` or `make wraps` again then collects only what is missing; a wrap
-without missing parts is kept as before.
+that names it, and `make wrap` ends with an error that names it. Missing parts
+are not collected again by themselves: `make wrap` and `make wraps` keep a
+wrap that exists, also one with missing parts (they only say what it lacks).
+To collect them, use `FORCE=1` (every source again) or `ONLY=<code>`.
 
 `ONLY=<code>` collects just that source (again), also in a complete wrap;
 several codes go with commas, e.g. `ONLY=nanopubs,social`. Only the parts
@@ -106,7 +106,7 @@ sources, so a code may ask more than its own source; those are named too.
 The reviews that come from DataCite and Zenodo records are not updated by
 `datacite-zenodo`; use `reviews` for those. A wrap that `make wrap` starts
 lists every code as missing until that source has been collected, so a run
-that was stopped half-way is finished by the next one.
+that was stopped half-way shows what it still lacks.
 
 * OpenAlex: works, CC-BY journal articles, preprints, open access status,
   citations received in the year (`counts_by_year`)
@@ -168,12 +168,14 @@ GitHub Action
 
 `.github/workflows/wrap.yml` runs on every push to `main`/`master` and by
 hand (Actions > "Make wraps and deploy" > Run workflow, with optional ORCID,
-force, year and "only": source codes, as `ONLY=` above, which need an ORCID).
+year and "only": source codes, as `ONLY=` above, which need an ORCID). It never
+uses `FORCE=1`, so it only makes wraps that do not exist yet; collect parts of
+an existing wrap with "only", or locally with `FORCE=1`.
 It runs `make wraps`, commits new wraps, builds the site and deploys it to
 GitHub Pages (Settings > Pages > Source = "GitHub Actions"). When a source
 fails, the step "Make wraps" is marked as failed, but the wraps are still
-committed and deployed with what was collected; the next run (any push, or
-Run workflow) collects what is missing.
+committed and deployed with what was collected; the missing parts stay
+missing until they are collected by hand.
 Set `baseURL` in `hugo.toml` if the site is not built by the workflow.
 
 License
