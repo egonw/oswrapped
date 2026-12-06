@@ -2,6 +2,8 @@
 # then build the Hugo site and deploy it to GitHub Pages.
 # Requires: Settings > Pages > Source = "GitHub Actions".
 # Optional secrets: OPENALEX_KEY; optional variable: CONTACT_EMAIL.
+# Started for a wrap request (.github/workflows/request.yml) with the issue:
+# when sources failed, the issue then gets a comment that says which.
 name: Make wraps and deploy
 
 on:
@@ -21,11 +23,16 @@ on:
         description: "Year"
         required: false
         default: "2026"
+      issue:
+        description: "The wrap request issue, for a comment when sources failed (needs an ORCID)"
+        required: false
+        default: ""
 
 permissions:
   contents: write
   pages: write
   id-token: write
+  issues: write
 
 concurrency:
   group: pages
@@ -51,12 +58,26 @@ jobs:
       # kept, also when they lack parts (collect those with "only").
       - name: Make wraps
         continue-on-error: true
+        env:
+          WRAP_REPORT: ${{ runner.temp }}/failures.tsv
         run: |
           YEAR="${{ inputs.year || '2026' }}"
           if [ -n "${{ inputs.orcid }}" ]; then
             make wrap ORCID="${{ inputs.orcid }}" YEAR="$YEAR" ONLY="${{ inputs.only }}"
           else
             make wraps YEAR="$YEAR"
+          fi
+      - name: Heads-up on the request when sources failed
+        if: inputs.issue != '' && inputs.orcid != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          ISSUE: ${{ inputs.issue }}
+          ORCID: ${{ inputs.orcid }}
+        run: |
+          python3 scripts/report.py "${{ runner.temp }}/failures.tsv" "$ORCID" > "${{ runner.temp }}/heads-up.md"
+          if [ -s "${{ runner.temp }}/heads-up.md" ]; then
+            gh issue comment "$ISSUE" --body-file "${{ runner.temp }}/heads-up.md"
           fi
       - name: Commit new wraps
         run: |

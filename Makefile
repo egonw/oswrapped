@@ -59,7 +59,7 @@ wrap:
 	done; \
 	$(PYTHON) scripts/preview.py --force $(ORCID); \
 	if [ -n "$$failed" ]; then \
-	  echo "[$(ORCID)] failed:$$failed. The rest is kept; run the same make command again to retry."; \
+	  echo "[$(ORCID)] failed:$$failed. The rest is kept; collect them later with: make wrap ORCID=$(ORCID) ONLY=$$(echo $$failed | tr ' ' ',')"; \
 	  exit 1; \
 	fi
 

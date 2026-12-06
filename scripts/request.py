@@ -11,6 +11,7 @@ standard output) for the workflow .github/workflows/request.yml:
   result   added | exists | invalid
   orcid    the ORCID, when one was found
   url      the address the wrap will have
+  year     the year of the wrap, when it was added
   message  a text for a comment on the issue
 
 Needs only the Python standard library.
@@ -106,7 +107,7 @@ def handle(body):
     if skipped:
         message += (f" Not added, because they do not look like a profile address on Mastodon, PeerTube or Bluesky: "
                     f"{', '.join(skipped)}.")
-    return {"result": "added", "orcid": orcid, "url": url, "message": message}
+    return {"result": "added", "orcid": orcid, "year": year, "url": url, "message": message}
 
 
 def main():

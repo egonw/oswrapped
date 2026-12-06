@@ -154,6 +154,14 @@ People can ask for their own wrap with the issue form
 optional social media accounts and consent to a public page, and labels the
 issue `wrap request`.
 
+When such an issue is opened or edited (and not approved yet), the workflow
+`.github/workflows/preview.yml` checks it as below and, if it is valid, makes
+the wrap and its preview card in the GitHub runner. Only the card is kept: it
+goes on the branch `previews` (`requests/<issue>/<orcid>.png`, a branch of its
+own, without the site) and is shown in a comment on the issue, with a heads-up
+when sources failed. Nothing is committed to `main`, so the site does not show
+the wrap before the request is approved.
+
 To accept a request, put the label `approved` on the issue. The workflow
 `.github/workflows/request.yml` then runs `scripts/request.py`, which checks
 the ORCID (its form and check digit) and the consent box:
@@ -161,7 +169,11 @@ the ORCID (its form and check digit) and the consent box:
 * valid and new: the ORCID is added to `ORCID.txt`, and the accounts that look
   like a Mastodon, PeerTube or Bluesky profile address to `accounts.txt`. The
   change is committed, "Make wraps and deploy" is started for that ORCID, and
-  the issue gets a comment with the address of the wrap and is closed;
+  the issue gets a comment with the address of the wrap and is closed. When
+  sources fail while that wrap is made, "Make wraps and deploy" adds a
+  heads-up to the issue that says which service failed and how to collect
+  the missing parts later (`scripts/report.py`, from the failures that
+  `scripts/wrap.py` writes to the file in `WRAP_REPORT`);
 * already in `ORCID.txt`: a comment with the address, and the issue is closed;
 * invalid: a comment that says why, and the label `approved` is removed, so it
   can be put on again after the issue is edited.

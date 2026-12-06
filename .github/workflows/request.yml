@@ -54,7 +54,7 @@ jobs:
           git pull --rebase
           git push
           # A push with this token does not start other workflows, so start it here.
-          gh workflow run wrap.yml --ref "$(git rev-parse --abbrev-ref HEAD)" -f orcid="$ORCID"
+          gh workflow run wrap.yml --ref "$(git rev-parse --abbrev-ref HEAD)" -f orcid="$ORCID" -f issue="$ISSUE"
       - name: Comment on the issue
         env:
           MESSAGE: ${{ steps.check.outputs.message }}

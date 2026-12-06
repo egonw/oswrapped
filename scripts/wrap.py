@@ -25,6 +25,9 @@ Environment variables (all optional):
   OPENALEX_KEY     OpenAlex API key, for a larger daily budget
   CONTACT_EMAIL    contact address for the OpenAlex and Crossref polite pools
   WRAP_CACHE_DIR   where web service answers are cached (default: .cache)
+  WRAP_REPORT      a file to which the sources that failed are added, one per
+                   line: ORCID, code, service and what went wrong, separated
+                   by tabs (scripts/report.py turns it into a message)
 """
 
 import argparse
@@ -662,12 +665,16 @@ NANOPUB_TYPES = {
 }
 
 
-def nanopubs(orcid, year):
+def nanopubs(orcid, year, strict=False):
+    """The nanopubs of the year; None when Nanopub Query fails (or, with
+    strict, its error is raised)."""
     query = NANOPUB_QUERY.format(year=year, next=year + 1, orcid=orcid)
     try:
         data = get_json(NANOPUB_META, {"query": query},
                         headers={"Accept": "application/sparql-results+json"})
     except (requests.RequestException, ValueError) as e:
+        if strict:
+            raise
         log(f"[{orcid}] Nanopub Query failed: {e}")
         return None
     rows = ((data or {}).get("results") or {}).get("bindings", [])
@@ -1072,9 +1079,7 @@ def update_datacite_zenodo(wrap):
 
 def update_nanopubs(wrap):
     """Nanopub Query: the nanopublications."""
-    np = nanopubs(wrap["orcid"], wrap["year"])
-    if np is None:
-        return False
+    np = nanopubs(wrap["orcid"], wrap["year"], strict=True)
     wrap.setdefault("outreach", {})["nanopubs"] = np
     return True
 
@@ -1129,6 +1134,43 @@ def write_page(orcid, year, name, page_file):
     page_file.write_text(f'---\ntitle: "{name}"\norcid: "{orcid}"\nyear: {year}\n---\n')
 
 
+# The web services, by host name, to say which one failed.
+SERVICES = {"api.openalex.org": "OpenAlex", "api.crossref.org": "Crossref", "pub.orcid.org": "ORCID",
+            "api.datacite.org": "DataCite", "zenodo.org": "Zenodo", "query.wikidata.org": "Wikidata",
+            "www.wikidata.org": "Wikidata", "commons.wikimedia.org": "Wikimedia Commons",
+            "meta.wikimedia.org": "Wikimedia", "xtools.wmcloud.org": "XTools", "api.gbif.org": "GBIF",
+            "public.api.bsky.app": "Bluesky"}
+
+
+def describe_failure(e):
+    """(service, what went wrong) for an exception of requests or json."""
+    req = getattr(e, "request", None)
+    resp = getattr(e, "response", None)
+    url = (resp is not None and resp.url) or (req is not None and req.url) or ""
+    host = urlparse(url).netloc.lower()
+    service = SERVICES.get(host) or ("Wikipedia" if host.endswith(".wikipedia.org") else
+                                     "Nanopub Query" if "knowledgepixels" in host else host or "a web service")
+    if resp is not None:
+        what = f"answered {resp.status_code} {resp.reason or ''}".strip()
+    elif isinstance(e, requests.Timeout):
+        what = "did not answer in time"
+    elif isinstance(e, requests.ConnectionError):
+        what = "could not be reached"
+    elif isinstance(e, ValueError):
+        what = "gave an answer that could not be read"
+    else:
+        what = f"failed ({type(e).__name__})"
+    return service, what
+
+
+def report_failure(orcid, part, service, what):
+    """Add a failure to the file in $WRAP_REPORT, if it is set."""
+    path = os.environ.get("WRAP_REPORT")
+    if path:
+        with open(path, "a") as f:
+            f.write(f"{orcid}\t{part}\t{service}\t{what}\n")
+
+
 def update_wrap(orcid, year, data_file, page_file, parts):
     """Collect the given parts of a wrap (again); the wrap is started when it
     does not exist yet. A part whose source fails is kept as it was and listed
@@ -1146,13 +1188,16 @@ def update_wrap(orcid, year, data_file, page_file, parts):
         log(f"[{orcid}] {part}")
         try:
             done = PARTS[part](wrap)
+            service, what = None, "failed"
         except (requests.RequestException, ValueError) as e:
             log(f"[{orcid}] {part}: {e}")
+            service, what = describe_failure(e)
             done = False
         if done:
             missing.discard(part)
         else:
-            log(f"[{orcid}] {part} failed, kept as it was")
+            log(f"[{orcid}] {part} failed, kept as it was: {service or part} {what}")
+            report_failure(orcid, part, service or part, what)
             missing.add(part)
     if missing:
         wrap["missing"] = sorted(missing, key=list(PARTS).index)

@@ -1,0 +1,123 @@
+# Preview a wrap request. When an issue with the label "wrap request" (the
+# issue form .github/ISSUE_TEMPLATE/wrap-request.yml) is opened or edited,
+# and it is not approved yet, scripts/request.py checks the ORCID and the
+# consent box, and then:
+#   valid and new:   the wrap and its preview card are made here, in the
+#                    runner; only the card (PNG) is put on the branch
+#                    "previews" (requests/<issue>/<orcid>.png) and shown in a
+#                    comment, with a heads-up when sources failed. Nothing is
+#                    committed to main, so the site does not show the wrap
+#                    until a maintainer approves the request (request.yml).
+#   already listed:  comments with the address of the wrap
+#   invalid:         comments why
+# The issue text is passed in environment variables only, never in the
+# script text of a step, so it cannot run as a command.
+name: Preview a wrap request
+
+on:
+  issues:
+    types: [opened, edited]
+
+permissions:
+  contents: write   # the branch "previews"
+  issues: write
+
+concurrency:
+  group: preview-${{ github.event.issue.number }}
+  cancel-in-progress: true
+
+jobs:
+  preview:
+    if: >-
+      github.event.issue.state == 'open' &&
+      contains(github.event.issue.labels.*.name, 'wrap request') &&
+      !contains(github.event.issue.labels.*.name, 'approved')
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      ISSUE: ${{ github.event.issue.number }}
+      OPENALEX_KEY: ${{ secrets.OPENALEX_KEY }}
+      CONTACT_EMAIL: ${{ vars.CONTACT_EMAIL }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - id: check
+        name: Check the request
+        env:
+          ISSUE_BODY: ${{ github.event.issue.body }}
+        # Adds the ORCID and accounts to ORCID.txt and accounts.txt here in
+        # the runner only (they are not committed), so the preview uses them.
+        run: python3 scripts/request.py
+      - name: Comment when there is nothing to preview
+        if: steps.check.outputs.result != 'added'
+        env:
+          MESSAGE: ${{ steps.check.outputs.message }}
+        run: gh issue comment "$ISSUE" --body "$MESSAGE"
+      - name: Install requests, rsvg-convert and fonts
+        if: steps.check.outputs.result == 'added'
+        run: |
+          pip install requests
+          sudo apt-get update && sudo apt-get install -y --no-install-recommends librsvg2-bin fonts-noto-core
+      - name: Make the wrap and its card (not committed)
+        if: steps.check.outputs.result == 'added'
+        env:
+          ORCID: ${{ steps.check.outputs.orcid }}
+          YEAR: ${{ steps.check.outputs.year }}
+        # Sources that fail are reported in the comment; the card is made anyway.
+        run: WRAP_REPORT="$RUNNER_TEMP/failures.tsv" make wrap ORCID="$ORCID" YEAR="$YEAR" || true
+      - id: card
+        name: Put the card on the branch "previews"
+        if: steps.check.outputs.result == 'added'
+        # Without a card, the comment still comes, and says so.
+        continue-on-error: true
+        env:
+          ORCID: ${{ steps.check.outputs.orcid }}
+          YEAR: ${{ steps.check.outputs.year }}
+        run: |
+          card="static/previews/$YEAR/$ORCID.png"
+          test -f "$card"
+          wt="$RUNNER_TEMP/previews"
+          if git fetch --depth=1 origin previews:previews; then
+            git worktree add "$wt" previews
+          else
+            git worktree add --orphan -b previews "$wt"
+          fi
+          mkdir -p "$wt/requests/$ISSUE"
+          cp "$card" "$wt/requests/$ISSUE/$ORCID.png"
+          cd "$wt"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "requests/$ISSUE/$ORCID.png"
+          git diff --cached --quiet || git commit -m "Preview card for #$ISSUE ($ORCID)"
+          # Other requests may push at the same time: try again on top of theirs.
+          for try in 1 2 3; do
+            git push origin previews && break
+            git pull --rebase origin previews
+          done
+          echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+      - name: Comment with the preview
+        if: steps.check.outputs.result == 'added'
+        env:
+          ORCID: ${{ steps.check.outputs.orcid }}
+          YEAR: ${{ steps.check.outputs.year }}
+          URL: ${{ steps.check.outputs.url }}
+          SHA: ${{ steps.card.outputs.sha }}
+        run: |
+          body="$RUNNER_TEMP/preview.md"
+          {
+            echo "Thanks for your request! Here is a preview of the card of your Open Science Wrapped $YEAR, as it will look when the page is shared on social media:"
+            echo
+            if [ -n "$SHA" ]; then
+              echo "![Preview card of the Open Science Wrapped $YEAR of $ORCID](https://raw.githubusercontent.com/$GH_REPO/$SHA/requests/$ISSUE/$ORCID.png)"
+            else
+              echo "_The card could not be made this time._"
+            fi
+            echo
+            python3 scripts/report.py "$RUNNER_TEMP/failures.tsv" "$ORCID"
+            echo
+            echo "Your page is not published yet. Once a maintainer approves this request, your wrap is made again with the latest figures and published at $URL"
+          } > "$body"
+          gh issue comment "$ISSUE" --body-file "$body"
