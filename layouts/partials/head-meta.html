@@ -10,6 +10,7 @@
 {{- $person := dict -}}
 {{- $w := false -}}
 {{- if and (eq .Section "wraps") .IsPage }}{{ $w = index hugo.Data.wraps (printf "%v" .Params.year) .Params.orcid }}{{ end -}}
+{{- if and .IsPage (ne .Section "wraps") }}{{ $title = printf "%s · %s" .Title site.Title }}{{ with .Description }}{{ $desc = . }}{{ end }}{{ end -}}
 {{- with $w -}}
   {{- $title = printf "Open Science Wrapped %v: %s" .year .name -}}
   {{- $parts := slice -}}{{- $long := slice -}}

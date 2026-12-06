@@ -1,0 +1,51 @@
+---
+title: "About"
+description: "Where the figures of Open Science Wrapped come from: the open data sources and the APIs used to ask them."
+---
+
+Open Science Wrapped shows one year of open science of one researcher. The website
+is created with the help of *Opus 5.5*. The content is created using deterministic
+Python scripts and made from open data infrastructures only. It starts with information
+found with the researcher's
+[ORCID](https://orcid.org/). Every page is made once, by the scripts in the
+[source code](https://github.com/egonw/oswrapped), and shows the figures as the
+sources gave them on the date of the page. A work that is missing from a source
+is missing here too.
+
+The table lists each source, what the wraps take from it, and the API that is
+asked. All of these APIs are public and need no key.
+
+## Data sources
+
+| Source | What it gives | API |
+|---|---|---|
+| [OpenAlex](https://openalex.org/) (CC0) | Panel 1: works, journal articles, preprints, licences, open access status and citations in the year. Panel 4: protocols (protocols.io). Panel 5: the most cited works, whose DOIs are looked up in Wikipedia. Also open peer reviews of the type `peer-review`. | REST API, `api.openalex.org/works`, filter `author.orcid` |
+| [Crossref](https://www.crossref.org/) (open metadata) | Panel 1: open peer reviews written with a DOI (F1000, eLife, PeerJ, Copernicus, ...), and works that received open reviews (relation `has-review`). | REST API, `api.crossref.org/works`, filters `type:peer-review,orcid` and `orcid,relation.type:has-review` |
+| [ORCID](https://orcid.org/) (CC0) | Panel 1: the number of verified peer reviews in the record. Panel 6: the websites and social media links of the record. | Public API v3.0, `pub.orcid.org/v3.0/{orcid}/peer-reviews` and `/person` |
+| [PREreview](https://prereview.org/) | Panel 1: reviews of preprints, written or received. | Zenodo REST API, community `prereview-reviews` |
+| [DataCite](https://datacite.org/) (CC0) | Panel 2: datasets, software, their licences, views, downloads and citations. Panel 4: preregistrations, workflows, computational notebooks and data management plans. Panel 1: peer reviews with a DataCite DOI. | REST API, `api.datacite.org/dois`, query `creators.nameIdentifiers.nameIdentifier` |
+| [Zenodo](https://zenodo.org/) (CC0 metadata) | Panel 2: datasets and software releases, with views and downloads of all versions. Panel 3: presentation slide decks and posters. Panels 1 and 4: reviews, workflows and plans deposited there. | REST API, `zenodo.org/api/records`, query `creators.orcid` |
+| [Nanopublication network](https://nanopub.net/) | Panel 3: nanopublications signed or created with the ORCID, and their types. | SPARQL, [Nanopub Query](https://query.knowledgepixels.com/) (`query/repo/meta`) |
+| [Wikidata](https://www.wikidata.org/) (CC0) | The person's item (by ORCID, property P496). Panel 5: the Wikimedia username (P4174). Panel 6: the Mastodon (P4033), Fediverse (P14793), PeerTube (P12622) and Bluesky (P12361) accounts. | SPARQL, [Wikidata Query Service](https://query.wikidata.org/) |
+| [XTools](https://xtools.wmcloud.org/) | Panel 5: edits to Wikidata and the Wikipedias in the year. | REST API, `api/user/simple_editcount` |
+| [Wikidata, Wikipedia](https://www.wikipedia.org/) and [Wikimedia Commons](https://commons.wikimedia.org/) | Panel 5: edits of very active accounts, the Wikipedias a person edits, uploads to Commons and their licences, and Wikipedia pages (da, de, en, fr, pt) that hold the DOI of one of the person's works. | MediaWiki Action API, `w/api.php`: `usercontribs`, `globaluserinfo`, `logevents`, `imageinfo` and `search` |
+| Mastodon and other fediverse servers | Panel 6: posts, replies, boosts and favourites in the year, followers, and the top post. | Mastodon API of the person's server, `api/v1/accounts/lookup` and `accounts/{id}/statuses` |
+| [PeerTube](https://joinpeertube.org/) servers | Panel 6: videos in the year and their views. | PeerTube REST API of the server, `api/v1/accounts/{name}/videos` and `video-channels/{name}/videos` |
+| [Bluesky](https://bsky.app/) | Panel 6: posts, replies, reposts and likes in the year, and followers. | AT Protocol public API, `public.api.bsky.app/xrpc`: `app.bsky.actor.getProfile` and `app.bsky.feed.getAuthorFeed` |
+
+Social media accounts added by hand, in the file `accounts.txt` or with a wrap
+request, are asked through the same APIs. Accounts bridged with Bridgy Fed are
+left out, because they only mirror another account.
+
+## The sky
+
+The sunspots on the day sky are those in the latest image of the sun by
+NASA's [Solar Dynamics Observatory](https://sdo.gsfc.nasa.gov/) (HMI
+Intensitygram), courtesy of NASA/SDO and the AIA, EVE, and HMI science teams.
+The image is fetched once a day, and the spots in it are found by a script.
+
+## Your own wrap
+
+Anyone with an ORCID can ask for a wrap: see the [home page](../).
+The code is free software under the GNU Affero General Public License, version
+3 (AGPL-3.0).

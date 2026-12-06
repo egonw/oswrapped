@@ -53,6 +53,9 @@ Optional environment variables: `OPENALEX_KEY` (a larger OpenAlex budget) and
 Sources
 -------
 
+The site's About page (`content/about.md`) lists the same sources for visitors,
+with the API asked for each. Keep the two in step when a source is added.
+
 * OpenAlex: works, CC-BY journal articles, preprints, open access status,
   citations received in the year (`counts_by_year`)
 * Open peer review written: Crossref (type `peer-review`, with the reviewer's
