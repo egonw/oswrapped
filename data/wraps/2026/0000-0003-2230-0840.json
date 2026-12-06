@@ -513,10 +513,559 @@
     }
   },
   "repositories": {
-    "accounts": [],
-    "repositories": 0,
-    "with_citation_cff": 0,
-    "list": []
+    "accounts": [
+      {
+        "forge": "github",
+        "user": "marvinm2",
+        "sources": [
+          "Wikidata"
+        ]
+      }
+    ],
+    "repositories": 60,
+    "with_citation_cff": 26,
+    "list": [
+      {
+        "forge": "GitHub",
+        "name": "marvinm2/molAOP-builder",
+        "url": "https://github.com/marvinm2/molAOP-builder",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 678,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "marvinm2/AOP-Wiki-RDF-dashboard",
+        "url": "https://github.com/marvinm2/AOP-Wiki-RDF-dashboard",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 634,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "marvinm2/molAOP-analyser",
+        "url": "https://github.com/marvinm2/molAOP-analyser",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 352,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "marvinm2/AOPWikiRDF",
+        "url": "https://github.com/marvinm2/AOPWikiRDF",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 314,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "wikipathways/SPARQLQueries",
+        "url": "https://github.com/wikipathways/SPARQLQueries",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 92,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "TGX-UM/tgx-monitor",
+        "url": "https://github.com/TGX-UM/tgx-monitor",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 52,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "TGX-UM/tgx-outputs",
+        "url": "https://github.com/TGX-UM/tgx-outputs",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 43,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "marvinm2/AOP-Wiki_multi-endpoint",
+        "url": "https://github.com/marvinm2/AOP-Wiki_multi-endpoint",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 42,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "VHP4Safety/QSPRpred-Docker",
+        "url": "https://github.com/VHP4Safety/QSPRpred-Docker",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 34,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "abhishek-chattopadhyay/robot",
+        "url": "https://github.com/abhishek-chattopadhyay/robot",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 30,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "marvinm2/AOP-Wiki-Queries",
+        "url": "https://github.com/marvinm2/AOP-Wiki-Queries",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 29,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "wikipathways/wikipathways-database",
+        "url": "https://github.com/wikipathways/wikipathways-database",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 29,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "marvinm2/wikipathways-database",
+        "url": "https://github.com/marvinm2/wikipathways-database",
+        "fork": true,
+        "citation_cff": true,
+        "contributions": 24,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "TGX-UM/bop-hub",
+        "url": "https://github.com/TGX-UM/bop-hub",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 22,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "VHP4Safety/virtual-human-platform",
+        "url": "https://github.com/VHP4Safety/virtual-human-platform",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 22,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "marvinm2/thyroid-aop-omics",
+        "url": "https://github.com/marvinm2/thyroid-aop-omics",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 11,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "bridgedb/BridgeDbWebservice",
+        "url": "https://github.com/bridgedb/BridgeDbWebservice",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 10,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "TGX-UM/intro-bioinformatics-biomedical-sciences",
+        "url": "https://github.com/TGX-UM/intro-bioinformatics-biomedical-sciences",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 9,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "marvinm2/rnaseq-mito-cachexia-paper",
+        "url": "https://github.com/marvinm2/rnaseq-mito-cachexia-paper",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 8,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "marvinm2/mAOP-analysis",
+        "url": "https://github.com/marvinm2/mAOP-analysis",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 7,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "TGX-UM/R-ODAF-Shiny",
+        "url": "https://github.com/TGX-UM/R-ODAF-Shiny",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 6,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "TXG-MAP/D3.1-KE-gene-mapping",
+        "url": "https://github.com/TXG-MAP/D3.1-KE-gene-mapping",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 2,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "VHP4Safety/pubchem-bioactivity",
+        "url": "https://github.com/VHP4Safety/pubchem-bioactivity",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 2,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "VHP4Safety/vhp4safety-board-analysis",
+        "url": "https://github.com/VHP4Safety/vhp4safety-board-analysis",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 2,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "pathway-lod/SPARQLQueries",
+        "url": "https://github.com/pathway-lod/SPARQLQueries",
+        "fork": true,
+        "citation_cff": true,
+        "contributions": 1,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "wikipathways/wikipathways-data-release",
+        "url": "https://github.com/wikipathways/wikipathways-data-release",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 1,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "wikipathways/curation-portal",
+        "url": "https://github.com/wikipathways/curation-portal",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 314,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "marvinm2/AOP-Wiki-Snorql-UI",
+        "url": "https://github.com/marvinm2/AOP-Wiki-Snorql-UI",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 149,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "CyTargetLinker/linkset-automation",
+        "url": "https://github.com/CyTargetLinker/linkset-automation",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 130,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "wikipathways/wikipathways-iri-resolver",
+        "url": "https://github.com/wikipathways/wikipathways-iri-resolver",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 66,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "VHP4Safety/cloud",
+        "url": "https://github.com/VHP4Safety/cloud",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 35,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "wikipathways/sandbox-wp-db",
+        "url": "https://github.com/wikipathways/sandbox-wp-db",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 35,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "VHP4Safety/qAOP-app",
+        "url": "https://github.com/VHP4Safety/qAOP-app",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 26,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "VHP4Safety/MCT8-docking",
+        "url": "https://github.com/VHP4Safety/MCT8-docking",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 22,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "wikipathways/Snorql-UI",
+        "url": "https://github.com/wikipathways/Snorql-UI",
+        "fork": true,
+        "citation_cff": false,
+        "contributions": 22,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "wikipathways/wikipathways.github.io",
+        "url": "https://github.com/wikipathways/wikipathways.github.io",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 21,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "wikipathways/WikiPathwaysLoader",
+        "url": "https://github.com/wikipathways/WikiPathwaysLoader",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 21,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "wikipathways/sandbox-wp.gh.io",
+        "url": "https://github.com/wikipathways/sandbox-wp.gh.io",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 19,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "marvinm2/molAOP-opentox-2026",
+        "url": "https://github.com/marvinm2/molAOP-opentox-2026",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 14,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "TGX-UM/INTOXICOM_Workshop_4",
+        "url": "https://github.com/TGX-UM/INTOXICOM_Workshop_4",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 11,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "marvinm2/bridgedb-src-component",
+        "url": "https://github.com/marvinm2/bridgedb-src-component",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 10,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "wikipathways/sandbox-wp-assets",
+        "url": "https://github.com/wikipathways/sandbox-wp-assets",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 9,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "bridgedb/docker",
+        "url": "https://github.com/bridgedb/docker",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 8,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "FAIR4ChemNL/training-material",
+        "url": "https://github.com/FAIR4ChemNL/training-material",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 8,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "RECETOX/specdatri_reporting",
+        "url": "https://github.com/RECETOX/specdatri_reporting",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 8,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "marvinm2/AOP-Wiki-API",
+        "url": "https://github.com/marvinm2/AOP-Wiki-API",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 6,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "marvinm2/sandbox-wp-db",
+        "url": "https://github.com/marvinm2/sandbox-wp-db",
+        "fork": true,
+        "citation_cff": false,
+        "contributions": 5,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "TGX-UM/nanosafety-snorql-ui",
+        "url": "https://github.com/TGX-UM/nanosafety-snorql-ui",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 5,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "bridgedb/data",
+        "url": "https://github.com/bridgedb/data",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 4,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "marvinm2/aopwiki-snorql-src-component",
+        "url": "https://github.com/marvinm2/aopwiki-snorql-src-component",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 4,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "BiGCAT-UM/sparql-examples",
+        "url": "https://github.com/BiGCAT-UM/sparql-examples",
+        "fork": true,
+        "citation_cff": false,
+        "contributions": 3,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "marvinm2/BBS3004-2026",
+        "url": "https://github.com/marvinm2/BBS3004-2026",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 3,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "marvinm2/sparql-mcp",
+        "url": "https://github.com/marvinm2/sparql-mcp",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 3,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "wikipathways/Scripts_NAR2021",
+        "url": "https://github.com/wikipathways/Scripts_NAR2021",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 3,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "perma-id/w3id.org",
+        "url": "https://github.com/perma-id/w3id.org",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 2,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "h2020-riskgone/nanosafety-snorql-extended",
+        "url": "https://github.com/h2020-riskgone/nanosafety-snorql-extended",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 1,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "marvinm2/ontoportal-fairness",
+        "url": "https://github.com/marvinm2/ontoportal-fairness",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 1,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "pathway-lod/Snorql-UI",
+        "url": "https://github.com/pathway-lod/Snorql-UI",
+        "fork": true,
+        "citation_cff": false,
+        "contributions": 1,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "TXG-MAP/AOP-Networks",
+        "url": "https://github.com/TXG-MAP/AOP-Networks",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 1,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "VHP4Safety/vhp4safety-docs",
+        "url": "https://github.com/VHP4Safety/vhp4safety-docs",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 1,
+        "mirrors": []
+      }
+    ]
   },
   "data": {
     "records_total": 27,
