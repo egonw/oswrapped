@@ -1,5 +1,6 @@
 {{- /* The six latest wraps (by the date they were made), in two rows of three, as boxes with the name,
-       the ORCID and two highlights. */ -}}
+       the ORCID and two highlights, and a link to the page with all wraps
+       (content/wraps/_index.md, layouts/wraps/list.html). */ -}}
 {{ $latest := slice }}
 {{ range where site.RegularPages "Section" "wraps" }}{{ $p := . }}
   {{ with index hugo.Data.wraps (printf "%v" .Params.year) .Params.orcid }}
@@ -23,5 +24,6 @@
     </a>
   {{ end }}
   </div>
+  {{ with site.GetPage "/wraps" }}<p class="more"><a href="{{ .RelPermalink }}">All {{ len $latest }} wraps →</a></p>{{ end }}
 </section>
 {{ end }}

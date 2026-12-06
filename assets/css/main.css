@@ -222,3 +222,4 @@ nav.site { display: flex; align-items: center; gap: 18px; font-size: 15px; font-
 .wrap-box .stat { padding: 10px 12px; }
 .wrap-box .stat .n { color: var(--hl); }
 .wrap-box .stat .label { font-size: 14px; line-height: 1.25; }
+.latest .more { margin: 16px 0 0; text-align: right; font-weight: 700; }

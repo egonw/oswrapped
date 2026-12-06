@@ -54,8 +54,8 @@ figures.
 go, as before, but writes nothing when one of the main sources fails.
 
 The front page shows the six latest wraps (by the date they were made) as
-boxes with the name, the ORCID and two highlights, followed by the list of all
-wraps. The highlights are the person's two strongest figures, from different
+boxes with the name, the ORCID and two highlights, with a link to the page
+with all wraps by year (`/wraps/`). The highlights are the person's two strongest figures, from different
 panels: each figure is compared with a typical value for its kind (500
 citations, 20 nanopublications, 1,000 Wikidata edits, ...) on a log scale.
 The typical values are in `layouts/partials/highlights.html`.
