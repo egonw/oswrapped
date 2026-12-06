@@ -1,0 +1,71 @@
+{{- /* The two highlights of a wrap, for the boxes on the front page.
+       Takes a dict with "w" (the wrap's data) and "n" (how many, default 2).
+       Every figure gets a score: how it compares to a typical value for that
+       kind of figure (the "ref" below), on a log scale, log(1+value)/log(1+ref),
+       so that 20 nanopublications can beat 500 citations for one person and not
+       for another, and very large counts (Wikidata edits) do not always win. The highest scores
+       win, at most one per panel; figures of 0 are never shown. Returns a list
+       of dicts with text, label and colour (a panel colour: c1 to c7). */ -}}
+{{- $w := .w -}}
+{{- $want := or .n 2 -}}
+{{- $openRE := `(?i)^(cc0|cc-zero|cc-by(-sa)?(-[0-9.]+)?(-[a-z]+)?$|odc-(by|odbl|pddl)|pddl|other-open$)` -}}
+{{- $year := printf "%v" $w.year -}}
+{{- $c := slice -}}
+
+{{- with $w.articles -}}
+  {{- $c = $c | append (dict "panel" "articles" "colour" "c1" "v" .citations_in_year "ref" 500 "one" (printf "citation in %s" $year) "many" (printf "citations in %s" $year)) -}}
+  {{- $c = $c | append (dict "panel" "articles" "colour" "c1" "v" .cc_by_journal_articles "ref" 5 "one" "CC-BY journal article" "many" "CC-BY journal articles") -}}
+  {{- $c = $c | append (dict "panel" "articles" "colour" "c1" "v" .preprints "ref" 3 "one" "preprint" "many" "preprints") -}}
+{{- end -}}
+{{- with $w.reviews -}}{{- with .written -}}
+  {{- $c = $c | append (dict "panel" "articles" "colour" "c1" "v" (len .) "ref" 3 "one" "open review written" "many" "open reviews written") -}}
+{{- end -}}{{- end -}}
+
+{{- with $w.data -}}
+  {{- $open := 0 -}}
+  {{- range .list }}{{ if and (eq .type "Dataset") .license (findRE $openRE .license) }}{{ $open = add $open 1 }}{{ end }}{{ end -}}
+  {{- $c = $c | append (dict "panel" "data" "colour" "c4" "v" $open "ref" 3 "one" "openly licensed dataset" "many" "openly licensed datasets") -}}
+  {{- $c = $c | append (dict "panel" "data" "colour" "c4" "v" (or .software_releases .software 0) "ref" 5 "one" "software release" "many" "software releases") -}}
+{{- end -}}
+
+{{- with $w.outreach -}}
+  {{- with .nanopubs -}}
+    {{- $c = $c | append (dict "panel" "outreach" "colour" "c5" "v" .total "ref" 20 "one" "nanopublication" "many" "nanopublications") -}}
+  {{- end -}}
+  {{- $c = $c | append (dict "panel" "outreach" "colour" "c5" "v" (add (or .presentations 0) (or .posters 0)) "ref" 3 "one" "slide deck or poster" "many" "slide decks and posters") -}}
+{{- end -}}
+
+{{- with $w.methods -}}
+  {{- $n := 0 -}}
+  {{- range slice "registrations" "protocols" "workflows" "plans" }}{{ $n = add $n (len (or (index $w.methods .) slice)) }}{{ end -}}
+  {{- $c = $c | append (dict "panel" "methods" "colour" "c6" "v" $n "ref" 2 "one" "open method" "many" "open methods") -}}
+{{- end -}}
+
+{{- with $w.knowledge -}}
+  {{- $c = $c | append (dict "panel" "knowledge" "colour" "c7" "v" .wikidata_edits "ref" 1000 "one" "Wikidata edit" "many" "Wikidata edits" "plus" .wikidata_capped) -}}
+  {{- $c = $c | append (dict "panel" "knowledge" "colour" "c7" "v" .wikipedia_edits "ref" 100 "one" "Wikipedia edit" "many" "Wikipedia edits") -}}
+  {{- $c = $c | append (dict "panel" "knowledge" "colour" "c7" "v" .commons_open "ref" 10 "one" "open file on Commons" "many" "open files on Commons") -}}
+  {{- with .citations }}{{ $c = $c | append (dict "panel" "knowledge" "colour" "c7" "v" (len .pages) "ref" 5 "one" "Wikipedia page cites their work" "many" "Wikipedia pages cite their work") }}{{ end -}}
+{{- end -}}
+
+{{- with $w.social -}}
+  {{- $c = $c | append (dict "panel" "social" "colour" "c3" "v" .posts_total "ref" 200 "one" "post on open social media" "many" "posts on open social media") -}}
+{{- end -}}
+
+{{- $scored := slice -}}
+{{- range $c -}}
+  {{- $v := int (or .v 0) -}}
+  {{- if gt $v 0 -}}
+    {{- $scored = $scored | append (merge . (dict "v" $v "score" (div (math.Log (add 1.0 $v)) (math.Log (add 1.0 .ref))))) -}}
+  {{- end -}}
+{{- end -}}
+
+{{- $out := slice -}}{{- $panels := slice -}}
+{{- range sort $scored "score" "desc" -}}
+  {{- if and (lt (len $out) $want) (not (in $panels .panel)) -}}
+    {{- $panels = $panels | append .panel -}}
+    {{- $out = $out | append (dict "text" (printf "%s%s" (lang.FormatNumber 0 .v) (cond (eq .plus true) "+" ""))
+         "label" (cond (eq .v 1) .one .many) "colour" .colour) -}}
+  {{- end -}}
+{{- end -}}
+{{- return $out -}}

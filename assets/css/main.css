@@ -194,3 +194,15 @@ main:has(.card) { perspective: 1600px; }
   .block.page td:last-child::before { content: "API: "; font-weight: 600; }
 }
 nav.site { display: flex; align-items: center; gap: 18px; font-size: 15px; font-weight: 600; }
+
+/* ---- the latest wraps on the front page: a box each, with two highlights ---- */
+.block.latest { border-top-color: var(--c1); }
+.wrap-boxes { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
+.wrap-box { display: flex; flex-direction: column; gap: 2px; padding: 16px 18px; border: 1px solid var(--line);
+  border-radius: 12px; text-decoration: none; color: var(--ink); background: var(--panel); transition: box-shadow 150ms, transform 150ms; }
+.wrap-box:hover, .wrap-box:focus-visible { box-shadow: 0 6px 20px rgb(0 0 0 / .18); transform: translateY(-2px); }
+.wrap-box .who { font-size: 20px; font-weight: 800; }
+.wrap-box .stats { margin: 10px 0 0; grid-template-columns: 1fr 1fr; gap: 10px; }
+.wrap-box .stat { padding: 10px 12px; }
+.wrap-box .stat .n { color: var(--hl); }
+.wrap-box .stat .label { font-size: 14px; line-height: 1.25; }

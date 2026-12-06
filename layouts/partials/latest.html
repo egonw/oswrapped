@@ -1,0 +1,27 @@
+{{- /* The latest wraps (by the date they were made), as boxes with the name,
+       the ORCID and two highlights. */ -}}
+{{ $latest := slice }}
+{{ range where site.RegularPages "Section" "wraps" }}{{ $p := . }}
+  {{ with index hugo.Data.wraps (printf "%v" .Params.year) .Params.orcid }}
+    {{ $latest = $latest | append (dict "page" $p "w" . "date" (printf "%s %v" (or .generated "") .year)) }}
+  {{ end }}
+{{ end }}
+{{ with $latest }}
+<section class="block latest">
+  <h2>Latest wraps</h2>
+  <div class="wrap-boxes">
+  {{ range first 4 (sort . "date" "desc") }}
+    {{ $w := .w }}
+    <a class="wrap-box" href="{{ .page.RelPermalink }}">
+      <span class="who">{{ $w.name }}</span>
+      <span class="orcid">{{ $w.orcid }} · {{ $w.year }}</span>
+      <span class="stats small">
+      {{ range partial "highlights.html" (dict "w" $w) }}
+        <span class="stat" style="--hl: var(--{{ .colour }})"><span class="n">{{ .text }}</span><span class="label">{{ .label }}</span></span>
+      {{ end }}
+      </span>
+    </a>
+  {{ end }}
+  </div>
+</section>
+{{ end }}

@@ -50,6 +50,13 @@ figures.
 `scripts/wrap.py ORCID` without `--only` still collects a whole wrap in one
 go, as before, but writes nothing when one of the main sources fails.
 
+The front page shows the four latest wraps (by the date they were made) as
+boxes with the name, the ORCID and two highlights, followed by the list of all
+wraps. The highlights are the person's two strongest figures, from different
+panels: each figure is compared with a typical value for its kind (500
+citations, 20 nanopublications, 1,000 Wikidata edits, ...) on a log scale.
+The typical values are in `layouts/partials/highlights.html`.
+
 Every wrap page has metadata for search engines and social media: a
 description with the key numbers, a canonical address, Open Graph and Twitter
 card tags with the preview card, JSON-LD (a ProfilePage about the Person, with
