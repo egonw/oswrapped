@@ -6,10 +6,6 @@
   "openalex": "A5046933371",
   "generated": "2026-12-06",
   "created": "2026-12-06T12:31:10Z",
-  "missing": [
-    "reviews",
-    "datacite-zenodo"
-  ],
   "articles": {
     "works_total": 33,
     "journal_articles": 5,
@@ -153,20 +149,210 @@
     ]
   },
   "methods": {
-    "protocols": []
+    "protocols": [],
+    "registrations": [],
+    "workflows": [
+      {
+        "doi": "10.5281/zenodo.18613544",
+        "title": "Integrating transcriptomics and molecular AOPs to identify T3-dependent regulation of neuronal development in the human neural progenitor test",
+        "type": "Workflow",
+        "publisher": "Zenodo",
+        "reviews_of": [],
+        "license": "cc-by-4.0",
+        "version": "v1.0.1",
+        "views": 1959,
+        "downloads": 91,
+        "citations": 0,
+        "releases": 5,
+        "sources": [
+          "Zenodo"
+        ]
+      }
+    ],
+    "plans": []
   },
   "reviews": {
     "orcid": {
       "total_all_years": 2,
       "in_year": 0
-    }
+    },
+    "crossref": {
+      "total_all_years": 0,
+      "in_year": []
+    },
+    "received": [],
+    "written": []
   },
   "outreach": {
     "nanopubs": {
       "total": 0,
       "types": {},
       "latest": []
-    }
+    },
+    "presentations": 1,
+    "presentation_list": [
+      {
+        "doi": "10.5281/zenodo.22753469",
+        "title": "From AOP-Wiki to Knowledge Graphs: Enhancing accessibility and FAIR reuse of mechanistic knowledge",
+        "type": "Presentation",
+        "publisher": "Zenodo",
+        "reviews_of": [],
+        "license": "cc-by-4.0",
+        "version": null,
+        "views": 201,
+        "downloads": 47,
+        "citations": 0,
+        "releases": 1,
+        "sources": [
+          "Zenodo"
+        ]
+      }
+    ],
+    "posters": 9,
+    "poster_list": [
+      {
+        "doi": "10.5281/zenodo.23364232",
+        "title": "FAIR4ChemNL and WP4: FAIR data community, education and outreach",
+        "type": "Poster",
+        "publisher": "Zenodo",
+        "reviews_of": [],
+        "license": "cc-by-4.0",
+        "version": null,
+        "views": 118,
+        "downloads": 26,
+        "citations": 0,
+        "releases": 1,
+        "sources": [
+          "Zenodo"
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.23650107",
+        "title": "Assisting toxicological risk assessments of chemicals with VHP4Safety",
+        "type": "Poster",
+        "publisher": "Zenodo",
+        "reviews_of": [],
+        "license": "cc-by-4.0",
+        "version": null,
+        "views": 147,
+        "downloads": 16,
+        "citations": 0,
+        "releases": 1,
+        "sources": [
+          "Zenodo"
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.23983193",
+        "title": "Safety assessment based on human data: the Virtual Human Platform",
+        "type": "Poster",
+        "publisher": "Zenodo",
+        "reviews_of": [],
+        "license": "cc-by-4.0",
+        "version": null,
+        "views": 78,
+        "downloads": 15,
+        "citations": 0,
+        "releases": 1,
+        "sources": [
+          "Zenodo"
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.23650109",
+        "title": "Semantic modelling of Adverse Outcome Pathways and the implementation in reproducible workflows",
+        "type": "Poster",
+        "publisher": "Zenodo",
+        "reviews_of": [],
+        "license": "cc-by-4.0",
+        "version": null,
+        "views": 17,
+        "downloads": 14,
+        "citations": 0,
+        "releases": 1,
+        "sources": [
+          "Zenodo"
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.23650103",
+        "title": "A workflow to extend Adverse Outcome Pathway knowledge and find supporting experimental data",
+        "type": "Poster",
+        "publisher": "Zenodo",
+        "reviews_of": [],
+        "license": "cc-by-4.0",
+        "version": null,
+        "views": 19,
+        "downloads": 14,
+        "citations": 0,
+        "releases": 1,
+        "sources": [
+          "Zenodo"
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.23650126",
+        "title": "A web-based workflow for molecular Adverse Outcome Pathway construction and enrichment analysis to support mechanistic chemical safety assessment",
+        "type": "Poster",
+        "publisher": "Zenodo",
+        "reviews_of": [],
+        "license": "cc-by-4.0",
+        "version": null,
+        "views": 20,
+        "downloads": 13,
+        "citations": 0,
+        "releases": 1,
+        "sources": [
+          "Zenodo"
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.23650120",
+        "title": "Superfood or Silent Threat? Milk Thistle Extracts and Their Impact on Neurodevelopmental Health",
+        "type": "Poster",
+        "publisher": "Zenodo",
+        "reviews_of": [],
+        "license": "cc-by-4.0",
+        "version": null,
+        "views": 182,
+        "downloads": 12,
+        "citations": 0,
+        "releases": 1,
+        "sources": [
+          "Zenodo"
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.23650128",
+        "title": "Making the AOP-Wiki knowledge graph usable and reproducible across disciplines",
+        "type": "Poster",
+        "publisher": "Zenodo",
+        "reviews_of": [],
+        "license": "cc-by-4.0",
+        "version": null,
+        "views": 21,
+        "downloads": 10,
+        "citations": 0,
+        "releases": 1,
+        "sources": [
+          "Zenodo"
+        ]
+      },
+      {
+        "doi": "10.6084/m9.figshare.32229222",
+        "title": "Evaluating Key Event-Geneset Mapping Strategies to Link Liver Fibrosis Adverse Outcome Pathways with Transcriptomics",
+        "type": "Poster",
+        "publisher": "figshare",
+        "license": "cc-by-4.0",
+        "views": 0,
+        "downloads": 0,
+        "citations": 2,
+        "releases": 1,
+        "sources": [
+          "DataCite"
+        ]
+      }
+    ]
   },
   "knowledge": {
     "usernames": [],
@@ -281,7 +467,7 @@
   ],
   "citations": {
     "data": {
-      "outputs": 13,
+      "outputs": 14,
       "citations": 3,
       "self_citations": 0,
       "cited": [
@@ -330,5 +516,275 @@
     "repositories": 0,
     "with_citation_cff": 0,
     "list": []
+  },
+  "data": {
+    "records_total": 27,
+    "types": {
+      "Poster": 9,
+      "Dataset": 7,
+      "Software": 7,
+      "Text": 1,
+      "Presentation": 1,
+      "Workflow": 1,
+      "Model": 1
+    },
+    "datasets": 7,
+    "open_datasets": 6,
+    "software": 7,
+    "software_releases": 13,
+    "licenses": {
+      "cc-by-4.0": 5,
+      "mit-license": 4,
+      "cc-by-sa-4.0": 2,
+      "gpl-2.0": 2,
+      "cc-zero": 1,
+      "cc-by-nc-4.0": 1
+    },
+    "sources": {
+      "DataCite": 1,
+      "Zenodo": 26
+    },
+    "list": [
+      {
+        "doi": "10.5281/zenodo.13353286",
+        "title": "Adverse Outcome Pathway Wiki RDF",
+        "type": "Dataset",
+        "publisher": "Zenodo",
+        "reviews_of": [],
+        "license": "cc-by-4.0",
+        "version": "2026-12",
+        "views": 4134,
+        "downloads": 11692,
+        "citations": 0,
+        "releases": 13,
+        "sources": [
+          "Zenodo"
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.4500957",
+        "title": "WikiPathways Linksets",
+        "type": "Dataset",
+        "publisher": "Zenodo",
+        "reviews_of": [],
+        "license": "cc-by-4.0",
+        "version": "20261010",
+        "views": 1330,
+        "downloads": 1384,
+        "citations": 0,
+        "releases": 6,
+        "sources": [
+          "Zenodo"
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.20184643",
+        "title": "Molecular AOP Builder — Curated KE → WikiPathways / GO / Reactome Mappings",
+        "type": "Dataset",
+        "publisher": "Zenodo",
+        "reviews_of": [],
+        "license": "cc-zero",
+        "version": "2026-12-02",
+        "views": 914,
+        "downloads": 348,
+        "citations": 0,
+        "releases": 8,
+        "sources": [
+          "Zenodo"
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.21804828",
+        "title": "TFLink Linksets",
+        "type": "Dataset",
+        "publisher": "Zenodo",
+        "reviews_of": [],
+        "license": "cc-by-nc-4.0",
+        "version": "v1.0-SS",
+        "views": 202,
+        "downloads": 65,
+        "citations": 0,
+        "releases": 1,
+        "sources": [
+          "Zenodo"
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.20496414",
+        "title": "AOP-Wiki RDF Dashboard — per-version plot exports",
+        "type": "Dataset",
+        "publisher": "Zenodo",
+        "reviews_of": [],
+        "license": "cc-by-sa-4.0",
+        "version": "2026-07-27",
+        "views": 279,
+        "downloads": 65,
+        "citations": 0,
+        "releases": 2,
+        "sources": [
+          "Zenodo"
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.21264952",
+        "title": "Gene Ontology Biological Process Annotations for Previously Unannotated Key Events in Organ-Specific Adverse Outcome Pathway Networks",
+        "type": "Dataset",
+        "publisher": "Zenodo",
+        "reviews_of": [],
+        "license": "cc-by-4.0",
+        "version": null,
+        "views": 370,
+        "downloads": 56,
+        "citations": 0,
+        "releases": 3,
+        "sources": [
+          "Zenodo"
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.24215047",
+        "title": "FAIR implementation ecosystem for toxicology",
+        "type": "Dataset",
+        "publisher": "Zenodo",
+        "reviews_of": [],
+        "license": "cc-by-sa-4.0",
+        "version": "1.2.3",
+        "views": 226,
+        "downloads": 30,
+        "citations": 0,
+        "releases": 6,
+        "sources": [
+          "Zenodo"
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.21914317",
+        "title": "Molecular AOP Analyser: Key Event enrichment of gene-expression data against molecular Adverse Outcome Pathways",
+        "type": "Software",
+        "publisher": "Zenodo",
+        "reviews_of": [],
+        "license": "gpl-2.0",
+        "version": "6.1.0",
+        "views": 340,
+        "downloads": 45,
+        "citations": 0,
+        "releases": 3,
+        "sources": [
+          "Zenodo"
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.22256442",
+        "title": "Extraction and analysis of the VHP4Safety project board (Scrum@VHP4S)",
+        "type": "Software",
+        "publisher": "Zenodo",
+        "reviews_of": [],
+        "license": "mit-license",
+        "version": "1.1.0",
+        "views": 300,
+        "downloads": 35,
+        "citations": 0,
+        "releases": 2,
+        "sources": [
+          "Zenodo"
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.19555913",
+        "title": "RNA-seq figure pipeline for mitochondrial impairment in mouse cachexia",
+        "type": "Software",
+        "publisher": "Zenodo",
+        "reviews_of": [],
+        "license": "mit-license",
+        "version": "v1.1.0",
+        "views": 437,
+        "downloads": 26,
+        "citations": 0,
+        "releases": 2,
+        "sources": [
+          "Zenodo"
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.21384259",
+        "title": "AOP-Wiki RDF Dashboard",
+        "type": "Software",
+        "publisher": "Zenodo",
+        "reviews_of": [],
+        "license": "mit-license",
+        "version": "v1.4",
+        "views": 287,
+        "downloads": 20,
+        "citations": 0,
+        "releases": 2,
+        "sources": [
+          "Zenodo"
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.21914244",
+        "title": "Molecular AOP Builder: curator-in-the-loop mapping of AOP Key Events to WikiPathways, Gene Ontology and Reactome",
+        "type": "Software",
+        "publisher": "Zenodo",
+        "reviews_of": [],
+        "license": "gpl-2.0",
+        "version": "2.10.0",
+        "views": 226,
+        "downloads": 9,
+        "citations": 0,
+        "releases": 2,
+        "sources": [
+          "Zenodo"
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.21384261",
+        "title": "AOP-Wiki multi-version RDF endpoint (data pipeline)",
+        "type": "Software",
+        "publisher": "Zenodo",
+        "reviews_of": [],
+        "license": "mit-license",
+        "version": "v1.0",
+        "views": 171,
+        "downloads": 5,
+        "citations": 0,
+        "releases": 1,
+        "sources": [
+          "Zenodo"
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.22179834",
+        "title": "TGX-UM/PRA3006-SPARQL: PRA3006 2025",
+        "type": "Software",
+        "publisher": "Zenodo",
+        "reviews_of": [],
+        "license": "cc-by-4.0",
+        "version": "2025",
+        "views": 160,
+        "downloads": 3,
+        "citations": 0,
+        "releases": 1,
+        "sources": [
+          "Zenodo"
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.18613544",
+        "title": "Integrating transcriptomics and molecular AOPs to identify T3-dependent regulation of neuronal development in the human neural progenitor test",
+        "type": "Workflow",
+        "publisher": "Zenodo",
+        "reviews_of": [],
+        "license": "cc-by-4.0",
+        "version": "v1.0.1",
+        "views": 1959,
+        "downloads": 91,
+        "citations": 0,
+        "releases": 5,
+        "sources": [
+          "Zenodo"
+        ]
+      }
+    ]
   }
 }
