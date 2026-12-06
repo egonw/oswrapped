@@ -20,7 +20,7 @@ ONLY ?=
 PYTHON ?= python3
 FORCE_FLAG = $(if $(filter 1 yes true,$(FORCE)),--force,)
 # The parts of a wrap, by source, in the order they are collected (see the README)
-SOURCES = person openalex biohackrxiv orcid reviews datacite-zenodo opencitations nanopubs wikimedia gbif social
+SOURCES = person openalex biohackrxiv orcid reviews datacite-zenodo opencitations repositories nanopubs wikimedia gbif social
 comma := ,
 DATA = data/wraps/$(YEAR)/$(ORCID).json
 

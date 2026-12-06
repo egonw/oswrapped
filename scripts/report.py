@@ -22,6 +22,7 @@ PARTS = {
     "reviews": "open peer review written and received",
     "datacite-zenodo": "open data and software, slide decks, posters and other open methods",
     "opencitations": "citations of your data and software in the year",
+    "repositories": "code repositories worked on and their CITATION.cff",
     "nanopubs": "nanopublications",
     "wikimedia": "edits to Wikidata and Wikipedia, and uploads to Wikimedia Commons",
     "gbif": "biodiversity records on GBIF",

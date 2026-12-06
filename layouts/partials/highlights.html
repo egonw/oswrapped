@@ -27,6 +27,9 @@
   {{- $c = $c | append (dict "panel" "data" "colour" "c4" "v" $open "ref" 3 "one" "openly licensed dataset" "many" "openly licensed datasets") -}}
   {{- $c = $c | append (dict "panel" "software" "colour" "c8" "v" (or .software_releases .software 0) "ref" 5 "one" "software release" "many" "software releases") -}}
 {{- end -}}
+{{- with $w.repositories -}}
+  {{- $c = $c | append (dict "panel" "software" "colour" "c8" "v" (or .with_citation_cff 0) "ref" 3 "one" "repository with a CITATION.cff" "many" "repositories with a CITATION.cff") -}}
+{{- end -}}
 {{- with $w.citations -}}
   {{- with .data }}{{ $c = $c | append (dict "panel" "data" "colour" "c4" "v" (or .citations 0) "ref" 5 "one" (printf "citation of their data in %s" $year) "many" (printf "citations of their data in %s" $year)) }}{{ end -}}
   {{- with .software }}{{ $c = $c | append (dict "panel" "software" "colour" "c8" "v" (or .citations 0) "ref" 5 "one" (printf "citation of their software in %s" $year) "many" (printf "citations of their software in %s" $year)) }}{{ end -}}

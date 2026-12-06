@@ -43,6 +43,7 @@ jobs:
       ISSUE: ${{ github.event.issue.number }}
       OPENALEX_KEY: ${{ secrets.OPENALEX_KEY }}
       OPENCITATIONS_TOKEN: ${{ secrets.OPENCITATIONS_TOKEN }}
+      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       CONTACT_EMAIL: ${{ vars.CONTACT_EMAIL }}
     steps:
       - uses: actions/checkout@v4

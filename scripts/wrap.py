@@ -12,7 +12,7 @@ With --only, only the named parts of the wrap are collected (again), each
 from its own source, and the rest of the wrap is kept as it is; the wrap is
 started if it does not exist yet. A part whose source fails is listed under
 "missing" in the wrap. The codes are person, openalex, biohackrxiv, orcid, reviews,
-datacite-zenodo, opencitations, nanopubs, wikimedia, gbif and social (several with commas); the
+datacite-zenodo, opencitations, repositories, nanopubs, wikimedia, gbif and social (several with commas); the
 README says which parts and sources each covers. "make wrap" runs them one by
 one, so that one failing source does not lose the others.
 
@@ -24,6 +24,8 @@ Usage:
 Environment variables (all optional):
   OPENALEX_KEY     OpenAlex API key, for a larger daily budget
   OPENCITATIONS_TOKEN  OpenCitations access token (https://opencitations.net/accesstoken)
+  GITHUB_TOKEN     GitHub token, needed for the repositories on GitHub (the
+                   GitHub Actions have one)
   CONTACT_EMAIL    contact address for the OpenAlex and Crossref polite pools
   WRAP_CACHE_DIR   where web service answers are cached (default: .cache)
   WRAP_REPORT      a file to which the sources that failed are added, one per
@@ -87,6 +89,27 @@ def get_json(url, params=None, headers=None, cache=True):
     else:
         resp.raise_for_status()
         data = resp.json()
+    if cache:
+        CACHE_DIR.mkdir(parents=True, exist_ok=True)
+        path.write_text(json.dumps(data))
+    return data
+
+
+def post_json(url, payload, headers=None, cache=True):
+    """POST a JSON document (GraphQL) and return the JSON answer, with the disk cache of get_json."""
+    key_src = "POST " + url + json.dumps(payload, sort_keys=True)
+    path = CACHE_DIR / (hashlib.sha256(key_src.encode()).hexdigest() + ".json")
+    if cache and path.exists() and time.time() - path.stat().st_mtime < CACHE_HOURS * 3600:
+        return json.loads(path.read_text())
+    for attempt in range(5):
+        resp = session.post(url, json=payload, headers=headers or {}, timeout=60)
+        if resp.status_code == 429 or resp.status_code >= 500:
+            wait = resp.headers.get("Retry-After", "")
+            time.sleep(min(int(wait), 120) if wait.isdigit() else 2 ** attempt * 3)
+            continue
+        break
+    resp.raise_for_status()
+    data = resp.json()
     if cache:
         CACHE_DIR.mkdir(parents=True, exist_ok=True)
         path.write_text(json.dumps(data))
@@ -954,6 +977,166 @@ def find_accounts(orcid, wd):
     return accounts, person
 
 
+# ---------------------------------------------------------------- code repositories
+
+FORGES = {"github": "github.com", "gitlab": "gitlab.com", "codeberg": "codeberg.org"}
+
+
+def forge_accounts(orcid):
+    """GitHub, GitLab and Codeberg usernames: from Wikidata (P2037, P8827,
+    P12045), the websites in the ORCID record and accounts.txt."""
+    query = f"""SELECT ?github ?gitlab ?codeberg WHERE {{
+  ?item wdt:P496 "{orcid}" .
+  OPTIONAL {{ ?item wdt:P2037 ?github }}
+  OPTIONAL {{ ?item wdt:P8827 ?gitlab }}
+  OPTIONAL {{ ?item wdt:P12045 ?codeberg }}
+}}"""
+    data = get_json("https://query.wikidata.org/sparql", {"query": query},
+                    headers={"Accept": "application/sparql-results+json"}) or {}
+    found = {}
+
+    def add(forge, user, source):
+        user = user.strip().strip("/")
+        if not re.fullmatch(r"[A-Za-z0-9_.-]+", user):
+            return
+        acc = found.setdefault((forge, user.lower()), {"forge": forge, "user": user, "sources": []})
+        if source not in acc["sources"]:
+            acc["sources"].append(source)
+
+    for r in (data.get("results") or {}).get("bindings", []):
+        for forge in FORGES:
+            if forge in r:
+                add(forge, r[forge]["value"], "Wikidata")
+    hosts = {h: f for f, h in FORGES.items()}
+    urls = [((ru.get("url") or {}).get("value") or "") for ru in
+            ((orcid_person(orcid).get("researcher-urls") or {}).get("researcher-url") or [])]
+    for source, addresses in (("ORCID", urls), ("added by hand", manual_accounts(orcid))):
+        for url in addresses:
+            u = urlparse(url.strip())
+            parts = [x for x in u.path.split("/") if x]
+            forge = hosts.get(u.netloc.lower().removeprefix("www."))
+            if forge and len(parts) == 1:
+                add(forge, parts[0], source)
+    return list(found.values())
+
+
+def github_repositories(user, year):
+    """The public GitHub repositories the user committed to or opened pull
+    requests in during the year, and whether they have a CITATION.cff. Needs
+    a token (GITHUB_TOKEN): GitHub's GraphQL API asks for one."""
+    token = os.environ.get("GITHUB_TOKEN")
+    if not token:
+        raise ValueError("GitHub needs a token (GITHUB_TOKEN)")
+    repo = ("repository { nameWithOwner url isPrivate isFork "
+            "cff: object(expression: \"HEAD:CITATION.cff\") { id } }")
+    query = f"""query($login: String!, $from: DateTime!, $to: DateTime!) {{
+  user(login: $login) {{ contributionsCollection(from: $from, to: $to) {{
+    commitContributionsByRepository(maxRepositories: 100) {{ contributions {{ totalCount }} {repo} }}
+    pullRequestContributionsByRepository(maxRepositories: 100) {{ contributions {{ totalCount }} {repo} }}
+  }} }} }}"""
+    data = post_json("https://api.github.com/graphql",
+                     {"query": query, "variables": {"login": user, "from": f"{year}-01-01T00:00:00Z",
+                                                    "to": f"{year}-12-31T23:59:59Z"}},
+                     headers={"Authorization": f"bearer {token}"})
+    if data.get("errors") and not (data.get("data") or {}).get("user"):
+        if any(e.get("type") == "NOT_FOUND" for e in data["errors"]):
+            return []
+        raise ValueError(f"GitHub: {data['errors'][0].get('message')}")
+    coll = ((data.get("data") or {}).get("user") or {}).get("contributionsCollection") or {}
+    out = {}
+    for kind in ("commitContributionsByRepository", "pullRequestContributionsByRepository"):
+        for c in coll.get(kind) or []:
+            r = c["repository"]
+            if r["isPrivate"]:
+                continue
+            item = out.setdefault(r["nameWithOwner"].lower(), {
+                "forge": "GitHub", "name": r["nameWithOwner"], "url": r["url"],
+                "fork": r["isFork"], "citation_cff": bool(r.get("cff")), "contributions": 0})
+            item["contributions"] += c["contributions"]["totalCount"]
+    return list(out.values())
+
+
+def gitlab_repositories(user, year, base="https://gitlab.com/api/v4", max_pages=20):
+    """The public gitlab.com projects the user pushed to or opened merge requests in during the year."""
+    users = get_json(f"{base}/users", {"username": user}) or []
+    if not users:
+        return []
+    counts = Counter()
+    for page in range(1, max_pages + 1):
+        events = get_json(f"{base}/users/{users[0]['id']}/events",
+                          {"after": f"{year - 1}-12-31", "before": f"{year + 1}-01-01",
+                           "per_page": 100, "page": page}) or []
+        for e in events:
+            action = e.get("action_name") or ""
+            if e.get("project_id") and (action.startswith("pushed") or
+                                        (action == "opened" and e.get("target_type") == "MergeRequest")):
+                counts[e["project_id"]] += (e.get("push_data") or {}).get("commit_count") or 1
+        if len(events) < 100:
+            break
+    out = []
+    for pid, n in counts.items():
+        p = get_json(f"{base}/projects/{pid}")
+        if not p or p.get("visibility") != "public":
+            continue
+        cff = p.get("default_branch") and get_json(
+            f"{base}/projects/{pid}/repository/files/CITATION.cff", {"ref": p["default_branch"]})
+        out.append({"forge": "GitLab", "name": p["path_with_namespace"], "url": p["web_url"],
+                    "fork": bool(p.get("forked_from_project")), "citation_cff": bool(cff),
+                    "contributions": n})
+    return out
+
+
+def codeberg_repositories(user, year, base="https://codeberg.org/api/v1", max_pages=40):
+    """The public Codeberg repositories the user pushed to or opened pull requests in during the year."""
+    if not get_json(f"{base}/users/{user}"):
+        return []
+    counts = Counter()
+    for page in range(1, max_pages + 1):
+        feed = get_json(f"{base}/users/{user}/activities/feeds",
+                        {"only-performed-by": "true", "limit": 50, "page": page}) or []
+        older = False
+        for a in feed:
+            y = iso_year(a.get("created"))
+            if y and y < year:
+                older = True
+                continue
+            if y == year and a.get("op_type") in ("commit_repo", "create_pull_request") and a.get("repo"):
+                counts[a["repo"]["full_name"]] += 1
+        if older or len(feed) < 50:
+            break
+    out = []
+    for name, n in counts.items():
+        r = get_json(f"{base}/repos/{name}")
+        if not r or r.get("private"):
+            continue
+        cff = get_json(f"{base}/repos/{name}/contents/CITATION.cff")
+        out.append({"forge": "Codeberg", "name": r["full_name"], "url": r["html_url"],
+                    "fork": bool(r.get("fork")), "citation_cff": bool(cff), "contributions": n})
+    return out
+
+
+def repositories_section(orcid, year):
+    """Section: the public repositories on GitHub, GitLab and Codeberg worked on
+    in the year (commits, pull or merge requests), and which have a CITATION.cff."""
+    accounts = forge_accounts(orcid)
+    fetch = {"github": github_repositories, "gitlab": gitlab_repositories, "codeberg": codeberg_repositories}
+    # A repository with the same owner and name on more than one forge (a
+    # mirror) counts once, with a CITATION.cff when one of them has it.
+    repos = {}
+    for acc in accounts:
+        for r in fetch[acc["forge"]](acc["user"], year):
+            known = repos.get(r["name"].lower())
+            if known is None:
+                repos[r["name"].lower()] = dict(r, mirrors=[])
+            elif r["forge"] != known["forge"] and r["url"] not in known["mirrors"]:
+                known["mirrors"].append(r["url"])
+                known["citation_cff"] = known["citation_cff"] or r["citation_cff"]
+                known["contributions"] += r["contributions"]
+    listed = sorted(repos.values(), key=lambda r: (not r["citation_cff"], -r["contributions"], r["name"].lower()))
+    return {"accounts": accounts, "repositories": len(listed),
+            "with_citation_cff": sum(r["citation_cff"] for r in listed), "list": listed}
+
+
 def iso_year(ts):
     return int(ts[:4]) if ts else None
 
@@ -1154,6 +1337,12 @@ def make_wrap(orcid, year):
         knowledge = dict(knowledge or {}, gbif=gbif)
     except (requests.RequestException, ValueError) as e:
         log(f"[{orcid}] GBIF could not be asked: {e}")
+    log(f"[{orcid}] Code repositories")
+    try:
+        repositories = repositories_section(orcid, year)
+    except (requests.RequestException, ValueError) as e:
+        log(f"[{orcid}] Code repositories could not be asked: {e}")
+        repositories = None
     log(f"[{orcid}] Social media")
     social = social_section(accounts, year)
     log(f"[{orcid}] BioHackrXiv")
@@ -1179,6 +1368,7 @@ def make_wrap(orcid, year):
         "methods": methods,
         "knowledge": knowledge,
         "social": social,
+        "repositories": repositories,
     }
     merge_biohackrxiv(wrap)
     return wrap
@@ -1286,6 +1476,13 @@ def update_gbif(wrap):
     return True
 
 
+def update_repositories(wrap):
+    """GitHub, GitLab and Codeberg (and Wikidata and ORCID for the usernames):
+    repositories worked on in the year and their CITATION.cff."""
+    wrap["repositories"] = repositories_section(wrap["orcid"], wrap["year"])
+    return True
+
+
 def update_social(wrap):
     """Social media: the accounts (from Wikidata, ORCID and accounts.txt) and their posts."""
     wd = wikidata_person(wrap["orcid"])
@@ -1302,6 +1499,7 @@ PARTS = {
     "reviews": update_reviews,
     "datacite-zenodo": update_datacite_zenodo,
     "opencitations": update_opencitations,
+    "repositories": update_repositories,
     "nanopubs": update_nanopubs,
     "wikimedia": update_wikimedia,
     "gbif": update_gbif,
@@ -1321,7 +1519,8 @@ SERVICES = {"api.openalex.org": "OpenAlex", "api.crossref.org": "Crossref", "pub
             "api.datacite.org": "DataCite", "zenodo.org": "Zenodo", "query.wikidata.org": "Wikidata",
             "www.wikidata.org": "Wikidata", "commons.wikimedia.org": "Wikimedia Commons",
             "meta.wikimedia.org": "Wikimedia", "xtools.wmcloud.org": "XTools", "api.gbif.org": "GBIF",
-            "public.api.bsky.app": "Bluesky", "api.opencitations.net": "OpenCitations", "index.biohackrxiv.org": "BioHackrXiv"}
+            "public.api.bsky.app": "Bluesky", "api.opencitations.net": "OpenCitations",
+            "api.github.com": "GitHub", "gitlab.com": "GitLab", "codeberg.org": "Codeberg", "index.biohackrxiv.org": "BioHackrXiv"}
 
 
 def describe_failure(e):

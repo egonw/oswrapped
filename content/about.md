@@ -13,7 +13,7 @@ sources gave them on the date of the page. A work that is missing from a source
 is missing here too.
 
 The table lists each source, what the wraps take from it, and the API that is
-asked. All of these APIs are public; OpenCitations asks for a free access token.
+asked. All of these APIs are public; OpenCitations asks for a free access token, and GitHub's GraphQL API for a GitHub token.
 
 ## Data sources
 
@@ -27,6 +27,7 @@ asked. All of these APIs are public; OpenCitations asks for a free access token.
 | [DataCite](https://datacite.org/) (CC0) | Panels 2 and 3: datasets and software, their licences, views and downloads. Panel 4: presentation slide decks and posters from other repositories, such as Figshare. Panel 5: preregistrations, workflows, computational notebooks and data management plans. Panel 1: peer reviews with a DataCite DOI. | REST API, `api.datacite.org/dois`, query `creators.nameIdentifiers.nameIdentifier` |
 | [Zenodo](https://zenodo.org/) (CC0 metadata) | Panels 2 and 3: datasets and software releases, with views and downloads of all versions. Panel 4: presentation slide decks and posters. Panels 1 and 5: reviews, workflows and plans deposited there. | REST API, `zenodo.org/api/records`, query `creators.orcid` |
 | [OpenCitations](https://opencitations.net/) (CC0) | Panels 2 and 3: the citations made in the year to the person's datasets and software of any year, and which of them are self-citations. OpenAlex's count of the year is used when it is higher, as the OpenCitations Index is updated in releases. | REST API, `api.opencitations.net/index/v2/citations/doi:{doi}`, with a free [access token](https://opencitations.net/accesstoken) |
+| [GitHub](https://github.com/), [GitLab](https://gitlab.com/) and [Codeberg](https://codeberg.org/) | Panel 3: the public repositories with commits, pull requests or merge requests in the year, and whether they have a [CITATION.cff](https://citation-file-format.github.io/). The usernames come from Wikidata (P2037, P8827, P12045) and the ORCID record. | GitHub GraphQL API (`contributionsCollection`, needs a token), GitLab REST API (`users/{id}/events`), Codeberg (Forgejo) API (`users/{user}/activities/feeds`) |
 | [Nanopublication network](https://nanopub.net/) | Panel 4: nanopublications signed or created with the ORCID, and their types. | SPARQL, [Nanopub Query](https://query.knowledgepixels.com/) (`query/repo/meta`) |
 | [Wikidata](https://www.wikidata.org/) (CC0) | The person's item (by ORCID, property P496). Panel 6: the Wikimedia username (P4174). Panel 7: the Mastodon (P4033), Fediverse (P14793), PeerTube (P12622) and Bluesky (P12361) accounts. | SPARQL, [Wikidata Query Service](https://query.wikidata.org/) |
 | [XTools](https://xtools.wmcloud.org/) | Panel 6: edits to Wikidata and the Wikipedias in the year. | REST API, `api/user/simple_editcount` |

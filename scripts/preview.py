@@ -177,6 +177,9 @@ def highlights(w, want=2):
                         if i.get("type") == "Dataset" and is_open_data_licence(i.get("license")))
         c += [("data", open_data, 3, "openly licensed dataset", "openly licensed datasets", "c4", False),
               ("software", d.get("software_releases") or d.get("software"), 5, "software release", "software releases", "c8", False)]
+    if w.get("repositories"):
+        c.append(("software", w["repositories"].get("with_citation_cff"), 3, "repository with a CITATION.cff",
+                  "repositories with a CITATION.cff", "c8", False))
     cit = w.get("citations") or {}
     if cit.get("data"):
         c.append(("data", cit["data"].get("citations"), 5, f"citation of their data in {year}", f"citations of their data in {year}", "c4", False))

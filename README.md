@@ -84,9 +84,11 @@ science teams.
 Web service answers are cached for a day in `.cache/` (`make clean-cache`).
 
 Optional environment variables: `OPENALEX_KEY` (a larger OpenAlex budget),
-`OPENCITATIONS_TOKEN` (an [OpenCitations access token](https://opencitations.net/accesstoken))
+`OPENCITATIONS_TOKEN` (an [OpenCitations access token](https://opencitations.net/accesstoken)),
+`GITHUB_TOKEN` (needed for GitHub repositories; any token that can read public data)
 and `CONTACT_EMAIL` (the polite pools of OpenAlex and Crossref). In the GitHub
-Actions, the first two are repository secrets of the same name.
+Actions, the first two are repository secrets of the same name, and
+`GITHUB_TOKEN` is the token every workflow gets.
 
 Sources
 -------
@@ -106,6 +108,7 @@ sources, so a code may ask more than its own source; those are named too.
 | `orcid` | ORCID peer review records (`reviews.orcid`) | ORCID |
 | `reviews` | open peer review written and received (`reviews.crossref`, `.written`, `.received`) | Crossref, OpenAlex, DataCite, Zenodo |
 | `datacite-zenodo` | open data and software (`data`), slide decks and posters (`outreach`), open methods but protocols (`methods`) | DataCite, Zenodo |
+| `repositories` | public repositories worked on in the year and their CITATION.cff (`repositories`) | Wikidata and ORCID (the usernames), GitHub (needs `GITHUB_TOKEN`), GitLab.com, Codeberg |
 | `opencitations` | citations in the year of data and software of any year (`citations`) | OpenCitations, OpenAlex (the DOIs and its yearly counts) |
 | `nanopubs` | nanopublications (`outreach.nanopubs`) | Nanopub Query |
 | `wikimedia` | open knowledge (`knowledge`), except GBIF | Wikidata, Wikipedia, Wikimedia Commons, XTools, OpenAlex (the DOIs to search for) |
