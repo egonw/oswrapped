@@ -48,8 +48,8 @@ jobs:
       GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       CONTACT_EMAIL: ${{ vars.CONTACT_EMAIL }}
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
       - run: pip install requests
@@ -59,7 +59,7 @@ jobs:
       # request kept (preview.yml); wrap.py uses only those of less than a day.
       - name: Reuse the web answers of the request's preview
         if: inputs.orcid != ''
-        uses: actions/cache/restore@v4
+        uses: actions/cache/restore@v6
         with:
           path: .cache
           key: wrap-cache-${{ inputs.orcid }}-none
@@ -108,7 +108,7 @@ jobs:
         uses: actions/configure-pages@v5
       - name: Build
         run: hugo --minify --baseURL "${{ steps.pages.outputs.base_url }}/"
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: ./public
 
@@ -120,4 +120,4 @@ jobs:
     needs: build
     steps:
       - id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
