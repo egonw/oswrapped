@@ -53,7 +53,7 @@ figures.
 `scripts/wrap.py ORCID` without `--only` still collects a whole wrap in one
 go, as before, but writes nothing when one of the main sources fails.
 
-The front page shows the four latest wraps (by the date they were made) as
+The front page shows the six latest wraps (by the date they were made) as
 boxes with the name, the ORCID and two highlights, followed by the list of all
 wraps. The highlights are the person's two strongest figures, from different
 panels: each figure is compared with a typical value for its kind (500

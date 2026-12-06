@@ -206,7 +206,9 @@ nav.site { display: flex; align-items: center; gap: 18px; font-size: 15px; font-
 
 /* ---- the latest wraps on the front page: a box each, with two highlights ---- */
 .block.latest { border-top-color: var(--c1); }
-.wrap-boxes { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
+.wrap-boxes { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+@media (max-width: 860px) { .wrap-boxes { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 560px) { .wrap-boxes { grid-template-columns: 1fr; } }
 .wrap-box { display: flex; flex-direction: column; gap: 2px; padding: 16px 18px; border: 1px solid var(--line);
   border-radius: 12px; text-decoration: none; color: var(--ink); background: var(--panel); transition: box-shadow 150ms, transform 150ms; }
 .wrap-box:hover, .wrap-box:focus-visible { box-shadow: 0 6px 20px rgb(0 0 0 / .18); transform: translateY(-2px); }
