@@ -12,7 +12,7 @@ With --only, only the named parts of the wrap are collected (again), each
 from its own source, and the rest of the wrap is kept as it is; the wrap is
 started if it does not exist yet. A part whose source fails is listed under
 "missing" in the wrap. The codes are person, openalex, orcid, reviews,
-datacite-zenodo, nanopubs, wikimedia and social (several with commas); the
+datacite-zenodo, nanopubs, wikimedia, gbif and social (several with commas); the
 README says which parts and sources each covers. "make wrap" runs them one by
 one, so that one failing source does not lose the others.
 
@@ -576,7 +576,7 @@ def gbif_data(orcid, year):
     return stats
 
 
-def knowledge_section(orcid, wd, works, year):
+def knowledge_section(wd, works, year):
     """Section: open knowledge. Edits to Wikidata and Wikipedia, openly licensed
     uploads to Wikimedia Commons, and Wikipedia pages that cite the person's
     works. The Wikimedia usernames come from the Wikidata item (P4174)."""
@@ -614,10 +614,6 @@ def knowledge_section(orcid, wd, works, year):
         out["citations"] = wikipedia_citations(works)
     except (requests.RequestException, ValueError) as e:
         log(f"Wikipedia citations not found: {e}")
-    try:
-        out["gbif"] = gbif_data(orcid, year)
-    except (requests.RequestException, ValueError) as e:
-        log(f"GBIF API not available: {e}")
     return out
 
 
@@ -989,10 +985,16 @@ def make_wrap(orcid, year):
     methods = methods_section(works, outputs, year)
     log(f"[{orcid}] Wikidata, Wikipedia and Wikimedia Commons")
     try:
-        knowledge = knowledge_section(orcid, wd, works, year)
+        knowledge = knowledge_section(wd, works, year)
     except (requests.RequestException, ValueError) as e:
         log(f"[{orcid}] Wikimedia could not be asked: {e}")
         knowledge = None
+    log(f"[{orcid}] GBIF")
+    try:
+        gbif = gbif_data(orcid, year)
+        knowledge = dict(knowledge or {}, gbif=gbif)
+    except (requests.RequestException, ValueError) as e:
+        log(f"[{orcid}] GBIF could not be asked: {e}")
     log(f"[{orcid}] Social media")
     social = social_section(accounts, year)
     return {
@@ -1082,7 +1084,20 @@ def update_wikimedia(wrap):
     DOIs searched for in Wikipedia come from OpenAlex."""
     wd = wikidata_person(wrap["orcid"])
     works = openalex_works(wrap["orcid"])
-    wrap["knowledge"] = knowledge_section(wrap["orcid"], wd, works, wrap["year"])
+    knowledge = knowledge_section(wd, works, wrap["year"])
+    gbif = (wrap.get("knowledge") or {}).get("gbif")
+    if gbif is not None:
+        knowledge["gbif"] = gbif   # GBIF has its own code
+    wrap["knowledge"] = knowledge
+    return True
+
+
+def update_gbif(wrap):
+    """GBIF: the biodiversity records, shown in the open knowledge section."""
+    gbif = gbif_data(wrap["orcid"], wrap["year"])
+    if not isinstance(wrap.get("knowledge"), dict):
+        wrap["knowledge"] = {}
+    wrap["knowledge"]["gbif"] = gbif
     return True
 
 
@@ -1102,6 +1117,7 @@ PARTS = {
     "datacite-zenodo": update_datacite_zenodo,
     "nanopubs": update_nanopubs,
     "wikimedia": update_wikimedia,
+    "gbif": update_gbif,
     "social": update_social,
 }
 

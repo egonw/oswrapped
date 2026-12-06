@@ -15,6 +15,7 @@ Making wraps
     make wraps FORCE=1                       # replace wraps that already exist
     make wraps YEAR=2025                     # another year (default 2026)
     make wrap ORCID=0000-0001-7542-0286 ONLY=nanopubs   # collect one source (again)
+    make wraps ONLY=gbif                     # the same, for every wrap that exists
     make serve                               # preview at http://localhost:1313/oswrapped/
     make build                               # write the site to public/
 
@@ -103,7 +104,8 @@ sources, so a code may ask more than its own source; those are named too.
 | `reviews` | open peer review written and received (`reviews.crossref`, `.written`, `.received`) | Crossref, OpenAlex, DataCite, Zenodo |
 | `datacite-zenodo` | open data and software (`data`), slide decks and posters (`outreach`), open methods but protocols (`methods`) | DataCite, Zenodo |
 | `nanopubs` | nanopublications (`outreach.nanopubs`) | Nanopub Query |
-| `wikimedia` | open knowledge (`knowledge`) | Wikidata, Wikipedia, Wikimedia Commons, XTools, OpenAlex (the DOIs to search for) |
+| `wikimedia` | open knowledge (`knowledge`), except GBIF | Wikidata, Wikipedia, Wikimedia Commons, XTools, OpenAlex (the DOIs to search for) |
+| `gbif` | biodiversity records (`knowledge.gbif`) | GBIF |
 | `social` | open social media (`social`) | Wikidata, ORCID, `accounts.txt`, Mastodon, PeerTube, Bluesky |
 
 The reviews that come from DataCite and Zenodo records are not updated by

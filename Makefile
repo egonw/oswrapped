@@ -4,6 +4,7 @@
 #   make wrap ORCID=0000-0000-0000-0000   make the wrap of one ORCID
 #   add FORCE=1 to replace wraps that already exist, YEAR=2025 for another year
 #   make wrap ORCID=... ONLY=nanopubs  collect only that part of the wrap (again)
+#   make wraps ONLY=gbif               the same for every wrap that exists
 #
 # A wrap is collected source by source (SOURCES): when one fails, the others
 # are kept, and the failed ones are listed under "missing" in the wrap's JSON.
@@ -19,7 +20,7 @@ ONLY ?=
 PYTHON ?= python3
 FORCE_FLAG = $(if $(filter 1 yes true,$(FORCE)),--force,)
 # The parts of a wrap, by source, in the order they are collected (see the README)
-SOURCES = person openalex orcid reviews datacite-zenodo nanopubs wikimedia social
+SOURCES = person openalex orcid reviews datacite-zenodo nanopubs wikimedia gbif social
 comma := ,
 DATA = data/wraps/$(YEAR)/$(ORCID).json
 
@@ -28,6 +29,9 @@ DATA = data/wraps/$(YEAR)/$(ORCID).json
 wraps:
 	@failed=; \
 	for o in $$(sed -e 's/#.*//' -e 's|https://orcid.org/||' ORCID.txt); do \
+	  if [ -n "$(ONLY)" ] && [ ! -e data/wraps/$(YEAR)/$$o.json ]; then \
+	    echo "[$$o] no wrap for $(YEAR) yet, skipped (ONLY= updates wraps that exist)"; continue; \
+	  fi; \
 	  $(MAKE) --no-print-directory wrap ORCID=$$o || failed="$$failed $$o"; \
 	done; \
 	$(PYTHON) scripts/preview.py; \

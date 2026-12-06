@@ -247,7 +247,7 @@
   <h2>{{ $num = add $num 1 }}<span class="num">{{ $num }}</span> Open knowledge <span class="turn" aria-hidden="true">details ↻</span></h2>
   <div class="stats">
     <div class="stat"><span class="n">{{ if .wikidata_capped }}{{ div .wikidata_edits 1000 }}k+{{ else }}{{ lang.FormatNumber 0 .wikidata_edits }}{{ end }}</span><span class="label">Wikidata edits</span>{{ if .wikidata_capped }}<span class="note">counting stopped at {{ lang.FormatNumber 0 .wikidata_edits }}</span>{{ end }}</div>
-    {{ partial "stat.html" (dict "n" .wikipedia_edits "label" "Wikipedia edits" "note" (printf "in %d %s" (len .wikipedias) (cond (eq (len .wikipedias) 1) "language" "languages"))) }}
+    {{ partial "stat.html" (dict "n" .wikipedia_edits "label" "Wikipedia edits" "note" (printf "in %d %s" (len (or .wikipedias slice)) (cond (eq (len (or .wikipedias slice)) 1) "language" "languages"))) }}
     {{ partial "stat.html" (dict "n" .commons_open "label" (cond (eq .commons_open 1) "openly licensed file" "openly licensed files") "note" "uploaded to Wikimedia Commons") }}
     {{ with .citations }}{{ partial "stat.html" (dict "n" (len .pages) "label" (cond (eq (len .pages) 1) "Wikipedia page cites your work" "Wikipedia pages cite your work") "note" (printf "in %d Wikipedias, any year" (len .wikipedias))) }}{{ end }}
     {{ with .gbif }}{{ if or .occurrences .identifications }}
