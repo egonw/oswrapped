@@ -11,8 +11,17 @@
     "cc_by_journal_articles": 0,
     "cc_by_list": [],
     "oa_status": {},
-    "preprints": 0,
-    "preprint_list": [],
+    "preprints": 1,
+    "preprint_list": [
+      {
+        "title": "Snakemake Hackathon 2026",
+        "doi": "10.37044/osf.io/h6zqj_v2",
+        "venue": "BioHackrXiv",
+        "year": 2026,
+        "license": "cc-by",
+        "source": "BioHackrXiv"
+      }
+    ],
     "citations_in_year": 880,
     "most_cited_in_year": [
       {
@@ -432,5 +441,15 @@
     ],
     "posts_total": 935,
     "videos_total": 0
-  }
+  },
+  "biohackrxiv": [
+    {
+      "title": "Snakemake Hackathon 2026",
+      "doi": "10.37044/osf.io/h6zqj_v2",
+      "venue": "BioHackrXiv",
+      "year": 2026,
+      "license": "cc-by",
+      "source": "BioHackrXiv"
+    }
+  ]
 }

@@ -17,6 +17,7 @@ from pathlib import Path
 PARTS = {
     "person": "your name and Wikidata item",
     "openalex": "open access publishing (works, citations, preprints) and protocols",
+    "biohackrxiv": "BioHackrXiv preprints that OpenAlex misses",
     "orcid": "the peer review records in your ORCID record",
     "reviews": "open peer review written and received",
     "datacite-zenodo": "open data and software, slide decks, posters and other open methods",

@@ -59,7 +59,7 @@
       "gold": 3,
       "hybrid": 2
     },
-    "preprints": 4,
+    "preprints": 5,
     "preprint_list": [
       {
         "title": "INTOXICOM Workshop Report: Advancing FAIR toxicology research output across Europe: ELIXIR & FAIRsharing studies",
@@ -92,6 +92,14 @@
         "venue": "ChemRxiv",
         "year": 2026,
         "license": "cc-by"
+      },
+      {
+        "title": "INTOXICOM Workshop Report: Systems Biology Models for Toxicology",
+        "doi": "10.37044/osf.io/zf2qj_v1",
+        "venue": "BioHackrXiv",
+        "year": 2026,
+        "license": "cc-by",
+        "source": "BioHackrXiv"
       }
     ],
     "citations_in_year": 708,
@@ -251,5 +259,23 @@
     ],
     "posts_total": 1,
     "videos_total": 0
-  }
+  },
+  "biohackrxiv": [
+    {
+      "title": "INTOXICOM Workshop Report: Systems Biology Models for Toxicology",
+      "doi": "10.37044/osf.io/zf2qj_v1",
+      "venue": "BioHackrXiv",
+      "year": 2026,
+      "license": "cc-by",
+      "source": "BioHackrXiv"
+    },
+    {
+      "title": "INTOXICOM Workshop Report: Advancing FAIR toxicology research output across Europe: ELIXIR &amp;amp; FAIRsharing studies",
+      "doi": "10.37044/osf.io/64dfv_v1",
+      "venue": "BioHackrXiv",
+      "year": 2026,
+      "license": "cc-by",
+      "source": "BioHackrXiv"
+    }
+  ]
 }

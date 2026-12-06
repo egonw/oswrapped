@@ -11,7 +11,7 @@ A wrap that already exists is left alone, unless --force is given.
 With --only, only the named parts of the wrap are collected (again), each
 from its own source, and the rest of the wrap is kept as it is; the wrap is
 started if it does not exist yet. A part whose source fails is listed under
-"missing" in the wrap. The codes are person, openalex, orcid, reviews,
+"missing" in the wrap. The codes are person, openalex, biohackrxiv, orcid, reviews,
 datacite-zenodo, nanopubs, wikimedia, gbif and social (several with commas); the
 README says which parts and sources each covers. "make wrap" runs them one by
 one, so that one failing source does not lose the others.
@@ -192,6 +192,59 @@ def articles_section(works, year):
         "citations_in_year": sum(cites_in(w, year) for w in works),
         "most_cited_in_year": top,
     }
+
+
+# ---------------------------------------------------------------- BioHackrXiv
+
+# OpenAlex (through OSF) misses some BioHackrXiv preprints, but BioHackrXiv
+# keeps its own index of the preprints of each author ORCID. It has no dates:
+# those come from Crossref, where the DOIs are registered.
+BIOHACKRXIV_INDEX = "https://index.biohackrxiv.org/api/v1/listAuthors.json"
+
+
+def osf_id(doi):
+    """The OSF id of a BioHackrXiv DOI, without its version: 10.37044/osf.io/u3fnh_v2 -> u3fnh."""
+    return re.sub(r"_v\d+$", "", (doi or "").lower().rstrip("/").split("/")[-1])
+
+
+def biohackrxiv_preprints(orcid, year):
+    """The BioHackrXiv preprints of the ORCID posted in the year."""
+    index = get_json(BIOHACKRXIV_INDEX) or {}
+    dois = [p["doi"] for a in index.get("authors", []) if a.get("orcid") == orcid
+            for p in a.get("preprints", []) if p.get("doi")]
+    out = []
+    for i in range(0, len(dois), 40):
+        params = {"filter": ",".join("doi:" + d for d in dois[i:i + 40]), "rows": 100,
+                  "select": "DOI,title,posted,issued,license"}
+        if os.environ.get("CONTACT_EMAIL"):
+            params["mailto"] = os.environ["CONTACT_EMAIL"]
+        data = get_json("https://api.crossref.org/works", params) or {}
+        for it in (data.get("message") or {}).get("items", []):
+            when = (it.get("posted") or it.get("issued") or {}).get("date-parts", [[None]])[0][0]
+            if when != year:
+                continue
+            urls = [l.get("URL") or "" for l in it.get("license") or []]
+            lic = next((m.group(0).replace("licenses/", "cc-").rstrip("/")
+                        for u in urls if (m := re.search(r"licenses/(by(-sa|-nc|-nd)*)", u))), None)
+            out.append({"title": (it.get("title") or ["(untitled)"])[0], "doi": it["DOI"].lower(),
+                        "venue": "BioHackrXiv", "year": when, "license": lic,
+                        "source": "BioHackrXiv"})
+    return out
+
+
+def merge_biohackrxiv(wrap):
+    """Add the BioHackrXiv preprints that OpenAlex does not have to the preprints
+    of the articles section (again: earlier additions are taken out first)."""
+    extra, articles = wrap.get("biohackrxiv"), wrap.get("articles")
+    if extra is None or not articles or "preprint_list" not in articles:
+        return
+    pre = [p for p in articles["preprint_list"] if p.get("source") != "BioHackrXiv"]
+    norm = lambda t: re.sub(r"\W+", " ", (t or "").lower()).strip()
+    ids = {osf_id(p["doi"]) for p in pre if (p.get("doi") or "").startswith("10.37044/")}
+    titles = {norm(p.get("title")) for p in pre}
+    pre += [p for p in extra if osf_id(p["doi"]) not in ids and norm(p["title"]) not in titles]
+    articles["preprint_list"] = pre
+    articles["preprints"] = len(pre)
 
 
 # ---------------------------------------------------------------- peer review
@@ -1018,7 +1071,13 @@ def make_wrap(orcid, year):
         log(f"[{orcid}] GBIF could not be asked: {e}")
     log(f"[{orcid}] Social media")
     social = social_section(accounts, year)
-    return {
+    log(f"[{orcid}] BioHackrXiv")
+    try:
+        bhx = biohackrxiv_preprints(orcid, year)
+    except (requests.RequestException, ValueError) as e:
+        log(f"[{orcid}] BioHackrXiv could not be asked: {e}")
+        bhx = None
+    wrap = {
         "orcid": orcid,
         "year": year,
         "name": person_name(person, wd, orcid),
@@ -1026,6 +1085,7 @@ def make_wrap(orcid, year):
         "generated": today(),
         "created": now(),
         "articles": articles_section(works, year),
+        "biohackrxiv": bhx,
         "reviews": reviews,
         "data": data,
         "outreach": outreach,
@@ -1033,6 +1093,8 @@ def make_wrap(orcid, year):
         "knowledge": knowledge,
         "social": social,
     }
+    merge_biohackrxiv(wrap)
+    return wrap
 
 
 # Parts of a wrap that can be collected again on their own with --only. Each
@@ -1057,6 +1119,14 @@ def update_openalex(wrap):
     protocols = methods_section(works, [], wrap["year"])["protocols"]
     wrap["articles"] = articles
     wrap.setdefault("methods", {})["protocols"] = protocols
+    merge_biohackrxiv(wrap)
+    return True
+
+
+def update_biohackrxiv(wrap):
+    """BioHackrXiv (and Crossref for the dates): preprints that OpenAlex misses."""
+    wrap["biohackrxiv"] = biohackrxiv_preprints(wrap["orcid"], wrap["year"])
+    merge_biohackrxiv(wrap)
     return True
 
 
@@ -1132,6 +1202,7 @@ def update_social(wrap):
 PARTS = {
     "person": update_person,
     "openalex": update_openalex,
+    "biohackrxiv": update_biohackrxiv,
     "orcid": update_orcid_reviews,
     "reviews": update_reviews,
     "datacite-zenodo": update_datacite_zenodo,
@@ -1154,7 +1225,7 @@ SERVICES = {"api.openalex.org": "OpenAlex", "api.crossref.org": "Crossref", "pub
             "api.datacite.org": "DataCite", "zenodo.org": "Zenodo", "query.wikidata.org": "Wikidata",
             "www.wikidata.org": "Wikidata", "commons.wikimedia.org": "Wikimedia Commons",
             "meta.wikimedia.org": "Wikimedia", "xtools.wmcloud.org": "XTools", "api.gbif.org": "GBIF",
-            "public.api.bsky.app": "Bluesky"}
+            "public.api.bsky.app": "Bluesky", "index.biohackrxiv.org": "BioHackrXiv"}
 
 
 def describe_failure(e):

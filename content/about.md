@@ -20,6 +20,7 @@ asked. All of these APIs are public and need no key.
 | Source | What it gives | API |
 |---|---|---|
 | [OpenAlex](https://openalex.org/) (CC0) | Panel 1: works, journal articles, preprints, licences, open access status and citations in the year. Panel 4: protocols (protocols.io). Panel 5: the most cited works, whose DOIs are looked up in Wikipedia. Also open peer reviews of the type `peer-review`. | REST API, `api.openalex.org/works`, filter `author.orcid` |
+| [BioHackrXiv index](https://index.biohackrxiv.org/) | Panel 1: BioHackrXiv preprints of the ORCID that OpenAlex misses; their dates come from Crossref. | `index.biohackrxiv.org/api/v1/listAuthors.json` |
 | [Crossref](https://www.crossref.org/) (open metadata) | Panel 1: open peer reviews written with a DOI (F1000, eLife, PeerJ, Copernicus, ...), and works that received open reviews (relation `has-review`). | REST API, `api.crossref.org/works`, filters `type:peer-review,orcid` and `orcid,relation.type:has-review` |
 | [ORCID](https://orcid.org/) (CC0) | Panel 1: the number of verified peer reviews in the record. Panel 6: the websites and social media links of the record. | Public API v3.0, `pub.orcid.org/v3.0/{orcid}/peer-reviews` and `/person` |
 | [PREreview](https://prereview.org/) | Panel 1: reviews of preprints, written or received. | Zenodo REST API, community `prereview-reviews` |

@@ -1397,5 +1397,39 @@
     ],
     "posts_total": 1199,
     "videos_total": 0
-  }
+  },
+  "biohackrxiv": [
+    {
+      "title": "INTOXICOM Workshop Report: Making toxicology tools more accessible and interoperable",
+      "doi": "10.37044/osf.io/u3fnh_v2",
+      "venue": "BioHackrXiv",
+      "year": 2026,
+      "license": "cc-by",
+      "source": "BioHackrXiv"
+    },
+    {
+      "title": "BioHackrXiv: Creating a federated publishing platform",
+      "doi": "10.37044/osf.io/jh3m7_v1",
+      "venue": "BioHackrXiv",
+      "year": 2026,
+      "license": "cc-by",
+      "source": "BioHackrXiv"
+    },
+    {
+      "title": "BioHackrXiv: Hacking for better PDFs",
+      "doi": "10.37044/osf.io/vxgka_v1",
+      "venue": "BioHackrXiv",
+      "year": 2026,
+      "license": "cc-by",
+      "source": "BioHackrXiv"
+    },
+    {
+      "title": "INTOXICOM Workshop Report: Advancing FAIR toxicology research output across Europe: ELIXIR &amp;amp; FAIRsharing studies",
+      "doi": "10.37044/osf.io/64dfv_v1",
+      "venue": "BioHackrXiv",
+      "year": 2026,
+      "license": "cc-by",
+      "source": "BioHackrXiv"
+    }
+  ]
 }

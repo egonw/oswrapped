@@ -100,6 +100,7 @@ sources, so a code may ask more than its own source; those are named too.
 |------|----------|------|
 | `person` | the name, the Wikidata item and the date the wrap was made (`name`, `wikidata`, `generated`) | ORCID, Wikidata |
 | `openalex` | open access publishing (`articles`), protocols (`methods.protocols`) | OpenAlex |
+| `biohackrxiv` | BioHackrXiv preprints that OpenAlex misses (`biohackrxiv`, added to `articles.preprint_list`) | BioHackrXiv index, Crossref (the dates) |
 | `orcid` | ORCID peer review records (`reviews.orcid`) | ORCID |
 | `reviews` | open peer review written and received (`reviews.crossref`, `.written`, `.received`) | Crossref, OpenAlex, DataCite, Zenodo |
 | `datacite-zenodo` | open data and software (`data`), slide decks and posters (`outreach`), open methods but protocols (`methods`) | DataCite, Zenodo |
@@ -115,6 +116,9 @@ that was stopped half-way shows what it still lacks.
 
 * OpenAlex: works, CC-BY journal articles, preprints, open access status,
   citations received in the year (`counts_by_year`)
+* BioHackrXiv index (`index.biohackrxiv.org/api/v1/listAuthors.json`): the
+  BioHackrXiv preprints of each ORCID, with the dates from Crossref; those that
+  OpenAlex misses (same OSF id or title) are added to the preprints
 * Open peer review written: Crossref (type `peer-review`, with the reviewer's
   ORCID: Peer Community In, F1000Research, Copernicus, ...), Zenodo (peer
   reviews, such as those of PREreview), DataCite (type PeerReview) and OpenAlex
