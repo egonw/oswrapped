@@ -311,7 +311,11 @@
         "pt"
       ]
     },
-    "commons_open": 0
+    "commons_open": 0,
+    "gbif": {
+      "occurrences": 0,
+      "identifications": 0
+    }
   },
   "social": {
     "accounts": [
