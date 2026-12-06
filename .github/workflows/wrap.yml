@@ -53,6 +53,15 @@ jobs:
       - run: pip install requests
       - name: Install rsvg-convert and fonts for the preview cards
         run: sudo apt-get update && sudo apt-get install -y --no-install-recommends librsvg2-bin fonts-noto-core
+      # For one ORCID, start from the web answers that the preview of its
+      # request kept (preview.yml); wrap.py uses only those of less than a day.
+      - name: Reuse the web answers of the request's preview
+        if: inputs.orcid != ''
+        uses: actions/cache/restore@v4
+        with:
+          path: .cache
+          key: wrap-cache-${{ inputs.orcid }}-none
+          restore-keys: wrap-cache-${{ inputs.orcid }}-
       # A source that fails marks this step as failed, but what was collected
       # is still committed and deployed. Never with FORCE: wraps that exist are
       # kept, also when they lack parts (collect those with "only").

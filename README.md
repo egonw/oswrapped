@@ -160,7 +160,12 @@ the wrap and its preview card in the GitHub runner. Only the card is kept: it
 goes on the branch `previews` (`requests/<issue>/<orcid>.png`, a branch of its
 own, without the site) and is shown in a comment on the issue, with a heads-up
 when sources failed. Nothing is committed to `main`, so the site does not show
-the wrap before the request is approved.
+the wrap before the request is approved. The web answers of the preview are
+kept in the Actions cache (key `wrap-cache-<orcid>-...`); when the request is
+approved, "Make wraps and deploy" starts from them, so the sources are not
+asked twice. As always, `scripts/wrap.py` uses cached answers only when they
+are less than a day old, and failed requests are never cached, so a source
+that failed in the preview is asked again.
 
 To accept a request, put the label `approved` on the issue. The workflow
 `.github/workflows/request.yml` then runs `scripts/request.py`, which checks

@@ -3,7 +3,11 @@
 # and it is not approved yet, scripts/request.py checks the ORCID and the
 # consent box, and then:
 #   valid and new:   the wrap and its preview card are made here, in the
-#                    runner; only the card (PNG) is put on the branch
+#                    runner; the web answers are kept in the Actions cache
+#                    (wrap-cache-<orcid>-...), so that the wrap is not
+#                    collected again when the request is approved (wrap.py
+#                    uses answers of less than a day); only the card (PNG)
+#                    is put on the branch
 #                    "previews" (requests/<issue>/<orcid>.png) and shown in a
 #                    comment, with a heads-up when sources failed. Nothing is
 #                    committed to main, so the site does not show the wrap
@@ -61,6 +65,13 @@ jobs:
         run: |
           pip install requests
           sudo apt-get update && sudo apt-get install -y --no-install-recommends librsvg2-bin fonts-noto-core
+      - name: Reuse the web answers of an earlier preview of this ORCID
+        if: steps.check.outputs.result == 'added'
+        uses: actions/cache/restore@v4
+        with:
+          path: .cache
+          key: wrap-cache-${{ steps.check.outputs.orcid }}-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: wrap-cache-${{ steps.check.outputs.orcid }}-
       - name: Make the wrap and its card (not committed)
         if: steps.check.outputs.result == 'added'
         env:
@@ -68,6 +79,12 @@ jobs:
           YEAR: ${{ steps.check.outputs.year }}
         # Sources that fail are reported in the comment; the card is made anyway.
         run: WRAP_REPORT="$RUNNER_TEMP/failures.tsv" make wrap ORCID="$ORCID" YEAR="$YEAR" || true
+      - name: Keep the web answers for when the request is approved
+        if: steps.check.outputs.result == 'added'
+        uses: actions/cache/save@v4
+        with:
+          path: .cache
+          key: wrap-cache-${{ steps.check.outputs.orcid }}-${{ github.run_id }}-${{ github.run_attempt }}
       - id: card
         name: Put the card on the branch "previews"
         if: steps.check.outputs.result == 'added'
@@ -118,6 +135,6 @@ jobs:
             echo
             python3 scripts/report.py "$RUNNER_TEMP/failures.tsv" "$ORCID"
             echo
-            echo "Your page is not published yet. Once a maintainer approves this request, your wrap is made again with the latest figures and published at $URL"
+            echo "Your page is not published yet. Once a maintainer approves this request, your wrap is made and published at $URL, with the figures collected for this preview if it is approved within a day, and newly collected ones if later."
           } > "$body"
           gh issue comment "$ISSUE" --body-file "$body"
