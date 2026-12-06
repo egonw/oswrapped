@@ -1,0 +1,216 @@
+{
+  "orcid": "0000-0002-5291-4301",
+  "year": 2026,
+  "name": "Claudia Frick",
+  "wikidata": "Q109279222",
+  "generated": "2026-12-06",
+  "created": "2026-12-06T14:45:06Z",
+  "articles": {
+    "works_total": 12,
+    "journal_articles": 5,
+    "cc_by_journal_articles": 4,
+    "cc_by_list": [
+      {
+        "title": "Out of Order: Queere, kritische und inklusive Perspektiven auf Ordnung und Abweichung",
+        "doi": "10.1515/bfp-2025-0060",
+        "openalex": "https://openalex.org/W7125415195",
+        "venue": "BIBLIOTHEK Forschung und Praxis",
+        "year": 2026,
+        "license": "cc-by"
+      },
+      {
+        "title": "Celebrating the Freedom to Read",
+        "doi": "10.5282/o-bib/6232",
+        "openalex": "https://openalex.org/W7160305013",
+        "venue": "O-bib",
+        "year": 2026,
+        "license": "cc-by"
+      },
+      {
+        "title": "Queerness in der bibliothekswissenschaftlichen Lehre",
+        "doi": "10.1515/bfp-2026-0026",
+        "openalex": "https://openalex.org/W7223127876",
+        "venue": "BIBLIOTHEK Forschung und Praxis",
+        "year": 2026,
+        "license": "cc-by"
+      },
+      {
+        "title": "Von Vielfalt und Freiheit",
+        "doi": "10.1515/bfp-2026-0047",
+        "openalex": "https://openalex.org/W7225636102",
+        "venue": "BIBLIOTHEK Forschung und Praxis",
+        "year": 2026,
+        "license": "cc-by"
+      }
+    ],
+    "oa_status": {
+      "diamond": 4,
+      "closed": 1
+    },
+    "preprints": 1,
+    "preprint_list": [
+      {
+        "title": "Speaker Mining -- FAIR Data on Public Broadcasts for Question Answering",
+        "doi": "10.48550/arxiv.2606.02905",
+        "openalex": "https://openalex.org/W7163429173",
+        "venue": "arXiv",
+        "year": 2026,
+        "license": "cc-by"
+      }
+    ],
+    "citations_in_year": 65,
+    "most_cited_in_year": [
+      {
+        "title": "Eleven strategies for making reproducible research and open science training the norm at research institutions",
+        "doi": "10.7554/elife.89736",
+        "openalex": "https://openalex.org/W4388940435",
+        "venue": "eLife",
+        "year": 2023,
+        "license": "cc-by",
+        "citations": 32
+      },
+      {
+        "title": "Science communication on TikTok: toward transformative and post-normal science",
+        "doi": "10.3389/fcomm.2025.1491250",
+        "openalex": "https://openalex.org/W4412546386",
+        "venue": "Frontiers in Communication",
+        "year": 2025,
+        "license": "cc-by",
+        "citations": 12
+      },
+      {
+        "title": "Central European high-resolution gridded daily data sets (HYRAS): Mean temperature and relative humidity",
+        "doi": "10.1127/0941-2948/2014/0560",
+        "openalex": "https://openalex.org/W2606013331",
+        "venue": "Meteorologische Zeitschrift",
+        "year": 2014,
+        "license": "cc-by-nc",
+        "citations": 4
+      },
+      {
+        "title": "A bulk parametrization of melting snowflakes with explicit liquid water fraction for the COSMO model",
+        "doi": "10.5194/gmd-6-1925-2013",
+        "openalex": "https://openalex.org/W2131823025",
+        "venue": "Geoscientific model development",
+        "year": 2013,
+        "license": "cc-by",
+        "citations": 3
+      },
+      {
+        "title": "A Case Study of High-Impact Wet Snowfall in Northwest Germany (25–27 November 2005): Observations, Dynamics, and Forecast Performance",
+        "doi": "10.1175/waf-d-11-00084.1",
+        "openalex": "https://openalex.org/W2073177669",
+        "venue": "Weather and Forecasting",
+        "year": 2012,
+        "license": null,
+        "citations": 3
+      }
+    ]
+  },
+  "methods": {
+    "protocols": [],
+    "registrations": [],
+    "workflows": [],
+    "plans": []
+  },
+  "reviews": {
+    "orcid": {
+      "total_all_years": 4,
+      "in_year": 0
+    },
+    "crossref": {
+      "total_all_years": 0,
+      "in_year": []
+    },
+    "received": [],
+    "written": []
+  },
+  "data": {
+    "records_total": 3,
+    "types": {
+      "JournalArticle": 1,
+      "Text": 1,
+      "InteractiveResource": 1
+    },
+    "datasets": 0,
+    "open_datasets": 0,
+    "software": 0,
+    "software_releases": 0,
+    "licenses": {},
+    "sources": {
+      "DataCite": 2,
+      "Zenodo": 1
+    },
+    "list": []
+  },
+  "outreach": {
+    "presentations": 0,
+    "presentation_list": [],
+    "posters": 0,
+    "poster_list": [],
+    "nanopubs": {
+      "total": 0,
+      "types": {},
+      "latest": []
+    }
+  },
+  "knowledge": {
+    "usernames": [],
+    "wikidata_edits": 0,
+    "wikidata_capped": false,
+    "wikipedia_edits": 0,
+    "wikipedias": [],
+    "commons": [],
+    "citations": {
+      "pages": [
+        {
+          "wiki": "de",
+          "title": "Christian Drosten",
+          "url": "https://de.wikipedia.org/wiki/Christian_Drosten"
+        }
+      ],
+      "works_searched": 42,
+      "wikipedias": [
+        "da",
+        "de",
+        "en",
+        "fr",
+        "pt"
+      ]
+    },
+    "commons_open": 0,
+    "gbif": {
+      "occurrences": 0,
+      "identifications": 0
+    }
+  },
+  "social": {
+    "accounts": [
+      {
+        "handle": "fuzzyleapfrog@chaos.social",
+        "url": "https://chaos.social/@fuzzyleapfrog",
+        "platform": "fediverse",
+        "followers": 4805,
+        "posts": 2002,
+        "replies": 1561,
+        "boosts_made": 398,
+        "favourites_received": 21941,
+        "boosts_received": 5484,
+        "top_post": {
+          "url": "https://chaos.social/@fuzzyleapfrog/116501024312288726",
+          "score": 2241,
+          "favourites": 1383,
+          "boosts": 858,
+          "date": "2026-05-01",
+          "text": "Von Dinosaur Couch 🦕🦖    https://  shopdinosaur.com/"
+        },
+        "sources": [
+          "Wikidata",
+          "added by hand"
+        ]
+      }
+    ],
+    "posts_total": 2002,
+    "videos_total": 0
+  }
+}
