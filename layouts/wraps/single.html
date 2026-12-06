@@ -11,7 +11,7 @@
   <h1>{{ $w.name }}</h1>
   <p class="ids">
     <a href="https://orcid.org/{{ $w.orcid }}">ORCID {{ $w.orcid }}</a>
-    {{ with $w.wikidata }} · <a href="https://www.wikidata.org/wiki/{{ . }}">Wikidata {{ . }}</a> · <a href="https://scholia.toolforge.org/author/{{ . }}">Scholia</a>{{ end }}
+    {{ with $w.wikidata }} · <a href="https://www.wikidata.org/wiki/{{ . }}">Wikidata {{ . }}</a>{{ end }}
   </p>
   <p class="lede">In {{ $year }}, {{ $w.name }} had {{ $a.works_total }} works in OpenAlex, received {{ lang.FormatNumber 0 $a.citations_in_year }} citations, shared {{ $d.records_total }} research outputs through DataCite and Zenodo{{ with $w.outreach }}{{ with .nanopubs }}{{ with .total }}, published {{ . }} nanopublications{{ end }}{{ end }}{{ end }} and wrote {{ lang.FormatNumber 0 $s.posts_total }} posts on open platforms.</p>
 </section>
