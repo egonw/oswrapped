@@ -1,0 +1,191 @@
+{
+  "orcid": "0009-0005-2763-7903",
+  "year": 2026,
+  "name": "William Weber Berrutti",
+  "wikidata": null,
+  "generated": "2026-12-07",
+  "created": "2026-12-07T10:51:45Z",
+  "missing": [
+    "nanopubs"
+  ],
+  "articles": {
+    "works_total": 0,
+    "journal_articles": 0,
+    "cc_by_journal_articles": 0,
+    "cc_by_list": [],
+    "oa_status": {},
+    "preprints": 0,
+    "preprint_list": [],
+    "citations_in_year": 0,
+    "most_cited_in_year": [],
+    "blog_posts_left_out": 0
+  },
+  "openalex": null,
+  "methods": {
+    "protocols": [],
+    "registrations": [],
+    "workflows": [],
+    "plans": []
+  },
+  "biohackrxiv": [],
+  "reviews": {
+    "orcid": {
+      "total_all_years": 0,
+      "in_year": 0
+    },
+    "crossref": {
+      "total_all_years": 0,
+      "in_year": []
+    },
+    "received": [],
+    "written": []
+  },
+  "data": {
+    "records_total": 3,
+    "types": {
+      "Presentation": 3
+    },
+    "datasets": 0,
+    "open_datasets": 0,
+    "software": 0,
+    "software_releases": 0,
+    "licenses": {},
+    "sources": {
+      "Zenodo": 3
+    },
+    "list": []
+  },
+  "outreach": {
+    "presentations": 3,
+    "presentation_list": [
+      {
+        "doi": "10.5281/zenodo.19117983",
+        "title": "Technology and Society",
+        "type": "Presentation",
+        "publisher": "Zenodo",
+        "reviews_of": [],
+        "license": "cc-by-4.0",
+        "version": null,
+        "views": 88,
+        "downloads": 65,
+        "citations": 0,
+        "releases": 2,
+        "sources": [
+          "Zenodo"
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.21535673",
+        "title": "How to contribute to Free and Open Source Software?",
+        "type": "Presentation",
+        "publisher": "Zenodo",
+        "reviews_of": [],
+        "license": "cc-by-4.0",
+        "version": null,
+        "views": 104,
+        "downloads": 45,
+        "citations": 0,
+        "releases": 2,
+        "sources": [
+          "Zenodo"
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.23897412",
+        "title": "Evidence-based Training",
+        "type": "Presentation",
+        "publisher": "Zenodo",
+        "reviews_of": [],
+        "license": "cc-by-4.0",
+        "version": null,
+        "views": 25,
+        "downloads": 40,
+        "citations": 0,
+        "releases": 1,
+        "sources": [
+          "Zenodo"
+        ]
+      }
+    ],
+    "posters": 0,
+    "poster_list": []
+  },
+  "citations": {
+    "data": {
+      "outputs": 0,
+      "citations": 0,
+      "self_citations": 0,
+      "cited": []
+    },
+    "software": {
+      "outputs": 0,
+      "citations": 0,
+      "self_citations": 0,
+      "cited": []
+    }
+  },
+  "repositories": {
+    "accounts": [],
+    "repositories": 0,
+    "with_citation_cff": 0,
+    "list": []
+  },
+  "knowledge": {
+    "usernames": [],
+    "wikidata_edits": 0,
+    "wikidata_capped": false,
+    "wikipedia_edits": 0,
+    "wikipedias": [],
+    "commons": [],
+    "citations": {
+      "pages": [],
+      "works_searched": 0,
+      "wikipedias": [
+        "da",
+        "de",
+        "en",
+        "fr",
+        "pt"
+      ]
+    },
+    "commons_open": 0,
+    "gbif": {
+      "occurrences": 0,
+      "identifications": 0
+    }
+  },
+  "social": {
+    "accounts": [
+      {
+        "handle": "wwberrutti@ohai.social",
+        "url": "https://ohai.social/@wwberrutti",
+        "platform": "fediverse",
+        "followers": 101,
+        "posts": 264,
+        "replies": 171,
+        "boosts_made": 1906,
+        "favourites_received": 263,
+        "boosts_received": 96,
+        "top_post": {
+          "url": "https://ohai.social/@wwberrutti/116642060998301840",
+          "score": 22,
+          "favourites": 9,
+          "boosts": 13,
+          "date": "2026-05-26",
+          "text": "Some time ago, I&#39;ve found a website called &quot;Delightful Lists&quot;, which has curated directories of FOSS, open science, and open data resources, worth taking a look:    https://  delightful.coding.social/      Some that caught my attention were lists for Creative Tools,"
+        },
+        "sources": [
+          "added by hand"
+        ]
+      }
+    ],
+    "posts_total": 264,
+    "videos_total": 0
+  },
+  "blogs": {
+    "blogs": [],
+    "posts_total": 0,
+    "citations": 0,
+    "self_citations": 0
+  }
+}
