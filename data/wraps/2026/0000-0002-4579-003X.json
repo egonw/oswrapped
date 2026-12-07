@@ -1,0 +1,466 @@
+{
+  "orcid": "0000-0002-4579-003X",
+  "year": 2026,
+  "name": "Danny Garside",
+  "wikidata": "Q59150045",
+  "generated": "2026-12-07",
+  "created": "2026-12-07T10:33:39Z",
+  "articles": {
+    "works_total": 4,
+    "journal_articles": 0,
+    "cc_by_journal_articles": 0,
+    "cc_by_list": [],
+    "oa_status": {},
+    "preprints": 0,
+    "preprint_list": [],
+    "citations_in_year": 38,
+    "most_cited_in_year": [
+      {
+        "title": "The origin of color categories",
+        "doi": "10.1073/pnas.2400273121",
+        "openalex": "https://openalex.org/W4405896124",
+        "venue": "Proceedings of the National Academy of Sciences",
+        "year": 2024,
+        "license": "cc-by",
+        "citations": 12
+      },
+      {
+        "title": "A dataset of acoustic measurements from soundscapes collected worldwide during the COVID-19 pandemic",
+        "doi": "10.1038/s41597-024-03611-7",
+        "openalex": "https://openalex.org/W4401915925",
+        "venue": "Scientific Data",
+        "year": 2024,
+        "license": "cc-by-nc-nd",
+        "citations": 11
+      },
+      {
+        "title": "Toward next-generation primate neuroscience: A collaboration-based strategic plan for integrative neuroimaging",
+        "doi": "10.1016/j.neuron.2021.10.015",
+        "openalex": "https://openalex.org/W3209642529",
+        "venue": "Neuron",
+        "year": 2021,
+        "license": null,
+        "citations": 5
+      },
+      {
+        "title": "How is museum lighting selected? An insight into current practice in UK museums",
+        "doi": "10.1080/19455224.2016.1267025",
+        "openalex": "https://openalex.org/W2584857966",
+        "venue": "Journal of the Institute of Conservation",
+        "year": 2017,
+        "license": "cc-by",
+        "citations": 4
+      },
+      {
+        "title": "A Manifesto for Rewarding and Recognizing Team Infrastructure Roles",
+        "doi": "10.36850/mr8",
+        "openalex": "https://openalex.org/W4385812796",
+        "venue": "Journal of Trial and Error",
+        "year": 2023,
+        "license": "cc-by",
+        "citations": 2
+      }
+    ],
+    "blog_posts_left_out": 0
+  },
+  "openalex": "A5001622576",
+  "methods": {
+    "protocols": [],
+    "registrations": [],
+    "workflows": [],
+    "plans": []
+  },
+  "biohackrxiv": [],
+  "reviews": {
+    "orcid": {
+      "total_all_years": 3,
+      "in_year": 0
+    },
+    "crossref": {
+      "total_all_years": 0,
+      "in_year": []
+    },
+    "received": [],
+    "written": []
+  },
+  "data": {
+    "records_total": 5,
+    "types": {
+      "Presentation": 3,
+      "Text": 1,
+      "Other": 1
+    },
+    "datasets": 0,
+    "open_datasets": 0,
+    "software": 0,
+    "software_releases": 0,
+    "licenses": {},
+    "sources": {
+      "Zenodo": 5
+    },
+    "list": []
+  },
+  "outreach": {
+    "presentations": 3,
+    "presentation_list": [
+      {
+        "doi": "10.5281/zenodo.15769886",
+        "title": "7 steps to reproducible research",
+        "type": "Presentation",
+        "publisher": "Zenodo",
+        "reviews_of": [],
+        "license": "cc-by-4.0",
+        "version": null,
+        "views": 524,
+        "downloads": 581,
+        "citations": 0,
+        "releases": 2,
+        "sources": [
+          "Zenodo"
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.21008107",
+        "title": "Research Community Managers are a Human Essential in an AI-Driven Landscape",
+        "type": "Presentation",
+        "publisher": "Zenodo",
+        "reviews_of": [],
+        "license": "cc-by-4.0",
+        "version": null,
+        "views": 392,
+        "downloads": 133,
+        "citations": 0,
+        "releases": 2,
+        "sources": [
+          "Zenodo"
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.23340573",
+        "title": "RCM Cooperative Monthly Meetup - October 2026",
+        "type": "Presentation",
+        "publisher": "Zenodo",
+        "reviews_of": [],
+        "license": "cc-by-4.0",
+        "version": null,
+        "views": 130,
+        "downloads": 70,
+        "citations": 0,
+        "releases": 1,
+        "sources": [
+          "Zenodo"
+        ]
+      }
+    ],
+    "posters": 0,
+    "poster_list": [],
+    "nanopubs": {
+      "total": 1,
+      "types": {
+        "introductions": 1
+      },
+      "latest": [
+        {
+          "uri": "https://w3id.org/np/RAqeFWDFgwiOk1EidDSEklc1dLrDDWFL6hN5B-nPS7QCA",
+          "date": "2026-04-21",
+          "label": "User: Danny Garside",
+          "types": [
+            "http://purl.org/nanopub/x/declaredBy"
+          ]
+        }
+      ]
+    }
+  },
+  "citations": {
+    "data": {
+      "outputs": 1,
+      "citations": 0,
+      "self_citations": 0,
+      "cited": []
+    },
+    "software": {
+      "outputs": 0,
+      "citations": 0,
+      "self_citations": 0,
+      "cited": []
+    }
+  },
+  "repositories": {
+    "accounts": [
+      {
+        "forge": "github",
+        "user": "da5nsy",
+        "sources": [
+          "Wikidata",
+          "ORCID"
+        ]
+      }
+    ],
+    "repositories": 21,
+    "with_citation_cff": 2,
+    "list": [
+      {
+        "forge": "GitHub",
+        "name": "the-turing-way/the-turing-way",
+        "url": "https://github.com/the-turing-way/the-turing-way",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 35,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "forrtproject/forrtproject.github.io",
+        "url": "https://github.com/forrtproject/forrtproject.github.io",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 4,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "da5nsy/da5nsy.github.io",
+        "url": "https://github.com/da5nsy/da5nsy.github.io",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 37,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "sussex-colour-group/arc_whitePaper",
+        "url": "https://github.com/sussex-colour-group/arc_whitePaper",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 10,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "carpentries-incubator/ReproducibleResearch",
+        "url": "https://github.com/carpentries-incubator/ReproducibleResearch",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 9,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "da5nsy/multilingual",
+        "url": "https://github.com/da5nsy/multilingual",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 9,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "CAKE-DRI/CAKE-DRI.github.io",
+        "url": "https://github.com/CAKE-DRI/CAKE-DRI.github.io",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 3,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "lichess-org/mobile",
+        "url": "https://github.com/lichess-org/mobile",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 3,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "rcmcooperative/Monthly-Meetups",
+        "url": "https://github.com/rcmcooperative/Monthly-Meetups",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 3,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "rcmcooperative/rcmcooperative.github.io",
+        "url": "https://github.com/rcmcooperative/rcmcooperative.github.io",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 3,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "amirhmoradi/croom.to",
+        "url": "https://github.com/amirhmoradi/croom.to",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 2,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "asapelkin/awesome-eink",
+        "url": "https://github.com/asapelkin/awesome-eink",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 2,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "jellyfin/jellyfin.org",
+        "url": "https://github.com/jellyfin/jellyfin.org",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 2,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "martinkoutecky/tine",
+        "url": "https://github.com/martinkoutecky/tine",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 2,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "gohugo-ananke/ananke",
+        "url": "https://github.com/gohugo-ananke/ananke",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 1,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "LukasWallrich/llm_email_course",
+        "url": "https://github.com/LukasWallrich/llm_email_course",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 1,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "Modos-Labs/Glider",
+        "url": "https://github.com/Modos-Labs/Glider",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 1,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "pengx17/logseq-plugin-todo-master",
+        "url": "https://github.com/pengx17/logseq-plugin-todo-master",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 1,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "SaranjeetKaur/nanopub_101",
+        "url": "https://github.com/SaranjeetKaur/nanopub_101",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 1,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "ScottishVisionGroup/website",
+        "url": "https://github.com/ScottishVisionGroup/website",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 1,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "syncthing/docs",
+        "url": "https://github.com/syncthing/docs",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 1,
+        "mirrors": []
+      }
+    ]
+  },
+  "knowledge": {
+    "usernames": [],
+    "wikidata_edits": 0,
+    "wikidata_capped": false,
+    "wikipedia_edits": 0,
+    "wikipedias": [],
+    "commons": [],
+    "citations": {
+      "pages": [],
+      "works_searched": 30,
+      "wikipedias": [
+        "da",
+        "de",
+        "en",
+        "fr",
+        "pt"
+      ]
+    },
+    "commons_open": 0,
+    "gbif": {
+      "occurrences": 15,
+      "identifications": 4
+    }
+  },
+  "social": {
+    "accounts": [
+      {
+        "handle": "da5nsy@social.coop",
+        "url": "https://social.coop/@da5nsy",
+        "platform": "fediverse",
+        "followers": 1504,
+        "posts": 321,
+        "replies": 205,
+        "boosts_made": 663,
+        "favourites_received": 673,
+        "boosts_received": 323,
+        "top_post": {
+          "url": "https://social.coop/@da5nsy/116432516145201849",
+          "score": 75,
+          "favourites": 47,
+          "boosts": 28,
+          "date": "2026-04-19",
+          "text": ""
+        },
+        "sources": [
+          "Wikidata",
+          "added by hand"
+        ]
+      },
+      {
+        "handle": "da5nsy.bsky.social",
+        "platform": "Bluesky",
+        "url": "https://bsky.app/profile/da5nsy.bsky.social",
+        "followers": 6,
+        "posts": 0,
+        "favourites_received": 0,
+        "boosts_made": 0,
+        "top_post": null,
+        "bridged": false,
+        "sources": [
+          "Wikidata"
+        ]
+      }
+    ],
+    "posts_total": 321,
+    "videos_total": 0
+  },
+  "blogs": {
+    "blogs": [],
+    "posts_total": 0,
+    "citations": 0,
+    "self_citations": 0
+  }
+}
