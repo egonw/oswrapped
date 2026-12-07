@@ -146,6 +146,9 @@ that was stopped half-way shows what it still lacks.
   channel (P12622) and Bluesky handle (P12361)
 * `accounts.txt`: accounts added by hand (ORCID, then the profile address), for
   accounts that are in neither Wikidata nor ORCID
+* `exclude.txt`: works that OpenAlex wrongly gives to an ORCID (ORCID, then
+  the DOI or OpenAlex id of the work); they are left out of every panel. To
+  apply a new line to a wrap that exists: `make wrap ORCID=... ONLY=openalex,reviews,wikimedia`
 * DataCite and Zenodo: presentation slide decks and posters (Zenodo, Figshare
   and other repositories that register their DOIs at DataCite)
 * Open methods: preregistrations and study registrations (such as OSF

@@ -1,0 +1,4 @@
+# Works that OpenAlex wrongly gives to an ORCID, left out of the wraps.
+# One per line: the ORCID, then the DOI or the OpenAlex id (W...) of the work
+# (doi:, openalex: and https:// forms are fine too), then a reason after #.
+0000-0003-2408-7588 10.1038/nchembio.1591   # W1972444108, not by this author

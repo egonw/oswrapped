@@ -42,6 +42,9 @@ Social media accounts added by hand, in the file `accounts.txt` or with a wrap
 request, are asked through the same APIs. Accounts bridged with Bridgy Fed are
 left out, because they only mirror another account.
 
+When OpenAlex gives a work to the wrong person, it can be left out of that
+person's wrap by hand, in the file `exclude.txt`.
+
 ## The sky
 
 The sunspots on the day sky are those in the latest image of the sun by

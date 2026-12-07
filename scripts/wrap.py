@@ -171,7 +171,38 @@ def openalex_works(orcid):
         if not data["results"] or len(works) >= min(data["meta"].get("count", 0), 10000):
             break
         params = dict(params, page=params["page"] + 1)
+    excluded = excluded_works(orcid)
+    if excluded:
+        kept = [w for w in works if not work_ids(w) & excluded]
+        if len(kept) < len(works):
+            log(f"[{orcid}] left out {len(works) - len(kept)} work(s) listed in exclude.txt")
+        works = kept
     return works
+
+
+def work_ids(w):
+    """The OpenAlex id (W...) and the DOI of a work, in lower case."""
+    ids = {w["id"].rsplit("/", 1)[-1].lower()}
+    if w.get("doi"):
+        ids.add(bare_doi(w["doi"]))
+    return ids
+
+
+def excluded_works(orcid):
+    """Works that OpenAlex wrongly gives to an ORCID, from exclude.txt: the
+    ORCID, then the DOI or the OpenAlex id (W...) of the work."""
+    path = ROOT / "exclude.txt"
+    if not path.exists():
+        return set()
+    out = set()
+    for line in path.read_text().splitlines():
+        parts = line.split("#", 1)[0].split()
+        if len(parts) >= 2 and parts[0].replace("https://orcid.org/", "") == orcid:
+            for p in parts[1:]:
+                p = re.sub(r"^(doi:|openalex:|https?://(dx\.)?doi\.org/|https?://openalex\.org/)", "",
+                           p, flags=re.I)
+                out.add(p.lower())
+    return out
 
 
 def work_summary(w, cites=None):
