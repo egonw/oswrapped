@@ -1,0 +1,240 @@
+{
+  "orcid": "0000-0001-6845-0911",
+  "year": 2026,
+  "name": "SE Bosch",
+  "wikidata": "Q84318509",
+  "generated": "2026-12-07",
+  "created": "2026-12-07T07:54:10Z",
+  "articles": {
+    "works_total": 4,
+    "journal_articles": 0,
+    "cc_by_journal_articles": 0,
+    "cc_by_list": [],
+    "oa_status": {},
+    "preprints": 0,
+    "preprint_list": [],
+    "citations_in_year": 260,
+    "most_cited_in_year": [
+      {
+        "title": "Shared Neural Mechanisms of Visual Perception and Imagery",
+        "doi": "10.1016/j.tics.2019.02.004",
+        "openalex": "https://openalex.org/W2921285805",
+        "venue": "Trends in Cognitive Sciences",
+        "year": 2019,
+        "license": null,
+        "citations": 109
+      },
+      {
+        "title": "Vividness of Visual Imagery Depends on the Neural Overlap with Perception in Visual Areas",
+        "doi": "10.1523/jneurosci.3022-16.2016",
+        "openalex": "https://openalex.org/W2570802757",
+        "venue": "Journal of Neuroscience",
+        "year": 2017,
+        "license": "cc-by-nc-sa",
+        "citations": 40
+      },
+      {
+        "title": "Differential temporal dynamics during visual imagery and perception",
+        "doi": "10.7554/elife.33904",
+        "openalex": "https://openalex.org/W2782371820",
+        "venue": "eLife",
+        "year": 2018,
+        "license": "cc-by",
+        "citations": 22
+      },
+      {
+        "title": "Reinstatement of Associative Memories in Early Visual Cortex Is Signaled by the Hippocampus",
+        "doi": "10.1523/jneurosci.0805-14.2014",
+        "openalex": "https://openalex.org/W2082203765",
+        "venue": "Journal of Neuroscience",
+        "year": 2014,
+        "license": "cc-by-nc-sa",
+        "citations": 21
+      },
+      {
+        "title": "Convolutional neural network-based encoding and decoding of visual object recognition in space and time",
+        "doi": "10.1016/j.neuroimage.2017.07.018",
+        "openalex": "https://openalex.org/W2736245388",
+        "venue": "NeuroImage",
+        "year": 2017,
+        "license": null,
+        "citations": 13
+      }
+    ],
+    "blog_posts_left_out": 0
+  },
+  "openalex": "A5003759248",
+  "methods": {
+    "protocols": [],
+    "registrations": [],
+    "workflows": [],
+    "plans": []
+  },
+  "biohackrxiv": [],
+  "reviews": {
+    "orcid": {
+      "total_all_years": 0,
+      "in_year": 0
+    },
+    "crossref": {
+      "total_all_years": 0,
+      "in_year": []
+    },
+    "received": [],
+    "written": []
+  },
+  "data": {
+    "records_total": 4,
+    "types": {
+      "Presentation": 3,
+      "Text": 1
+    },
+    "datasets": 0,
+    "open_datasets": 0,
+    "software": 0,
+    "software_releases": 0,
+    "licenses": {},
+    "sources": {
+      "Zenodo": 4
+    },
+    "list": []
+  },
+  "outreach": {
+    "presentations": 3,
+    "presentation_list": [
+      {
+        "doi": "10.5281/zenodo.18348351",
+        "title": "Software and workflows in Open and Citizen Science",
+        "type": "Presentation",
+        "publisher": "Zenodo",
+        "reviews_of": [],
+        "license": "cc-by-4.0",
+        "version": "1.0",
+        "views": 253,
+        "downloads": 132,
+        "citations": 0,
+        "releases": 1,
+        "sources": [
+          "Zenodo"
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.23214531",
+        "title": "Open Science at VU and HvA",
+        "type": "Presentation",
+        "publisher": "Zenodo",
+        "reviews_of": [],
+        "license": "cc-by-4.0",
+        "version": "1.0",
+        "views": 94,
+        "downloads": 34,
+        "citations": 0,
+        "releases": 1,
+        "sources": [
+          "Zenodo"
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.24371434",
+        "title": "How to make friends and influence people: the Open Science Edition October 14th | Open Science Festival 2026 | Workshop",
+        "type": "Presentation",
+        "publisher": "Zenodo",
+        "reviews_of": [],
+        "license": "cc-by-4.0",
+        "version": null,
+        "views": 149,
+        "downloads": 27,
+        "citations": 0,
+        "releases": 1,
+        "sources": [
+          "Zenodo"
+        ]
+      }
+    ],
+    "posters": 0,
+    "poster_list": [],
+    "nanopubs": {
+      "total": 0,
+      "types": {},
+      "latest": []
+    }
+  },
+  "citations": {
+    "data": {
+      "outputs": 4,
+      "citations": 0,
+      "self_citations": 0,
+      "cited": []
+    },
+    "software": {
+      "outputs": 0,
+      "citations": 0,
+      "self_citations": 0,
+      "cited": []
+    }
+  },
+  "repositories": {
+    "accounts": [],
+    "repositories": 0,
+    "with_citation_cff": 0,
+    "list": []
+  },
+  "knowledge": {
+    "usernames": [],
+    "wikidata_edits": 0,
+    "wikidata_capped": false,
+    "wikipedia_edits": 0,
+    "wikipedias": [],
+    "commons": [],
+    "citations": {
+      "pages": [
+        {
+          "wiki": "fr",
+          "title": "Image mentale",
+          "url": "https://fr.wikipedia.org/wiki/Image_mentale"
+        }
+      ],
+      "works_searched": 33,
+      "wikipedias": [
+        "da",
+        "de",
+        "en",
+        "fr",
+        "pt"
+      ]
+    },
+    "commons_open": 0,
+    "gbif": {
+      "occurrences": 0,
+      "identifications": 0
+    }
+  },
+  "social": {
+    "accounts": [
+      {
+        "handle": "sebosch@mas.to",
+        "url": "https://mas.to/@sebosch",
+        "platform": "fediverse",
+        "followers": 270,
+        "posts": 0,
+        "replies": 0,
+        "boosts_made": 229,
+        "favourites_received": 0,
+        "boosts_received": 0,
+        "top_post": null,
+        "sources": [
+          "Wikidata",
+          "added by hand"
+        ]
+      }
+    ],
+    "posts_total": 0,
+    "videos_total": 0
+  },
+  "blogs": {
+    "blogs": [],
+    "posts_total": 0,
+    "citations": 0,
+    "self_citations": 0
+  }
+}
