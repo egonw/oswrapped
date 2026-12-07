@@ -1,0 +1,364 @@
+{
+  "orcid": "0000-0003-2729-6502",
+  "year": 2026,
+  "name": "Wim Pouw",
+  "wikidata": "Q90678497",
+  "generated": "2026-12-07",
+  "created": "2026-12-07T10:04:57Z",
+  "articles": {
+    "works_total": 20,
+    "journal_articles": 6,
+    "cc_by_journal_articles": 5,
+    "cc_by_list": [
+      {
+        "title": "An open-source standardized pipeline for equitable observations of interactive behavioral dynamics: Theory-driven measurement, analysis, and masking.",
+        "doi": "10.1037/amp0001718",
+        "openalex": "https://openalex.org/W4411309990",
+        "venue": "American Psychologist",
+        "year": 2026,
+        "license": "cc-by"
+      },
+      {
+        "title": "Foreign Language Learners Show a Kinematic Accent in Their Co-Speech Hand Movements",
+        "doi": "10.1162/opmi.a.321",
+        "openalex": "https://openalex.org/W7124983639",
+        "venue": "Open Mind",
+        "year": 2026,
+        "license": "cc-by"
+      },
+      {
+        "title": "Self-reported expressibility predicts communicative success: Open dataset, validation, and simulation",
+        "doi": "10.3758/s13428-026-03071-4",
+        "openalex": "https://openalex.org/W7164536455",
+        "venue": "Behavior Research Methods",
+        "year": 2026,
+        "license": "cc-by"
+      },
+      {
+        "title": "Icons in action",
+        "doi": "10.33735/phimisci.2026.12207",
+        "openalex": "https://openalex.org/W4410930130",
+        "venue": "Philosophy and the Mind Sciences",
+        "year": 2026,
+        "license": "cc-by"
+      },
+      {
+        "title": "Amplitude Increases of Vocalizations are Associated with Body Accelerations in Siamang (Symphalangus syndactylus)",
+        "doi": "10.46867/ijcp.53165",
+        "openalex": "https://openalex.org/W7155046001",
+        "venue": "International Journal of Comparative Psychology",
+        "year": 2026,
+        "license": "cc-by"
+      }
+    ],
+    "oa_status": {
+      "diamond": 3,
+      "hybrid": 2,
+      "green": 1
+    },
+    "preprints": 3,
+    "preprint_list": [
+      {
+        "title": "MaskingOPS: A Tutorial for Navigating Video De-identification and Analytic Utility Workflows in Behavioral Research",
+        "doi": "10.5281/zenodo.20624439",
+        "openalex": "https://openalex.org/W7166517704",
+        "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+        "year": 2026,
+        "license": "cc-by"
+      },
+      {
+        "title": "EnvisionHGdetector: A Computational Framework for Co-Speech Gesture Detection, Kinematic Analysis, and Interactive Visualization",
+        "doi": null,
+        "openalex": "https://openalex.org/W7155124397",
+        "venue": "PsyArXiv (OSF Preprints)",
+        "year": 2026,
+        "license": "public-domain"
+      },
+      {
+        "title": "When communication fails, physical effort increases but not to greater effect",
+        "doi": "10.64898/2026.07.06.736716",
+        "openalex": "https://openalex.org/W7168038387",
+        "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+        "year": 2026,
+        "license": "cc-by-nc"
+      }
+    ],
+    "citations_in_year": 414,
+    "most_cited_in_year": [
+      {
+        "title": "Semantically Related Gestures Move Alike: Towards a Distributional Semantics of Gesture Kinematics",
+        "doi": "10.1007/978-3-030-77817-0_20",
+        "openalex": "https://openalex.org/W3170177690",
+        "venue": "Lecture notes in computer science",
+        "year": 2021,
+        "license": null,
+        "citations": 63
+      },
+      {
+        "title": "An Embedded and Embodied Cognition Review of Instructional Manipulatives",
+        "doi": "10.1007/s10648-014-9255-5",
+        "openalex": "https://openalex.org/W2158964821",
+        "venue": "Educational Psychology Review",
+        "year": 2014,
+        "license": null,
+        "citations": 32
+      },
+      {
+        "title": "Origins of vocal-entangled gesture",
+        "doi": "10.1016/j.neubiorev.2022.104836",
+        "openalex": "https://openalex.org/W4293510890",
+        "venue": "Neuroscience & Biobehavioral Reviews",
+        "year": 2022,
+        "license": "cc-by",
+        "citations": 24
+      },
+      {
+        "title": "The multimodal nature of communicative efficiency in social interaction",
+        "doi": "10.1038/s41598-022-22883-w",
+        "openalex": "https://openalex.org/W4308624746",
+        "venue": "Scientific Reports",
+        "year": 2022,
+        "license": "cc-by",
+        "citations": 23
+      },
+      {
+        "title": "The cognitive basis for the split-attention effect.",
+        "doi": "10.1037/xge0000578",
+        "openalex": "https://openalex.org/W2795937078",
+        "venue": "Journal of Experimental Psychology General",
+        "year": 2019,
+        "license": null,
+        "citations": 22
+      }
+    ],
+    "blog_posts_left_out": 0
+  },
+  "openalex": "A5051882032",
+  "methods": {
+    "protocols": [],
+    "registrations": [],
+    "workflows": [],
+    "plans": []
+  },
+  "biohackrxiv": [],
+  "reviews": {
+    "orcid": {
+      "total_all_years": 4,
+      "in_year": 1
+    },
+    "crossref": {
+      "total_all_years": 0,
+      "in_year": []
+    },
+    "received": [],
+    "written": []
+  },
+  "data": {
+    "records_total": 12,
+    "types": {
+      "Software": 4,
+      "Dataset": 3,
+      "Text": 3,
+      "Other": 1,
+      "Event": 1
+    },
+    "datasets": 3,
+    "open_datasets": 2,
+    "software": 4,
+    "software_releases": 5,
+    "licenses": {
+      "cc-by-4.0": 4,
+      "mit-license": 2,
+      "cc0-1.0": 1
+    },
+    "sources": {
+      "DataCite": 1,
+      "Zenodo": 11
+    },
+    "list": [
+      {
+        "doi": "10.5281/zenodo.22638748",
+        "title": "Envision Gesture Challenge 2026",
+        "type": "Dataset",
+        "publisher": "Zenodo",
+        "reviews_of": [],
+        "license": "cc-by-4.0",
+        "version": "v2",
+        "views": 560,
+        "downloads": 106,
+        "citations": 0,
+        "releases": 2,
+        "sources": [
+          "Zenodo"
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.22989834",
+        "title": "OpenApePose HRNet-W48 weights (fp16 safetensors) for envisionboxbio-apetrack",
+        "type": "Dataset",
+        "publisher": "Zenodo",
+        "reviews_of": [],
+        "license": "mit-license",
+        "version": null,
+        "views": 276,
+        "downloads": 47,
+        "citations": 0,
+        "releases": 1,
+        "sources": [
+          "Zenodo"
+        ]
+      },
+      {
+        "doi": "10.34973/35jq-1h35",
+        "title": "Siamang Song and Locomotion",
+        "type": "Dataset",
+        "publisher": "Radboud University",
+        "license": "cc0-1.0",
+        "views": 0,
+        "downloads": 0,
+        "citations": 2,
+        "releases": 1,
+        "sources": [
+          "DataCite"
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.22992132",
+        "title": "envisionboxbio-apetrack: Zero-shot multi-ape tracking and pose estimation using OWLv2, ByteTrack and OpenApePose",
+        "type": "Software",
+        "publisher": "Zenodo",
+        "reviews_of": [],
+        "license": "cc-by-4.0",
+        "version": "0.1.1",
+        "views": 72,
+        "downloads": 8,
+        "citations": 0,
+        "releases": 2,
+        "sources": [
+          "Zenodo"
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.24562775",
+        "title": "WimPouw/VoiceAndHeart: Zenodo Release",
+        "type": "Software",
+        "publisher": "Zenodo",
+        "reviews_of": [],
+        "license": "cc-by-4.0",
+        "version": "1.1",
+        "views": 26,
+        "downloads": 2,
+        "citations": 0,
+        "releases": 1,
+        "sources": [
+          "Zenodo"
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.22553424",
+        "title": "ShoAkamine/envisionboxDTW: Initial release",
+        "type": "Software",
+        "publisher": "Zenodo",
+        "reviews_of": [],
+        "license": "cc-by-4.0",
+        "version": "v1.0.0",
+        "views": 165,
+        "downloads": 2,
+        "citations": 0,
+        "releases": 1,
+        "sources": [
+          "Zenodo"
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.21900864",
+        "title": "Wim Pouw's EnvisionBOX modules for social signal processing",
+        "type": "Software",
+        "publisher": "Zenodo",
+        "reviews_of": [],
+        "license": "mit-license",
+        "version": "1.1",
+        "views": 20,
+        "downloads": 0,
+        "citations": 0,
+        "releases": 1,
+        "sources": [
+          "Zenodo"
+        ]
+      }
+    ]
+  },
+  "outreach": {
+    "presentations": 0,
+    "presentation_list": [],
+    "posters": 0,
+    "poster_list": [],
+    "nanopubs": {
+      "total": 0,
+      "types": {},
+      "latest": []
+    }
+  },
+  "citations": {
+    "data": {
+      "outputs": 6,
+      "citations": 1,
+      "self_citations": 0,
+      "cited": [
+        {
+          "doi": "10.34973/35jq-1h35",
+          "title": "Siamang Song and Locomotion",
+          "citations": 1,
+          "self_citations": 0
+        }
+      ]
+    },
+    "software": {
+      "outputs": 7,
+      "citations": 0,
+      "self_citations": 0,
+      "cited": []
+    }
+  },
+  "repositories": {
+    "accounts": [],
+    "repositories": 0,
+    "with_citation_cff": 0,
+    "list": []
+  },
+  "knowledge": {
+    "usernames": [],
+    "wikidata_edits": 0,
+    "wikidata_capped": false,
+    "wikipedia_edits": 0,
+    "wikipedias": [],
+    "commons": [],
+    "citations": {
+      "pages": [],
+      "works_searched": 114,
+      "wikipedias": [
+        "da",
+        "de",
+        "en",
+        "fr",
+        "pt"
+      ]
+    },
+    "commons_open": 0,
+    "gbif": {
+      "occurrences": 0,
+      "identifications": 0
+    }
+  },
+  "social": {
+    "accounts": [],
+    "posts_total": 0,
+    "videos_total": 0
+  },
+  "blogs": {
+    "blogs": [],
+    "posts_total": 0,
+    "citations": 0,
+    "self_citations": 0
+  }
+}
