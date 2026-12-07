@@ -1,0 +1,129 @@
+{
+  "orcid": "0000-0002-9771-2201",
+  "year": 2026,
+  "name": "Thant Zin Aung",
+  "wikidata": null,
+  "generated": "2026-12-07",
+  "created": "2026-12-07T10:03:38Z",
+  "articles": {
+    "works_total": 2,
+    "journal_articles": 2,
+    "cc_by_journal_articles": 1,
+    "cc_by_list": [
+      {
+        "title": "Western offshore Myanmar: New insights on the Ayeyarwady River as the fairway for Pliocene-Pleistocene sandstone",
+        "doi": "10.1306/02102624006",
+        "openalex": "https://openalex.org/W7161602927",
+        "venue": "AAPG Bulletin",
+        "year": 2026,
+        "license": "cc-by"
+      }
+    ],
+    "oa_status": {
+      "hybrid": 1,
+      "closed": 1
+    },
+    "preprints": 0,
+    "preprint_list": [],
+    "citations_in_year": 0,
+    "most_cited_in_year": [],
+    "blog_posts_left_out": 0
+  },
+  "openalex": "A5022034921",
+  "methods": {
+    "protocols": [],
+    "registrations": [],
+    "workflows": [],
+    "plans": []
+  },
+  "biohackrxiv": [],
+  "reviews": {
+    "orcid": {
+      "total_all_years": 11,
+      "in_year": 8
+    },
+    "crossref": {
+      "total_all_years": 0,
+      "in_year": []
+    },
+    "received": [],
+    "written": []
+  },
+  "data": {
+    "records_total": 0,
+    "types": {},
+    "datasets": 0,
+    "open_datasets": 0,
+    "software": 0,
+    "software_releases": 0,
+    "licenses": {},
+    "sources": {},
+    "list": []
+  },
+  "outreach": {
+    "presentations": 0,
+    "presentation_list": [],
+    "posters": 0,
+    "poster_list": [],
+    "nanopubs": {
+      "total": 0,
+      "types": {},
+      "latest": []
+    }
+  },
+  "citations": {
+    "data": {
+      "outputs": 0,
+      "citations": 0,
+      "self_citations": 0,
+      "cited": []
+    },
+    "software": {
+      "outputs": 0,
+      "citations": 0,
+      "self_citations": 0,
+      "cited": []
+    }
+  },
+  "repositories": {
+    "accounts": [],
+    "repositories": 0,
+    "with_citation_cff": 0,
+    "list": []
+  },
+  "knowledge": {
+    "usernames": [],
+    "wikidata_edits": 0,
+    "wikidata_capped": false,
+    "wikipedia_edits": 0,
+    "wikipedias": [],
+    "commons": [],
+    "citations": {
+      "pages": [],
+      "works_searched": 3,
+      "wikipedias": [
+        "da",
+        "de",
+        "en",
+        "fr",
+        "pt"
+      ]
+    },
+    "commons_open": 0,
+    "gbif": {
+      "occurrences": 0,
+      "identifications": 0
+    }
+  },
+  "social": {
+    "accounts": [],
+    "posts_total": 0,
+    "videos_total": 0
+  },
+  "blogs": {
+    "blogs": [],
+    "posts_total": 0,
+    "citations": 0,
+    "self_citations": 0
+  }
+}
