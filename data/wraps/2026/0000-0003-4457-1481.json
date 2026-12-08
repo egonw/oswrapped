@@ -1,0 +1,493 @@
+{
+  "orcid": "0000-0003-4457-1481",
+  "year": 2026,
+  "name": "Jonathan Swain",
+  "wikidata": null,
+  "generated": "2026-12-08",
+  "created": "2026-12-08T01:48:27Z",
+  "articles": {
+    "works_total": 16,
+    "journal_articles": 0,
+    "cc_by_journal_articles": 0,
+    "cc_by_list": [],
+    "oa_status": {},
+    "preprints": 2,
+    "preprint_list": [
+      {
+        "title": "Assessing the state of the art in ADMET prediction: Lessons from the OpenADMET-ExpansionRx community blind challenge",
+        "doi": "10.26434/chemrxiv.15009342/v1",
+        "openalex": "https://openalex.org/W7214098325",
+        "venue": "ChemRxiv",
+        "year": 2026,
+        "license": "cc-by"
+      },
+      {
+        "title": "Operational insights from the front lines of OpenADMET: lessons from our blind challenges",
+        "doi": "10.26434/chemrxiv.15009105/v1",
+        "openalex": "https://openalex.org/W7213943203",
+        "venue": "ChemRxiv",
+        "year": 2026,
+        "license": "cc-by"
+      }
+    ],
+    "citations_in_year": 22,
+    "most_cited_in_year": [
+      {
+        "title": "Announcing the next OpenADMET Blind Challenge: Predicting PXR Induction",
+        "doi": "10.5281/zenodo.21784673",
+        "openalex": "https://openalex.org/W7172426212",
+        "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+        "year": 2026,
+        "license": "cc-by",
+        "citations": 3
+      },
+      {
+        "title": "It's the End of the PXR Challenge as We Know It (and I feel fine)",
+        "doi": "10.5281/zenodo.21786098",
+        "openalex": "https://openalex.org/W7172450735",
+        "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+        "year": 2026,
+        "license": "cc-by",
+        "citations": 3
+      },
+      {
+        "title": "Folding and duplex formation in mixed sequence recognition-encoded m -phenylene ethynylene polymers",
+        "doi": "10.1039/d1sc02288a",
+        "openalex": "https://openalex.org/W3176153908",
+        "venue": "Chemical Science",
+        "year": 2021,
+        "license": "cc-by",
+        "citations": 3
+      },
+      {
+        "title": "The tryptophan connection: cyclic peptide natural products linked via the tryptophan side chain",
+        "doi": "10.1039/d1np00043h",
+        "openalex": "https://openalex.org/W3202213208",
+        "venue": "Natural Product Reports",
+        "year": 2022,
+        "license": null,
+        "citations": 2
+      },
+      {
+        "title": "H-Bonded Duplexes based on a Phenylacetylene Backbone",
+        "doi": "10.1021/jacs.8b08087",
+        "openalex": "https://openalex.org/W2890416042",
+        "venue": "Journal of the American Chemical Society",
+        "year": 2018,
+        "license": "cc-by",
+        "citations": 2
+      }
+    ],
+    "blog_posts_left_out": 1
+  },
+  "openalex": "A5048201179",
+  "methods": {
+    "protocols": [],
+    "registrations": [],
+    "workflows": [],
+    "plans": []
+  },
+  "biohackrxiv": [],
+  "reviews": {
+    "orcid": {
+      "total_all_years": 0,
+      "in_year": 0
+    },
+    "crossref": {
+      "total_all_years": 0,
+      "in_year": []
+    },
+    "received": [],
+    "written": []
+  },
+  "data": {
+    "records_total": 8,
+    "types": {
+      "Text": 5,
+      "Other": 2,
+      "Dataset": 1
+    },
+    "datasets": 1,
+    "open_datasets": 1,
+    "software": 0,
+    "software_releases": 0,
+    "licenses": {
+      "cc-by-4.0": 1
+    },
+    "sources": {
+      "Zenodo": 8
+    },
+    "list": [
+      {
+        "doi": "10.5281/zenodo.23988852",
+        "title": "OpenADMET CYP blind challenge data",
+        "type": "Dataset",
+        "publisher": "Zenodo",
+        "reviews_of": [],
+        "license": "cc-by-4.0",
+        "version": null,
+        "views": 15,
+        "downloads": 73,
+        "citations": 0,
+        "releases": 1,
+        "sources": [
+          "Zenodo"
+        ]
+      }
+    ]
+  },
+  "outreach": {
+    "presentations": 0,
+    "presentation_list": [],
+    "posters": 0,
+    "poster_list": [],
+    "nanopubs": {
+      "total": 0,
+      "types": {},
+      "latest": []
+    }
+  },
+  "citations": {
+    "data": {
+      "outputs": 4,
+      "citations": 0,
+      "self_citations": 0,
+      "cited": []
+    },
+    "software": {
+      "outputs": 1,
+      "citations": 0,
+      "self_citations": 0,
+      "cited": []
+    }
+  },
+  "repositories": {
+    "accounts": [
+      {
+        "forge": "github",
+        "user": "jonswain",
+        "sources": [
+          "ORCID"
+        ]
+      }
+    ],
+    "repositories": 29,
+    "with_citation_cff": 2,
+    "list": [
+      {
+        "forge": "GitHub",
+        "name": "OpenADMET/challenge-data-checker",
+        "url": "https://github.com/OpenADMET/challenge-data-checker",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 48,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "OpenADMET/blind-challenge-template",
+        "url": "https://github.com/OpenADMET/blind-challenge-template",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 35,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "jonswain/morg2smiles",
+        "url": "https://github.com/jonswain/morg2smiles",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 162,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "jonswain/jonswain.github.io",
+        "url": "https://github.com/jonswain/jonswain.github.io",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 49,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "jonswain/cambridgecheminformatics",
+        "url": "https://github.com/jonswain/cambridgecheminformatics",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 12,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "jonswain/jonswain",
+        "url": "https://github.com/jonswain/jonswain",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 9,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "jonswain/ruapehu-mountain-report",
+        "url": "https://github.com/jonswain/ruapehu-mountain-report",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 9,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "jonswain/year-in-training",
+        "url": "https://github.com/jonswain/year-in-training",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 8,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "OpenADMET/CYP-Challenge-Tutorial",
+        "url": "https://github.com/OpenADMET/CYP-Challenge-Tutorial",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 7,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "jonswain/AoC",
+        "url": "https://github.com/jonswain/AoC",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 4,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "jonswain/whau_river_conditions",
+        "url": "https://github.com/jonswain/whau_river_conditions",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 3,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "jonswain/WorkoutMapper",
+        "url": "https://github.com/jonswain/WorkoutMapper",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 3,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "jonswain/tabpfn-tdc",
+        "url": "https://github.com/jonswain/tabpfn-tdc",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 2,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "rdkit/rdkit",
+        "url": "https://github.com/rdkit/rdkit",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 2,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "jonswain/active-learning",
+        "url": "https://github.com/jonswain/active-learning",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 1,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "jonswain/chemprop-rf",
+        "url": "https://github.com/jonswain/chemprop-rf",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 1,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "jonswain/drug-repurposing",
+        "url": "https://github.com/jonswain/drug-repurposing",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 1,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "jonswain/example_python_package",
+        "url": "https://github.com/jonswain/example_python_package",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 1,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "jonswain/ga-for-ul-libraries",
+        "url": "https://github.com/jonswain/ga-for-ul-libraries",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 1,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "jonswain/logd_and_pka",
+        "url": "https://github.com/jonswain/logd_and_pka",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 1,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "jonswain/ml-model-api",
+        "url": "https://github.com/jonswain/ml-model-api",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 1,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "jonswain/OpenADMET_ExpansionRx_Blind_Challenge",
+        "url": "https://github.com/jonswain/OpenADMET_ExpansionRx_Blind_Challenge",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 1,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "jonswain/physio-app",
+        "url": "https://github.com/jonswain/physio-app",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 1,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "jonswain/raincloudplots",
+        "url": "https://github.com/jonswain/raincloudplots",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 1,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "jonswain/solubility_prediction",
+        "url": "https://github.com/jonswain/solubility_prediction",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 1,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "jonswain/structural-break-challenge",
+        "url": "https://github.com/jonswain/structural-break-challenge",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 1,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "jonswain/traffic-widget",
+        "url": "https://github.com/jonswain/traffic-widget",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 1,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "jonswain/TS-for-classification",
+        "url": "https://github.com/jonswain/TS-for-classification",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 1,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "OpenADMET/PXR-Challenge-Tutorial",
+        "url": "https://github.com/OpenADMET/PXR-Challenge-Tutorial",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 1,
+        "mirrors": []
+      }
+    ]
+  },
+  "knowledge": {
+    "usernames": [],
+    "wikidata_edits": 0,
+    "wikidata_capped": false,
+    "wikipedia_edits": 0,
+    "wikipedias": [],
+    "commons": [],
+    "citations": {
+      "pages": [],
+      "works_searched": 41,
+      "wikipedias": [
+        "da",
+        "de",
+        "en",
+        "fr",
+        "pt"
+      ]
+    },
+    "commons_open": 0,
+    "gbif": {
+      "occurrences": 0,
+      "identifications": 0
+    }
+  },
+  "social": {
+    "accounts": [],
+    "posts_total": 0,
+    "videos_total": 0
+  },
+  "blogs": {
+    "blogs": [
+      {
+        "platform": "Rogue Scholar",
+        "handle": "Jon Swain",
+        "url": "https://jonswain.github.io/",
+        "posts": 2,
+        "citations": 5,
+        "self_citations": 0,
+        "cited": [
+          {
+            "doi": "10.59350/a3xwq-kgr43",
+            "title": "Peak Performance or Just Noise?",
+            "date": "2026-05-13",
+            "citations": 5,
+            "self_citations": 0
+          }
+        ]
+      }
+    ],
+    "posts_total": 2,
+    "citations": 5,
+    "self_citations": 0
+  }
+}
