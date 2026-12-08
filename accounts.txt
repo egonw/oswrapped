@@ -11,3 +11,4 @@
 0000-0002-4579-003X https://social.coop/@da5nsy
 0009-0005-2763-7903 https://ohai.social/@wwberrutti
 0000-0002-9925-9623 https://scholar.social/@gedankenstuecke
+0000-0003-4423-4370 https://scholar.social/@cthoyt
