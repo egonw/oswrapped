@@ -1,0 +1,323 @@
+{
+  "orcid": "0000-0001-9242-9901",
+  "year": 2026,
+  "name": "Evgeny A. Pidko",
+  "wikidata": "Q43062225",
+  "generated": "2026-12-09",
+  "created": "2026-12-09T12:31:11Z",
+  "articles": {
+    "works_total": 22,
+    "journal_articles": 10,
+    "cc_by_journal_articles": 9,
+    "cc_by_list": [
+      {
+        "title": "Grand Challenges and Opportunities in Stimulated Dynamic and Resonant Catalysis",
+        "doi": "10.1021/acscatal.5c07014",
+        "openalex": "https://openalex.org/W7128603691",
+        "venue": "ACS Catalysis",
+        "year": 2026,
+        "license": "cc-by"
+      },
+      {
+        "title": "Performance of Meta’s Universal Model for Atoms across the Conformational and Configurational Space of Diverse Transition-Metal Catalysts",
+        "doi": "10.1021/acs.jpca.5c07061",
+        "openalex": "https://openalex.org/W7130315144",
+        "venue": "The Journal of Physical Chemistry A",
+        "year": 2026,
+        "license": "cc-by"
+      },
+      {
+        "title": "Cost-Effective Quantum-Mechanical Workflows for Molecular Machine Learning",
+        "doi": "10.1021/acscatal.6c02583",
+        "openalex": "https://openalex.org/W7162417053",
+        "venue": "ACS Catalysis",
+        "year": 2026,
+        "license": "cc-by"
+      },
+      {
+        "title": "Topological graphs: a review of some of our achievements and perspectives in physical chemistry and homogeneous catalysis",
+        "doi": "10.5802/crchim.317",
+        "openalex": "https://openalex.org/W4404751393",
+        "venue": "Comptes Rendus Chimie",
+        "year": 2026,
+        "license": "cc-by"
+      },
+      {
+        "title": "Origin of the 31 P NMR Chemical Shift in Lewis Acid Adducts of Triethylphosphine Oxide. Does the Gutmann–Beckett Method Relate to Lewis Acid Strength?",
+        "doi": "10.1021/jacs.5c17621",
+        "openalex": "https://openalex.org/W7147673107",
+        "venue": "Journal of the American Chemical Society",
+        "year": 2026,
+        "license": "cc-by"
+      },
+      {
+        "title": "Stabilization of Cu Species in UiO‐66 Metal–Organic Framework for CO 2 ‐to‐Methanol: Insights From Operando X‐ray and Electron Microscopy Studies",
+        "doi": "10.1002/smll.74210",
+        "openalex": "https://openalex.org/W7166822544",
+        "venue": "Small",
+        "year": 2026,
+        "license": "cc-by"
+      },
+      {
+        "title": "ConforFormer: representation for molecules through understanding of conformers",
+        "doi": "10.1039/d6dd00096g",
+        "openalex": "https://openalex.org/W4417345818",
+        "venue": "Digital Discovery",
+        "year": 2026,
+        "license": "cc-by"
+      },
+      {
+        "title": "Engineered alcohol oxidases catalyse transesterification in aqueous media without competing hydrolysis",
+        "doi": "10.1038/s41467-026-68899-y",
+        "openalex": "https://openalex.org/W7126273624",
+        "venue": "Nature Communications",
+        "year": 2026,
+        "license": "cc-by"
+      },
+      {
+        "title": "Mapping the thermodynamic landscape of Ni-Ga catalysts across alloyed and phase-separated states",
+        "doi": "10.1073/pnas.2621924123",
+        "openalex": "https://openalex.org/W7241605131",
+        "venue": "Proceedings of the National Academy of Sciences",
+        "year": 2026,
+        "license": "cc-by"
+      }
+    ],
+    "oa_status": {
+      "hybrid": 6,
+      "gold": 3,
+      "diamond": 1
+    },
+    "preprints": 2,
+    "preprint_list": [
+      {
+        "title": "Foundation interatomic potentials learn the practical chemistry they were never taught",
+        "doi": "10.26434/chemrxiv.15005743/v2",
+        "openalex": "https://openalex.org/W7169843645",
+        "venue": "ChemRxiv",
+        "year": 2026,
+        "license": "cc-by"
+      },
+      {
+        "title": "CompleteRXN: Toward Completing Open Chemical Reaction Databases",
+        "doi": "10.48550/arxiv.2605.00222",
+        "openalex": "https://openalex.org/W7160200652",
+        "venue": "arXiv",
+        "year": 2026,
+        "license": "cc-by"
+      }
+    ],
+    "citations_in_year": 2031,
+    "most_cited_in_year": [
+      {
+        "title": "Computational Approach to Molecular Catalysis by 3d Transition Metals: Challenges and Opportunities",
+        "doi": "10.1021/acs.chemrev.8b00361",
+        "openalex": "https://openalex.org/W2898972408",
+        "venue": "Chemical Reviews",
+        "year": 2018,
+        "license": "cc-by-nc-nd",
+        "citations": 84
+      },
+      {
+        "title": "Catalytic (de)hydrogenation promoted by non-precious metals – Co, Fe and Mn: recent advances in an emerging field",
+        "doi": "10.1039/c7cs00334j",
+        "openalex": "https://openalex.org/W2784019817",
+        "venue": "Chemical Society Reviews",
+        "year": 2018,
+        "license": "cc-by-nc",
+        "citations": 68
+      },
+      {
+        "title": "Modeling the electrical double layer to understand the reaction environment in a CO 2 electrocatalytic system",
+        "doi": "10.1039/c9ee02485a",
+        "openalex": "https://openalex.org/W2977978246",
+        "venue": "Energy & Environmental Science",
+        "year": 2019,
+        "license": "cc-by-nc",
+        "citations": 56
+      },
+      {
+        "title": "Single-site trinuclear copper oxygen clusters in mordenite for selective conversion of methane to methanol",
+        "doi": "10.1038/ncomms8546",
+        "openalex": "https://openalex.org/W2162783646",
+        "venue": "Nature Communications",
+        "year": 2015,
+        "license": "cc-by",
+        "citations": 51
+      },
+      {
+        "title": "Engineering of Transition Metal Catalysts Confined in Zeolites",
+        "doi": "10.1021/acs.chemmater.8b01311",
+        "openalex": "https://openalex.org/W2800021356",
+        "venue": "Chemistry of Materials",
+        "year": 2018,
+        "license": "cc-by-nc-nd",
+        "citations": 49
+      }
+    ],
+    "blog_posts_left_out": 0
+  },
+  "openalex": "A5074252826",
+  "methods": {
+    "protocols": [],
+    "registrations": [],
+    "workflows": [],
+    "plans": []
+  },
+  "biohackrxiv": [],
+  "reviews": {
+    "orcid": {
+      "total_all_years": 0,
+      "in_year": 0
+    },
+    "crossref": {
+      "total_all_years": 0,
+      "in_year": []
+    },
+    "received": [],
+    "written": []
+  },
+  "data": {
+    "records_total": 2,
+    "types": {
+      "Dataset": 2
+    },
+    "datasets": 2,
+    "open_datasets": 2,
+    "software": 0,
+    "software_releases": 0,
+    "licenses": {
+      "cc-by-4.0": 2
+    },
+    "sources": {
+      "Zenodo": 2
+    },
+    "list": [
+      {
+        "doi": "10.5281/zenodo.19450659",
+        "title": "Dataset for: Dopant-Controlled Oxygen Vacancy Dynamics Define CO2-to-Methanol Catalysis on In2O3",
+        "type": "Dataset",
+        "publisher": "Zenodo",
+        "reviews_of": [],
+        "license": "cc-by-4.0",
+        "version": null,
+        "views": 523,
+        "downloads": 536,
+        "citations": 0,
+        "releases": 1,
+        "sources": [
+          "Zenodo"
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.18739667",
+        "title": "PharmaIsomer",
+        "type": "Dataset",
+        "publisher": "Zenodo",
+        "reviews_of": [],
+        "license": "cc-by-4.0",
+        "version": null,
+        "views": 297,
+        "downloads": 38,
+        "citations": 0,
+        "releases": 1,
+        "sources": [
+          "Zenodo"
+        ]
+      }
+    ]
+  },
+  "outreach": {
+    "presentations": 0,
+    "presentation_list": [],
+    "posters": 0,
+    "poster_list": [],
+    "nanopubs": {
+      "total": 0,
+      "types": {},
+      "latest": []
+    }
+  },
+  "education": {
+    "repositories": [],
+    "list": [],
+    "resources": 0,
+    "open": 0,
+    "downloads": 0,
+    "oersi": [],
+    "dalia": []
+  },
+  "citations": {
+    "data": {
+      "outputs": 115,
+      "citations": 1,
+      "self_citations": 0,
+      "cited": [
+        {
+          "doi": "10.4121/743a0ac0-ab1a-449c-8860-f25167eddcdb",
+          "title": "Data underlying the publication: Mapping the Thermodynamic Landscape of Ni-Ga Catalysts across Alloyed and Phase-Separated States",
+          "citations": 1,
+          "self_citations": 0
+        }
+      ]
+    },
+    "software": {
+      "outputs": 1,
+      "citations": 0,
+      "self_citations": 0,
+      "cited": []
+    }
+  },
+  "repositories": {
+    "accounts": [],
+    "repositories": 0,
+    "with_citation_cff": 0,
+    "list": []
+  },
+  "knowledge": {
+    "usernames": [],
+    "wikidata_edits": 0,
+    "wikidata_capped": false,
+    "wikipedia_edits": 0,
+    "wikipedias": [],
+    "commons": [],
+    "citations": {
+      "pages": [
+        {
+          "wiki": "en",
+          "title": "MIL-53",
+          "url": "https://en.wikipedia.org/wiki/MIL-53"
+        },
+        {
+          "wiki": "en",
+          "title": "Fatty acid photodecarboxylase",
+          "url": "https://en.wikipedia.org/wiki/Fatty_acid_photodecarboxylase"
+        }
+      ],
+      "works_searched": 150,
+      "wikipedias": [
+        "da",
+        "de",
+        "en",
+        "fr",
+        "pt"
+      ]
+    },
+    "commons_open": 0,
+    "gbif": {
+      "occurrences": 0,
+      "identifications": 0
+    }
+  },
+  "social": {
+    "accounts": [],
+    "posts_total": 0,
+    "videos_total": 0
+  },
+  "blogs": {
+    "blogs": [],
+    "posts_total": 0,
+    "citations": 0,
+    "self_citations": 0
+  }
+}
