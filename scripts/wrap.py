@@ -503,7 +503,8 @@ def datacite_items(orcid, year):
         rels = recs[doi].get("relatedIdentifiers") or []
         for kinds in (("IsVersionOf", "IsIdenticalTo"), ("IsPreviousVersionOf",)):
             for rel in rels:
-                other = (rel.get("relatedIdentifier") or "").lower()
+                # Not always a string: some records give e.g. a PubMed id as a number
+                other = str(rel.get("relatedIdentifier") or "").lower()
                 if rel.get("relationType") in kinds and other in recs and other != doi:
                     return other
         return None
