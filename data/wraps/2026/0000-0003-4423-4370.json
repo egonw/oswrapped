@@ -5,9 +5,6 @@
   "wikidata": "Q47475003",
   "generated": "2026-12-08",
   "created": "2026-12-08T09:15:08Z",
-  "missing": [
-    "reviews"
-  ],
   "articles": {
     "works_total": 45,
     "journal_articles": 2,
@@ -124,7 +121,13 @@
     "orcid": {
       "total_all_years": 3,
       "in_year": 0
-    }
+    },
+    "crossref": {
+      "total_all_years": 2,
+      "in_year": []
+    },
+    "received": [],
+    "written": []
   },
   "citations": {
     "data": {
