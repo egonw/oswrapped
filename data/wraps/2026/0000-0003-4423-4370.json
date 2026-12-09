@@ -6,8 +6,7 @@
   "generated": "2026-12-08",
   "created": "2026-12-08T09:15:08Z",
   "missing": [
-    "reviews",
-    "datacite-zenodo"
+    "reviews"
   ],
   "articles": {
     "works_total": 45,
@@ -106,7 +105,10 @@
   },
   "openalex": "A5065488553",
   "methods": {
-    "protocols": []
+    "protocols": [],
+    "registrations": [],
+    "workflows": [],
+    "plans": []
   },
   "biohackrxiv": [
     {
@@ -1246,7 +1248,109 @@
       "total": 0,
       "types": {},
       "latest": []
-    }
+    },
+    "presentations": 3,
+    "presentation_list": [
+      {
+        "doi": "10.5281/zenodo.23892213",
+        "title": "Ontology Mapping and SSSOM Updates at Ontologies4Chem 2026",
+        "type": "Presentation",
+        "publisher": "Zenodo",
+        "reviews_of": [],
+        "license": "cc-by-4.0",
+        "version": null,
+        "views": 284,
+        "downloads": 78,
+        "citations": 0,
+        "releases": 1,
+        "sources": [
+          "Zenodo"
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.24325562",
+        "title": "The Semantic Farm and Library Science",
+        "type": "Presentation",
+        "publisher": "Zenodo",
+        "reviews_of": [],
+        "license": "cc-by-4.0",
+        "version": null,
+        "views": 71,
+        "downloads": 50,
+        "citations": 0,
+        "releases": 2,
+        "sources": [
+          "Zenodo"
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.24753476",
+        "title": "Standardizing Prefixes, CURIEs, and URIs in LinkML Schemas with the Bioregistry/Semantic Farm",
+        "type": "Presentation",
+        "publisher": "Zenodo",
+        "reviews_of": [],
+        "license": "cc-by-4.0",
+        "version": null,
+        "views": 30,
+        "downloads": 11,
+        "citations": 0,
+        "releases": 1,
+        "sources": [
+          "Zenodo"
+        ]
+      }
+    ],
+    "posters": 3,
+    "poster_list": [
+      {
+        "doi": "10.5281/zenodo.18999783",
+        "title": "What's in a term? – Kontrollierte Vokabulare zur Erweiterung des DALIA Interchange Formats",
+        "type": "Poster",
+        "publisher": "Zenodo",
+        "reviews_of": [],
+        "license": "cc-by-4.0",
+        "version": null,
+        "views": 75,
+        "downloads": 50,
+        "citations": 0,
+        "releases": 1,
+        "sources": [
+          "Zenodo"
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.24449850",
+        "title": "Operationalizing identifier interoperability across the NFDI with the Semantic Farm",
+        "type": "Poster",
+        "publisher": "Zenodo",
+        "reviews_of": [],
+        "license": "cc-by-4.0",
+        "version": null,
+        "views": 191,
+        "downloads": 21,
+        "citations": 0,
+        "releases": 1,
+        "sources": [
+          "Zenodo"
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.20309475",
+        "title": "Semantic Interoperability in NFDI Through Machine-Actionable Ontology Mappings and Shared Ontology Development Best Practices",
+        "type": "Poster",
+        "publisher": "Zenodo",
+        "reviews_of": [],
+        "license": "cc-by-4.0",
+        "version": null,
+        "views": 104,
+        "downloads": 7,
+        "citations": 0,
+        "releases": 1,
+        "sources": [
+          "Zenodo"
+        ]
+      }
+    ]
   },
   "knowledge": {
     "usernames": [
@@ -1360,5 +1464,172 @@
     "posts_total": 29,
     "citations": 0,
     "self_citations": 0
+  },
+  "data": {
+    "records_total": 26,
+    "types": {
+      "Text": 9,
+      "Dataset": 6,
+      "Presentation": 3,
+      "Software": 3,
+      "Poster": 3,
+      "Other": 2
+    },
+    "datasets": 6,
+    "open_datasets": 4,
+    "software": 3,
+    "software_releases": 36,
+    "licenses": {
+      "cc-zero": 4,
+      "none given": 2,
+      "mit-license": 2,
+      "apache2.0": 1
+    },
+    "sources": {
+      "DataCite": 4,
+      "Zenodo": 22
+    },
+    "list": [
+      {
+        "doi": "10.5281/zenodo.11091885",
+        "title": "SeMRA Disease Mappings Database",
+        "type": "Dataset",
+        "publisher": "Zenodo",
+        "reviews_of": [],
+        "license": "cc-zero",
+        "version": null,
+        "views": 1300,
+        "downloads": 7609,
+        "citations": 0,
+        "releases": 1,
+        "sources": [
+          "Zenodo"
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.11091580",
+        "title": "SeMRA Cell and Cell Line Mappings Database",
+        "type": "Dataset",
+        "publisher": "Zenodo",
+        "reviews_of": [],
+        "license": "cc-zero",
+        "version": null,
+        "views": 1056,
+        "downloads": 7199,
+        "citations": 0,
+        "releases": 1,
+        "sources": [
+          "Zenodo"
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.11091802",
+        "title": "SeMRA Anatomy Mappings Database",
+        "type": "Dataset",
+        "publisher": "Zenodo",
+        "reviews_of": [],
+        "license": "cc-zero",
+        "version": null,
+        "views": 831,
+        "downloads": 6346,
+        "citations": 0,
+        "releases": 1,
+        "sources": [
+          "Zenodo"
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.11091421",
+        "title": "SeMRA Protein Complex Mappings Database",
+        "type": "Dataset",
+        "publisher": "Zenodo",
+        "reviews_of": [],
+        "license": "cc-zero",
+        "version": null,
+        "views": 881,
+        "downloads": 5653,
+        "citations": 0,
+        "releases": 1,
+        "sources": [
+          "Zenodo"
+        ]
+      },
+      {
+        "doi": "10.25504/fairsharing.75f768",
+        "title": "FAIRsharing record for: Biopragmatics Stack",
+        "type": "Dataset",
+        "publisher": "FAIRsharing",
+        "license": null,
+        "views": 0,
+        "downloads": 0,
+        "citations": 0,
+        "releases": 1,
+        "sources": [
+          "DataCite"
+        ]
+      },
+      {
+        "doi": "10.25504/fairsharing.f064d8",
+        "title": "FAIRsharing record for: Open Data, Open Code, and Open Infrastructure Guidelines",
+        "type": "Dataset",
+        "publisher": "FAIRsharing",
+        "license": null,
+        "views": 0,
+        "downloads": 0,
+        "citations": 0,
+        "releases": 1,
+        "sources": [
+          "DataCite"
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.4390079",
+        "title": "Unifying the Identification of Biomedical Entities with the Bioregistry",
+        "type": "Software",
+        "publisher": "Zenodo",
+        "reviews_of": [],
+        "license": "mit-license",
+        "version": "v0.15.15",
+        "views": 11352,
+        "downloads": 3557,
+        "citations": 0,
+        "releases": 33,
+        "sources": [
+          "Zenodo"
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.8192828",
+        "title": "Semantic Mapping Reasoner and Assembler (SeMRA)",
+        "type": "Software",
+        "publisher": "Zenodo",
+        "reviews_of": [],
+        "license": "mit-license",
+        "version": "v0.2.0",
+        "views": 1155,
+        "downloads": 357,
+        "citations": 0,
+        "releases": 1,
+        "sources": [
+          "Zenodo"
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.17802424",
+        "title": "SnapQuery",
+        "type": "Software",
+        "publisher": "Zenodo",
+        "reviews_of": [],
+        "license": "apache2.0",
+        "version": "v0.2.8",
+        "views": 366,
+        "downloads": 36,
+        "citations": 0,
+        "releases": 2,
+        "sources": [
+          "Zenodo"
+        ]
+      }
+    ]
   }
 }
