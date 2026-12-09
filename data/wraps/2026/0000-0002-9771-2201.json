@@ -125,5 +125,14 @@
     "posts_total": 0,
     "citations": 0,
     "self_citations": 0
+  },
+  "education": {
+    "repositories": [],
+    "list": [],
+    "resources": 0,
+    "open": 0,
+    "downloads": 0,
+    "oersi": [],
+    "dalia": []
   }
 }

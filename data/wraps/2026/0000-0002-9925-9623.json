@@ -799,5 +799,14 @@
     "posts_total": 17,
     "citations": 5,
     "self_citations": 2
+  },
+  "education": {
+    "repositories": [],
+    "list": [],
+    "resources": 0,
+    "open": 0,
+    "downloads": 0,
+    "oersi": [],
+    "dalia": []
   }
 }

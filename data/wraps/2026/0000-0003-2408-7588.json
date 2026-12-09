@@ -137,8 +137,8 @@
         "reviews_of": [],
         "license": "cc-by-sa-4.0",
         "version": "v1.5.0",
-        "views": 49,
-        "downloads": 27,
+        "views": 52,
+        "downloads": 31,
         "citations": 0,
         "releases": 2,
         "sources": [
@@ -158,7 +158,7 @@
         "reviews_of": [],
         "license": "cc-by-4.0",
         "version": null,
-        "views": 52,
+        "views": 53,
         "downloads": 24,
         "citations": 0,
         "releases": 1,
@@ -177,8 +177,8 @@
         "reviews_of": [],
         "license": "cc-by-4.0",
         "version": null,
-        "views": 860,
-        "downloads": 239,
+        "views": 864,
+        "downloads": 240,
         "citations": 0,
         "releases": 1,
         "sources": [
@@ -696,5 +696,47 @@
     "posts_total": 0,
     "citations": 0,
     "self_citations": 0
+  },
+  "education": {
+    "repositories": [
+      {
+        "title": "A gentle Introduction to Nanopublications - \"Nanopub 101\"",
+        "doi": "10.5281/zenodo.19604908",
+        "dois": [
+          "10.5281/zenodo.19604908",
+          "10.5281/zenodo.19604909"
+        ],
+        "url": "https://doi.org/10.5281/zenodo.19604908",
+        "license": "cc-by-4.0",
+        "publisher": "Zenodo",
+        "kind": null,
+        "views": 143,
+        "downloads": 73,
+        "sources": [
+          "Zenodo"
+        ]
+      }
+    ],
+    "list": [
+      {
+        "title": "A gentle Introduction to Nanopublications - \"Nanopub 101\"",
+        "doi": "10.5281/zenodo.19604908",
+        "url": "https://doi.org/10.5281/zenodo.19604908",
+        "license": "cc-by-4.0",
+        "publisher": "Zenodo",
+        "kind": null,
+        "views": 143,
+        "downloads": 73,
+        "sources": [
+          "Zenodo"
+        ],
+        "open": true
+      }
+    ],
+    "resources": 1,
+    "open": 1,
+    "downloads": 73,
+    "oersi": [],
+    "dalia": []
   }
 }

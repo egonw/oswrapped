@@ -161,7 +161,7 @@
         "reviews_of": [],
         "license": "cc-by-4.0",
         "version": "v1.0.1",
-        "views": 1959,
+        "views": 1969,
         "downloads": 91,
         "citations": 0,
         "releases": 5,
@@ -200,8 +200,8 @@
         "reviews_of": [],
         "license": "cc-by-4.0",
         "version": null,
-        "views": 201,
-        "downloads": 47,
+        "views": 202,
+        "downloads": 50,
         "citations": 0,
         "releases": 1,
         "sources": [
@@ -219,7 +219,7 @@
         "reviews_of": [],
         "license": "cc-by-4.0",
         "version": null,
-        "views": 118,
+        "views": 119,
         "downloads": 26,
         "citations": 0,
         "releases": 1,
@@ -235,8 +235,8 @@
         "reviews_of": [],
         "license": "cc-by-4.0",
         "version": null,
-        "views": 147,
-        "downloads": 16,
+        "views": 148,
+        "downloads": 17,
         "citations": 0,
         "releases": 1,
         "sources": [
@@ -252,6 +252,22 @@
         "license": "cc-by-4.0",
         "version": null,
         "views": 78,
+        "downloads": 16,
+        "citations": 0,
+        "releases": 1,
+        "sources": [
+          "Zenodo"
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.23650103",
+        "title": "A workflow to extend Adverse Outcome Pathway knowledge and find supporting experimental data",
+        "type": "Poster",
+        "publisher": "Zenodo",
+        "reviews_of": [],
+        "license": "cc-by-4.0",
+        "version": null,
+        "views": 21,
         "downloads": 15,
         "citations": 0,
         "releases": 1,
@@ -262,22 +278,6 @@
       {
         "doi": "10.5281/zenodo.23650109",
         "title": "Semantic modelling of Adverse Outcome Pathways and the implementation in reproducible workflows",
-        "type": "Poster",
-        "publisher": "Zenodo",
-        "reviews_of": [],
-        "license": "cc-by-4.0",
-        "version": null,
-        "views": 17,
-        "downloads": 14,
-        "citations": 0,
-        "releases": 1,
-        "sources": [
-          "Zenodo"
-        ]
-      },
-      {
-        "doi": "10.5281/zenodo.23650103",
-        "title": "A workflow to extend Adverse Outcome Pathway knowledge and find supporting experimental data",
         "type": "Poster",
         "publisher": "Zenodo",
         "reviews_of": [],
@@ -331,7 +331,7 @@
         "reviews_of": [],
         "license": "cc-by-4.0",
         "version": null,
-        "views": 21,
+        "views": 23,
         "downloads": 10,
         "citations": 0,
         "releases": 1,
@@ -1068,12 +1068,12 @@
     ]
   },
   "data": {
-    "records_total": 27,
+    "records_total": 28,
     "types": {
       "Poster": 9,
       "Dataset": 7,
       "Software": 7,
-      "Text": 1,
+      "Text": 2,
       "Presentation": 1,
       "Workflow": 1,
       "Model": 1
@@ -1092,7 +1092,7 @@
     },
     "sources": {
       "DataCite": 1,
-      "Zenodo": 26
+      "Zenodo": 27
     },
     "list": [
       {
@@ -1103,8 +1103,8 @@
         "reviews_of": [],
         "license": "cc-by-4.0",
         "version": "2026-12",
-        "views": 4134,
-        "downloads": 11692,
+        "views": 4156,
+        "downloads": 11727,
         "citations": 0,
         "releases": 13,
         "sources": [
@@ -1119,8 +1119,8 @@
         "reviews_of": [],
         "license": "cc-by-4.0",
         "version": "20261010",
-        "views": 1330,
-        "downloads": 1384,
+        "views": 1334,
+        "downloads": 1391,
         "citations": 0,
         "releases": 6,
         "sources": [
@@ -1135,8 +1135,8 @@
         "reviews_of": [],
         "license": "cc-zero",
         "version": "2026-12-02",
-        "views": 914,
-        "downloads": 348,
+        "views": 918,
+        "downloads": 353,
         "citations": 0,
         "releases": 8,
         "sources": [
@@ -1151,8 +1151,8 @@
         "reviews_of": [],
         "license": "cc-by-nc-4.0",
         "version": "v1.0-SS",
-        "views": 202,
-        "downloads": 65,
+        "views": 204,
+        "downloads": 72,
         "citations": 0,
         "releases": 1,
         "sources": [
@@ -1167,8 +1167,8 @@
         "reviews_of": [],
         "license": "cc-by-sa-4.0",
         "version": "2026-07-27",
-        "views": 279,
-        "downloads": 65,
+        "views": 282,
+        "downloads": 66,
         "citations": 0,
         "releases": 2,
         "sources": [
@@ -1183,8 +1183,8 @@
         "reviews_of": [],
         "license": "cc-by-4.0",
         "version": null,
-        "views": 370,
-        "downloads": 56,
+        "views": 371,
+        "downloads": 57,
         "citations": 0,
         "releases": 3,
         "sources": [
@@ -1199,8 +1199,8 @@
         "reviews_of": [],
         "license": "cc-by-sa-4.0",
         "version": "1.2.3",
-        "views": 226,
-        "downloads": 30,
+        "views": 249,
+        "downloads": 31,
         "citations": 0,
         "releases": 6,
         "sources": [
@@ -1215,7 +1215,7 @@
         "reviews_of": [],
         "license": "gpl-2.0",
         "version": "6.1.0",
-        "views": 340,
+        "views": 343,
         "downloads": 45,
         "citations": 0,
         "releases": 3,
@@ -1231,8 +1231,8 @@
         "reviews_of": [],
         "license": "mit-license",
         "version": "1.1.0",
-        "views": 300,
-        "downloads": 35,
+        "views": 301,
+        "downloads": 36,
         "citations": 0,
         "releases": 2,
         "sources": [
@@ -1247,7 +1247,7 @@
         "reviews_of": [],
         "license": "mit-license",
         "version": "v1.1.0",
-        "views": 437,
+        "views": 439,
         "downloads": 26,
         "citations": 0,
         "releases": 2,
@@ -1263,7 +1263,7 @@
         "reviews_of": [],
         "license": "mit-license",
         "version": "v1.4",
-        "views": 287,
+        "views": 288,
         "downloads": 20,
         "citations": 0,
         "releases": 2,
@@ -1279,8 +1279,8 @@
         "reviews_of": [],
         "license": "gpl-2.0",
         "version": "2.10.0",
-        "views": 226,
-        "downloads": 9,
+        "views": 228,
+        "downloads": 10,
         "citations": 0,
         "releases": 2,
         "sources": [
@@ -1295,7 +1295,7 @@
         "reviews_of": [],
         "license": "mit-license",
         "version": "v1.0",
-        "views": 171,
+        "views": 172,
         "downloads": 5,
         "citations": 0,
         "releases": 1,
@@ -1327,7 +1327,7 @@
         "reviews_of": [],
         "license": "cc-by-4.0",
         "version": "v1.0.1",
-        "views": 1959,
+        "views": 1969,
         "downloads": 91,
         "citations": 0,
         "releases": 5,
@@ -1342,5 +1342,14 @@
     "posts_total": 0,
     "citations": 0,
     "self_citations": 0
+  },
+  "education": {
+    "repositories": [],
+    "list": [],
+    "resources": 0,
+    "open": 0,
+    "downloads": 0,
+    "oersi": [],
+    "dalia": []
   }
 }

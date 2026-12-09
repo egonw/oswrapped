@@ -111,8 +111,8 @@
         "reviews_of": [],
         "license": "cc-by-4.0",
         "version": null,
-        "views": 524,
-        "downloads": 581,
+        "views": 525,
+        "downloads": 585,
         "citations": 0,
         "releases": 2,
         "sources": [
@@ -127,7 +127,7 @@
         "reviews_of": [],
         "license": "cc-by-4.0",
         "version": null,
-        "views": 392,
+        "views": 396,
         "downloads": 133,
         "citations": 0,
         "releases": 2,
@@ -143,7 +143,7 @@
         "reviews_of": [],
         "license": "cc-by-4.0",
         "version": null,
-        "views": 130,
+        "views": 133,
         "downloads": 70,
         "citations": 0,
         "releases": 1,
@@ -462,5 +462,14 @@
     "posts_total": 0,
     "citations": 0,
     "self_citations": 0
+  },
+  "education": {
+    "repositories": [],
+    "list": [],
+    "resources": 0,
+    "open": 0,
+    "downloads": 0,
+    "oersi": [],
+    "dalia": []
   }
 }

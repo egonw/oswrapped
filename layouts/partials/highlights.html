@@ -48,6 +48,10 @@
   {{- $c = $c | append (dict "panel" "methods" "colour" "c6" "v" $n "ref" 2 "one" "open method" "many" "open methods") -}}
 {{- end -}}
 
+{{- with $w.education -}}
+  {{- $c = $c | append (dict "panel" "education" "colour" "c2" "v" .open "ref" 2 "one" "openly licensed learning resource" "many" "openly licensed learning resources") -}}
+{{- end -}}
+
 {{- with $w.knowledge -}}
   {{- $c = $c | append (dict "panel" "knowledge" "colour" "c7" "v" .wikidata_edits "ref" 1000 "one" "Wikidata edit" "many" "Wikidata edits" "plus" .wikidata_capped) -}}
   {{- $c = $c | append (dict "panel" "knowledge" "colour" "c7" "v" .wikipedia_edits "ref" 100 "one" "Wikipedia edit" "many" "Wikipedia edits") -}}

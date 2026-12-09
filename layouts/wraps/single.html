@@ -7,7 +7,7 @@
 {{ $a := or $w.articles dict }}{{ $r := or $w.reviews dict }}{{ $d := or $w.data dict }}{{ $s := or $w.social dict }}
 {{ $missing := or $w.missing slice }}
 {{ $sourceNames := dict "person" "ORCID and Wikidata (name)" "openalex" "OpenAlex" "orcid" "ORCID (peer review records)"
-     "reviews" "open peer review (Crossref and others)" "datacite-zenodo" "DataCite and Zenodo" "opencitations" "OpenCitations" "repositories" "GitHub, GitLab and Codeberg" "biohackrxiv" "BioHackrXiv index" "gbif" "GBIF"
+     "reviews" "open peer review (Crossref and others)" "datacite-zenodo" "DataCite and Zenodo" "oer" "OERSI and DALIA (open education)" "opencitations" "OpenCitations" "repositories" "GitHub, GitLab and Codeberg" "biohackrxiv" "BioHackrXiv index" "gbif" "GBIF"
      "nanopubs" "Nanopub Query" "wikimedia" "Wikimedia" "social" "social media" }}
 {{ $num := 0 }}
 {{- /* Accounts bridged with Bridgy Fed only mirror another account: not shown (older wraps may have them). */ -}}
@@ -29,6 +29,7 @@
   {{ with $w.outreach }}{{ with .nanopubs }}{{ with .total }}{{ $bits = $bits | append (printf "published %v nanopublications" .) }}{{ end }}{{ end }}{{ end }}
   {{ with $w.social }}{{ $bits = $bits | append (printf "wrote %s posts on open platforms" (lang.FormatNumber 0 .posts_total)) }}{{ end }}
   {{ with $b }}{{ with .posts_total }}{{ $bits = $bits | append (printf "wrote %s blog posts archived by Rogue Scholar" (lang.FormatNumber 0 .)) }}{{ end }}{{ end }}
+  {{ with $w.education }}{{ with .open }}{{ $bits = $bits | append (printf "shared %s openly licensed %s" (lang.FormatNumber 0 .) (cond (eq . 1) "learning resource" "learning resources")) }}{{ end }}{{ end }}
   {{ with $bits }}<p class="lede">In {{ $year }}, {{ $w.name }} {{ delimit . ", " " and " }}.</p>{{ end }}
   {{ with $missing }}<p class="muted">Not all sources could be asked when this page was made, so some figures are missing (–):
     {{ range $i, $m := . }}{{ if $i }}, {{ end }}{{ or (index $sourceNames $m) $m }}{{ end }}.</p>{{ end }}
@@ -285,6 +286,41 @@
 </section>
 {{ end }}
 
+{{- /* Learning resources from DataCite and Zenodo ("repositories", code datacite-zenodo)
+       and from OERSI and DALIA (code oer), merged in "list" by scripts/wrap.py. A part
+       that was not collected has no key; absent in wraps made before this panel. */ -}}
+{{ with $w.education }}
+{{ $noDZ := not (isset . "repositories") }}{{ $noOER := not (isset . "oersi") }}
+{{ $openOER := where (or .list slice) "open" true }}
+{{ $otherOER := where (or .list slice) "open" false }}
+<section class="block card education" tabindex="0" role="button" aria-pressed="false" aria-label="Open education: click to turn between the numbers and the details">
+  <div class="face front">
+  <h2>{{ $num = add $num 1 }}<span class="num">{{ $num }}</span> Open education <span class="turn" aria-hidden="true">details ↻</span></h2>
+  <div class="stats">
+    {{ $n := len $openOER }}
+    {{ partial "stat.html" (dict "n" $n "label" (cond (eq $n 1) "openly licensed learning resource" "openly licensed learning resources") "note" "CC0, CC BY, CC BY-SA, open source") }}
+    {{ partial "stat.html" (dict "n" (len (or .list slice)) "label" (cond (eq (len (or .list slice)) 1) "learning resource" "learning resources") "note" "any licence, each counted once") }}
+    {{ with .downloads }}{{ partial "stat.html" (dict "n" . "label" "downloads" "note" "of the openly licensed ones, all versions") }}{{ end }}
+  </div>
+  </div>
+  <div class="face back" hidden>
+  <h2><span class="num">{{ $num }}</span> Open education <span class="turn" aria-hidden="true">numbers ↻</span></h2>
+  {{ with $openOER }}
+  <h3>Openly licensed learning resources of {{ $year }}</h3>
+  <ul class="works">{{ range . }}<li>{{ partial "learning.html" . }}</li>{{ end }}</ul>
+  {{ end }}
+  {{ with $otherOER }}
+  <details><summary>{{ len . }} {{ cond (eq (len .) 1) "learning resource" "learning resources" }} without an open licence (not counted)</summary>
+    <ul class="works">{{ range . }}<li>{{ partial "learning.html" . }}</li>{{ end }}</ul>
+  </details>
+  {{ end }}
+  {{ if or $noDZ $noOER }}<p>{{ cond $noDZ (cond $noOER "DataCite, Zenodo, OERSI and DALIA" "DataCite and Zenodo") "OERSI and DALIA" }} could not be asked when this page was made.</p>{{ end }}
+  {{ if not (or .list $noDZ $noOER) }}<p>No learning resources with this ORCID were published in {{ $year }} on Zenodo or at DataCite, or listed in OERSI or DALIA.</p>{{ end }}
+  <p class="muted">Learning resources are the lessons on Zenodo and the records at DataCite of the type “Educational resource” or “Learning Object” (Figshare and many university repositories) with this ORCID, together with the resources in <a href="https://oersi.org/">OERSI</a>, the Open Educational Resources Search Index, and in <a href="https://search.dalia.education/">DALIA</a>, the knowledge graph of learning resources on research data management, with this ORCID as author, published in {{ $year }}. A resource in more than one of these, with the same DOI, address or title, is listed once. They count as open with CC0, CC BY, CC BY-SA, public domain or a free and open source licence (MIT, Apache, BSD, GPL, GNU FDL and the like); resources with an NC or ND licence, or without a licence, are listed but not counted. Downloads are those of Zenodo and DataCite, for all versions since the first was published.</p>
+  </div>
+</section>
+{{ end }}
+
 {{ with $w.knowledge }}
 {{ $k := . }}
 <section class="block card knowledge" tabindex="0" role="button" aria-pressed="false" aria-label="Open knowledge: click to turn between the numbers and the details">
@@ -434,6 +470,7 @@
   Datasets, software, licences and usage come from <a href="https://datacite.org/">DataCite</a> (CC0) and <a href="https://zenodo.org/">Zenodo</a> (CC0 metadata), and the citations of data and software from <a href="https://opencitations.net/">OpenCitations</a> (CC0) and OpenAlex. Code repositories come from the public APIs of <a href="https://github.com/">GitHub</a>, <a href="https://gitlab.com/">GitLab</a> and <a href="https://codeberg.org/">Codeberg</a>.
   Social media accounts come from <a href="https://www.wikidata.org/">Wikidata</a> (CC0) and ORCID, and their figures come from the public APIs of the fediverse servers (Mastodon, PeerTube) and of <a href="https://bsky.app/">Bluesky</a>. Blog posts come from <a href="https://rogue-scholar.org/">Rogue Scholar</a>, and the citations to them from OpenCitations and OpenAlex; they are left out of the works from OpenAlex.
   Preregistrations, workflows, notebooks and data management plans come from DataCite and Zenodo, and protocols from OpenAlex.
+  Learning resources come from DataCite and Zenodo, from <a href="https://oersi.org/">OERSI</a> and from <a href="https://search.dalia.education/">DALIA</a>.
   Edits come from the MediaWiki API of <a href="https://www.wikidata.org/">Wikidata</a> and the Wikipedias and from <a href="https://xtools.wmcloud.org/">XTools</a>, uploads from <a href="https://commons.wikimedia.org/">Wikimedia Commons</a>, citations from Wikipedia's search, and biodiversity records from <a href="https://www.gbif.org/">GBIF</a>.
   Presentation slide decks and posters come from <a href="https://zenodo.org/">Zenodo</a> and DataCite, and nanopublications from the nanopublication network, asked through <a href="https://query.knowledgepixels.com/">Nanopub Query</a>.
   The figures are those that the sources gave on the date of the page; works missing from a source are missing here too.

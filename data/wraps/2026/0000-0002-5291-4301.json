@@ -241,5 +241,47 @@
     "posts_total": 0,
     "citations": 0,
     "self_citations": 0
+  },
+  "education": {
+    "repositories": [
+      {
+        "title": "Queerness und Bibliotheken: Intersektionen verstehen und verhandeln am Beispiel der Veranstaltungsarbeit",
+        "doi": "10.5281/zenodo.22858231",
+        "dois": [
+          "10.5281/zenodo.22858231",
+          "10.5281/zenodo.22858233"
+        ],
+        "url": "https://doi.org/10.5281/zenodo.22858231",
+        "license": "cc-by-4.0",
+        "publisher": "Zenodo",
+        "kind": null,
+        "views": 45,
+        "downloads": 118,
+        "sources": [
+          "Zenodo"
+        ]
+      }
+    ],
+    "list": [
+      {
+        "title": "Queerness und Bibliotheken: Intersektionen verstehen und verhandeln am Beispiel der Veranstaltungsarbeit",
+        "doi": "10.5281/zenodo.22858231",
+        "url": "https://doi.org/10.5281/zenodo.22858231",
+        "license": "cc-by-4.0",
+        "publisher": "Zenodo",
+        "kind": null,
+        "views": 45,
+        "downloads": 118,
+        "sources": [
+          "Zenodo"
+        ],
+        "open": true
+      }
+    ],
+    "resources": 1,
+    "open": 1,
+    "downloads": 118,
+    "oersi": [],
+    "dalia": []
   }
 }

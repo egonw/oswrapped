@@ -31,7 +31,7 @@ FORCE_FLAG = $(if $(filter 1 yes true,$(FORCE)),--force,)
 FRESH_SINCE := $(if $(filter 1 yes true,$(FRESH)),$(shell date +%s),)
 FRESH_FLAG = $(if $(FRESH_SINCE),--fresh-since $(FRESH_SINCE),)
 # The parts of a wrap, by source, in the order they are collected (see the README)
-SOURCES = person openalex biohackrxiv orcid reviews datacite-zenodo opencitations repositories nanopubs wikimedia gbif social rogue-scholar
+SOURCES = person openalex biohackrxiv orcid reviews datacite-zenodo oer opencitations repositories nanopubs wikimedia gbif social rogue-scholar
 comma := ,
 DATA = data/wraps/$(YEAR)/$(ORCID).json
 

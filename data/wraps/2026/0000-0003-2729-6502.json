@@ -184,8 +184,8 @@
         "reviews_of": [],
         "license": "cc-by-4.0",
         "version": "v2",
-        "views": 560,
-        "downloads": 106,
+        "views": 563,
+        "downloads": 108,
         "citations": 0,
         "releases": 2,
         "sources": [
@@ -200,7 +200,7 @@
         "reviews_of": [],
         "license": "mit-license",
         "version": null,
-        "views": 276,
+        "views": 277,
         "downloads": 47,
         "citations": 0,
         "releases": 1,
@@ -230,7 +230,7 @@
         "reviews_of": [],
         "license": "cc-by-4.0",
         "version": "0.1.1",
-        "views": 72,
+        "views": 73,
         "downloads": 8,
         "citations": 0,
         "releases": 2,
@@ -246,8 +246,8 @@
         "reviews_of": [],
         "license": "cc-by-4.0",
         "version": "1.1",
-        "views": 26,
-        "downloads": 2,
+        "views": 30,
+        "downloads": 6,
         "citations": 0,
         "releases": 1,
         "sources": [
@@ -262,7 +262,7 @@
         "reviews_of": [],
         "license": "cc-by-4.0",
         "version": "v1.0.0",
-        "views": 165,
+        "views": 166,
         "downloads": 2,
         "citations": 0,
         "releases": 1,
@@ -360,5 +360,14 @@
     "posts_total": 0,
     "citations": 0,
     "self_citations": 0
+  },
+  "education": {
+    "repositories": [],
+    "list": [],
+    "resources": 0,
+    "open": 0,
+    "downloads": 0,
+    "oersi": [],
+    "dalia": []
   }
 }

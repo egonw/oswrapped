@@ -55,4 +55,12 @@
 {{- with $w.social }}{{ range .accounts }}{{ if not .bridged }}{{ $posts = add $posts (or .posts 0) }}{{ $accounts = add $accounts 1 }}{{ end }}{{ end }}{{ end -}}
 {{- $out = $out | append (dict "text" (lang.FormatNumber 0 $posts) "label" "posts on open social media"
      "note" (printf "on %d %s" $accounts (cond (eq $accounts 1) "account" "accounts"))) -}}
+{{- /* Last, so that the six numbers of wraps from before this panel stay as they were. */ -}}
+{{- with $w.education -}}
+  {{- $n := int (or .open 0) -}}{{- $all := int (or .resources 0) -}}
+  {{- $out = $out | append (dict "text" (lang.FormatNumber 0 $n) "label" (cond (eq $n 1) "openly licensed learning resource" "openly licensed learning resources")
+       "note" (printf "of %d learning %s" $all (cond (eq $all 1) "resource" "resources"))) -}}
+{{- else -}}
+  {{- $out = $out | append (dict "text" "–" "label" "openly licensed learning resources" "note" "open education") -}}
+{{- end -}}
 {{- return $out -}}

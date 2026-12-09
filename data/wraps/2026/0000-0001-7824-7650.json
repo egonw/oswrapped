@@ -456,8 +456,8 @@
         "reviews_of": [],
         "license": "cc-zero",
         "version": null,
-        "views": 6,
-        "downloads": 2,
+        "views": 7,
+        "downloads": 3,
         "citations": 0,
         "releases": 1,
         "sources": [
@@ -481,5 +481,14 @@
     "posts_total": 4,
     "citations": 0,
     "self_citations": 0
+  },
+  "education": {
+    "repositories": [],
+    "list": [],
+    "resources": 0,
+    "open": 0,
+    "downloads": 0,
+    "oersi": [],
+    "dalia": []
   }
 }

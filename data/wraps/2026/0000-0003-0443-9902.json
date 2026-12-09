@@ -142,8 +142,8 @@
         "reviews_of": [],
         "license": "cc-by-4.0",
         "version": null,
-        "views": 34707,
-        "downloads": 23446,
+        "views": 34820,
+        "downloads": 23568,
         "citations": 0,
         "releases": 1,
         "sources": [
@@ -158,8 +158,8 @@
         "reviews_of": [],
         "license": "cc-by-4.0",
         "version": null,
-        "views": 2618,
-        "downloads": 1100,
+        "views": 2637,
+        "downloads": 1117,
         "citations": 0,
         "releases": 1,
         "sources": [
@@ -174,8 +174,8 @@
         "reviews_of": [],
         "license": "mit-license",
         "version": "v0.15.15",
-        "views": 11291,
-        "downloads": 3538,
+        "views": 11352,
+        "downloads": 3557,
         "citations": 0,
         "releases": 33,
         "sources": [
@@ -190,8 +190,8 @@
         "reviews_of": [],
         "license": "cc-zero",
         "version": "1.33",
-        "views": 4818,
-        "downloads": 1081,
+        "views": 4839,
+        "downloads": 1086,
         "citations": 0,
         "releases": 12,
         "sources": [
@@ -206,8 +206,8 @@
         "reviews_of": [],
         "license": "apache2.0",
         "version": "1.0.0",
-        "views": 15291,
-        "downloads": 953,
+        "views": 15315,
+        "downloads": 961,
         "citations": 0,
         "releases": 3,
         "sources": [
@@ -222,8 +222,8 @@
         "reviews_of": [],
         "license": "agpl-3.0-or-later",
         "version": "2.13.0",
-        "views": 4122,
-        "downloads": 741,
+        "views": 4135,
+        "downloads": 742,
         "citations": 0,
         "releases": 1,
         "sources": [
@@ -238,8 +238,8 @@
         "reviews_of": [],
         "license": "mit-license",
         "version": "1.6.7",
-        "views": 2878,
-        "downloads": 725,
+        "views": 2896,
+        "downloads": 726,
         "citations": 0,
         "releases": 2,
         "sources": [
@@ -254,7 +254,7 @@
         "reviews_of": [],
         "license": "mit-license",
         "version": "1.9.0",
-        "views": 2216,
+        "views": 2219,
         "downloads": 513,
         "citations": 0,
         "releases": 2,
@@ -1078,5 +1078,14 @@
     "posts_total": 1,
     "citations": 0,
     "self_citations": 0
+  },
+  "education": {
+    "repositories": [],
+    "list": [],
+    "resources": 0,
+    "open": 0,
+    "downloads": 0,
+    "oersi": [],
+    "dalia": []
   }
 }

@@ -43,7 +43,7 @@ FONT = "'Noto Sans', 'DejaVu Sans', 'Liberation Sans', Arial, sans-serif"
 C = {"sky_top": "#02061a", "sky_mid": "#0b1638", "sky_low": "#1f3364",
      "hill1": "#22365e", "hill2": "#2f4775", "hill3": "#4a6391", "tree": "#0d1a2e",
      "ink": "#e6ecf8", "muted": "#9eabc6", "tile": "#111c3a",
-     "c1": "#ff8a66", "c3": "#b997ff", "c4": "#47d39c", "c5": "#4fd3e6", "c6": "#f6c453", "c7": "#ff8fbf", "c8": "#b5e655"}
+     "c1": "#ff8a66", "c2": "#7ea6ff", "c3": "#b997ff", "c4": "#47d39c", "c5": "#4fd3e6", "c6": "#f6c453", "c7": "#ff8fbf", "c8": "#b5e655"}
 
 
 def stars():
@@ -99,7 +99,8 @@ def plural(n, one, many):
     return one if n == 1 else many
 
 
-PANELS = ["articles", "data", "outreach", "methods", "knowledge", "social"]
+# Open education is last: it is newer, and a card without highlights shows the first six.
+PANELS = ["articles", "data", "outreach", "methods", "knowledge", "social", "education"]
 
 
 def key_numbers(w):
@@ -153,6 +154,14 @@ def key_numbers(w):
     posts = sum(x.get("posts", 0) for x in accounts)
     out.append((fmt(posts), "posts on open social media",
                 f"on {len(accounts)} {plural(len(accounts), 'account', 'accounts')}", C["c3"]))
+
+    e = w.get("education")
+    if e is not None:
+        n, total = e.get("open") or 0, e.get("resources") or 0
+        out.append((fmt(n), plural(n, "openly licensed learning resource", "openly licensed learning resources"),
+                    f"of {total} learning {plural(total, 'resource', 'resources')}", C["c2"]))
+    else:
+        out.append(("–", "openly licensed learning resources", "open education", C["c2"]))
     return out
 
 
@@ -193,6 +202,10 @@ def highlights(w, want=2):
     if m:
         n = sum(len(m.get(key) or []) for key in ("registrations", "protocols", "workflows", "plans"))
         c.append(("methods", n, 2, "open method", "open methods", "c6", False))
+    e = w.get("education")
+    if e:
+        c.append(("education", e.get("open"), 2, "openly licensed learning resource",
+                  "openly licensed learning resources", "c2", False))
     if k:
         c += [("knowledge", k.get("wikidata_edits"), 1000, "Wikidata edit", "Wikidata edits", "c7", k.get("wikidata_capped")),
               ("knowledge", k.get("wikipedia_edits"), 100, "Wikipedia edit", "Wikipedia edits", "c7", False),
@@ -246,7 +259,7 @@ def wrap_card(w):
             body += text(x + 28, top + 104, n, fit(n, 92, bw - 56, 0.62), colour, 800)
             body += text(x + 28, top + 152, label, fit(label, 30, bw - 56, 0.55), C["ink"], 600)
         top += bh + gap
-    shown = rest if best else PANELS
+    shown = rest if best else PANELS[:6]
     cols = len(shown) if best else 3   # without highlights: two rows of three
     sw, sh = (1080 - gap * (cols - 1)) // cols, 136 if best else 168
     for i, p in enumerate(shown):
@@ -270,7 +283,7 @@ def site_card(year, count):
     body = text(600, 200, str(year), 30, C["c1"], 700, "middle", "6")
     body += text(600, 300, "Open Science Wrapped", 92, C["ink"], 800, "middle")
     body += text(600, 370, "A year of open science, one researcher at a time:", 30, C["muted"], 400, "middle")
-    body += text(600, 412, "open access, data, software, methods, knowledge and open social media",
+    body += text(600, 412, "open access, data, software, methods, education, knowledge and social media",
                  26, C["muted"], 400, "middle")
     body += text(600, 590, SITE, 22, C["ink"], 600, "middle")
     return frame(body, f"Open Science Wrapped {year}: {count} wraps")

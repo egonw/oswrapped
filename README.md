@@ -2,10 +2,10 @@ Open Science Wrapped
 ====================
 
 A Hugo website with a "Wrapped" page for each researcher in `ORCID.txt`
-(one ORCID per line). Each page has six sections — open access publishing,
-open data and software, presentations, posters and nanopublications,
-open methods, open knowledge, open social media — and ends with the list of open
-sources the figures came from.
+(one ORCID per line). Each page has eight panels — open access publishing,
+open data, open software, presentations, posters and nanopublications,
+open methods, open education, open knowledge, open social media — and ends
+with the list of open sources the figures came from.
 
 Setting up
 ----------
@@ -141,7 +141,8 @@ sources, so a code may ask more than its own source; those are named too.
 | `biohackrxiv` | BioHackrXiv preprints that OpenAlex misses (`biohackrxiv`, added to `articles.preprint_list`) | BioHackrXiv index, Crossref (the dates) |
 | `orcid` | ORCID peer review records (`reviews.orcid`) | ORCID |
 | `reviews` | open peer review written and received (`reviews.crossref`, `.written`, `.received`) | Crossref, OpenAlex, DataCite, Zenodo |
-| `datacite-zenodo` | open data and software (`data`), slide decks and posters (`outreach`), open methods but protocols (`methods`) | DataCite, Zenodo |
+| `datacite-zenodo` | open data and software (`data`), slide decks and posters (`outreach`), open methods but protocols (`methods`), learning resources from DataCite and Zenodo (`education.repositories`) | DataCite, Zenodo |
+| `oer` | open educational resources from OERSI and DALIA (`education.oersi`, `.dalia`) | OERSI, DALIA |
 | `repositories` | public repositories worked on in the year and their CITATION.cff (`repositories`) | Wikidata and ORCID (the usernames), GitHub (needs `GITHUB_TOKEN`), GitLab.com, Codeberg |
 | `opencitations` | citations in the year of data and software of any year (`citations`) | OpenCitations, OpenAlex (the DOIs and its yearly counts) |
 | `nanopubs` | nanopublications (`outreach.nanopubs`) | Nanopub Query |
@@ -178,6 +179,20 @@ that was stopped half-way shows what it still lacks.
   apply a new line to a wrap that exists: `make wrap ORCID=... ONLY=openalex,reviews,wikimedia`
 * DataCite and Zenodo: presentation slide decks and posters (Zenodo, Figshare
   and other repositories that register their DOIs at DataCite)
+* Open education: learning resources with the ORCID, published in the year:
+  lessons on Zenodo, DataCite records with the resource type "Educational
+  resource", "Learning Object" and the like (Figshare and university
+  repositories), resources in [OERSI](https://oersi.org/) (search API, by
+  `creator.id`) and in [DALIA](https://search.dalia.education/) (SPARQL at
+  `search.dalia.education/sparql-api`; DALIA has little time for maintenance,
+  so expect it to fail now and then). `scripts/wrap.py` merges them into
+  `education.list`, with each resource once (same DOI, of any version, address
+  or title), after `datacite-zenodo` and after `oer`. Only CC0, CC BY, CC BY-SA,
+  public domain and free and open source licences (MIT, Apache, BSD, GPL,
+  GNU FDL, ...) count as open; NC, ND and resources without a licence are
+  listed but not counted. Licences are read from Creative Commons,
+  SPDX, opensource.org and GNU addresses as well as from ids. Wraps made before this panel do not show it
+  until both codes are collected: `make wraps ONLY=datacite-zenodo,oer`
 * Open methods: preregistrations and study registrations (such as OSF
   Registries), workflows (such as WorkflowHub), computational notebooks and data
   management plans from DataCite and Zenodo; protocols.io protocols from

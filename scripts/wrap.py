@@ -17,7 +17,7 @@ With --only, only the named parts of the wrap are collected (again), each
 from its own source, and the rest of the wrap is kept as it is; the wrap is
 started if it does not exist yet. A part whose source fails is listed under
 "missing" in the wrap. The codes are person, openalex, biohackrxiv, orcid, reviews,
-datacite-zenodo, opencitations, repositories, nanopubs, wikimedia, gbif, social and rogue-scholar (several with commas); the
+datacite-zenodo, oer, opencitations, repositories, nanopubs, wikimedia, gbif, social and rogue-scholar (several with commas); the
 README says which parts and sources each covers. "make wrap" runs them one by
 one, so that one failing source does not lose the others.
 
@@ -526,12 +526,17 @@ def datacite_items(orcid, year):
     for m in merged.values():
         a = m["attrs"]
         lic = [r.get("rightsIdentifier") for r in a.get("rightsList") or [] if r.get("rightsIdentifier")]
+        learning = ((a.get("types") or {}).get("resourceType") or "").strip().lower() in LEARNING_TYPES
+        if learning and not lic:
+            # Many repositories of learning resources give only the licence's URL.
+            lic = [licence_id(r.get("rightsUri")) for r in a.get("rightsList") or [] if r.get("rightsUri")]
         items.append({"doi": m["doi"], "dois": m["dois"],
                       "title": ((a.get("titles") or [{}])[0]).get("title", "(untitled)"),
                       "type": (a.get("types") or {}).get("resourceTypeGeneral") or "Other",
                       "publisher": a.get("publisher"), "license": lic[0].lower() if lic else None,
                       "views": m["views"], "downloads": m["downloads"],
-                      "citations": m["citations"], "releases": 1, "sources": ["DataCite"]})
+                      "citations": m["citations"], "releases": 1, "sources": ["DataCite"]}
+                     | ({"learning": True} if learning else {}))
     return items
 
 
@@ -561,13 +566,15 @@ def zenodo_items(orcid, year):
                       # this one), since the first version was published
                       "views": st.get("unique_views", 0) or 0,
                       "downloads": st.get("unique_downloads", 0) or 0,
-                      "citations": 0, "releases": len(recs), "sources": ["Zenodo"]})
+                      "citations": 0, "releases": len(recs), "sources": ["Zenodo"]}
+                     | ({"learning": True} if rtype == "lesson" else {}))
     return items
 
 
 def datasets_section(orcid, year):
     """Section B: datasets and software, from DataCite and Zenodo.
-    Also returns all the merged research outputs, for section D."""
+    Also returns all the merged research outputs, for section D, and the
+    learning resources among them, for open education."""
     items = datacite_items(orcid, year)
     by_doi = {d: i for i in items for d in i["dois"]}
     for z in zenodo_items(orcid, year):
@@ -583,11 +590,15 @@ def datasets_section(orcid, year):
         match["views"] = max(match["views"], z["views"])
         match["downloads"] = max(match["downloads"], z["downloads"])
         match["releases"] = max(match["releases"], z["releases"])
+        if z.get("learning"):
+            match["learning"] = True
         if match["type"] == "Other" or z["type"] == "PeerReview":
             match["type"] = z["type"]
             match["reviews_of"] = z.get("reviews_of", [])
+    learning = [repository_resource(i) for i in items if i.get("learning")]
     for i in items:
         i.pop("dois", None)
+        i.pop("learning", None)
 
     types = Counter(i["type"] for i in items)
     data_like = [i for i in items if i["type"] in ("Dataset", "Software", "Collection", "Workflow")]
@@ -603,7 +614,7 @@ def datasets_section(orcid, year):
         "licenses": dict(Counter(i["license"] or "none given" for i in data_like).most_common()),
         "sources": dict(Counter(s for i in items for s in i["sources"])),
         "list": sorted(data_like, key=lambda i: (i["type"], -i["downloads"])),
-    }, items
+    }, items, learning
 
 
 # ---------------------------------------------------------------- citations of data and software
@@ -782,6 +793,185 @@ def methods_section(works, outputs, year):
         "workflows": of("Workflow", "ComputationalNotebook"),
         "plans": of("OutputManagementPlan"),
     }
+
+
+# ---------------------------------------------------------------- open education
+
+# The free-text resourceType (DataCite) of learning resources, in lower case:
+# "Educational resource" (Figshare and the repositories built on it), "Learning
+# Object" (university libraries) and a few rarer ones. Zenodo's "lesson" is
+# recognised by its own resource type.
+LEARNING_TYPES = {"educational resource", "educational resources", "open educational resource",
+                  "learning object", "learning resource", "lesson", "course", "course material",
+                  "teaching material", "training material", "tutorial"}
+# A learning resource counts as open with CC0, CC BY, CC BY-SA or public domain,
+# as datasets do (is_open_data_licence), the Public Domain Mark, and the free and
+# open source licences that teaching code and texts come with (as free as CC BY
+# or CC BY-SA): MIT, BSD, Apache, MPL, the GPL family and the GNU FDL.
+OPEN_SOURCE_LICENCE = re.compile(r"^(mit|0bsd|unlicense|bsd-[23]-clause|apache-2\.0|mpl-2\.0|"
+                                 r"(a|l)?gpl-[23]\.[01](-only|-or-later)?|gfdl-1\.[23](-only|-or-later)?)$", re.I)
+OERSI = "https://oersi.org/resources/api/search/oer_data/_search"
+DALIA = "https://search.dalia.education/sparql-api"
+DALIA_QUERY = """PREFIX dalia: <https://dalia.education/>
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX m4i: <http://w3id.org/nfdi4ing/metadata4ing#>
+PREFIX schema: <https://schema.org/>
+PREFIX modalia: <https://purl.org/ontology/modalia#>
+SELECT ?oer ?title ?url ?license ?date ?type WHERE {
+  ?oer dalia:authorUnordered/m4i:orcidId "https://orcid.org/%s" ;
+       dcterms:title ?title .
+  OPTIONAL { ?oer schema:url ?url }
+  OPTIONAL { ?oer dcterms:license ?license }
+  OPTIONAL { ?oer schema:datePublished ?date }
+  OPTIONAL { ?oer modalia:hasLearningType ?type }
+}"""
+
+
+def licence_id(value):
+    """A licence as a short lower-case id (cc-by-4.0, cc-by-sa-3.0-de, cc0-1.0,
+    pdm, ...), from a Creative Commons or SPDX URL or an id; None when not given."""
+    s = (value or "").strip()
+    if not s:
+        return None
+    m = re.search(r"creativecommons\.org/(licenses|publicdomain)/([a-z-]+)(?:/([0-9.]+))?(?:/([a-z]{2})(?=/|$))?", s, re.I)
+    if m:
+        kind, ver, port = m.group(2).lower(), m.group(3), m.group(4)
+        if m.group(1).lower() == "publicdomain":
+            return "cc0-1.0" if kind == "zero" else "pdm"
+        return "-".join(x for x in ("cc", kind, ver, port and port.lower()) if x)
+    m = re.search(r"spdx\.org/licenses/([\w.+-]+)", s, re.I) or \
+        re.search(r"opensource\.org/licenses?/([\w.+-]+)", s, re.I)
+    if m:
+        return re.sub(r"\.(html?|php)$", "", m.group(1).lower())
+    m = re.search(r"gnu\.org/licenses/((?:a|l)?gpl|fdl)-([0-9.]+)", s, re.I)
+    if m:
+        return f"{'g' if m.group(1).lower() == 'fdl' else ''}{m.group(1).lower()}-{m.group(2).rstrip('.')}"
+    if re.search(r"apache\.org/licenses/LICENSE-2\.0", s, re.I):
+        return "apache-2.0"
+    if "proprietary" in s.lower() or re.search(r"rightsstatements\.org/vocab/InC", s, re.I):
+        return "in-copyright" if "rightsstatements" in s.lower() else "proprietary"
+    return s.lower()
+
+
+def is_open_learning_licence(licence):
+    """CC0, CC BY, CC BY-SA, public domain, the other open data licences and free
+    and open source licences; not NC or ND."""
+    return bool(licence) and (is_open_data_licence(licence) or licence in ("pdm", "public-domain")
+                              or bool(OPEN_SOURCE_LICENCE.match(licence)))
+
+
+def zenodo_doi(url):
+    """The DOI of a Zenodo record from its address (zenodo.org/records/123), else None."""
+    m = re.search(r"zenodo\.org/records?/(\d+)", url or "")
+    return f"10.5281/zenodo.{m.group(1)}" if m else None
+
+
+def url_doi(url):
+    """The DOI in a doi.org address or a Zenodo record address, else None."""
+    m = re.search(r"doi\.org/(10\.\S+)", url or "", re.I)
+    return bare_doi(m.group(1)) if m else zenodo_doi(url)
+
+
+def repository_resource(i):
+    """A learning resource from DataCite or Zenodo (an item of datasets_section)."""
+    return {"title": i["title"], "doi": i["doi"], "dois": sorted(i["dois"]),
+            "url": f"https://doi.org/{i['doi']}", "license": i["license"],
+            "publisher": i.get("publisher"), "kind": None,
+            "views": i.get("views", 0), "downloads": i.get("downloads", 0),
+            "sources": list(i["sources"])}
+
+
+def oersi_resources(orcid, year):
+    """OERSI, the Open Educational Resources Search Index (twillo, TIB AV-Portal,
+    Switch OER, GitHub and more): the resources of the year with this ORCID as creator."""
+    query = {"size": 500, "query": {"bool": {"filter": [
+        {"terms": {"creator.id": [f"https://orcid.org/{orcid}", f"http://orcid.org/{orcid}"]}},
+        {"range": {"datePublished": {"gte": f"{year}-01-01", "lte": f"{year}-12-31"}}}]}}}
+    hits = (post_json(OERSI, query).get("hits") or {}).get("hits") or []
+    out = []
+    for h in hits:
+        r = h.get("_source") or {}
+        url = r.get("id")
+        providers = [((p.get("provider") or {}).get("name")) for p in r.get("mainEntityOfPage") or []]
+        kinds = [((t.get("prefLabel") or {}).get("en")) for t in r.get("learningResourceType") or []]
+        out.append({"title": r.get("name") or "(untitled)", "url": url, "doi": url_doi(url),
+                    "license": licence_id((r.get("license") or {}).get("id")),
+                    "publisher": ", ".join(p for p in dict.fromkeys(providers) if p) or None,
+                    "kind": next((k for k in kinds if k), None), "sources": ["OERSI"]})
+    return out
+
+
+def dalia_kind(iri):
+    """A learning type of DALIA as words: …#Lecture → Lecture, …/PodcastSeries → Podcast series."""
+    name = re.split(r"[#/]", iri or "")[-1]
+    words = re.sub(r"(?<=[a-z])(?=[A-Z])", " ", name).split()
+    return " ".join([words[0]] + [w.lower() for w in words[1:]]) if words else None
+
+
+def dalia_resources(orcid, year):
+    """DALIA, the knowledge graph of learning resources on research data management
+    (SPARQL): the resources of the year with this ORCID among the authors."""
+    data = get_json(DALIA, {"query": DALIA_QUERY % orcid},
+                    headers={"Accept": "application/sparql-results+json"}) or {}
+    rows = (data.get("results") or {}).get("bindings")
+    if rows is None:
+        raise ValueError("DALIA gave no SPARQL results")
+    found = {}
+    for b in rows:
+        v = {k: x["value"] for k, x in b.items()}
+        if not v.get("date", "").startswith(str(year)):
+            continue
+        r = found.setdefault(v["oer"], {"title": v["title"], "url": None, "doi": None, "license": None,
+                                        "publisher": None, "kind": None, "sources": ["DALIA"]})
+        if v.get("url") and (r["url"] is None or url_doi(v["url"])):
+            r["url"], r["doi"] = v["url"], url_doi(v["url"]) or r["doi"]
+        r["license"] = r["license"] or licence_id(v.get("license"))
+        r["kind"] = r["kind"] or dalia_kind(v.get("type"))
+    for oer, r in found.items():
+        r["url"] = r["url"] or oer
+    return list(found.values())
+
+
+def merge_education(wrap):
+    """The open education section from the learning resources of each source
+    (DataCite and Zenodo, OERSI, DALIA), with each resource once: the same DOI
+    (any version), address or title is the same resource. Done again after
+    every update of one of these sources."""
+    ed = wrap.get("education")
+    if not ed:
+        return
+    norm = lambda t: re.sub(r"\W+", " ", (t or "").lower()).strip()
+
+    def keys(r):
+        ks = {("doi", d) for d in [r.get("doi")] + list(r.get("dois") or []) if d}
+        if r.get("url"):
+            ks.add(("url", r["url"].lower().rstrip("/").split("://")[-1]))
+        if norm(r.get("title")) not in ("", "untitled"):
+            ks.add(("title", norm(r.get("title"))))
+        return ks
+
+    merged, index = [], {}
+    for group in ("repositories", "oersi", "dalia"):
+        for r in ed.get(group) or []:
+            ks = keys(r)
+            m = next((index[k] for k in ks if k in index), None)
+            if m is None:
+                m = {k: v for k, v in r.items() if k != "dois"}
+                m["sources"] = list(r["sources"])
+                merged.append(m)
+            else:
+                m["sources"] += [s for s in r["sources"] if s not in m["sources"]]
+                for f in ("doi", "license", "publisher", "kind"):
+                    m[f] = m.get(f) or r.get(f)
+            for k in ks:
+                index.setdefault(k, m)
+    for m in merged:
+        m["open"] = is_open_learning_licence(m.get("license"))
+    merged.sort(key=lambda m: (not m["open"], -(m.get("downloads") or 0), norm(m["title"])))
+    ed["list"] = merged
+    ed["resources"] = len(merged)
+    ed["open"] = sum(1 for m in merged if m["open"])
+    ed["downloads"] = sum(m.get("downloads") or 0 for m in merged if m["open"])
 
 
 # ---------------------------------------------------------------- open knowledge (Wikimedia)
@@ -1475,13 +1665,21 @@ def make_wrap(orcid, year):
     reviews = {"crossref": crossref_reviews(orcid, year), "orcid": orcid_reviews(orcid, year),
                "received": reviews_received(orcid, works, year)}
     log(f"[{orcid}] DataCite and Zenodo")
-    data, outputs = datasets_section(orcid, year)
+    data, outputs, learning = datasets_section(orcid, year)
     reviews["written"] = reviews_written(reviews["crossref"], outputs, works, year)
     log(f"[{orcid}] OpenCitations")
     citations = citations_section(orcid, year, data["list"])
     log(f"[{orcid}] Nanopublications")
     outreach = outreach_section(orcid, year, outputs)
     methods = methods_section(works, outputs, year)
+    education = {"repositories": learning}
+    log(f"[{orcid}] OERSI and DALIA")
+    try:
+        education.update(oersi=oersi_resources(orcid, year), dalia=dalia_resources(orcid, year))
+        oer_failed = False
+    except (requests.RequestException, ValueError) as e:
+        log(f"[{orcid}] OERSI or DALIA could not be asked: {e}")
+        oer_failed = True
     log(f"[{orcid}] Wikidata, Wikipedia and Wikimedia Commons")
     try:
         knowledge = knowledge_section(wd, works, year)
@@ -1523,14 +1721,21 @@ def make_wrap(orcid, year):
         "citations": citations,
         "outreach": outreach,
         "methods": methods,
+        "education": education,
         "knowledge": knowledge,
         "social": social,
         "blogs": blogs,
         "repositories": repositories,
     }
+    missing = []
     if blogs is None:   # the blog posts could not be left out of the articles
-        wrap["missing"] = ["openalex", "rogue-scholar"]
+        missing += ["openalex", "rogue-scholar"]
+    if oer_failed:
+        missing.append("oer")
+    if missing:
+        wrap["missing"] = sorted(missing, key=list(PARTS).index)
     merge_biohackrxiv(wrap)
+    merge_education(wrap)
     return wrap
 
 
@@ -1582,22 +1787,40 @@ def update_reviews(wrap):
     works = openalex_works(orcid)
     crossref = crossref_reviews(orcid, year)
     received = reviews_received(orcid, works, year)
-    _, outputs = datasets_section(orcid, year)
+    _, outputs, _ = datasets_section(orcid, year)
     written = reviews_written(crossref, outputs, works, year)
     wrap.setdefault("reviews", {}).update(crossref=crossref, received=received, written=written)
     return True
 
 
 def update_datacite_zenodo(wrap):
-    """DataCite and Zenodo: open data and software, slide decks and posters, and
-    open methods other than protocols."""
+    """DataCite and Zenodo: open data and software, slide decks and posters,
+    open methods other than protocols, and their learning resources (open education)."""
     orcid, year = wrap["orcid"], wrap["year"]
-    data, outputs = datasets_section(orcid, year)
+    data, outputs, learning = datasets_section(orcid, year)
     outreach = outreach_section(orcid, year, outputs, with_nanopubs=False)
     methods = {k: v for k, v in methods_section([], outputs, year).items() if k != "protocols"}
     wrap["data"] = data
     wrap.setdefault("outreach", {}).update(outreach)
     wrap.setdefault("methods", {}).update(methods)
+    education_part(wrap)["repositories"] = learning
+    merge_education(wrap)
+    return True
+
+
+def education_part(wrap):
+    """The open education section of the wrap, started when there is none."""
+    if not isinstance(wrap.get("education"), dict):
+        wrap["education"] = {}
+    return wrap["education"]
+
+
+def update_oer(wrap):
+    """OERSI and DALIA: open educational resources (open education, with those of DataCite and Zenodo)."""
+    orcid, year = wrap["orcid"], wrap["year"]
+    oersi, dalia = oersi_resources(orcid, year), dalia_resources(orcid, year)
+    education_part(wrap).update(oersi=oersi, dalia=dalia)
+    merge_education(wrap)
     return True
 
 
@@ -1667,6 +1890,7 @@ PARTS = {
     "orcid": update_orcid_reviews,
     "reviews": update_reviews,
     "datacite-zenodo": update_datacite_zenodo,
+    "oer": update_oer,
     "opencitations": update_opencitations,
     "repositories": update_repositories,
     "nanopubs": update_nanopubs,
@@ -1691,7 +1915,7 @@ SERVICES = {"api.openalex.org": "OpenAlex", "api.crossref.org": "Crossref", "pub
             "meta.wikimedia.org": "Wikimedia", "xtools.wmcloud.org": "XTools", "api.gbif.org": "GBIF",
             "public.api.bsky.app": "Bluesky", "api.opencitations.net": "OpenCitations",
             "api.github.com": "GitHub", "gitlab.com": "GitLab", "codeberg.org": "Codeberg", "index.biohackrxiv.org": "BioHackrXiv",
-            "rogue-scholar.org": "Rogue Scholar"}
+            "rogue-scholar.org": "Rogue Scholar", "oersi.org": "OERSI", "search.dalia.education": "DALIA"}
 
 
 def describe_failure(e):

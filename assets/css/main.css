@@ -118,6 +118,7 @@ footer.site { text-align: center; color: var(--ink); font-size: 14px; padding: 3
 .block.outreach { border-top-color: var(--c5); }
 .block.methods { border-top-color: var(--c6); }
 .block.knowledge { border-top-color: var(--c7); }
+.block.education { border-top-color: var(--c2); }
 .block.sources { border-top-color: var(--muted); }
 .block.request { border-top-color: var(--c5); }
 .block.request li { margin: 4px 0; }
@@ -141,6 +142,7 @@ footer.site { text-align: center; color: var(--ink); font-size: 14px; padding: 3
 .outreach .stat .n { color: var(--c5); }
 .methods .stat .n { color: var(--c6); }
 .knowledge .stat .n { color: var(--c7); }
+.education .stat .n { color: var(--c2); }
 .commons { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); gap: 10px; }
 .commons a { display: block; text-decoration: none; font-size: 13px; color: var(--muted); }
 .commons img { display: block; width: 100%; aspect-ratio: 4/3; object-fit: contain; background: #fff; border-radius: 8px; margin-bottom: 4px; }

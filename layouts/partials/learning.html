@@ -1,0 +1,5 @@
+{{- /* One learning resource of the open education section. */ -}}
+<a href="{{ .url }}">{{ .title | plainify }}</a>
+<span class="venue">{{ $bits := slice }}{{ with .kind }}{{ $bits = $bits | append . }}{{ end }}{{ with .publisher }}{{ $bits = $bits | append . }}{{ end }}{{ $bits = $bits | append (or .license "no licence given") }}{{ delimit $bits ", " }}</span>
+{{- if or .views .downloads }} <span class="badge">{{ lang.FormatNumber 0 (or .views 0) }} views · {{ lang.FormatNumber 0 (or .downloads 0) }} downloads</span>{{ end }}
+<span class="badge">{{ delimit .sources ", " }}</span>
