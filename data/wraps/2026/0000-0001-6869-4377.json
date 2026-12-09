@@ -1,0 +1,233 @@
+{
+  "orcid": "0000-0001-6869-4377",
+  "year": 2026,
+  "name": "Renske de Leeuw",
+  "wikidata": null,
+  "generated": "2026-12-09",
+  "created": "2026-12-09T08:54:52Z",
+  "articles": {
+    "works_total": 4,
+    "journal_articles": 1,
+    "cc_by_journal_articles": 0,
+    "cc_by_list": [],
+    "oa_status": {
+      "green": 1
+    },
+    "preprints": 0,
+    "preprint_list": [],
+    "citations_in_year": 137,
+    "most_cited_in_year": [
+      {
+        "title": "Using Q methodology: Sorting out subjectivity in educational research",
+        "doi": "10.1016/j.edurev.2020.100361",
+        "openalex": "https://openalex.org/W3088819989",
+        "venue": "Educational Research Review",
+        "year": 2020,
+        "license": "cc-by",
+        "citations": 58
+      },
+      {
+        "title": "Promoting explicit instruction of strategies for self-regulated learning: evaluating a teacher professional development program in primary education",
+        "doi": "10.1007/s11409-023-09368-5",
+        "openalex": "https://openalex.org/W4390244660",
+        "venue": "Metacognition and Learning",
+        "year": 2023,
+        "license": "cc-by",
+        "citations": 37
+      },
+      {
+        "title": "The proof of the intervention is in the implementation; a systematic review about implementation fidelity of classroom-based interventions facilitating social participation of students with social-emotional problems or behavioural difficulties",
+        "doi": "10.1016/j.ijedro.2020.100002",
+        "openalex": "https://openalex.org/W3037919948",
+        "venue": "International Journal of Educational Research Open",
+        "year": 2020,
+        "license": "cc-by-nc-nd",
+        "citations": 10
+      },
+      {
+        "title": "Social Inclusion through the Eyes of the Student: Perspectives from Students with Disabilities on Friendship and Acceptance",
+        "doi": "10.1080/1034912x.2020.1837352",
+        "openalex": "https://openalex.org/W3094965550",
+        "venue": "International Journal of Disability Development and Education",
+        "year": 2020,
+        "license": null,
+        "citations": 8
+      },
+      {
+        "title": "Student voices on social exclusion in general primary schools",
+        "doi": "10.1080/08856257.2018.1424783",
+        "openalex": "https://openalex.org/W2784824990",
+        "venue": "European Journal of Special Needs Education",
+        "year": 2018,
+        "license": "other-oa",
+        "citations": 7
+      }
+    ],
+    "blog_posts_left_out": 0
+  },
+  "openalex": "A5087860620",
+  "methods": {
+    "protocols": [],
+    "registrations": [],
+    "workflows": [],
+    "plans": []
+  },
+  "biohackrxiv": [],
+  "reviews": {
+    "orcid": {
+      "total_all_years": 2,
+      "in_year": 0
+    },
+    "crossref": {
+      "total_all_years": 0,
+      "in_year": []
+    },
+    "received": [],
+    "written": []
+  },
+  "data": {
+    "records_total": 3,
+    "types": {
+      "Presentation": 3
+    },
+    "datasets": 0,
+    "open_datasets": 0,
+    "software": 0,
+    "software_releases": 0,
+    "licenses": {},
+    "sources": {
+      "Zenodo": 3
+    },
+    "list": []
+  },
+  "outreach": {
+    "presentations": 3,
+    "presentation_list": [
+      {
+        "doi": "10.5281/zenodo.18338861",
+        "title": "From Search String to AI - Evolving Literature Research (day 2)",
+        "type": "Presentation",
+        "publisher": "Zenodo",
+        "reviews_of": [],
+        "license": "cc-by-4.0",
+        "version": null,
+        "views": 337,
+        "downloads": 120,
+        "citations": 0,
+        "releases": 1,
+        "sources": [
+          "Zenodo"
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.20588835",
+        "title": "Reporting on AI use",
+        "type": "Presentation",
+        "publisher": "Zenodo",
+        "reviews_of": [],
+        "license": "cc-by-sa-4.0",
+        "version": null,
+        "views": 219,
+        "downloads": 44,
+        "citations": 0,
+        "releases": 1,
+        "sources": [
+          "Zenodo"
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.19131270",
+        "title": "From Search String to AI - Evolving literature research (maart - mei 2026)",
+        "type": "Presentation",
+        "publisher": "Zenodo",
+        "reviews_of": [],
+        "license": "cc-by-4.0",
+        "version": null,
+        "views": 46,
+        "downloads": 32,
+        "citations": 0,
+        "releases": 1,
+        "sources": [
+          "Zenodo"
+        ]
+      }
+    ],
+    "posters": 0,
+    "poster_list": [],
+    "nanopubs": {
+      "total": 0,
+      "types": {},
+      "latest": []
+    }
+  },
+  "education": {
+    "repositories": [],
+    "list": [],
+    "resources": 0,
+    "open": 0,
+    "downloads": 0,
+    "oersi": [],
+    "dalia": []
+  },
+  "citations": {
+    "data": {
+      "outputs": 0,
+      "citations": 0,
+      "self_citations": 0,
+      "cited": []
+    },
+    "software": {
+      "outputs": 0,
+      "citations": 0,
+      "self_citations": 0,
+      "cited": []
+    }
+  },
+  "repositories": {
+    "accounts": [],
+    "repositories": 0,
+    "with_citation_cff": 0,
+    "list": []
+  },
+  "knowledge": {
+    "usernames": [],
+    "wikidata_edits": 0,
+    "wikidata_capped": false,
+    "wikipedia_edits": 0,
+    "wikipedias": [],
+    "commons": [],
+    "citations": {
+      "pages": [
+        {
+          "wiki": "en",
+          "title": "Q methodology",
+          "url": "https://en.wikipedia.org/wiki/Q_methodology"
+        }
+      ],
+      "works_searched": 18,
+      "wikipedias": [
+        "da",
+        "de",
+        "en",
+        "fr",
+        "pt"
+      ]
+    },
+    "commons_open": 0,
+    "gbif": {
+      "occurrences": 0,
+      "identifications": 0
+    }
+  },
+  "social": {
+    "accounts": [],
+    "posts_total": 0,
+    "videos_total": 0
+  },
+  "blogs": {
+    "blogs": [],
+    "posts_total": 0,
+    "citations": 0,
+    "self_citations": 0
+  }
+}
