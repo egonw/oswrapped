@@ -1,0 +1,285 @@
+{
+  "orcid": "0000-0003-1809-1062",
+  "year": 2026,
+  "name": "stuart andrew yeates",
+  "wikidata": "Q42306660",
+  "generated": "2026-12-09",
+  "created": "2026-12-09T18:17:02Z",
+  "articles": {
+    "works_total": 2,
+    "journal_articles": 0,
+    "cc_by_journal_articles": 0,
+    "cc_by_list": [],
+    "oa_status": {},
+    "preprints": 1,
+    "preprint_list": [
+      {
+        "title": "Post-mortem of my involvement in mi-wiki",
+        "doi": "10.6084/m9.figshare.32200638",
+        "openalex": "https://openalex.org/W7160548617",
+        "venue": "Figshare",
+        "year": 2026,
+        "license": "cc-by"
+      }
+    ],
+    "citations_in_year": 1,
+    "most_cited_in_year": [
+      {
+        "title": "Using compression to identify acronyms in text",
+        "doi": "10.48550/arxiv.cs/0007003",
+        "openalex": "https://openalex.org/W2953097228",
+        "venue": "arXiv",
+        "year": 2000,
+        "license": null,
+        "citations": 1
+      }
+    ],
+    "blog_posts_left_out": 0
+  },
+  "openalex": "A5077048494",
+  "methods": {
+    "protocols": [],
+    "registrations": [],
+    "workflows": [],
+    "plans": []
+  },
+  "biohackrxiv": [],
+  "reviews": {
+    "orcid": {
+      "total_all_years": 0,
+      "in_year": 0
+    },
+    "crossref": {
+      "total_all_years": 0,
+      "in_year": []
+    },
+    "received": [],
+    "written": []
+  },
+  "data": {
+    "records_total": 2,
+    "types": {
+      "Presentation": 1,
+      "Preprint": 1
+    },
+    "datasets": 0,
+    "open_datasets": 0,
+    "software": 0,
+    "software_releases": 0,
+    "licenses": {},
+    "sources": {
+      "DataCite": 2
+    },
+    "list": []
+  },
+  "outreach": {
+    "presentations": 1,
+    "presentation_list": [
+      {
+        "doi": "10.6084/m9.figshare.33320907",
+        "title": "Complete beginners guide to linked data (for librarians).",
+        "type": "Presentation",
+        "publisher": "figshare",
+        "license": "cc-by-4.0",
+        "views": 0,
+        "downloads": 0,
+        "citations": 0,
+        "releases": 1,
+        "sources": [
+          "DataCite"
+        ]
+      }
+    ],
+    "posters": 0,
+    "poster_list": [],
+    "nanopubs": {
+      "total": 0,
+      "types": {},
+      "latest": []
+    }
+  },
+  "education": {
+    "repositories": [],
+    "list": [],
+    "resources": 0,
+    "open": 0,
+    "downloads": 0,
+    "oersi": [],
+    "dalia": []
+  },
+  "citations": {
+    "data": {
+      "outputs": 2,
+      "citations": 0,
+      "self_citations": 0,
+      "cited": []
+    },
+    "software": {
+      "outputs": 0,
+      "citations": 0,
+      "self_citations": 0,
+      "cited": []
+    }
+  },
+  "repositories": {
+    "accounts": [
+      {
+        "forge": "github",
+        "user": "stuartyeates",
+        "sources": [
+          "Wikidata"
+        ]
+      }
+    ],
+    "repositories": 1,
+    "with_citation_cff": 0,
+    "list": [
+      {
+        "forge": "GitHub",
+        "name": "stuartyeates/oai-lists",
+        "url": "https://github.com/stuartyeates/oai-lists",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 3,
+        "mirrors": []
+      }
+    ]
+  },
+  "knowledge": {
+    "usernames": [
+      "Stuartyeates"
+    ],
+    "wikidata_edits": 102173,
+    "wikidata_capped": false,
+    "wikipedia_edits": 1843,
+    "wikipedias": [
+      {
+        "wiki": "en",
+        "host": "en.wikipedia.org",
+        "edits": 1836
+      },
+      {
+        "wiki": "mi",
+        "host": "mi.wikipedia.org",
+        "edits": 7
+      }
+    ],
+    "commons": [
+      {
+        "title": "File:Muehlenbeckia complexawith flowers.jpeg",
+        "url": "https://commons.wikimedia.org/wiki/File:Muehlenbeckia_complexawith_flowers.jpeg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Muehlenbeckia_complexawith_flowers.jpeg/250px-Muehlenbeckia_complexawith_flowers.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:James P. Kennett in the Antarctic, summer of 1962-63.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:James_P._Kennett_in_the_Antarctic,_summer_of_1962-63.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/James_P._Kennett_in_the_Antarctic%2C_summer_of_1962-63.jpg/250px-James_P._Kennett_in_the_Antarctic%2C_summer_of_1962-63.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:Screenwriter screen.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Screenwriter_screen.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Screenwriter_screen.jpg/250px-Screenwriter_screen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:Tshirt (40600).jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Tshirt_(40600).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Tshirt_%2840600%29.jpg/250px-Tshirt_%2840600%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:Panel on the wall.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Signs_of_a_Nation_exhibition_panel_of_the_Treaty_of_Waitangi_English_text_altered_by_Te_Waka_Hourua.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Signs_of_a_Nation_exhibition_panel_of_the_Treaty_of_Waitangi_English_text_altered_by_Te_Waka_Hourua.jpg/250px-Signs_of_a_Nation_exhibition_panel_of_the_Treaty_of_Waitangi_English_text_altered_by_Te_Waka_Hourua.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:TEU members gathered at WGTN strike meeting.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:TEU_members_gathered_at_WGTN_strike_meeting.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/TEU_members_gathered_at_WGTN_strike_meeting.jpg/250px-TEU_members_gathered_at_WGTN_strike_meeting.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 3.0",
+        "open": true,
+        "missing": false
+      }
+    ],
+    "citations": {
+      "pages": [],
+      "works_searched": 14,
+      "wikipedias": [
+        "da",
+        "de",
+        "en",
+        "fr",
+        "pt"
+      ]
+    },
+    "commons_open": 6,
+    "gbif": {
+      "occurrences": 0,
+      "identifications": 0
+    }
+  },
+  "social": {
+    "accounts": [
+      {
+        "handle": "stuartyeates@cloudisland.nz",
+        "url": "https://cloudisland.nz/@stuartyeates",
+        "platform": "fediverse",
+        "followers": 508,
+        "posts": 18,
+        "replies": 14,
+        "boosts_made": 35,
+        "favourites_received": 27,
+        "boosts_received": 3,
+        "top_post": {
+          "url": "https://cloudisland.nz/@stuartyeates/117743479925269017",
+          "score": 5,
+          "favourites": 4,
+          "boosts": 1,
+          "date": "2026-12-07",
+          "text": "@ rupert      @ catsalad    cut the fuse between where it&#39;s burning and the bit that goes boom..."
+        },
+        "sources": [
+          "Wikidata",
+          "added by hand",
+          "ORCID"
+        ]
+      },
+      {
+        "handle": "stuartyeates@mastodon.social",
+        "url": "https://mastodon.social/@stuartyeates",
+        "platform": "fediverse",
+        "followers": 24,
+        "posts": 0,
+        "replies": 0,
+        "boosts_made": 0,
+        "favourites_received": 0,
+        "boosts_received": 0,
+        "top_post": null,
+        "sources": [
+          "Wikidata"
+        ]
+      }
+    ],
+    "posts_total": 18,
+    "videos_total": 0
+  },
+  "blogs": {
+    "blogs": [],
+    "posts_total": 0,
+    "citations": 0,
+    "self_citations": 0
+  }
+}
