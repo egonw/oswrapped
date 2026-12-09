@@ -1,0 +1,400 @@
+{
+  "orcid": "0000-0002-1655-5479",
+  "year": 2026,
+  "name": "Maria Meier",
+  "wikidata": "Q98166289",
+  "generated": "2026-12-09",
+  "created": "2026-12-09T08:26:40Z",
+  "articles": {
+    "works_total": 19,
+    "journal_articles": 8,
+    "cc_by_journal_articles": 8,
+    "cc_by_list": [
+      {
+        "title": "Redox dysregulation, inflammation and mental health in adults with high risk of childhood maltreatment",
+        "doi": "10.1007/s00787-026-03023-5",
+        "openalex": "https://openalex.org/W4411844943",
+        "venue": "European Child & Adolescent Psychiatry",
+        "year": 2026,
+        "license": "cc-by"
+      },
+      {
+        "title": "Coupled hearts – effect of partner stress on cardiac synchronization",
+        "doi": "10.1016/j.biopsycho.2026.109205",
+        "openalex": "https://openalex.org/W7127177031",
+        "venue": "Biological Psychology",
+        "year": 2026,
+        "license": "cc-by"
+      },
+      {
+        "title": "The effect of glucose on cardiac reactivity to a standardized massage in healthy adults",
+        "doi": "10.1016/j.ijpsycho.2026.113367",
+        "openalex": "https://openalex.org/W7140033552",
+        "venue": "International Journal of Psychophysiology",
+        "year": 2026,
+        "license": "cc-by"
+      },
+      {
+        "title": "Cross-wavelet analysis allows obtaining high temporal and frequency resolution in heart rate synchrony analysis",
+        "doi": "10.3389/fnetp.2026.1869004",
+        "openalex": "https://openalex.org/W7167712128",
+        "venue": "Frontiers in Network Physiology",
+        "year": 2026,
+        "license": "cc-by"
+      },
+      {
+        "title": "Towards a community driven framework for standardized open data in psychoneuroendocrinology: A Delphi consensus study",
+        "doi": "10.1016/j.psyneuen.2026.108004",
+        "openalex": "https://openalex.org/W7164893337",
+        "venue": "Psychoneuroendocrinology",
+        "year": 2026,
+        "license": "cc-by"
+      },
+      {
+        "title": "Glucose as fuel for HPA axis regulation: A narrative review on energy metabolism, stress reactivity, and early life adversity",
+        "doi": "10.1016/j.cpnec.2026.100374",
+        "openalex": "https://openalex.org/W7172419336",
+        "venue": "Comprehensive Psychoneuroendocrinology",
+        "year": 2026,
+        "license": "cc-by"
+      },
+      {
+        "title": "Associations of childhood maltreatment types and timing with oxidative stress in formerly out-of-home placed young adults",
+        "doi": "10.1080/20008066.2026.2711481",
+        "openalex": "https://openalex.org/W7205000733",
+        "venue": "European Journal of Psychotraumatology",
+        "year": 2026,
+        "license": "cc-by"
+      },
+      {
+        "title": "Can Laughter Change Your Response to Stress?",
+        "doi": "10.3389/frym.2026.1689005",
+        "openalex": "https://openalex.org/W7239838886",
+        "venue": "Frontiers for Young Minds",
+        "year": 2026,
+        "license": "cc-by"
+      }
+    ],
+    "oa_status": {
+      "hybrid": 4,
+      "gold": 3,
+      "diamond": 1
+    },
+    "preprints": 9,
+    "preprint_list": [
+      {
+        "title": "The influence of glucose intake and psychosocial stress on food craving in healthy adults",
+        "doi": "10.31234/osf.io/gc5ue_v3",
+        "openalex": "https://openalex.org/W7160986294",
+        "venue": "PsyArXiv (OSF Preprints)",
+        "year": 2026,
+        "license": "cc-by"
+      },
+      {
+        "title": "Differential effects of childhood maltreatment types and timing on psychopathology in formerly out-of-home placed young adults",
+        "doi": "10.31234/osf.io/2vrjt_v2",
+        "openalex": "https://openalex.org/W7125733312",
+        "venue": "PsyArXiv (OSF Preprints)",
+        "year": 2026,
+        "license": "cc-by"
+      },
+      {
+        "title": "Exploring links between type- and timing-specific characteristics of childhood maltreatment and epigenetic aging in formerly out-of-home placed young adults",
+        "doi": "10.31234/osf.io/s946w_v1",
+        "openalex": "https://openalex.org/W7128477444",
+        "venue": "PsyArXiv (OSF Preprints)",
+        "year": 2026,
+        "license": "cc-by"
+      },
+      {
+        "title": "Different rhythms, different roles: frequency-specific heart rate variability synchrony during social interaction",
+        "doi": "10.22541/au.177165920.08800975/v1",
+        "openalex": "https://openalex.org/W7130819171",
+        "venue": "Authorea",
+        "year": 2026,
+        "license": null
+      },
+      {
+        "title": "Heart Rate Variability Synchronization relates to Trust Decisions during an Economic Investment Game",
+        "doi": "10.21203/rs.3.rs-8927804/v1",
+        "openalex": "https://openalex.org/W7131433931",
+        "venue": "Research Square",
+        "year": 2026,
+        "license": "cc-by"
+      },
+      {
+        "title": "The influence of glucose intake and psychosocial stress on food craving in healthy adults (Sweet Cravings)",
+        "doi": null,
+        "openalex": "https://openalex.org/W7132650584",
+        "venue": "OSF Preprints (OSF Preprints)",
+        "year": 2026,
+        "license": "cc-by"
+      },
+      {
+        "title": "The effect of sugar on the cortisol awakening response (SuCAR)",
+        "doi": "10.17605/osf.io/bh48f",
+        "openalex": "https://openalex.org/W7143359746",
+        "venue": null,
+        "year": 2026,
+        "license": "cc-by"
+      },
+      {
+        "title": "Epigenetic signatures of childhood maltreatment in a high-risk sample - a replication study (LOC-o-met)",
+        "doi": null,
+        "openalex": "https://openalex.org/W7160004828",
+        "venue": "OSF Preprints (OSF Preprints)",
+        "year": 2026,
+        "license": "cc-by"
+      },
+      {
+        "title": "Epigenetic signatures of different types of childhood maltreatment in a high-risk sample: a preregistered replication study",
+        "doi": null,
+        "openalex": "https://openalex.org/W7162614860",
+        "venue": "PsyArXiv (OSF Preprints)",
+        "year": 2026,
+        "license": "cc-by"
+      }
+    ],
+    "citations_in_year": 294,
+    "most_cited_in_year": [
+      {
+        "title": "Enhancing precision in human neuroscience",
+        "doi": "10.7554/elife.85980",
+        "openalex": "https://openalex.org/W4385683832",
+        "venue": "eLife",
+        "year": 2023,
+        "license": "cc-by",
+        "citations": 27
+      },
+      {
+        "title": "Relaxing effects of virtual environments on the autonomic nervous system indicated by heart rate variability: A systematic review",
+        "doi": "10.1016/j.jenvp.2023.102035",
+        "openalex": "https://openalex.org/W4376638779",
+        "venue": "Journal of Environmental Psychology",
+        "year": 2023,
+        "license": null,
+        "citations": 25
+      },
+      {
+        "title": "Nature-Based Relaxation Videos and Their Effect on Heart Rate Variability",
+        "doi": "10.3389/fpsyg.2022.866682",
+        "openalex": "https://openalex.org/W4281673992",
+        "venue": "Frontiers in Psychology",
+        "year": 2022,
+        "license": "cc-by",
+        "citations": 20
+      },
+      {
+        "title": "Childhood maltreatment and mental health problems in a 10-year follow-up study of adolescents in youth residential care: A latent transition analysis",
+        "doi": "10.1017/s0954579423001426",
+        "openalex": "https://openalex.org/W4388910639",
+        "venue": "Development and Psychopathology",
+        "year": 2023,
+        "license": "cc-by",
+        "citations": 20
+      },
+      {
+        "title": "Childhood trauma is linked to epigenetic age deceleration in young adults with previous youth residential care placements",
+        "doi": "10.1080/20008066.2024.2379144",
+        "openalex": "https://openalex.org/W4400984075",
+        "venue": "European Journal of Psychotraumatology",
+        "year": 2024,
+        "license": "cc-by",
+        "citations": 17
+      }
+    ],
+    "blog_posts_left_out": 0
+  },
+  "openalex": "A5035494316",
+  "methods": {
+    "protocols": [],
+    "registrations": [
+      {
+        "doi": "10.17605/osf.io/bh48f",
+        "title": "The effect of sugar on the cortisol awakening response (SuCAR)",
+        "type": "StudyRegistration",
+        "publisher": "OSF Registries",
+        "license": "cc-by-4.0",
+        "views": 6,
+        "downloads": 0,
+        "citations": 0,
+        "releases": 1,
+        "sources": [
+          "DataCite"
+        ]
+      }
+    ],
+    "workflows": [],
+    "plans": []
+  },
+  "biohackrxiv": [],
+  "reviews": {
+    "orcid": {
+      "total_all_years": 37,
+      "in_year": 12
+    },
+    "crossref": {
+      "total_all_years": 0,
+      "in_year": []
+    },
+    "received": [],
+    "written": []
+  },
+  "data": {
+    "records_total": 3,
+    "types": {
+      "StudyRegistration": 1,
+      "Dataset": 1,
+      "Software": 1
+    },
+    "datasets": 1,
+    "open_datasets": 1,
+    "software": 1,
+    "software_releases": 1,
+    "licenses": {
+      "cc-by-4.0": 1,
+      "none given": 1
+    },
+    "sources": {
+      "DataCite": 1,
+      "Zenodo": 2
+    },
+    "list": [
+      {
+        "doi": "10.5281/zenodo.24461022",
+        "title": "FORRT Library of Reproduction and Replication Attempts (FLoRA)",
+        "type": "Dataset",
+        "publisher": "Zenodo",
+        "reviews_of": [],
+        "license": "cc-by-4.0",
+        "version": "2026.11.2",
+        "views": 135,
+        "downloads": 126,
+        "citations": 0,
+        "releases": 1,
+        "sources": [
+          "Zenodo"
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.18671299",
+        "title": "Zotero Replication Checker",
+        "type": "Software",
+        "publisher": "Zenodo",
+        "reviews_of": [],
+        "license": null,
+        "version": "0.1.12",
+        "views": 221,
+        "downloads": 39,
+        "citations": 0,
+        "releases": 1,
+        "sources": [
+          "Zenodo"
+        ]
+      }
+    ]
+  },
+  "outreach": {
+    "presentations": 0,
+    "presentation_list": [],
+    "posters": 0,
+    "poster_list": [],
+    "nanopubs": {
+      "total": 0,
+      "types": {},
+      "latest": []
+    }
+  },
+  "education": {
+    "repositories": [],
+    "list": [],
+    "resources": 0,
+    "open": 0,
+    "downloads": 0,
+    "oersi": [],
+    "dalia": []
+  },
+  "citations": {
+    "data": {
+      "outputs": 2,
+      "citations": 0,
+      "self_citations": 0,
+      "cited": []
+    },
+    "software": {
+      "outputs": 1,
+      "citations": 0,
+      "self_citations": 0,
+      "cited": []
+    }
+  },
+  "repositories": {
+    "accounts": [],
+    "repositories": 0,
+    "with_citation_cff": 0,
+    "list": []
+  },
+  "knowledge": {
+    "usernames": [],
+    "wikidata_edits": 0,
+    "wikidata_capped": false,
+    "wikipedia_edits": 0,
+    "wikipedias": [],
+    "commons": [],
+    "citations": {
+      "pages": [
+        {
+          "wiki": "de",
+          "title": "Trier Social Stress Test",
+          "url": "https://de.wikipedia.org/wiki/Trier_Social_Stress_Test"
+        }
+      ],
+      "works_searched": 74,
+      "wikipedias": [
+        "da",
+        "de",
+        "en",
+        "fr",
+        "pt"
+      ]
+    },
+    "commons_open": 0,
+    "gbif": {
+      "occurrences": 0,
+      "identifications": 0
+    }
+  },
+  "social": {
+    "accounts": [
+      {
+        "handle": "mariame.bsky.social",
+        "platform": "Bluesky",
+        "url": "https://bsky.app/profile/mariame.bsky.social",
+        "followers": 1450,
+        "posts": 275,
+        "favourites_received": 924,
+        "boosts_made": 92,
+        "top_post": {
+          "url": "https://bsky.app/profile/mariame.bsky.social/post/3mrrmlyvz6s2m",
+          "score": 45,
+          "favourites": 38,
+          "boosts": 7,
+          "date": "2026-07-29",
+          "text": "Does sugar affect how you deal with stress? 🍪\n\nI am excited to share that I received funding from the @dfg.de to study the links between acute and chronic glucose intake and HPA axis regulation. I will be hiring one PhD student soon (more infos will follow). (1/3)"
+        },
+        "bridged": false,
+        "sources": [
+          "added by hand"
+        ]
+      }
+    ],
+    "posts_total": 275,
+    "videos_total": 0
+  },
+  "blogs": {
+    "blogs": [],
+    "posts_total": 0,
+    "citations": 0,
+    "self_citations": 0
+  }
+}
