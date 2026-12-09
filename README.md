@@ -7,6 +7,33 @@ open data and software, presentations, posters and nanopublications,
 open methods, open knowledge, open social media — and ends with the list of open
 sources the figures came from.
 
+Setting up
+----------
+
+The scripts need Python 3.11 or newer with the packages in
+`requirements.txt`: `requests` for everything, and Pillow and numpy only
+for `scripts/sunspots.py`. The preview cards also need `rsvg-convert` and
+the Noto fonts, and the site needs [Hugo](https://gohugo.io/) (the extended
+edition, as in `.github/workflows/wrap.yml`).
+
+On Debian or Ubuntu, the system packages are enough:
+
+    sudo apt install python3 python3-requests python3-pil python3-numpy \
+                     librsvg2-bin fonts-noto-core hugo
+
+Elsewhere, or for packages that your system does not have, use a virtual
+environment:
+
+    make install
+
+This makes `.venv/` (with `--system-site-packages`, so Python packages that
+are installed on the system already are used, and pip only adds what is
+missing), installs `requirements.txt` into it, and says whether
+`rsvg-convert` and `hugo` are missing. You do not need to activate it: when
+`.venv/` exists, every `make` command runs the scripts with its Python
+(`make ... PYTHON=python3` uses another one). To run a script by hand, use
+`.venv/bin/python3 scripts/wrap.py ...`, or first `. .venv/bin/activate`.
+
 Making wraps
 ------------
 

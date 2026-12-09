@@ -1,0 +1,5 @@
+# Python packages for the scripts in scripts/ (Python 3.11 or newer).
+# On Debian/Ubuntu: apt install python3-requests python3-pil python3-numpy
+requests
+pillow   # only for scripts/sunspots.py
+numpy    # only for scripts/sunspots.py

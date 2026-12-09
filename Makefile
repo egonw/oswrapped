@@ -15,12 +15,15 @@
 #   make previews                    make the missing preview cards for social media
 #   make sunspots                    update the sunspots of the day sky from NASA's SDO
 #   make serve / make build          preview / build the Hugo site
+#   make install                     put the Python packages in .venv (see the README)
 
 YEAR ?= 2026
 FORCE ?=
 ONLY ?=
 FRESH ?=
-PYTHON ?= python3
+# The Python of .venv (made by "make install") when there is one, else python3
+VENV = .venv
+PYTHON ?= $(if $(wildcard $(VENV)/bin/python3),$(VENV)/bin/python3,python3)
 FORCE_FLAG = $(if $(filter 1 yes true,$(FORCE)),--force,)
 # FRESH: cached answers from before the start of the run are not used. The
 # start is fixed once (and passed on by "make wraps"), so that the separate
@@ -32,7 +35,17 @@ SOURCES = person openalex biohackrxiv orcid reviews datacite-zenodo opencitation
 comma := ,
 DATA = data/wraps/$(YEAR)/$(ORCID).json
 
-.PHONY: wraps wrap previews sunspots scene serve build clean-cache
+.PHONY: install wraps wrap previews sunspots scene serve build clean-cache
+
+# A virtual environment with the packages in requirements.txt. With
+# --system-site-packages, the Debian packages (python3-requests, ...) that are
+# installed already are used, and pip only adds what is missing.
+install:
+	python3 -c 'import sys; sys.exit(sys.version_info < (3, 11) and "Python 3.11 or newer is needed")'
+	python3 -m venv --system-site-packages $(VENV)
+	$(VENV)/bin/pip install -r requirements.txt
+	@command -v rsvg-convert >/dev/null || echo "Note: rsvg-convert is missing (Debian package librsvg2-bin), needed for the preview cards"
+	@command -v hugo >/dev/null || echo "Note: hugo is missing (Debian package hugo, or a release from gohugoio/hugo), needed for make serve/build"
 
 wraps:
 	@failed=; \
