@@ -1,0 +1,388 @@
+{
+  "orcid": "0000-0002-3535-9406",
+  "year": 2026,
+  "name": "Florian Huber",
+  "wikidata": "Q60735170",
+  "generated": "2026-12-10",
+  "created": "2026-12-10T13:08:20Z",
+  "articles": {
+    "works_total": 7,
+    "journal_articles": 3,
+    "cc_by_journal_articles": 3,
+    "cc_by_list": [
+      {
+        "title": "Cross ionization mode chemical similarity prediction between tandem mass spectra in metabolomics",
+        "doi": "10.1038/s41467-026-69083-y",
+        "openalex": "https://openalex.org/W7128303164",
+        "venue": "Nature Communications",
+        "year": 2026,
+        "license": "cc-by"
+      },
+      {
+        "title": "Count your bits: fingerprint benchmarking to assess broad chemical space representation",
+        "doi": "10.1186/s13321-026-01245-y",
+        "openalex": "https://openalex.org/W7166521728",
+        "venue": "Journal of Cheminformatics",
+        "year": 2026,
+        "license": "cc-by"
+      },
+      {
+        "title": "Introduction to deep learning: Carpentries-style hands-on lesson material for introducing researchers to deep learning",
+        "doi": "10.21105/jose.00307",
+        "openalex": "https://openalex.org/W7118002958",
+        "venue": "Journal of Open Source Education",
+        "year": 2026,
+        "license": "cc-by"
+      }
+    ],
+    "oa_status": {
+      "gold": 2,
+      "diamond": 1
+    },
+    "preprints": 3,
+    "preprint_list": [
+      {
+        "title": "Bridging MS2 Spectra and Chemical Space: Advances in Spectral Similarity, Molecular Retrieval, and De Novo Structure Discovery",
+        "doi": "10.26434/chemrxiv.15000536/v2",
+        "openalex": "https://openalex.org/W7134274856",
+        "venue": "ChemRxiv",
+        "year": 2026,
+        "license": "cc-by-nc-nd"
+      },
+      {
+        "title": "Beyond the Default: Optimizing Molecular Networking with arteMIS",
+        "doi": "10.64898/2026.08.17.745252",
+        "openalex": "https://openalex.org/W7203927483",
+        "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+        "year": 2026,
+        "license": "cc-by"
+      },
+      {
+        "title": "Matchms 1.0 - A Python library for large-scale processing and comparisons of tandem mass spectra",
+        "doi": "10.26434/chemrxiv.15013584/v1",
+        "openalex": "https://openalex.org/W7250021350",
+        "venue": "ChemRxiv",
+        "year": 2026,
+        "license": "cc-by-nc"
+      }
+    ],
+    "citations_in_year": 1233,
+    "most_cited_in_year": [
+      {
+        "title": "Artificial intelligence for natural product drug discovery",
+        "doi": "10.1038/s41573-023-00774-7",
+        "openalex": "https://openalex.org/W4386607677",
+        "venue": "Nature Reviews Drug Discovery",
+        "year": 2023,
+        "license": null,
+        "citations": 299
+      },
+      {
+        "title": "GGIR: A Research Community–Driven Open Source R Package for Generating Physical Activity and Sleep Outcomes From Multi-Day Raw Accelerometer Data",
+        "doi": "10.1123/jmpb.2018-0063",
+        "openalex": "https://openalex.org/W2945073425",
+        "venue": "Journal for the Measurement of Physical Behaviour",
+        "year": 2019,
+        "license": "other-oa",
+        "citations": 261
+      },
+      {
+        "title": "MS2DeepScore: a novel deep learning similarity measure to compare tandem mass spectra",
+        "doi": "10.1186/s13321-021-00558-4",
+        "openalex": "https://openalex.org/W3209680996",
+        "venue": "Journal of Cheminformatics",
+        "year": 2021,
+        "license": "cc-by",
+        "citations": 103
+      },
+      {
+        "title": "Spec2Vec: Improved mass spectral similarity scoring through learning of structural relationships",
+        "doi": "10.1371/journal.pcbi.1008724",
+        "openalex": "https://openalex.org/W3129424480",
+        "venue": "PLoS Computational Biology",
+        "year": 2021,
+        "license": "cc-by",
+        "citations": 97
+      },
+      {
+        "title": "Good practices and recommendations for using and benchmarking computational metabolomics metabolite annotation tools",
+        "doi": "10.1007/s11306-022-01963-y",
+        "openalex": "https://openalex.org/W4310780836",
+        "venue": "Metabolomics",
+        "year": 2022,
+        "license": "cc-by",
+        "citations": 73
+      }
+    ],
+    "blog_posts_left_out": 0
+  },
+  "openalex": "A5068532928",
+  "methods": {
+    "protocols": [],
+    "registrations": [],
+    "workflows": [],
+    "plans": []
+  },
+  "biohackrxiv": [],
+  "reviews": {
+    "orcid": {
+      "total_all_years": 4,
+      "in_year": 1
+    },
+    "crossref": {
+      "total_all_years": 0,
+      "in_year": []
+    },
+    "received": [
+      {
+        "doi": "10.21105/jose.00307",
+        "title": "Introduction to deep learning: Carpentries-style hands-on lesson material for introducing researchers to deep learning",
+        "venue": "Journal of Open Source Education",
+        "reviews": [
+          "https://github.com/openjournals/jose-reviews/issues/307"
+        ],
+        "sources": [
+          "Crossref"
+        ]
+      }
+    ],
+    "written": []
+  },
+  "data": {
+    "records_total": 6,
+    "types": {
+      "Dataset": 2,
+      "Collection": 1,
+      "JournalArticle": 1,
+      "Software": 1,
+      "Text": 1
+    },
+    "datasets": 2,
+    "open_datasets": 2,
+    "software": 1,
+    "software_releases": 3,
+    "licenses": {
+      "cc-by-4.0": 3,
+      "apache2.0": 1
+    },
+    "sources": {
+      "DataCite": 2,
+      "Zenodo": 4
+    },
+    "list": [
+      {
+        "doi": "10.6084/m9.figshare.c.8565307",
+        "title": "Count your bits: fingerprint benchmarking to assess broad chemical space representation",
+        "type": "Collection",
+        "publisher": "figshare",
+        "license": "cc-by-4.0",
+        "views": 0,
+        "downloads": 0,
+        "citations": 0,
+        "releases": 1,
+        "sources": [
+          "DataCite"
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.18682050",
+        "title": "Molecular fingerprint benchmarking datasets",
+        "type": "Dataset",
+        "publisher": "Zenodo",
+        "reviews_of": [],
+        "license": "cc-by-4.0",
+        "version": "v1",
+        "views": 359,
+        "downloads": 357,
+        "citations": 0,
+        "releases": 1,
+        "sources": [
+          "Zenodo"
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.21622908",
+        "title": "Paper arteMIS Data and Scripts / Models",
+        "type": "Dataset",
+        "publisher": "Zenodo",
+        "reviews_of": [],
+        "license": "cc-by-4.0",
+        "version": null,
+        "views": 30,
+        "downloads": 5,
+        "citations": 0,
+        "releases": 1,
+        "sources": [
+          "Zenodo"
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.3859772",
+        "title": "matchms",
+        "type": "Software",
+        "publisher": "Zenodo",
+        "reviews_of": [],
+        "license": "apache2.0",
+        "version": "1.0.0",
+        "views": 15323,
+        "downloads": 961,
+        "citations": 0,
+        "releases": 3,
+        "sources": [
+          "Zenodo"
+        ]
+      }
+    ]
+  },
+  "outreach": {
+    "presentations": 0,
+    "presentation_list": [],
+    "posters": 0,
+    "poster_list": [],
+    "nanopubs": {
+      "total": 0,
+      "types": {},
+      "latest": []
+    }
+  },
+  "education": {
+    "repositories": [],
+    "list": [],
+    "resources": 0,
+    "open": 0,
+    "downloads": 0,
+    "oersi": [],
+    "dalia": []
+  },
+  "citations": {
+    "data": {
+      "outputs": 12,
+      "citations": 3,
+      "self_citations": 0,
+      "cited": [
+        {
+          "doi": "10.5281/zenodo.4770936",
+          "title": "Weather prediction dataset",
+          "citations": 2,
+          "self_citations": 0
+        },
+        {
+          "doi": "10.5281/zenodo.3742270",
+          "title": "Multivariate time series for testing -- RacketSports dataset",
+          "citations": 1,
+          "self_citations": 0
+        }
+      ]
+    },
+    "software": {
+      "outputs": 1,
+      "citations": 0,
+      "self_citations": 0,
+      "cited": []
+    }
+  },
+  "repositories": {
+    "accounts": [],
+    "repositories": 0,
+    "with_citation_cff": 0,
+    "list": []
+  },
+  "knowledge": {
+    "usernames": [],
+    "wikidata_edits": 0,
+    "wikidata_capped": false,
+    "wikipedia_edits": 0,
+    "wikipedias": [],
+    "commons": [],
+    "citations": {
+      "pages": [
+        {
+          "wiki": "de",
+          "title": "Cytoskelett",
+          "url": "https://de.wikipedia.org/wiki/Cytoskelett"
+        },
+        {
+          "wiki": "en",
+          "title": "Reductionism",
+          "url": "https://en.wikipedia.org/wiki/Reductionism"
+        },
+        {
+          "wiki": "en",
+          "title": "Cell migration",
+          "url": "https://en.wikipedia.org/wiki/Cell_migration"
+        },
+        {
+          "wiki": "en",
+          "title": "List of mass spectrometry software",
+          "url": "https://en.wikipedia.org/wiki/List_of_mass_spectrometry_software"
+        },
+        {
+          "wiki": "en",
+          "title": "Machine learning in biology",
+          "url": "https://en.wikipedia.org/wiki/Machine_learning_in_biology"
+        },
+        {
+          "wiki": "en",
+          "title": "Actin",
+          "url": "https://en.wikipedia.org/wiki/Actin"
+        },
+        {
+          "wiki": "en",
+          "title": "Cyanobacterial morphology",
+          "url": "https://en.wikipedia.org/wiki/Cyanobacterial_morphology"
+        },
+        {
+          "wiki": "pt",
+          "title": "Migração celular",
+          "url": "https://pt.wikipedia.org/wiki/Migra%C3%A7%C3%A3o_celular"
+        }
+      ],
+      "works_searched": 64,
+      "wikipedias": [
+        "da",
+        "de",
+        "en",
+        "fr",
+        "pt"
+      ]
+    },
+    "commons_open": 0,
+    "gbif": {
+      "occurrences": 0,
+      "identifications": 0
+    }
+  },
+  "social": {
+    "accounts": [
+      {
+        "handle": "me-datapoint.bsky.social",
+        "platform": "Bluesky",
+        "url": "https://bsky.app/profile/me-datapoint.bsky.social",
+        "followers": 2169,
+        "posts": 31,
+        "favourites_received": 96,
+        "boosts_made": 31,
+        "top_post": {
+          "url": "https://bsky.app/profile/me-datapoint.bsky.social/post/3mq7ydsdtl22r",
+          "score": 21,
+          "favourites": 16,
+          "boosts": 5,
+          "date": "2026-07-09",
+          "text": "Here's v1.0 of my data science script 🚀\n\nLast week of my introduction to #datascience course this semester. I used this as another chance to reiterate, improve, expand my teaching materials.\n\nThe entire course material --> florian-huber.github.io/data_science...\n\n#oer #openscienc"
+        },
+        "bridged": false,
+        "sources": [
+          "added by hand"
+        ]
+      }
+    ],
+    "posts_total": 31,
+    "videos_total": 0
+  },
+  "blogs": {
+    "blogs": [],
+    "posts_total": 0,
+    "citations": 0,
+    "self_citations": 0
+  }
+}
