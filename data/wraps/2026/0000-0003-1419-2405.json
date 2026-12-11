@@ -1,0 +1,634 @@
+{
+  "orcid": "0000-0003-1419-2405",
+  "year": 2026,
+  "name": "Martin Fenner",
+  "wikidata": "Q30532925",
+  "generated": "2026-12-11",
+  "created": "2026-12-11T07:49:15Z",
+  "articles": {
+    "works_total": 26,
+    "journal_articles": 0,
+    "cc_by_journal_articles": 0,
+    "cc_by_list": [],
+    "oa_status": {},
+    "preprints": 0,
+    "preprint_list": [],
+    "citations_in_year": 409,
+    "most_cited_in_year": [
+      {
+        "title": "ORCID: a system to uniquely identify researchers",
+        "doi": "10.1087/20120404",
+        "openalex": "https://openalex.org/W2041971736",
+        "venue": "Learned Publishing",
+        "year": 2012,
+        "license": null,
+        "citations": 89
+      },
+      {
+        "title": "Sharing and reuse of individual participant data from clinical trials: principles and recommendations",
+        "doi": "10.1136/bmjopen-2017-018647",
+        "openalex": "https://openalex.org/W2773899110",
+        "venue": "BMJ Open",
+        "year": 2017,
+        "license": "cc-by-nc",
+        "citations": 29
+      },
+      {
+        "title": "A data citation roadmap for scholarly data repositories",
+        "doi": "10.1038/s41597-019-0031-8",
+        "openalex": "https://openalex.org/W2950860947",
+        "venue": "Scientific Data",
+        "year": 2019,
+        "license": "cc-by",
+        "citations": 27
+      },
+      {
+        "title": "Connected Research: The Potential of the PID Graph",
+        "doi": "10.1016/j.patter.2020.100180",
+        "openalex": "https://openalex.org/W3119243113",
+        "venue": "Patterns",
+        "year": 2021,
+        "license": "cc-by",
+        "citations": 22
+      },
+      {
+        "title": "Recognizing the value of software: a software citation guide",
+        "doi": "10.12688/f1000research.26932.2",
+        "openalex": "https://openalex.org/W3092756305",
+        "venue": "F1000Research",
+        "year": 2020,
+        "license": "cc-by",
+        "citations": 15
+      }
+    ],
+    "blog_posts_left_out": 19
+  },
+  "openalex": "A5069389160",
+  "methods": {
+    "protocols": [],
+    "registrations": [],
+    "workflows": [],
+    "plans": []
+  },
+  "biohackrxiv": [],
+  "reviews": {
+    "orcid": {
+      "total_all_years": 0,
+      "in_year": 0
+    },
+    "crossref": {
+      "total_all_years": 1,
+      "in_year": []
+    },
+    "received": [],
+    "written": []
+  },
+  "data": {
+    "records_total": 3,
+    "types": {
+      "Presentation": 2,
+      "Poster": 1
+    },
+    "datasets": 0,
+    "open_datasets": 0,
+    "software": 0,
+    "software_releases": 0,
+    "licenses": {},
+    "sources": {
+      "Zenodo": 3
+    },
+    "list": []
+  },
+  "outreach": {
+    "presentations": 2,
+    "presentation_list": [
+      {
+        "doi": "10.13003/078377qplhnh",
+        "title": "Crossref2026 annual meeting and board election",
+        "type": "Presentation",
+        "publisher": "Zenodo",
+        "reviews_of": [],
+        "license": "cc-by-4.0",
+        "version": null,
+        "views": 130,
+        "downloads": 193,
+        "citations": 0,
+        "releases": 1,
+        "sources": [
+          "Zenodo"
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.24320233",
+        "title": "InvenioRDM Telecon: Updates on PIDFest 2026, and Account Deletion and Bookmarks Features",
+        "type": "Presentation",
+        "publisher": "Zenodo",
+        "reviews_of": [],
+        "license": "cc-by-4.0",
+        "version": null,
+        "views": 52,
+        "downloads": 0,
+        "citations": 0,
+        "releases": 1,
+        "sources": [
+          "Zenodo"
+        ]
+      }
+    ],
+    "posters": 1,
+    "poster_list": [
+      {
+        "doi": "10.5281/zenodo.24279852",
+        "title": "Commonmeta connects metadata workflows",
+        "type": "Poster",
+        "publisher": "Zenodo",
+        "reviews_of": [],
+        "license": "cc-by-4.0",
+        "version": null,
+        "views": 31,
+        "downloads": 18,
+        "citations": 0,
+        "releases": 1,
+        "sources": [
+          "Zenodo"
+        ]
+      }
+    ],
+    "nanopubs": {
+      "total": 0,
+      "types": {},
+      "latest": []
+    }
+  },
+  "education": {
+    "repositories": [],
+    "list": [],
+    "resources": 0,
+    "open": 0,
+    "downloads": 0,
+    "oersi": [],
+    "dalia": []
+  },
+  "citations": {
+    "data": {
+      "outputs": 12,
+      "citations": 1,
+      "self_citations": 0,
+      "cited": [
+        {
+          "doi": "10.5281/zenodo.1202173",
+          "title": "Listing of data repositories that embed schema.org metadata in dataset landing pages",
+          "citations": 1,
+          "self_citations": 0
+        }
+      ]
+    },
+    "software": {
+      "outputs": 2,
+      "citations": 0,
+      "self_citations": 0,
+      "cited": []
+    }
+  },
+  "repositories": {
+    "accounts": [
+      {
+        "forge": "github",
+        "user": "mfenner",
+        "sources": [
+          "Wikidata",
+          "ORCID"
+        ]
+      }
+    ],
+    "repositories": 29,
+    "with_citation_cff": 2,
+    "list": [
+      {
+        "forge": "GitHub",
+        "name": "front-matter/commonmeta-py",
+        "url": "https://github.com/front-matter/commonmeta-py",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 290,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "front-matter/commonmeta-ruby",
+        "url": "https://github.com/front-matter/commonmeta-ruby",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 7,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "front-matter/invenio-rdm-starter",
+        "url": "https://github.com/front-matter/invenio-rdm-starter",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 367,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "front-matter/rogue-scholar",
+        "url": "https://github.com/front-matter/rogue-scholar",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 279,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "front-matter/keycloak-invenio",
+        "url": "https://github.com/front-matter/keycloak-invenio",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 168,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "commonmeta/hazine",
+        "url": "https://github.com/commonmeta/hazine",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 104,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "front-matter/rogue-scholar-api",
+        "url": "https://github.com/front-matter/rogue-scholar-api",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 101,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "front-matter/envy",
+        "url": "https://github.com/front-matter/envy",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 94,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "front-matter/invenio-search-paradedb",
+        "url": "https://github.com/front-matter/invenio-search-paradedb",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 91,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "front-matter/commonmeta-rs",
+        "url": "https://github.com/front-matter/commonmeta-rs",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 78,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "front-matter/invenio-observability",
+        "url": "https://github.com/front-matter/invenio-observability",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 67,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "front-matter/dragoman",
+        "url": "https://github.com/front-matter/dragoman",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 28,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "front-matter/n8n-nodes-inveniordm",
+        "url": "https://github.com/front-matter/n8n-nodes-inveniordm",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 27,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "front-matter/legacy.rogue-scholar",
+        "url": "https://github.com/front-matter/legacy.rogue-scholar",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 26,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "inveniosoftware/invenio-rdm-records",
+        "url": "https://github.com/inveniosoftware/invenio-rdm-records",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 22,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "front-matter/homepageable",
+        "url": "https://github.com/front-matter/homepageable",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 13,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "inveniosoftware/inveniosoftware.org",
+        "url": "https://github.com/inveniosoftware/inveniosoftware.org",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 10,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "front-matter/citeproc",
+        "url": "https://github.com/front-matter/citeproc",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 9,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "commonmeta/docs.commonmeta.org",
+        "url": "https://github.com/commonmeta/docs.commonmeta.org",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 8,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "front-matter/rogue-scholar-bert",
+        "url": "https://github.com/front-matter/rogue-scholar-bert",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 5,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "inveniosoftware/docs-invenio-rdm",
+        "url": "https://github.com/inveniosoftware/docs-invenio-rdm",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 5,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "front-matter/mela-importer",
+        "url": "https://github.com/front-matter/mela-importer",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 4,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "inveniosoftware/idutils",
+        "url": "https://github.com/inveniosoftware/idutils",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 3,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "front-matter/rdmx",
+        "url": "https://github.com/front-matter/rdmx",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 2,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "inveniosoftware/invenio-search",
+        "url": "https://github.com/inveniosoftware/invenio-search",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 2,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "front-matter/homebrew-envy",
+        "url": "https://github.com/front-matter/homebrew-envy",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 1,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "front-matter/usher",
+        "url": "https://github.com/front-matter/usher",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 1,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "inveniosoftware/invenio-oauthclient",
+        "url": "https://github.com/inveniosoftware/invenio-oauthclient",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 1,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "inveniosoftware/invenio-previewer",
+        "url": "https://github.com/inveniosoftware/invenio-previewer",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 1,
+        "mirrors": []
+      }
+    ]
+  },
+  "knowledge": {
+    "usernames": [
+      "Martin.fenner"
+    ],
+    "wikidata_edits": 0,
+    "wikidata_capped": false,
+    "wikipedia_edits": 0,
+    "wikipedias": [],
+    "commons": [],
+    "citations": {
+      "pages": [
+        {
+          "wiki": "de",
+          "title": "Gemeinsame Normdatei",
+          "url": "https://de.wikipedia.org/wiki/Gemeinsame_Normdatei"
+        },
+        {
+          "wiki": "en",
+          "title": "Unique identifier",
+          "url": "https://en.wikipedia.org/wiki/Unique_identifier"
+        },
+        {
+          "wiki": "en",
+          "title": "CITED1",
+          "url": "https://en.wikipedia.org/wiki/CITED1"
+        },
+        {
+          "wiki": "en",
+          "title": "MDA-MB231",
+          "url": "https://en.wikipedia.org/wiki/MDA-MB231"
+        },
+        {
+          "wiki": "en",
+          "title": "Altmetrics",
+          "url": "https://en.wikipedia.org/wiki/Altmetrics"
+        },
+        {
+          "wiki": "en",
+          "title": "Testicular cancer",
+          "url": "https://en.wikipedia.org/wiki/Testicular_cancer"
+        },
+        {
+          "wiki": "en",
+          "title": "CITED2",
+          "url": "https://en.wikipedia.org/wiki/CITED2"
+        },
+        {
+          "wiki": "en",
+          "title": "Reference management software",
+          "url": "https://en.wikipedia.org/wiki/Reference_management_software"
+        }
+      ],
+      "works_searched": 150,
+      "wikipedias": [
+        "da",
+        "de",
+        "en",
+        "fr",
+        "pt"
+      ]
+    },
+    "commons_open": 0,
+    "gbif": {
+      "occurrences": 0,
+      "identifications": 0
+    }
+  },
+  "social": {
+    "accounts": [
+      {
+        "handle": "mfenner@hachyderm.io",
+        "url": "https://hachyderm.io/@mfenner",
+        "platform": "fediverse",
+        "followers": 760,
+        "posts": 1,
+        "replies": 1,
+        "boosts_made": 1,
+        "favourites_received": 1,
+        "boosts_received": 0,
+        "top_post": {
+          "url": "https://hachyderm.io/@mfenner/117038328862322378",
+          "score": 1,
+          "favourites": 1,
+          "boosts": 0,
+          "date": "2026-08-04",
+          "text": "@ egonw    I know of WordPress and Ghost, probably more. Static site generators can use   https://  getindiekit.com/     but have not tried that myself."
+        },
+        "sources": [
+          "added by hand",
+          "ORCID"
+        ]
+      },
+      {
+        "handle": "mfenner.bsky.social",
+        "platform": "Bluesky",
+        "url": "https://bsky.app/profile/mfenner.bsky.social",
+        "followers": 508,
+        "posts": 3,
+        "favourites_received": 6,
+        "boosts_made": 0,
+        "top_post": {
+          "url": "https://bsky.app/profile/mfenner.bsky.social/post/3mrp3fpglkk2e",
+          "score": 4,
+          "favourites": 3,
+          "boosts": 1,
+          "date": "2026-07-28",
+          "text": "New blog post doi.org/10.54900/xn5..."
+        },
+        "bridged": false,
+        "sources": [
+          "added by hand"
+        ]
+      }
+    ],
+    "posts_total": 4,
+    "videos_total": 0
+  },
+  "blogs": {
+    "blogs": [
+      {
+        "platform": "Rogue Scholar",
+        "handle": "Front Matter",
+        "url": "https://blog.front-matter.de/",
+        "posts": 42,
+        "citations": 46,
+        "self_citations": 20,
+        "cited": [
+          {
+            "doi": "10.53731/rftfk-qv692",
+            "title": "Rogue Scholar is becoming a German Non-Profit Organization",
+            "date": "2025-11-03",
+            "citations": 5,
+            "self_citations": 5
+          },
+          {
+            "doi": "10.53731/76vm1-yme44",
+            "title": "Rogue Scholar is improving subject classification (Version 3)",
+            "date": "2026-01-29",
+            "citations": 4,
+            "self_citations": 4
+          },
+          {
+            "doi": "10.53731/dzznx-zkn71",
+            "title": "Rogue Scholar migrated to Coolify Cloud",
+            "date": "2026-01-22",
+            "citations": 4,
+            "self_citations": 4
+          }
+        ]
+      },
+      {
+        "platform": "Rogue Scholar",
+        "handle": "Upstream",
+        "url": "https://upstream.force11.org",
+        "posts": 1,
+        "citations": 0,
+        "self_citations": 0,
+        "cited": []
+      }
+    ],
+    "posts_total": 43,
+    "citations": 46,
+    "self_citations": 20
+  }
+}
