@@ -1,0 +1,1497 @@
+{
+  "orcid": "0000-0001-9773-4008",
+  "year": 2026,
+  "name": "Andra Waagmeester",
+  "wikidata": "Q19845625",
+  "generated": "2026-12-11",
+  "created": "2026-12-11T17:51:40Z",
+  "articles": {
+    "works_total": 4,
+    "journal_articles": 0,
+    "cc_by_journal_articles": 0,
+    "cc_by_list": [],
+    "oa_status": {},
+    "preprints": 2,
+    "preprint_list": [
+      {
+        "title": "Rendering SSSOM ontology mappings as RDF named graphs and RDF 1.2 triple terms",
+        "doi": "10.37044/osf.io/auhzg_v1",
+        "openalex": "https://openalex.org/W7164968853",
+        "venue": "BioHackrXiv (OSF Preprints)",
+        "year": 2026,
+        "license": "cc-by"
+      },
+      {
+        "title": "Variant representation in RDF",
+        "doi": "10.37044/osf.io/jazsb_v1",
+        "openalex": "https://openalex.org/W7202038771",
+        "venue": "BioHackrXiv (OSF Preprints)",
+        "year": 2026,
+        "license": "cc-by"
+      }
+    ],
+    "citations_in_year": 6099,
+    "most_cited_in_year": [
+      {
+        "title": "The FAIR Guiding Principles for scientific data management and stewardship",
+        "doi": "10.1038/sdata.2016.18",
+        "openalex": "https://openalex.org/W2302501749",
+        "venue": "Scientific Data",
+        "year": 2016,
+        "license": "cc-by",
+        "citations": 5345
+      },
+      {
+        "title": "WikiPathways 2024: next generation pathway database",
+        "doi": "10.1093/nar/gkad960",
+        "openalex": "https://openalex.org/W4388539880",
+        "venue": "Nucleic Acids Research",
+        "year": 2023,
+        "license": "cc-by",
+        "citations": 293
+      },
+      {
+        "title": "FAIR Principles: Interpretations and Implementation Considerations",
+        "doi": "10.1162/dint_r_00024",
+        "openalex": "https://openalex.org/W2988998130",
+        "venue": "Data Intelligence",
+        "year": 2019,
+        "license": "cc-by",
+        "citations": 154
+      },
+      {
+        "title": "WikiPathways: connecting communities",
+        "doi": "10.1093/nar/gkaa1024",
+        "openalex": "https://openalex.org/W3102147110",
+        "venue": "Nucleic Acids Research",
+        "year": 2020,
+        "license": "cc-by",
+        "citations": 100
+      },
+      {
+        "title": "WikiPathways: a multifaceted pathway database bridging metabolomics to other omics research",
+        "doi": "10.1093/nar/gkx1064",
+        "openalex": "https://openalex.org/W2767914218",
+        "venue": "Nucleic Acids Research",
+        "year": 2017,
+        "license": "cc-by",
+        "citations": 53
+      }
+    ],
+    "blog_posts_left_out": 0
+  },
+  "openalex": "A5048705669",
+  "methods": {
+    "protocols": [],
+    "registrations": [],
+    "workflows": [],
+    "plans": []
+  },
+  "biohackrxiv": [
+    {
+      "title": "Rendering SSSOM ontology mappings as RDF named graphs and RDF 1.2 triple terms",
+      "doi": "10.37044/osf.io/auhzg_v1",
+      "venue": "BioHackrXiv",
+      "year": 2026,
+      "license": "cc-by",
+      "source": "BioHackrXiv"
+    },
+    {
+      "title": "Variant representation in RDF",
+      "doi": "10.37044/osf.io/jazsb_v1",
+      "venue": "BioHackrXiv",
+      "year": 2026,
+      "license": "cc-by",
+      "source": "BioHackrXiv"
+    }
+  ],
+  "reviews": {
+    "orcid": {
+      "total_all_years": 5,
+      "in_year": 0
+    },
+    "crossref": {
+      "total_all_years": 1,
+      "in_year": []
+    },
+    "received": [],
+    "written": []
+  },
+  "data": {
+    "records_total": 7,
+    "types": {
+      "Poster": 2,
+      "Software": 1,
+      "Presentation": 1,
+      "Event": 1,
+      "InteractiveResource": 1,
+      "Text": 1
+    },
+    "datasets": 0,
+    "open_datasets": 0,
+    "software": 1,
+    "software_releases": 1,
+    "licenses": {
+      "mit-license": 1
+    },
+    "sources": {
+      "Zenodo": 7
+    },
+    "list": [
+      {
+        "doi": "10.5281/zenodo.23808571",
+        "title": "Semantic artifacts for: Making geospatial data FAIR for digital health: a semantic interoperability framework",
+        "type": "Software",
+        "publisher": "Zenodo",
+        "reviews_of": [],
+        "license": "mit-license",
+        "version": "V-1.0.0",
+        "views": 100,
+        "downloads": 31,
+        "citations": 0,
+        "releases": 1,
+        "sources": [
+          "Zenodo"
+        ]
+      }
+    ]
+  },
+  "outreach": {
+    "presentations": 1,
+    "presentation_list": [
+      {
+        "doi": "10.5281/zenodo.22685006",
+        "title": "Enabling FAIR Geospatial Metadata in OMERO with Semantic Web Technology",
+        "type": "Presentation",
+        "publisher": "Zenodo",
+        "reviews_of": [],
+        "license": "cc-by-4.0",
+        "version": null,
+        "views": 214,
+        "downloads": 108,
+        "citations": 0,
+        "releases": 1,
+        "sources": [
+          "Zenodo"
+        ]
+      }
+    ],
+    "posters": 2,
+    "poster_list": [
+      {
+        "doi": "10.5281/zenodo.19154714",
+        "title": "To federate or not to federate, that is the query",
+        "type": "Poster",
+        "publisher": "Zenodo",
+        "reviews_of": [],
+        "license": "cc-by-4.0",
+        "version": null,
+        "views": 88,
+        "downloads": 58,
+        "citations": 0,
+        "releases": 1,
+        "sources": [
+          "Zenodo"
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.19052504",
+        "title": "Integrating neighbourhood geo-referenced contexts to support personalized behavioural interventions using FHIR and Wikidata",
+        "type": "Poster",
+        "publisher": "Zenodo",
+        "reviews_of": [],
+        "license": "cc-by-4.0",
+        "version": null,
+        "views": 85,
+        "downloads": 26,
+        "citations": 0,
+        "releases": 1,
+        "sources": [
+          "Zenodo"
+        ]
+      }
+    ],
+    "nanopubs": {
+      "total": 0,
+      "types": {},
+      "latest": []
+    }
+  },
+  "education": {
+    "repositories": [
+      {
+        "title": "HemaFAIR Lecture Series: Lecture 15 - A Gentle Introduction to Semantic Web",
+        "doi": "10.5281/zenodo.19817219",
+        "dois": [
+          "10.5281/zenodo.19817219",
+          "10.5281/zenodo.19817220"
+        ],
+        "url": "https://doi.org/10.5281/zenodo.19817219",
+        "license": "cc-by-4.0",
+        "publisher": "Zenodo",
+        "kind": null,
+        "views": 78,
+        "downloads": 32,
+        "sources": [
+          "Zenodo"
+        ]
+      }
+    ],
+    "list": [
+      {
+        "title": "HemaFAIR Lecture Series: Lecture 15 - A Gentle Introduction to Semantic Web",
+        "doi": "10.5281/zenodo.19817219",
+        "url": "https://doi.org/10.5281/zenodo.19817219",
+        "license": "cc-by-4.0",
+        "publisher": "Zenodo",
+        "kind": null,
+        "views": 78,
+        "downloads": 32,
+        "sources": [
+          "Zenodo"
+        ],
+        "open": true
+      }
+    ],
+    "resources": 1,
+    "open": 1,
+    "downloads": 32,
+    "oersi": [],
+    "dalia": []
+  },
+  "citations": {
+    "data": {
+      "outputs": 38,
+      "citations": 0,
+      "self_citations": 0,
+      "cited": []
+    },
+    "software": {
+      "outputs": 1,
+      "citations": 0,
+      "self_citations": 0,
+      "cited": []
+    }
+  },
+  "repositories": {
+    "accounts": [
+      {
+        "forge": "github",
+        "user": "andrawaag",
+        "sources": [
+          "Wikidata"
+        ]
+      },
+      {
+        "forge": "codeberg",
+        "user": "andrawaag",
+        "sources": [
+          "Wikidata"
+        ]
+      }
+    ],
+    "repositories": 58,
+    "with_citation_cff": 14,
+    "list": [
+      {
+        "forge": "Codeberg",
+        "name": "StaticFDP/staticfdp",
+        "url": "https://codeberg.org/StaticFDP/staticfdp",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 55,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "LeanFDP/ga4gh-rare-disease-trajectories",
+        "url": "https://github.com/LeanFDP/ga4gh-rare-disease-trajectories",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 43,
+        "mirrors": []
+      },
+      {
+        "forge": "Codeberg",
+        "name": "biodiversity-fdp/gbif-fdp",
+        "url": "https://codeberg.org/biodiversity-fdp/gbif-fdp",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 24,
+        "mirrors": []
+      },
+      {
+        "forge": "Codeberg",
+        "name": "StaticFDP/staticfdp-index",
+        "url": "https://codeberg.org/StaticFDP/staticfdp-index",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 20,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "LeanFDP/staticfdp-vp",
+        "url": "https://github.com/LeanFDP/staticfdp-vp",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 15,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "AmsterdamUMC/Ontop4OMOP",
+        "url": "https://github.com/AmsterdamUMC/Ontop4OMOP",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 14,
+        "mirrors": []
+      },
+      {
+        "forge": "Codeberg",
+        "name": "StaticFDP/staticfdp-vp",
+        "url": "https://codeberg.org/StaticFDP/staticfdp-vp",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 14,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "andrawaag/GOBLIN_Oviedo_hackathon_2026",
+        "url": "https://github.com/andrawaag/GOBLIN_Oviedo_hackathon_2026",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 12,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "LeanFDP/staticfdp",
+        "url": "https://github.com/LeanFDP/staticfdp",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 12,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "LeanFDP/staticfdp-index",
+        "url": "https://github.com/LeanFDP/staticfdp-index",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 12,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "AmsterdamUMC/sparql-by-example-tutorial",
+        "url": "https://github.com/AmsterdamUMC/sparql-by-example-tutorial",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 5,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "SuJianMoYun96/Semantic-artifacts-fair-geospatial-health",
+        "url": "https://github.com/SuJianMoYun96/Semantic-artifacts-fair-geospatial-health",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 4,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "Koetai/sparql-examples",
+        "url": "https://github.com/Koetai/sparql-examples",
+        "fork": true,
+        "citation_cff": true,
+        "contributions": 3,
+        "mirrors": []
+      },
+      {
+        "forge": "Codeberg",
+        "name": "StaticFDP/ga4gh-rare-disease-trajectories",
+        "url": "https://codeberg.org/StaticFDP/ga4gh-rare-disease-trajectories",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 3,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "wikiproject-biodiversity/wikiproject-biodiversity.github.io",
+        "url": "https://github.com/wikiproject-biodiversity/wikiproject-biodiversity.github.io",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 327,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "Koetai/koetai-platform",
+        "url": "https://github.com/Koetai/koetai-platform",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 45,
+        "mirrors": []
+      },
+      {
+        "forge": "Codeberg",
+        "name": "andrawaag/koetai-platform",
+        "url": "https://codeberg.org/andrawaag/koetai-platform",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 36,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "frontdemer/frontdemercerbere.github.io",
+        "url": "https://github.com/frontdemer/frontdemercerbere.github.io",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 36,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "VisibleNatureAtlas/Grasses-and-sedges-of-Montserrat",
+        "url": "https://github.com/VisibleNatureAtlas/Grasses-and-sedges-of-Montserrat",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 35,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "andrawaag/andrawaag.github.io",
+        "url": "https://github.com/andrawaag/andrawaag.github.io",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 34,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "wikiproject-biodiversity/iNotListed",
+        "url": "https://github.com/wikiproject-biodiversity/iNotListed",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 33,
+        "mirrors": [
+          "https://codeberg.org/wikiproject-biodiversity/iNotListed"
+        ]
+      },
+      {
+        "forge": "GitHub",
+        "name": "Koetai/biodiversity-fdp",
+        "url": "https://github.com/Koetai/biodiversity-fdp",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 31,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "LeanFDP/fdp-index",
+        "url": "https://github.com/LeanFDP/fdp-index",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 31,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "andrawaag/boat-reconciliator",
+        "url": "https://github.com/andrawaag/boat-reconciliator",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 24,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "SWAT4HCLS/SWAT4HCLS26_app",
+        "url": "https://github.com/SWAT4HCLS/SWAT4HCLS26_app",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 24,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "LeanFDP/fdp-ecosystem-template",
+        "url": "https://github.com/LeanFDP/fdp-ecosystem-template",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 23,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "AmsterdamUMC/pizza-sparql",
+        "url": "https://github.com/AmsterdamUMC/pizza-sparql",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 22,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "Koetai/sparql-desktop",
+        "url": "https://github.com/Koetai/sparql-desktop",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 20,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "SWAT4HCLS/swat4hcls.github.io",
+        "url": "https://github.com/SWAT4HCLS/swat4hcls.github.io",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 20,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "AmsterdamUMC/ontop-vkg-tutorial",
+        "url": "https://github.com/AmsterdamUMC/ontop-vkg-tutorial",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 19,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "andrawaag/presentations",
+        "url": "https://github.com/andrawaag/presentations",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 19,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "andrawaag/rare-disease-reconciliator",
+        "url": "https://github.com/andrawaag/rare-disease-reconciliator",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 19,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "andrawaag/koetai-reconciliator",
+        "url": "https://github.com/andrawaag/koetai-reconciliator",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 18,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "LeanFDP/LeanFDP.github.io",
+        "url": "https://github.com/LeanFDP/LeanFDP.github.io",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 18,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "andrawaag/OpenMRS-as-a-Living-Lab",
+        "url": "https://github.com/andrawaag/OpenMRS-as-a-Living-Lab",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 16,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "AmsterdamUMC/kik-rhd-meta-dataspace",
+        "url": "https://github.com/AmsterdamUMC/kik-rhd-meta-dataspace",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 14,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "LeanFDP/.github",
+        "url": "https://github.com/LeanFDP/.github",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 14,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "andrawaag/oviedo-goblin-hackathon26",
+        "url": "https://github.com/andrawaag/oviedo-goblin-hackathon26",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 10,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "Micelio/gbif_parquet",
+        "url": "https://github.com/Micelio/gbif_parquet",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 10,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "Micelio/eu-invasive-spread-gbif",
+        "url": "https://github.com/Micelio/eu-invasive-spread-gbif",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 8,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "Micelio/BioDataAtlas",
+        "url": "https://github.com/Micelio/BioDataAtlas",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 7,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "LeanFDP/static-fdp",
+        "url": "https://github.com/LeanFDP/static-fdp",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 6,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "Micelio/ebbe-nielsen-2026-gbif",
+        "url": "https://github.com/Micelio/ebbe-nielsen-2026-gbif",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 6,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "Koetai/scopoli",
+        "url": "https://github.com/Koetai/scopoli",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 5,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "andrawaag/bijen-presentatie",
+        "url": "https://github.com/andrawaag/bijen-presentatie",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 4,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "GuiSan-Guidoz/GuiSan-Guidoz.github.io",
+        "url": "https://github.com/GuiSan-Guidoz/GuiSan-Guidoz.github.io",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 4,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "Koetai/koetai.github.io",
+        "url": "https://github.com/Koetai/koetai.github.io",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 4,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "Koetai/scopoli-mam04",
+        "url": "https://github.com/Koetai/scopoli-mam04",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 4,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "Koetai/scopoli-ontologies",
+        "url": "https://github.com/Koetai/scopoli-ontologies",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 4,
+        "mirrors": []
+      },
+      {
+        "forge": "Codeberg",
+        "name": "StaticFDP/staticfdp-worker",
+        "url": "https://codeberg.org/StaticFDP/staticfdp-worker",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 4,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "AmsterdamUMC/federated-inventory",
+        "url": "https://github.com/AmsterdamUMC/federated-inventory",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 3,
+        "mirrors": []
+      },
+      {
+        "forge": "Codeberg",
+        "name": "andrawaag/koetai",
+        "url": "https://codeberg.org/andrawaag/koetai",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 3,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "andrawaag/sparql-to-mermaid",
+        "url": "https://github.com/andrawaag/sparql-to-mermaid",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 3,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "andrawaag/spoorzoeker-europa",
+        "url": "https://github.com/andrawaag/spoorzoeker-europa",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 3,
+        "mirrors": []
+      },
+      {
+        "forge": "Codeberg",
+        "name": "andrawaag/tarsier",
+        "url": "https://codeberg.org/andrawaag/tarsier",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 2,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "Micelio/griis-spread-gbif",
+        "url": "https://github.com/Micelio/griis-spread-gbif",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 2,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "wilkinsonlab/FAIR-Core-Tests",
+        "url": "https://github.com/wilkinsonlab/FAIR-Core-Tests",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 2,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "ERDERA/ordolineage",
+        "url": "https://github.com/ERDERA/ordolineage",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 1,
+        "mirrors": []
+      }
+    ]
+  },
+  "knowledge": {
+    "usernames": [
+      "Andrawaag"
+    ],
+    "wikidata_edits": 1951,
+    "wikidata_capped": false,
+    "wikipedia_edits": 5,
+    "wikipedias": [
+      {
+        "wiki": "en",
+        "host": "en.wikipedia.org",
+        "edits": 5
+      }
+    ],
+    "commons": [
+      {
+        "title": "File:Gymnoscelis subpumilata Inoue, 1972 4854962749.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Gymnoscelis_subpumilata_Inoue,_1972_4854962749.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Gymnoscelis_subpumilata_Inoue%2C_1972_4854962749.jpg/250px-Gymnoscelis_subpumilata_Inoue%2C_1972_4854962749.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:Dione vanillae (Linnaeus, 1758) 5938432746.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Dione_vanillae_(Linnaeus,_1758)_5938432746.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Dione_vanillae_%28Linnaeus%2C_1758%29_5938432746.jpg/250px-Dione_vanillae_%28Linnaeus%2C_1758%29_5938432746.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:Cecropia obtusa Trécul 4500490002.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Cecropia_obtusa_Tr%C3%A9cul_4500490002.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Cecropia_obtusa_Tr%C3%A9cul_4500490002.jpg/250px-Cecropia_obtusa_Tr%C3%A9cul_4500490002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:Hypselonotus fulvus (De Geer, 1773) 5187620417 (2).jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Hypselonotus_fulvus_(De_Geer,_1773)_5187620417_(2).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Hypselonotus_fulvus_%28De_Geer%2C_1773%29_5187620417_%282%29.jpg/250px-Hypselonotus_fulvus_%28De_Geer%2C_1773%29_5187620417_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:Toxorhynchites haemorrhoidalis haemorrhoidalis 4980571873 (2).jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Toxorhynchites_haemorrhoidalis_haemorrhoidalis_4980571873_(2).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Toxorhynchites_haemorrhoidalis_haemorrhoidalis_4980571873_%282%29.jpg/250px-Toxorhynchites_haemorrhoidalis_haemorrhoidalis_4980571873_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:Systena s-littera (Linnaeus, 1758) 3947380734 (2).jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Systena_s-littera_(Linnaeus,_1758)_3947380734_(2).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Systena_s-littera_%28Linnaeus%2C_1758%29_3947380734_%282%29.jpg/250px-Systena_s-littera_%28Linnaeus%2C_1758%29_3947380734_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:Euconocephalus varius (Walker, 1869) 4436251614.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Euconocephalus_varius_(Walker,_1869)_4436251614.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Euconocephalus_varius_%28Walker%2C_1869%29_4436251614.jpg/250px-Euconocephalus_varius_%28Walker%2C_1869%29_4436251614.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:Craspeduchus variegatus (DeGeer, 1773) 4054809561.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Craspeduchus_variegatus_(DeGeer,_1773)_4054809561.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Craspeduchus_variegatus_%28DeGeer%2C_1773%29_4054809561.jpg/250px-Craspeduchus_variegatus_%28DeGeer%2C_1773%29_4054809561.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:Eurema mandarina - iNaturalist 732957906.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Eurema_mandarina_-_iNaturalist_732957906.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Eurema_mandarina_-_iNaturalist_732957906.jpg/250px-Eurema_mandarina_-_iNaturalist_732957906.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:Holochlora japonica - iNaturalist 734642878.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Holochlora_japonica_-_iNaturalist_734642878.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Holochlora_japonica_-_iNaturalist_734642878.jpg/250px-Holochlora_japonica_-_iNaturalist_734642878.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:Amanita rubescens - iNaturalist 325983764.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Amanita_rubescens_-_iNaturalist_325983764.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Amanita_rubescens_-_iNaturalist_325983764.jpg/250px-Amanita_rubescens_-_iNaturalist_325983764.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:Agelas citrina - iNaturalist 167046530.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Agelas_citrina_-_iNaturalist_167046530.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Agelas_citrina_-_iNaturalist_167046530.jpg/250px-Agelas_citrina_-_iNaturalist_167046530.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:Aelocampsomeris variegata - iNaturalist 304133703.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Aelocampsomeris_variegata_-_iNaturalist_304133703.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Aelocampsomeris_variegata_-_iNaturalist_304133703.jpg/250px-Aelocampsomeris_variegata_-_iNaturalist_304133703.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:Aides duma - iNaturalist 487806232.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Aides_duma_-_iNaturalist_487806232.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Aides_duma_-_iNaturalist_487806232.jpg/250px-Aides_duma_-_iNaturalist_487806232.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:Ziegleria hesperitis - iNaturalist 245970553.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Ziegleria_hesperitis_-_iNaturalist_245970553.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Ziegleria_hesperitis_-_iNaturalist_245970553.jpg/250px-Ziegleria_hesperitis_-_iNaturalist_245970553.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:Acalypha - iNaturalist 461690582.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Acalypha_-_iNaturalist_461690582.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Acalypha_-_iNaturalist_461690582.jpg/250px-Acalypha_-_iNaturalist_461690582.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:Amblovenatum opulentum - iNaturalist 469499766.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Amblovenatum_opulentum_-_iNaturalist_469499766.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Amblovenatum_opulentum_-_iNaturalist_469499766.jpg/250px-Amblovenatum_opulentum_-_iNaturalist_469499766.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:Aeneolamia flavilatera - iNaturalist 252434307.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Aeneolamia_flavilatera_-_iNaturalist_252434307.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Aeneolamia_flavilatera_-_iNaturalist_252434307.jpg/250px-Aeneolamia_flavilatera_-_iNaturalist_252434307.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:Padina pavonica - iNaturalist 542956127.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Padina_pavonica_-_iNaturalist_542956127.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Padina_pavonica_-_iNaturalist_542956127.jpg/250px-Padina_pavonica_-_iNaturalist_542956127.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:Bufo formosus - iNaturalist 738584998.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Bufo_formosus_-_iNaturalist_738584998.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Bufo_formosus_-_iNaturalist_738584998.jpg/250px-Bufo_formosus_-_iNaturalist_738584998.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:Scolopendra mutilans - iNaturalist 739186343.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Scolopendra_mutilans_-_iNaturalist_739186343.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Scolopendra_mutilans_-_iNaturalist_739186343.jpg/250px-Scolopendra_mutilans_-_iNaturalist_739186343.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:Laetiporus versisporus - iNaturalist 739113612.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Laetiporus_versisporus_-_iNaturalist_739113612.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Laetiporus_versisporus_-_iNaturalist_739113612.jpg/250px-Laetiporus_versisporus_-_iNaturalist_739113612.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:Acanthostracion polygonium - iNaturalist 166819806.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Acanthostracion_polygonium_-_iNaturalist_166819806.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Acanthostracion_polygonium_-_iNaturalist_166819806.jpg/250px-Acanthostracion_polygonium_-_iNaturalist_166819806.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:Agelas sventres - iNaturalist 167140773.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Agelas_sventres_-_iNaturalist_167140773.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Agelas_sventres_-_iNaturalist_167140773.jpg/250px-Agelas_sventres_-_iNaturalist_167140773.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:Argyria pontiella - iNaturalist 58991615.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Argyria_pontiella_-_iNaturalist_58991615.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Argyria_pontiella_-_iNaturalist_58991615.jpg/250px-Argyria_pontiella_-_iNaturalist_58991615.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:Asystasia intrusa - iNaturalist 550275177.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Asystasia_intrusa_-_iNaturalist_550275177.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Asystasia_intrusa_-_iNaturalist_550275177.jpg/250px-Asystasia_intrusa_-_iNaturalist_550275177.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:Attalus lusitanicus - iNaturalist 484457403.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Attalus_lusitanicus_-_iNaturalist_484457403.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Attalus_lusitanicus_-_iNaturalist_484457403.jpg/250px-Attalus_lusitanicus_-_iNaturalist_484457403.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:Cannaphila vibex - iNaturalist 220266898.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Cannaphila_vibex_-_iNaturalist_220266898.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Cannaphila_vibex_-_iNaturalist_220266898.jpg/250px-Cannaphila_vibex_-_iNaturalist_220266898.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:Carlina hispanica - iNaturalist 149454983.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Carlina_hispanica_-_iNaturalist_149454983.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Carlina_hispanica_-_iNaturalist_149454983.jpg/250px-Carlina_hispanica_-_iNaturalist_149454983.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:Scopalina ruetzleri - iNaturalist 167545297.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Scopalina_ruetzleri_-_iNaturalist_167545297.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Scopalina_ruetzleri_-_iNaturalist_167545297.jpg/250px-Scopalina_ruetzleri_-_iNaturalist_167545297.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:Acharia affinis - iNaturalist 266430452.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Acharia_affinis_-_iNaturalist_266430452.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Acharia_affinis_-_iNaturalist_266430452.jpg/250px-Acharia_affinis_-_iNaturalist_266430452.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:Argidia wedelina - iNaturalist 240914983.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Argidia_wedelina_-_iNaturalist_240914983.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Argidia_wedelina_-_iNaturalist_240914983.jpg/250px-Argidia_wedelina_-_iNaturalist_240914983.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:Cardiacephala - iNaturalist 241322636.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Cardiacephala_-_iNaturalist_241322636.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Cardiacephala_-_iNaturalist_241322636.jpg/250px-Cardiacephala_-_iNaturalist_241322636.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:Cardioptera squalodon - iNaturalist 240945258.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Cardioptera_squalodon_-_iNaturalist_240945258.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Cardioptera_squalodon_-_iNaturalist_240945258.jpg/250px-Cardioptera_squalodon_-_iNaturalist_240945258.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:Crocodylus niloticus cowiei - iNaturalist 385925817.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Crocodylus_niloticus_cowiei_-_iNaturalist_385925817.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Crocodylus_niloticus_cowiei_-_iNaturalist_385925817.jpg/250px-Crocodylus_niloticus_cowiei_-_iNaturalist_385925817.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:Cylista troglodytes - iNaturalist 521462559.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Cylista_troglodytes_-_iNaturalist_521462559.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Cylista_troglodytes_-_iNaturalist_521462559.jpg/250px-Cylista_troglodytes_-_iNaturalist_521462559.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:Iphimeites - iNaturalist 265608746.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Iphimeites_-_iNaturalist_265608746.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Iphimeites_-_iNaturalist_265608746.jpg/250px-Iphimeites_-_iNaturalist_265608746.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:Ipomoea ophiodes - iNaturalist 222902723.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Ipomoea_ophiodes_-_iNaturalist_222902723.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Ipomoea_ophiodes_-_iNaturalist_222902723.jpg/250px-Ipomoea_ophiodes_-_iNaturalist_222902723.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:Ircinia oros - iNaturalist 310007665.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Ircinia_oros_-_iNaturalist_310007665.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Ircinia_oros_-_iNaturalist_310007665.jpg/250px-Ircinia_oros_-_iNaturalist_310007665.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:Krameria ixine - iNaturalist 167798027.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Krameria_ixine_-_iNaturalist_167798027.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Krameria_ixine_-_iNaturalist_167798027.jpg/250px-Krameria_ixine_-_iNaturalist_167798027.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:Langsdorfia franckii - iNaturalist 220580928.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Langsdorfia_franckii_-_iNaturalist_220580928.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Langsdorfia_franckii_-_iNaturalist_220580928.jpg/250px-Langsdorfia_franckii_-_iNaturalist_220580928.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:Lantana velutina - iNaturalist 220045068.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Lantana_velutina_-_iNaturalist_220045068.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Lantana_velutina_-_iNaturalist_220045068.jpg/250px-Lantana_velutina_-_iNaturalist_220045068.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:Leptophyton benayahui - iNaturalist 387909263.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Leptophyton_benayahui_-_iNaturalist_387909263.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Leptophyton_benayahui_-_iNaturalist_387909263.jpg/250px-Leptophyton_benayahui_-_iNaturalist_387909263.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:Leuciris - iNaturalist 240914248.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Leuciris_-_iNaturalist_240914248.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Leuciris_-_iNaturalist_240914248.jpg/250px-Leuciris_-_iNaturalist_240914248.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:Leucochroma - iNaturalist 240913030.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Leucochroma_-_iNaturalist_240913030.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Leucochroma_-_iNaturalist_240913030.jpg/250px-Leucochroma_-_iNaturalist_240913030.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:Maxillaria fletcheriana - iNaturalist 220046050.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Maxillaria_fletcheriana_-_iNaturalist_220046050.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Maxillaria_fletcheriana_-_iNaturalist_220046050.jpg/250px-Maxillaria_fletcheriana_-_iNaturalist_220046050.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:Melastomatoideae - iNaturalist 266363896.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Melastomatoideae_-_iNaturalist_266363896.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Melastomatoideae_-_iNaturalist_266363896.jpg/250px-Melastomatoideae_-_iNaturalist_266363896.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:Microgramma dictyophylla - iNaturalist 266362552.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Microgramma_dictyophylla_-_iNaturalist_266362552.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Microgramma_dictyophylla_-_iNaturalist_266362552.jpg/250px-Microgramma_dictyophylla_-_iNaturalist_266362552.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:Microsca hedilalis - iNaturalist 240911160.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Microsca_hedilalis_-_iNaturalist_240911160.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Microsca_hedilalis_-_iNaturalist_240911160.jpg/250px-Microsca_hedilalis_-_iNaturalist_240911160.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:Nasutitermes nigriceps - iNaturalist 167048588.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Nasutitermes_nigriceps_-_iNaturalist_167048588.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Nasutitermes_nigriceps_-_iNaturalist_167048588.jpg/250px-Nasutitermes_nigriceps_-_iNaturalist_167048588.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:Rabelera holostea (L.) M.T.Sharples & E.A.Tripp 6159318025.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Rabelera_holostea_(L.)_M.T.Sharples_%26_E.A.Tripp_6159318025.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Rabelera_holostea_%28L.%29_M.T.Sharples_%26_E.A.Tripp_6159318025.jpg/250px-Rabelera_holostea_%28L.%29_M.T.Sharples_%26_E.A.Tripp_6159318025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:Bubulcus ibis (Linnaeus, 1758) 5938046541 (3).jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Bubulcus_ibis_(Linnaeus,_1758)_5938046541_(3).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Bubulcus_ibis_%28Linnaeus%2C_1758%29_5938046541_%283%29.jpg/250px-Bubulcus_ibis_%28Linnaeus%2C_1758%29_5938046541_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:Diplodus hottentotus (Smith, 1844) 4874987841.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Diplodus_hottentotus_(Smith,_1844)_4874987841.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Diplodus_hottentotus_%28Smith%2C_1844%29_4874987841.jpg/250px-Diplodus_hottentotus_%28Smith%2C_1844%29_4874987841.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC0",
+        "open": true,
+        "missing": false
+      }
+    ],
+    "citations": {
+      "pages": [
+        {
+          "wiki": "de",
+          "title": "FAIR-Prinzipien",
+          "url": "https://de.wikipedia.org/wiki/FAIR-Prinzipien"
+        },
+        {
+          "wiki": "de",
+          "title": "Text+",
+          "url": "https://de.wikipedia.org/wiki/Text%2B"
+        },
+        {
+          "wiki": "de",
+          "title": "Deutsches Humangenom-Phänomarchiv",
+          "url": "https://de.wikipedia.org/wiki/Deutsches_Humangenom-Ph%C3%A4nomarchiv"
+        },
+        {
+          "wiki": "en",
+          "title": "WikiPathways",
+          "url": "https://en.wikipedia.org/wiki/WikiPathways"
+        },
+        {
+          "wiki": "en",
+          "title": "FAIR data",
+          "url": "https://en.wikipedia.org/wiki/FAIR_data"
+        },
+        {
+          "wiki": "en",
+          "title": "OBO Foundry",
+          "url": "https://en.wikipedia.org/wiki/OBO_Foundry"
+        },
+        {
+          "wiki": "en",
+          "title": "OpenPHACTS",
+          "url": "https://en.wikipedia.org/wiki/OpenPHACTS"
+        },
+        {
+          "wiki": "en",
+          "title": "Biocuration",
+          "url": "https://en.wikipedia.org/wiki/Biocuration"
+        },
+        {
+          "wiki": "en",
+          "title": "Artificial Intelligence for Environment & Sustainability",
+          "url": "https://en.wikipedia.org/wiki/Artificial_Intelligence_for_Environment_%26_Sustainability"
+        },
+        {
+          "wiki": "en",
+          "title": "Barend Mons",
+          "url": "https://en.wikipedia.org/wiki/Barend_Mons"
+        },
+        {
+          "wiki": "en",
+          "title": "Wikidata",
+          "url": "https://en.wikipedia.org/wiki/Wikidata"
+        },
+        {
+          "wiki": "en",
+          "title": "Susanna-Assunta Sansone",
+          "url": "https://en.wikipedia.org/wiki/Susanna-Assunta_Sansone"
+        },
+        {
+          "wiki": "en",
+          "title": "BioCompute Object",
+          "url": "https://en.wikipedia.org/wiki/BioCompute_Object"
+        },
+        {
+          "wiki": "en",
+          "title": "International Neuroinformatics Coordinating Facility",
+          "url": "https://en.wikipedia.org/wiki/International_Neuroinformatics_Coordinating_Facility"
+        },
+        {
+          "wiki": "en",
+          "title": "Health information on Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Health_information_on_Wikipedia"
+        },
+        {
+          "wiki": "en",
+          "title": "Semantic heterogeneity",
+          "url": "https://en.wikipedia.org/wiki/Semantic_heterogeneity"
+        },
+        {
+          "wiki": "en",
+          "title": "Carole Goble",
+          "url": "https://en.wikipedia.org/wiki/Carole_Goble"
+        },
+        {
+          "wiki": "en",
+          "title": "German Human Genome-Phenome Archive",
+          "url": "https://en.wikipedia.org/wiki/German_Human_Genome-Phenome_Archive"
+        },
+        {
+          "wiki": "en",
+          "title": "IMRAD",
+          "url": "https://en.wikipedia.org/wiki/IMRAD"
+        },
+        {
+          "wiki": "en",
+          "title": "Metadata",
+          "url": "https://en.wikipedia.org/wiki/Metadata"
+        },
+        {
+          "wiki": "en",
+          "title": "Funding of science",
+          "url": "https://en.wikipedia.org/wiki/Funding_of_science"
+        },
+        {
+          "wiki": "en",
+          "title": "Open access",
+          "url": "https://en.wikipedia.org/wiki/Open_access"
+        },
+        {
+          "wiki": "en",
+          "title": "Open scientific data",
+          "url": "https://en.wikipedia.org/wiki/Open_scientific_data"
+        },
+        {
+          "wiki": "en",
+          "title": "Software for COVID-19 pandemic mitigation",
+          "url": "https://en.wikipedia.org/wiki/Software_for_COVID-19_pandemic_mitigation"
+        },
+        {
+          "wiki": "en",
+          "title": "Metascience",
+          "url": "https://en.wikipedia.org/wiki/Metascience"
+        },
+        {
+          "wiki": "en",
+          "title": "Siobhan Leachman",
+          "url": "https://en.wikipedia.org/wiki/Siobhan_Leachman"
+        },
+        {
+          "wiki": "en",
+          "title": "LinkML",
+          "url": "https://en.wikipedia.org/wiki/LinkML"
+        },
+        {
+          "wiki": "en",
+          "title": "Altmetrics",
+          "url": "https://en.wikipedia.org/wiki/Altmetrics"
+        },
+        {
+          "wiki": "fr",
+          "title": "Gene Wiki",
+          "url": "https://fr.wikipedia.org/wiki/Gene_Wiki"
+        },
+        {
+          "wiki": "fr",
+          "title": "Modélisation des réseaux biologiques",
+          "url": "https://fr.wikipedia.org/wiki/Mod%C3%A9lisation_des_r%C3%A9seaux_biologiques"
+        },
+        {
+          "wiki": "fr",
+          "title": "Données de recherche ouvertes",
+          "url": "https://fr.wikipedia.org/wiki/Donn%C3%A9es_de_recherche_ouvertes"
+        },
+        {
+          "wiki": "pt",
+          "title": "WikiPathways",
+          "url": "https://pt.wikipedia.org/wiki/WikiPathways"
+        },
+        {
+          "wiki": "pt",
+          "title": "Dados FAIR",
+          "url": "https://pt.wikipedia.org/wiki/Dados_FAIR"
+        },
+        {
+          "wiki": "pt",
+          "title": "Dados",
+          "url": "https://pt.wikipedia.org/wiki/Dados"
+        },
+        {
+          "wiki": "pt",
+          "title": "Conjunto de dados",
+          "url": "https://pt.wikipedia.org/wiki/Conjunto_de_dados"
+        },
+        {
+          "wiki": "pt",
+          "title": "Metadados",
+          "url": "https://pt.wikipedia.org/wiki/Metadados"
+        },
+        {
+          "wiki": "pt",
+          "title": "Gerenciamento de dados",
+          "url": "https://pt.wikipedia.org/wiki/Gerenciamento_de_dados"
+        },
+        {
+          "wiki": "pt",
+          "title": "Wikidata",
+          "url": "https://pt.wikipedia.org/wiki/Wikidata"
+        }
+      ],
+      "works_searched": 117,
+      "wikipedias": [
+        "da",
+        "de",
+        "en",
+        "fr",
+        "pt"
+      ]
+    },
+    "commons_open": 53,
+    "gbif": {
+      "occurrences": 188,
+      "identifications": 174
+    }
+  },
+  "social": {
+    "accounts": [
+      {
+        "handle": "Andrawaag@genomic.social",
+        "url": "https://genomic.social/@Andrawaag",
+        "platform": "fediverse",
+        "followers": 199,
+        "posts": 0,
+        "replies": 0,
+        "boosts_made": 0,
+        "favourites_received": 0,
+        "boosts_received": 0,
+        "top_post": null,
+        "sources": [
+          "Wikidata"
+        ]
+      }
+    ],
+    "posts_total": 0,
+    "videos_total": 0
+  },
+  "blogs": {
+    "blogs": [],
+    "posts_total": 0,
+    "citations": 0,
+    "self_citations": 0
+  }
+}
