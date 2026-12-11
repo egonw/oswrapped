@@ -15,3 +15,5 @@
 0000-0002-1655-5479 https://bsky.app/profile/mariame.bsky.social
 0000-0003-1809-1062 https://cloudisland.nz/@stuartyeates
 0000-0002-3535-9406 https://bsky.app/profile/me-datapoint.bsky.social
+0000-0003-1419-2405 https://hachyderm.io/@mfenner
+0000-0003-1419-2405 https://bsky.app/profile/mfenner.bsky.social
