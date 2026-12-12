@@ -7,6 +7,10 @@
 #                    comments with the address of the wrap and closes the issue
 #   already listed:  comments with the address and closes the issue
 #   invalid:         comments why, and removes the label "approved"
+# preview.yml starts this workflow itself (workflow_dispatch, with the issue
+# number) when it approves a request automatically: a label put on by a
+# workflow does not start other workflows. The issue must then have both
+# labels "wrap request" and "approved".
 # The issue text is passed in environment variables only, never in the
 # script text of a step, so it cannot run as a command.
 name: Handle an approved wrap request
@@ -14,6 +18,11 @@ name: Handle an approved wrap request
 on:
   issues:
     types: [labeled]
+  workflow_dispatch:
+    inputs:
+      issue:
+        description: "The number of an approved wrap request issue"
+        required: true
 
 permissions:
   contents: write
@@ -26,22 +35,37 @@ concurrency:
 
 jobs:
   request:
-    if: github.event.label.name == 'approved' && contains(github.event.issue.labels.*.name, 'wrap request')
+    if: >-
+      github.event_name == 'workflow_dispatch' ||
+      (github.event.label.name == 'approved' && contains(github.event.issue.labels.*.name, 'wrap request'))
     runs-on: ubuntu-latest
     env:
       GH_TOKEN: ${{ github.token }}
       GH_REPO: ${{ github.repository }}
-      ISSUE: ${{ github.event.issue.number }}
+      ISSUE: ${{ github.event.issue.number || inputs.issue }}
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
+      - name: Read the issue (when started by preview.yml)
+        if: github.event_name == 'workflow_dispatch'
+        run: |
+          [[ "$ISSUE" =~ ^[0-9]+$ ]] || { echo "Not an issue number: $ISSUE"; exit 1; }
+          gh issue view "$ISSUE" --json labels \
+            --jq '[.labels[].name] | (index("wrap request") != null and index("approved") != null)' \
+            | grep -qx true || { echo "Issue $ISSUE is not an approved wrap request."; exit 1; }
+          gh issue view "$ISSUE" --json body --jq .body > "$RUNNER_TEMP/issue.md"
       - id: check
         name: Check the request and add the ORCID
         env:
           ISSUE_BODY: ${{ github.event.issue.body }}
-        run: python3 scripts/request.py
+        run: |
+          if [ -f "$RUNNER_TEMP/issue.md" ]; then
+            python3 scripts/request.py "$RUNNER_TEMP/issue.md"
+          else
+            python3 scripts/request.py
+          fi
       - name: Commit and make the wrap
         if: steps.check.outputs.result == 'added'
         env:

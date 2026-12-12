@@ -236,6 +236,22 @@ asked twice. As always, `scripts/wrap.py` uses cached answers only when they
 are less than a day old, and failed requests are never cached, so a source
 that failed in the preview is asked again.
 
+The preview then checks whether the request looks serious, with
+`scripts/triage.py` (the limits are in `triage.toml`): the ORCID record is not
+empty and was registered at least 30 days ago, OpenAlex knows the ORCID with at
+least 3 works (over all years), the names in ORCID and OpenAlex share a word,
+no source failed for the preview, and the GitHub account did not ask for
+other ORCIDs. A check that cannot be done (a service that does not answer)
+counts as failed. The checks are listed in the preview comment, and the issue
+gets the label `looks ok` or `needs review`. When the repository variable
+`AUTO_APPROVE` is `true` (Settings > Secrets and variables > Actions >
+Variables), a request that passes every check is approved straight away: it
+gets the labels `approved` and `auto-approved`, and the preview starts
+`request.yml` for it. Without that variable, nothing is approved
+automatically, and the labels show what would have been. A request with
+`needs review` waits for a maintainer. To try the checks locally:
+`python3 scripts/triage.py --orcid 0000-0001-7542-0286 --login egonw`.
+
 To accept a request, put the label `approved` on the issue. The workflow
 `.github/workflows/request.yml` then runs `scripts/request.py`, which checks
 the ORCID (its form and check digit) and the consent box:
@@ -253,7 +269,8 @@ the ORCID (its form and check digit) and the consent box:
   can be put on again after the issue is edited.
 
 The labels `wrap request` and `approved` must exist in the repository (Issues >
-Labels). To try the script locally on an issue text saved in a file:
+Labels); the preview makes `looks ok`, `needs review` and `auto-approved`
+itself. To try the script locally on an issue text saved in a file:
 `python3 scripts/request.py issue.md` (this changes `ORCID.txt`).
 
 GitHub Action

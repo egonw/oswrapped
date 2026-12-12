@@ -1,0 +1,10 @@
+# Limits of the automatic check of wrap requests (scripts/triage.py, run by
+# .github/workflows/preview.yml). A request that meets all of them is approved
+# without a maintainer, when the repository variable AUTO_APPROVE is "true";
+# otherwise the request only gets the label "looks ok" or "needs review".
+
+# Works of the ORCID in OpenAlex, over all years.
+min_works = 3
+
+# Days since the ORCID iD was registered.
+min_orcid_age_days = 30

@@ -14,6 +14,12 @@
 #                    until a maintainer approves the request (request.yml).
 #   already listed:  comments with the address of the wrap
 #   invalid:         comments why
+# For a valid new request, scripts/triage.py then checks whether it looks
+# serious (limits in triage.toml); its checks are listed in the comment. When
+# they all pass and the repository variable AUTO_APPROVE is "true", the issue
+# gets the labels "approved" and "auto-approved" and request.yml is started
+# for it. Otherwise (a dry run) it only gets the label "looks ok", or
+# "needs review" when a check failed, and a maintainer decides.
 # The issue text is passed in environment variables only, never in the
 # script text of a step, so it cannot run as a command.
 name: Preview a wrap request
@@ -25,6 +31,7 @@ on:
 permissions:
   contents: write   # the branch "previews"
   issues: write
+  actions: write    # start request.yml for a request approved automatically
 
 concurrency:
   group: preview-${{ github.event.issue.number }}
@@ -81,6 +88,18 @@ jobs:
           YEAR: ${{ steps.check.outputs.year }}
         # Sources that fail are reported in the comment; the card is made anyway.
         run: WRAP_REPORT="$RUNNER_TEMP/failures.tsv" make wrap ORCID="$ORCID" YEAR="$YEAR" || true
+      - id: triage
+        name: Check whether the request can be approved automatically
+        if: steps.check.outputs.result == 'added'
+        # When the check itself fails, there is no decision: a maintainer decides.
+        continue-on-error: true
+        env:
+          ORCID: ${{ steps.check.outputs.orcid }}
+          YEAR: ${{ steps.check.outputs.year }}
+          LOGIN: ${{ github.event.issue.user.login }}
+        run: >-
+          python3 scripts/triage.py --orcid "$ORCID" --login "$LOGIN" --issue "$ISSUE"
+          --wrap "data/wraps/$YEAR/$ORCID.json" --report "$RUNNER_TEMP/triage.md"
       - name: Keep the web answers for when the request is approved
         if: steps.check.outputs.result == 'added'
         uses: actions/cache/save@v6
@@ -124,6 +143,8 @@ jobs:
           YEAR: ${{ steps.check.outputs.year }}
           URL: ${{ steps.check.outputs.url }}
           SHA: ${{ steps.card.outputs.sha }}
+          DECISION: ${{ steps.triage.outputs.decision }}
+          AUTO_APPROVE: ${{ vars.AUTO_APPROVE }}
         run: |
           body="$RUNNER_TEMP/preview.md"
           {
@@ -137,6 +158,37 @@ jobs:
             echo
             python3 scripts/report.py "$RUNNER_TEMP/failures.tsv" "$ORCID"
             echo
-            echo "Your page is not published yet. Once a maintainer approves this request, your wrap is made and published at $URL, with the figures collected for this preview if it is approved within a day, and newly collected ones if later."
+            if [ "$DECISION" = approve ] && [ "$AUTO_APPROVE" = true ]; then
+              echo "This request passed the automatic checks below, so it is approved: your wrap is made now, and published at $URL in a few minutes."
+            else
+              echo "Your page is not published yet. Once a maintainer approves this request, your wrap is made and published at $URL, with the figures collected for this preview if it is approved within a day, and newly collected ones if later."
+            fi
+            if [ -s "$RUNNER_TEMP/triage.md" ]; then
+              echo
+              echo "<details><summary>Automatic checks</summary>"
+              echo
+              cat "$RUNNER_TEMP/triage.md"
+              echo
+              echo "</details>"
+            fi
           } > "$body"
           gh issue comment "$ISSUE" --body-file "$body"
+      - name: Label the request, and approve it when the checks passed
+        if: steps.check.outputs.result == 'added'
+        env:
+          DECISION: ${{ steps.triage.outputs.decision }}
+          AUTO_APPROVE: ${{ vars.AUTO_APPROVE }}
+        run: |
+          gh label create "looks ok" --color 0e8a16 --description "Passed the automatic checks (dry run)" 2>/dev/null || true
+          gh label create "needs review" --color fbca04 --description "Failed an automatic check: a maintainer decides" 2>/dev/null || true
+          gh label create "auto-approved" --color c2e0c6 --description "Approved by the automatic checks" 2>/dev/null || true
+          if [ "$DECISION" = approve ] && [ "$AUTO_APPROVE" = true ]; then
+            gh issue edit "$ISSUE" --remove-label "needs review" --remove-label "looks ok" \
+              --add-label approved --add-label auto-approved
+            # A label put on with this token does not start request.yml, so start it here.
+            gh workflow run request.yml --ref "$GITHUB_REF_NAME" -f issue="$ISSUE"
+          elif [ "$DECISION" = approve ]; then
+            gh issue edit "$ISSUE" --remove-label "needs review" --add-label "looks ok"
+          else
+            gh issue edit "$ISSUE" --remove-label "looks ok" --add-label "needs review"
+          fi
