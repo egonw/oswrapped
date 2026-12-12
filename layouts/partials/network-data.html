@@ -1,0 +1,67 @@
+{{- /* The data of the network page (layouts/_default/network.html, static/js/network.js):
+       for every wrap of the site's year, the numbers of what the person did in the open
+       (not citations: those say what others did). Returns a dict with
+         features  the numbers, in order: key, label and panel (with its colour, c1 to c8)
+         panels    the panels: key, title, colour, in the order of the wrap pages
+         nodes     per wrap: name, orcid, url and v (the numbers, in the order of features)
+       A number that a source could not give counts as 0. */ -}}
+{{- $year := site.Params.year -}}
+{{- $openRE := `(?i)^(cc0|cc-zero|cc-by(-sa)?(-[0-9.]+)?(-[a-z]+)?$|odc-(by|odbl|pddl)|pddl|other-open$)` -}}
+{{- $panels := slice
+  (dict "key" "articles" "title" "Open access publishing" "colour" "c1")
+  (dict "key" "data" "title" "Open data" "colour" "c4")
+  (dict "key" "software" "title" "Open software" "colour" "c8")
+  (dict "key" "outreach" "title" "Presentations, posters and nanopublications" "colour" "c5")
+  (dict "key" "methods" "title" "Open methods" "colour" "c6")
+  (dict "key" "education" "title" "Open education" "colour" "c2")
+  (dict "key" "knowledge" "title" "Open knowledge" "colour" "c7")
+  (dict "key" "social" "title" "Open social media" "colour" "c3") -}}
+{{- $features := slice
+  (dict "key" "cc_by" "label" "CC-BY journal articles" "panel" "articles")
+  (dict "key" "preprints" "label" "preprints" "panel" "articles")
+  (dict "key" "reviews" "label" "open reviews written" "panel" "articles")
+  (dict "key" "datasets" "label" "openly licensed datasets" "panel" "data")
+  (dict "key" "releases" "label" "software releases" "panel" "software")
+  (dict "key" "cff" "label" "repositories with a CITATION.cff" "panel" "software")
+  (dict "key" "nanopubs" "label" "nanopublications" "panel" "outreach")
+  (dict "key" "talks" "label" "slide decks and posters" "panel" "outreach")
+  (dict "key" "methods" "label" "open methods" "panel" "methods")
+  (dict "key" "education" "label" "openly licensed learning resources" "panel" "education")
+  (dict "key" "wikidata" "label" "Wikidata edits" "panel" "knowledge")
+  (dict "key" "wikipedia" "label" "Wikipedia edits" "panel" "knowledge")
+  (dict "key" "commons" "label" "open files on Commons" "panel" "knowledge")
+  (dict "key" "posts" "label" "posts on open social media" "panel" "social") -}}
+
+{{- $nodes := slice -}}
+{{- range where site.RegularPages "Section" "wraps" -}}
+  {{- $page := . -}}
+  {{- if eq (printf "%v" .Params.year) (printf "%v" $year) -}}
+  {{- with index hugo.Data.wraps (printf "%v" $year) .Params.orcid -}}
+    {{- $w := . -}}
+    {{- $cc := 0 }}{{ $pre := 0 }}{{ $rev := 0 -}}
+    {{- with $w.articles }}{{ $cc = int (or .cc_by_journal_articles 0) }}{{ $pre = int (or .preprints 0) }}{{ end -}}
+    {{- with $w.reviews }}{{ with .written }}{{ $rev = len . }}{{ end }}{{ end -}}
+    {{- $ds := 0 }}{{ $rel := 0 -}}
+    {{- with $w.data -}}
+      {{- range .list }}{{ if and (eq .type "Dataset") .license (findRE $openRE .license) }}{{ $ds = add $ds 1 }}{{ end }}{{ end -}}
+      {{- $rel = int (or .software_releases .software 0) -}}
+    {{- end -}}
+    {{- $cff := 0 }}{{ with $w.repositories }}{{ $cff = int (or .with_citation_cff 0) }}{{ end -}}
+    {{- $np := 0 }}{{ $talks := 0 -}}
+    {{- with $w.outreach -}}
+      {{- with .nanopubs }}{{ $np = int (or .total 0) }}{{ end -}}
+      {{- $talks = add (int (or .presentations 0)) (int (or .posters 0)) -}}
+    {{- end -}}
+    {{- $m := 0 -}}
+    {{- with $w.methods }}{{ $mm := . }}{{ range slice "registrations" "protocols" "workflows" "plans" }}{{ $m = add $m (len (or (index $mm .) slice)) }}{{ end }}{{ end -}}
+    {{- $edu := 0 }}{{ with $w.education }}{{ $edu = int (or .open 0) }}{{ end -}}
+    {{- $wd := 0 }}{{ $wp := 0 }}{{ $com := 0 -}}
+    {{- with $w.knowledge }}{{ $wd = int (or .wikidata_edits 0) }}{{ $wp = int (or .wikipedia_edits 0) }}{{ $com = int (or .commons_open 0) }}{{ end -}}
+    {{- $posts := 0 -}}
+    {{- with $w.social }}{{ range .accounts }}{{ if not .bridged }}{{ $posts = add $posts (int (or .posts 0)) }}{{ end }}{{ end }}{{ end -}}
+    {{- $nodes = $nodes | append (dict "name" $w.name "orcid" $w.orcid "url" $page.RelPermalink
+         "v" (slice $cc $pre $rev $ds $rel $cff $np $talks $m $edu $wd $wp $com $posts)) -}}
+  {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- return dict "year" $year "panels" $panels "features" $features "nodes" (sort $nodes "name") -}}

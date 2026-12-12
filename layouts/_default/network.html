@@ -1,0 +1,27 @@
+{{- /* The network of the wraps (content/network.md): every wrap a dot, linked to
+       the wraps with the most similar numbers. Drawn in the browser by
+       static/js/network.js with d3 (static/js/d3.min.js), from the numbers that
+       layouts/partials/network-data.html writes into the page. */ -}}
+{{ define "main" }}
+{{ $data := partial "network-data.html" . }}
+<section class="hero">
+  <p class="kicker">Open Science Wrapped {{ $data.year }}</p>
+  <h1>{{ .Title }}</h1>
+  {{ with .Description }}<p class="lede">{{ . }}</p>{{ end }}
+</section>
+<section class="block network">
+  <ul class="legend" id="network-legend">
+    {{ range $data.panels }}<li data-panel="{{ .key }}"><span class="dot" style="background: var(--{{ .colour }})"></span>{{ .title }} <span class="count"></span></li>{{ end }}
+  </ul>
+  <div class="network-graph" id="network">
+    <noscript><p>The network is drawn with JavaScript. The wraps are listed on <a href="{{ "wraps/" | relURL }}">the page with all wraps</a>.</p></noscript>
+  </div>
+  <p class="muted"><span id="network-stats"></span> Drag a dot and the network follows it; click a dot to open the wrap. Hover over a dot to see whose wrap it is and its links.</p>
+</section>
+<section class="block page">
+  {{ .Content }}
+</section>
+<script type="application/json" id="network-data">{{ $data | jsonify | safeJS }}</script>
+<script src="{{ "js/d3.min.js" | relURL }}" defer></script>
+<script src="{{ "js/network.js" | relURL }}" defer></script>
+{{ end }}

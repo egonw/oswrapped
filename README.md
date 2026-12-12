@@ -100,6 +100,17 @@ that, the person must allow the site under Preferences > Public profile >
 Verification > Author attribution on their Mastodon server (for this site:
 `egonw.github.io`).
 
+The page `/network/` (`content/network.md`, `layouts/_default/network.html`)
+shows the wraps of the year as a network: each wrap is linked to its most
+similar wraps, by the numbers of what the person did in the open, with as
+many links as give a median of about three per wrap; each dot has the colour
+of the panel in which the person stands out most. Hugo writes the numbers
+into the page (`layouts/partials/network-data.html`), and
+`static/js/network.js` computes the links and draws them in the browser, so
+the network follows the wraps without a script to run. It uses d3 5.16
+(`static/js/d3.min.js`, BSD-3-Clause, see `static/js/d3.LICENSE`), copied from
+the Debian package `node-d3` (`/usr/share/nodejs/d3/dist/d3.min.js`).
+
 The scene behind every page is written by `scripts/scene.py` (`make scene`)
 into `layouts/partials/scene.html`. Two buttons in the header switch it
 between day and night, and between winter and summer; the choices are
