@@ -151,6 +151,16 @@ Sources
 The site's About page (`content/about.md`) lists the same sources for visitors,
 with the API asked for each. Keep the two in step when a source is added.
 
+Each source on the About page has its own script in
+[`scripts/sources/`](scripts/sources/), named in the table's Script column:
+it asks one web service, says in its first lines what it is used for, and can
+be run on its own to see what it gives (`python3 scripts/sources/gbif.py
+0000-0001-7542-0286 2026`). `scripts/sections.py` makes the panels of a wrap
+from what the sources give (it counts, and merges records that several sources
+know), and `scripts/wrap.py` puts the panels together and writes the wrap. A
+new source gets a script of its own, a row on the About page and, when it can
+be collected on its own, a code below.
+
 The codes of the sources, for `ONLY=` and `--only`, in the order `make wrap`
 collects them, with the parts of the wrap each replaces. Some parts combine
 sources, so a code may ask more than its own source; those are named too.
