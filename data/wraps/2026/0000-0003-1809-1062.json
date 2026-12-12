@@ -237,19 +237,20 @@
         "handle": "stuartyeates@cloudisland.nz",
         "url": "https://cloudisland.nz/@stuartyeates",
         "platform": "fediverse",
-        "followers": 508,
-        "posts": 18,
-        "replies": 14,
-        "boosts_made": 35,
-        "favourites_received": 27,
-        "boosts_received": 3,
+        "followers": 509,
+        "posts": 39,
+        "replies": 32,
+        "boosts_made": 44,
+        "favourites_received": 47,
+        "boosts_received": 6,
         "top_post": {
-          "url": "https://cloudisland.nz/@stuartyeates/117743479925269017",
+          "url": "https://cloudisland.nz/@stuartyeates/117761322491433923",
           "score": 5,
-          "favourites": 4,
-          "boosts": 1,
-          "date": "2026-12-07",
-          "text": "@ rupert      @ catsalad    cut the fuse between where it&#39;s burning and the bit that goes boom..."
+          "favourites": 3,
+          "boosts": 2,
+          "date": "2026-12-10",
+          "text": null,
+          "not_quoted": "noindex"
         },
         "sources": [
           "Wikidata",
@@ -273,7 +274,7 @@
         ]
       }
     ],
-    "posts_total": 18,
+    "posts_total": 39,
     "videos_total": 0
   },
   "blogs": {

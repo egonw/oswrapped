@@ -449,8 +449,13 @@
       {{ with .replies }}<p>{{ . }} of the posts were replies.</p>{{ end }}
       {{ with .boosts_received }}<p>Posts were boosted {{ . }} times.</p>{{ end }}
       {{ with .top_post }}{{ if .url }}
+      {{ if .text }}
       <blockquote class="toot"><p>{{ .text }}</p>
         <footer><a href="{{ .url }}">Top post of {{ $year }}</a>, {{ .date }} · {{ .favourites }} favourites · {{ .boosts }} boosts</footer></blockquote>
+      {{ else if .not_quoted }}
+      <p><a href="{{ .url }}">Top post of {{ $year }}</a>, {{ .date }} · {{ .favourites }} favourites · {{ .boosts }} boosts.
+        <span class="muted">Not quoted here, because the account asks {{ if eq .not_quoted "noindex" }}to be hidden from search engines{{ else }}not to be shown to people who are not logged in{{ end }}.</span></p>
+      {{ end }}
       {{ end }}{{ end }}
     </div>
   {{ end }}
@@ -459,6 +464,7 @@
   <p class="muted">Accounts are found through the Mastodon address, Fediverse address, PeerTube channel and Bluesky handle in Wikidata, and through the profile links in the ORCID record;
     a few were added by hand. Accounts bridged with Bridgy Fed are left out, because they only mirror another account. Followers are the number on the day the page was made.
     Number of posts can be lower when accounts have posts get deleted after a certain period.
+    Only public posts are quoted, and none from accounts that ask to be hidden from search engines or from people who are not logged in.
     Blog posts are those with this ORCID among the authors on <a href="https://rogue-scholar.org/">Rogue Scholar</a>. Their citations are those made in {{ $year }} to posts of any
     year: dated in {{ $year }} by OpenCitations, or counted for {{ $year }} by OpenAlex when that has more.</p>
 

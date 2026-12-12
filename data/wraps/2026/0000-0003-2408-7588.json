@@ -399,18 +399,19 @@
         "url": "https://mastodon.m1234.de/@rupdecat",
         "platform": "fediverse",
         "followers": 94,
-        "posts": 207,
-        "replies": 100,
-        "boosts_made": 1029,
-        "favourites_received": 276,
+        "posts": 210,
+        "replies": 101,
+        "boosts_made": 1049,
+        "favourites_received": 279,
         "boosts_received": 39,
         "top_post": {
-          "url": "https://mastodon.m1234.de/@rupdecat/117093534798508551",
-          "score": 23,
-          "favourites": 20,
-          "boosts": 3,
-          "date": "2026-08-14",
-          "text": "@ wonka      @ jensclasen      Ich möchte am liebsten durch die Lande fahren und unter jedes &quot;Nie wieder Grün!&quot; auf dem Acker ein &quot;Immer noch?&quot; hängen. Genauso groß.  Nur habe ich dafür weder Zeit noch Geld."
+          "url": "https://mastodon.m1234.de/@rupdecat/117568205671549311",
+          "score": 12,
+          "favourites": 5,
+          "boosts": 7,
+          "date": "2026-11-06",
+          "text": null,
+          "not_quoted": "noindex"
         },
         "sources": [
           "Wikidata"
@@ -420,12 +421,12 @@
         "handle": "rupdecat@fediscience.org",
         "url": "https://fediscience.org/@rupdecat",
         "platform": "fediverse",
-        "followers": 829,
-        "posts": 729,
-        "replies": 520,
-        "boosts_made": 1099,
-        "favourites_received": 1300,
-        "boosts_received": 335,
+        "followers": 838,
+        "posts": 757,
+        "replies": 540,
+        "boosts_made": 1136,
+        "favourites_received": 1351,
+        "boosts_received": 334,
         "top_post": {
           "url": "https://fediscience.org/@rupdecat/116403710623723374",
           "score": 50,
@@ -441,7 +442,7 @@
         ]
       }
     ],
-    "posts_total": 936,
+    "posts_total": 967,
     "videos_total": 0
   },
   "biohackrxiv": [

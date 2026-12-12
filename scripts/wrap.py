@@ -1482,7 +1482,11 @@ def iso_year(ts):
 
 
 def mastodon_stats(handle, year, max_pages=60):
-    """Posts in the year of a Mastodon-compatible account (Mastodon, Pixelfed, ...)."""
+    """Posts in the year of a Mastodon-compatible account (Mastodon, Pixelfed, ...).
+
+    All posts are counted, but only a public post can be the top post, and its
+    text is not quoted when the account asks to be hidden from search engines
+    ("noindex"): the wrap page can be found by them."""
     user, host = handle.rsplit("@", 1)
     base = f"https://{host}/api/v1"
     try:
@@ -1519,7 +1523,8 @@ def mastodon_stats(handle, year, max_pages=60):
             favs += s.get("favourites_count", 0)
             reblogged += s.get("reblogs_count", 0)
             score = s.get("favourites_count", 0) + s.get("reblogs_count", 0)
-            if best is None or score > best["score"]:
+            # Unlisted posts are kept out of public timelines by their author: never quoted.
+            if s.get("visibility", "public") == "public" and (best is None or score > best["score"]):
                 best = {"url": s.get("url"), "score": score,
                         "favourites": s.get("favourites_count", 0),
                         "boosts": s.get("reblogs_count", 0),
@@ -1528,6 +1533,8 @@ def mastodon_stats(handle, year, max_pages=60):
         if done:
             break
         params = {"limit": 40, "max_id": page[-1]["id"]}
+    if best and acct.get("noindex"):
+        best.update(text=None, not_quoted="noindex")
     return {"handle": handle, "url": acct.get("url"), "platform": "fediverse",
             "followers": acct.get("followers_count"), "posts": posts, "replies": replies,
             "boosts_made": boosts, "favourites_received": favs,
@@ -1555,6 +1562,9 @@ def peertube_stats(handle, year):
 
 
 def bluesky_stats(handle, year, max_pages=40):
+    """Posts in the year of a Bluesky account. The text of the top post is not
+    quoted when the account asks not to be shown to logged-out visitors (the
+    label "!no-unauthenticated")."""
     api = "https://public.api.bsky.app/xrpc"
     try:
         prof = get_json(f"{api}/app.bsky.actor.getProfile", {"actor": handle})
@@ -1598,6 +1608,8 @@ def bluesky_stats(handle, year, max_pages=40):
         if done or not page.get("cursor"):
             break
         params = dict(params, cursor=page["cursor"])
+    if best and any(l.get("val") == "!no-unauthenticated" for l in prof.get("labels") or []):
+        best.update(text=None, not_quoted="logged-out")
     return {"handle": handle, "platform": "Bluesky", "url": f"https://bsky.app/profile/{handle}",
             "followers": prof.get("followersCount"), "posts": posts,
             "favourites_received": likes, "boosts_made": reposts, "top_post": best,
