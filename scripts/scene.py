@@ -1,13 +1,16 @@
 #!/usr/bin/env python3
-"""Write layouts/partials/scene.html: the winter solstice scene behind every page.
+"""Write layouts/partials/scene.html: the solstice scene behind every page,
+in winter or summer ([data-season] on <html>), by day or night ([data-theme]).
 
-  day:   a low sun, with today's sunspots (data/sunspots.json, see sunspots.py)
-  night: stars, and at random either northern lights or the Milky Way,
-         both moving slowly
-  both:  snowy hills with fir trees
+  day:          a sun, with today's sunspots (data/sunspots.json, see
+                sunspots.py): low in winter, high in summer
+  night:        stars, and the Milky Way or (in winter only, at random)
+                northern lights, both moving slowly; fireflies in summer
+  both:         hills with fir trees: snowy in winter, green in summer, when
+                leafy trees stand between the firs
 
-Colours come from CSS variables (assets/css/main.css), so day and night use
-the same shapes. Random parts use fixed seeds, so the scene is the same on
+Colours come from CSS variables (assets/css/main.css), so the four looks use
+the same shapes; parts of one season only are shown and hidden by the CSS. Random parts use fixed seeds, so the scene is the same on
 every run of this script. Run it after changing it: python3 scripts/scene.py
 """
 
@@ -43,6 +46,26 @@ def tree(x, y, h):
             f'L{x-w*0.7:.1f} {y-h*0.05:.1f} L{x-w*0.12:.1f} {y-h*0.05:.1f} L{x-w*0.12:.1f} {y} '
             f'L{x+w*0.12:.1f} {y} L{x+w*0.12:.1f} {y-h*0.05:.1f} L{x+w*0.7:.1f} {y-h*0.05:.1f} '
             f'L{x+w*0.3:.1f} {y-h*0.45:.1f} L{x+w*0.55:.1f} {y-h*0.45:.1f} Z"/>')
+
+
+def leafy(x, y, h):
+    """A broad-leaved tree: a trunk and a round crown of three circles (summer only)."""
+    r = h * 0.3
+    return (f'<rect x="{x - h * 0.05:.1f}" y="{y - h * 0.45:.1f}" width="{h * 0.1:.1f}" height="{h * 0.45:.1f}"/>'
+            f'<circle cx="{x}" cy="{y - h * 0.68:.1f}" r="{r:.1f}"/>'
+            f'<circle cx="{x - r * 0.7:.1f}" cy="{y - h * 0.5:.1f}" r="{r * 0.8:.1f}"/>'
+            f'<circle cx="{x + r * 0.7:.1f}" cy="{y - h * 0.52:.1f}" r="{r * 0.8:.1f}"/>')
+
+
+def fireflies():
+    """Fireflies over the hills on a summer night, each blinking at its own time."""
+    rnd = random.Random(1906)
+    out = []
+    for _ in range(46):
+        x, y = rnd.uniform(0, 1600), rnd.uniform(610, 850)
+        out.append(f'<circle cx="{x:.0f}" cy="{y:.0f}" r="{rnd.uniform(1.6, 2.6):.1f}" '
+                   f'class="ff{rnd.randint(1, 4)}" style="animation-delay:-{rnd.uniform(0, 6):.1f}s"/>')
+    return "".join(out)
 
 
 def wave(rnd, x0, x1, y, amp, n):
@@ -160,7 +183,9 @@ def main():
     trees = "".join(tree(x, y, h) for x, y, h in [
         (1040, 734, 46), (1072, 730, 60), (1100, 736, 38), (1268, 708, 52), (1296, 712, 36),
         (182, 770, 44), (214, 766, 58), (240, 772, 34)])
-    html = f'''{{{{- /* The winter solstice scene behind every page. Written by scripts/scene.py:
+    leafies = "".join(leafy(x, y, h) for x, y, h in [
+        (1180, 730, 54), (1336, 714, 44), (296, 778, 48), (130, 776, 38), (980, 742, 40)])
+    html = f'''{{{{- /* The solstice scene behind every page. Written by scripts/scene.py:
      change that script and run it, rather than editing this file. */ -}}}}
 <div class="scene" aria-hidden="true">
   {aurora()}
@@ -171,7 +196,9 @@ def main():
     <path class="hill h1" d="M0 640 C 180 560 330 590 480 610 C 660 634 760 540 960 560 C 1140 578 1260 640 1420 600 C 1500 580 1560 590 1600 600 L1600 900 L0 900 Z"/>
     <path class="hill h2" d="M0 720 C 160 680 300 700 440 720 C 600 744 760 690 920 690 C 1080 690 1200 730 1320 712 C 1440 694 1540 690 1600 700 L1600 900 L0 900 Z"/>
     <g class="trees">{trees}</g>
+    <g class="leafy">{leafies}</g>
     <path class="hill h3" d="M0 790 C 220 760 420 800 640 810 C 860 820 1000 770 1200 768 C 1380 766 1500 800 1600 790 L1600 900 L0 900 Z"/>
+    <g class="fireflies">{fireflies()}</g>
   </svg>
 </div>
 '''

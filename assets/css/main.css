@@ -1,6 +1,7 @@
-/* Open Science Wrapped: a winter solstice theme, day and night.
-   Every colour is a variable; [data-theme] on <html> picks the set.
-   Night is the default, also without JavaScript. */
+/* Open Science Wrapped: a solstice theme, winter or summer, day or night.
+   Every colour is a variable; [data-theme] on <html> picks the set, and
+   [data-season="summer"] changes the scene's part of it.
+   Winter night is the default, also without JavaScript. */
 [data-theme="day"] {
   --ink: #16233b; --muted: #55627a;
   --panel: rgb(255 255 255 / .86); --panel-turned: rgb(253 254 255 / .93);
@@ -23,6 +24,20 @@
   --hill1: #22365e; --hill2: #2f4775; --hill3: #4a6391; --tree: #0d1a2e;
   --toggle-bg: rgb(13 22 46 / .7);
 }
+/* Summer: green hills with leafy trees; by day a high sun in a deep blue sky,
+   by night a light summer sky with the Milky Way and fireflies. */
+:root[data-season="summer"] { --sun-bottom: 50vh; }
+:root[data-season="summer"][data-theme="day"] {
+  --sky-top: #1c6dd0; --sky-mid: #5babea; --sky-low: #d2ebf7;
+  --sun: #fff6cf; --sun-core: #fffdf0; --sun-limb: #ffe9a6;
+  --hill1: #a3c9a6; --hill2: #84bf68; --hill3: #a8d884; --tree: #2f5d36; --leafy: #3d7a38;
+  --glow: #f6fcf0;
+}
+:root[data-season="summer"]:not([data-theme="day"]) {
+  --sky-top: #081232; --sky-mid: #1a2a5e; --sky-low: #423f78;
+  --hill1: #20404a; --hill2: #1e4a3a; --hill3: #2a5e42; --tree: #0b1d16; --leafy: #0f2a1d;
+  --firefly: #eaff7a;
+}
 
 * { box-sizing: border-box; }
 html { background: var(--sky-low); }
@@ -36,7 +51,7 @@ main, main > .hero { pointer-events: none; }
 main > :not(.hero), main > .hero a, main > .hero button { pointer-events: auto; }
 header.site { padding: 14px 20px; font-size: 18px; letter-spacing: .02em; display: flex; align-items: center; justify-content: space-between; position: relative; }
 header.site a { text-decoration: none; }
-footer.site { text-align: center; color: var(--ink); font-size: 14px; padding: 30px 20px 120px; position: relative; text-shadow: 0 0 8px var(--hill3); }
+footer.site { text-align: center; color: var(--ink); font-size: 14px; padding: 30px 20px 120px; position: relative; text-shadow: 0 0 8px var(--glow, var(--hill3)); }
 
 /* ---- the scene ---- */
 .scene { position: fixed; inset: 0; z-index: -1; overflow: hidden;
@@ -60,6 +75,16 @@ footer.site { text-align: center; color: var(--ink); font-size: 14px; padding: 3
 .scene .h2 { fill: var(--hill2); }
 .scene .h3 { fill: var(--hill3); }
 .scene .trees { fill: var(--tree); transition: fill .6s; }
+.scene .leafy { fill: var(--leafy); transition: fill .6s; display: none; }
+[data-season="summer"] .scene .leafy { display: inline; }
+.scene .fireflies { display: none; fill: var(--firefly); filter: drop-shadow(0 0 3px var(--firefly)); }
+:root[data-season="summer"]:not([data-theme="day"]) .scene .fireflies { display: inline; }
+@keyframes firefly { 0%, 55%, 100% { opacity: 0; } 70% { opacity: 1; } 85% { opacity: .2; } }
+.scene .fireflies circle { opacity: 0; }
+.scene .ff1 { animation: firefly 3.7s ease-in-out infinite; }
+.scene .ff2 { animation: firefly 5.3s ease-in-out infinite; }
+.scene .ff3 { animation: firefly 4.4s ease-in-out infinite; }
+.scene .ff4 { animation: firefly 6.1s ease-in-out infinite; }
 .scene, html { transition: background-color .6s; }
 @keyframes twinkle { 0%, 100% { opacity: 1; } 50% { opacity: .25; } }
 .scene .tw1 { animation: twinkle 3.1s ease-in-out infinite; }
@@ -74,6 +99,9 @@ footer.site { text-align: center; color: var(--ink); font-size: 14px; padding: 3
 .scene .aurora, .scene .milkyway { position: absolute; display: none; opacity: var(--stars-show);
   transition: opacity .6s; pointer-events: none; }
 [data-sky="aurora"] .scene .aurora, [data-sky="milkyway"] .scene .milkyway { display: block; }
+/* Summer nights are too light for northern lights: always the Milky Way. */
+[data-season="summer"] .scene .aurora { display: none; }
+[data-season="summer"] .scene .milkyway { display: block; }
 .scene .aurora { left: -10%; width: 120%; top: 6vh; height: 62vh; mix-blend-mode: screen; }
 .scene .aurora svg { width: 100%; height: 100%; display: block; }
 .scene .aurora .curtain { transform-box: fill-box; transform-origin: 50% 100%; will-change: transform, opacity; }
@@ -96,10 +124,11 @@ footer.site { text-align: center; color: var(--ink); font-size: 14px; padding: 3
 .credit-day { display: none; }
 [data-theme="day"] .credit-day { display: inline; }
 
-.theme-toggle { font: inherit; font-size: 14px; font-weight: 600; color: var(--ink); background: var(--toggle-bg);
+.theme-toggle, .season-toggle { font: inherit; font-size: 14px; font-weight: 600; color: var(--ink); background: var(--toggle-bg);
   border: 1px solid var(--line); border-radius: 99px; padding: 4px 12px; cursor: pointer; backdrop-filter: blur(6px); }
-.theme-toggle:hover { border-color: var(--ink); }
+.theme-toggle:hover, .season-toggle:hover { border-color: var(--ink); }
 [data-theme="day"] .to-day, [data-theme="night"] .to-night { display: none; }
+[data-season="summer"] .to-summer, :root:not([data-season="summer"]) .to-winter { display: none; }
 
 /* ---- page ---- */
 .hero { padding: 48px 0 24px; }
@@ -127,7 +156,7 @@ footer.site { text-align: center; color: var(--ink); font-size: 14px; padding: 3
 [data-theme="night"] .button, :root:not([data-theme="day"]) .button { color: #08142c; }
 .button:hover { filter: brightness(1.1); }
 .block h2 { font-size: 28px; margin: 0 0 18px; display: flex; align-items: center; gap: 12px; }
-.num { display: inline-grid; place-items: center; width: 40px; height: 40px; border-radius: 50%; background: var(--ink); color: var(--hill3); font-size: 20px; flex: none; }
+.num { display: inline-grid; place-items: center; width: 40px; height: 40px; border-radius: 50%; background: var(--ink); color: var(--glow, var(--hill3)); font-size: 20px; flex: none; }
 [data-theme="night"] .num { color: #0d162e; }
 .block h3 { margin: 22px 0 8px; }
 .block h4 { margin: 14px 0 4px; font-size: 16px; }

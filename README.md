@@ -98,8 +98,15 @@ Verification > Author attribution on their Mastodon server (for this site:
 `egonw.github.io`).
 
 The scene behind every page is written by `scripts/scene.py` (`make scene`)
-into `layouts/partials/scene.html`. At night it shows, at random on each visit,
-slowly moving northern lights or the Milky Way. By day the sun has today's
+into `layouts/partials/scene.html`. Two buttons in the header switch it
+between day and night, and between winter and summer; the choices are
+remembered in the browser. Without a choice, day or night follows the
+browser's light or dark preference, and the season is the one where the
+visitor is, from the month and the time zone (a southern-hemisphere time
+zone has summer from October to March). In winter the hills are snowy and
+the night shows, at random on each visit, slowly moving northern lights or
+the Milky Way; in summer the hills are green with leafy trees, the sun stands
+higher, and the night shows the Milky Way with fireflies. By day the sun has today's
 sunspots: `scripts/sunspots.py` (`make sunspots`; run every day by the GitHub
 Action `.github/workflows/sunspots.yml`, which then redeploys the site) finds them in NASA's latest SDO/HMI image of the sun and writes their
 positions to `data/sunspots.json` (needs Pillow and numpy: Debian packages

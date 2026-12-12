@@ -17,6 +17,19 @@
           : matchMedia("(prefers-color-scheme: dark)").matches ? "night" : "night";
       }
       document.documentElement.dataset.theme = t;
+      // Winter or summer: the visitor's choice with the button, else the
+      // season where the visitor is, from the month and the time zone
+      // (southern hemisphere or not).
+      var s = null;
+      try { s = localStorage.getItem("season"); } catch (e) {}
+      if (s !== "summer" && s !== "winter") {
+        var tz = "";
+        try { tz = Intl.DateTimeFormat().resolvedOptions().timeZone || ""; } catch (e) {}
+        var south = /^(Australia|Antarctica)\/|^Pacific\/(Auckland|Chatham|Fiji|Noumea|Tongatapu|Efate|Norfolk|Apia)$|^America\/(Argentina\/.*|Buenos_Aires|Santiago|Punta_Arenas|Montevideo|Asuncion|Sao_Paulo|La_Paz|Lima)$|^Atlantic\/(Stanley|South_Georgia)$|^Africa\/(Johannesburg|Maputo|Harare|Lusaka|Windhoek|Gaborone|Maseru|Mbabane|Lubumbashi|Blantyre)$|^Indian\/(Antananarivo|Mauritius|Reunion)$/.test(tz);
+        var m = new Date().getMonth();   // 0 is January
+        s = (m >= 3 && m <= 8) !== south ? "summer" : "winter";
+      }
+      document.documentElement.dataset.season = s;
       // The night sky: northern lights or the Milky Way, at random.
       document.documentElement.dataset.sky = Math.random() < 0.5 ? "aurora" : "milkyway";
     })();
@@ -30,6 +43,7 @@
   {{- end }}{{ end }}
   <header class="site"><a href="{{ site.Home.RelPermalink }}">Open Science <b>Wrapped</b></a>
     <nav class="site"><a href="{{ "about/" | relURL }}">About</a>
+    <button type="button" class="season-toggle" aria-label="Switch between winter and summer"><span class="to-summer">✿ summer</span><span class="to-winter">❄ winter</span></button>
     <button type="button" class="theme-toggle" aria-label="Switch between day and night"><span class="to-night">☾ night</span><span class="to-day">☀ day</span></button></nav>
   </header>
   <main>{{ block "main" . }}{{ end }}</main>

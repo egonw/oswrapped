@@ -1,4 +1,4 @@
-// The day/night button: switch the theme and remember the choice.
+// The day/night and winter/summer buttons: switch and remember the choice.
 // Without a remembered choice, follow changes of the browser's preference.
 (function () {
   var btn = document.querySelector(".theme-toggle");
@@ -24,4 +24,19 @@
     });
   });
   set(document.documentElement.dataset.theme || "night");
+
+  // The winter/summer button: the same, without a browser preference to follow.
+  var sbtn = document.querySelector(".season-toggle");
+  function season(s) {
+    document.documentElement.dataset.season = s;
+    if (sbtn) sbtn.setAttribute("aria-pressed", s === "summer" ? "true" : "false");
+  }
+  if (sbtn) {
+    sbtn.addEventListener("click", function () {
+      var s = document.documentElement.dataset.season === "summer" ? "winter" : "summer";
+      try { localStorage.setItem("season", s); } catch (e) {}
+      season(s);
+    });
+  }
+  season(document.documentElement.dataset.season || "winter");
 })();
