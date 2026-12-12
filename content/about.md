@@ -3,10 +3,17 @@ title: "About"
 description: "Where the figures of Open Science Wrapped come from: the open data sources and the APIs used to ask them."
 ---
 
-Open Science Wrapped shows one year of open science of one researcher. The website
-is created with the help of *Opus 5.5*. The content is created using deterministic
-Python scripts and made from open data infrastructures only. It starts with information
-found with the researcher's
+Open Science Wrapped shows one year of open science of one researcher.
+
+## Use of AI (LLMs)
+
+The website is created with the help of *Opus 5.5*, an LLM model by Anthropic. Creation of the profiles
+is not done by LLMs. The content is created using deterministic Python scripts and made from open data
+infrastructures only.
+
+## How the content is collected
+
+The profile data collection starts with information found with the researcher's
 [ORCID](https://orcid.org/). Every page is made once, by the scripts in the
 [source code](https://github.com/egonw/oswrapped), and shows the figures as the
 sources gave them on the date of the page. A work that is missing from a source

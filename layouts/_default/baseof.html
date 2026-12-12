@@ -47,7 +47,7 @@
     <button type="button" class="theme-toggle" aria-label="Switch between day and night"><span class="to-night">☾ night</span><span class="to-day">☀ day</span></button></nav>
   </header>
   <main>{{ block "main" . }}{{ end }}</main>
-  <footer class="site">Built from <a href="{{ "about/" | relURL }}">open data</a> with <a href="https://gohugo.io/">Hugo</a>{{ with site.Params.repo }} · <a href="{{ . }}">Source code on GitHub</a> (<a href="{{ . }}/blob/main/LICENSE.md">AGPL-3.0</a>){{ end }}. Figures are as the sources reported them on the date shown on each page.
+  <footer class="site">Built from <a href="{{ "about/" | relURL }}">open data</a> with <a href="https://gohugo.io/">Hugo</a> and <a href="about/">AI</a> {{ with site.Params.repo }} · <a href="{{ . }}">Source code on GitHub</a> (<a href="{{ . }}/blob/main/LICENSE.md">AGPL-3.0</a>){{ end }}. Figures are as the sources reported them on the date shown on each page.
     {{- with hugo.Data.sunspots }}<span class="credit-day"><br>The sunspots are those in {{ with .archive }}<a href="{{ . }}">{{ end }}NASA's image of the sun of {{ .observed }}{{ with .archive }}</a>{{ end }} (<a href="https://sdo.gsfc.nasa.gov/">SDO/HMI</a>), courtesy of {{ .credit }}.</span>{{ end }}</footer>
   <script src="{{ "js/theme.js" | relURL }}" defer></script>
 </body>
