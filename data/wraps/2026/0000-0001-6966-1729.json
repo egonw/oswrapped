@@ -1,0 +1,394 @@
+{
+  "orcid": "0000-0001-6966-1729",
+  "year": 2026,
+  "name": "Ronald Visser",
+  "wikidata": "Q58529575",
+  "generated": "2026-12-12",
+  "created": "2026-12-12T08:25:50Z",
+  "articles": {
+    "works_total": 5,
+    "journal_articles": 0,
+    "cc_by_journal_articles": 0,
+    "cc_by_list": [],
+    "oa_status": {},
+    "preprints": 0,
+    "preprint_list": [],
+    "citations_in_year": 15,
+    "most_cited_in_year": [
+      {
+        "title": "On the similarity of tree‐ring patterns: Assessing the influence of semi‐synchronous growth changes on the Gleichläufigkeitskoeffizient for big tree‐ring data sets",
+        "doi": "10.1111/arcm.12600",
+        "openalex": "https://openalex.org/W3042318109",
+        "venue": "Archaeometry",
+        "year": 2020,
+        "license": "cc-by",
+        "citations": 4
+      },
+      {
+        "title": "Imperial timber? Dendrochronological evidence for large-scale road building along the Roman limes in the Netherlands",
+        "doi": "10.1016/j.jas.2014.10.017",
+        "openalex": "https://openalex.org/W2047585437",
+        "venue": "Journal of Archaeological Science",
+        "year": 2014,
+        "license": null,
+        "citations": 2
+      },
+      {
+        "title": "Growing and Felling? Theory and Evidence Related to the Application of Silvicultural Systems in the Roman Period",
+        "doi": "10.16995/trac2009_11_22",
+        "openalex": "https://openalex.org/W1556810975",
+        "venue": "Theoretical Roman Archaeology Journal",
+        "year": 2010,
+        "license": "cc-by",
+        "citations": 2
+      },
+      {
+        "title": "Dendrochronological Provenance Patterns. Network Analysis of Tree-Ring Material Reveals Spatial and Economic Relations of Roman Timber in the Continental North-Western Provinces",
+        "doi": "10.5334/jcaa.79",
+        "openalex": "https://openalex.org/W3215683110",
+        "venue": "Journal of Computer Applications in Archaeology",
+        "year": 2021,
+        "license": "cc-by",
+        "citations": 2
+      },
+      {
+        "title": "Long-distance oak supply in mid-2nd century AD revealed: the case of a Roman harbour (Voorburg-Arentsburg) in the Netherlands",
+        "doi": "10.1016/j.jas.2013.09.009",
+        "openalex": "https://openalex.org/W2093934042",
+        "venue": "Journal of Archaeological Science",
+        "year": 2013,
+        "license": null,
+        "citations": 1
+      }
+    ],
+    "blog_posts_left_out": 0
+  },
+  "openalex": "A5083700492",
+  "methods": {
+    "protocols": [],
+    "registrations": [],
+    "workflows": [],
+    "plans": []
+  },
+  "biohackrxiv": [],
+  "reviews": {
+    "orcid": {
+      "total_all_years": 7,
+      "in_year": 0
+    },
+    "crossref": {
+      "total_all_years": 0,
+      "in_year": []
+    },
+    "received": [],
+    "written": []
+  },
+  "data": {
+    "records_total": 4,
+    "types": {
+      "Software": 1,
+      "Presentation": 1,
+      "Poster": 1,
+      "Text": 1
+    },
+    "datasets": 0,
+    "open_datasets": 0,
+    "software": 1,
+    "software_releases": 1,
+    "licenses": {
+      "cc-by-4.0": 1
+    },
+    "sources": {
+      "Zenodo": 4
+    },
+    "list": [
+      {
+        "doi": "10.5281/zenodo.24775696",
+        "title": "Die römische Holzbeschaffung aus interdisziplinärer Sicht: Herkunft und Transport",
+        "type": "Software",
+        "publisher": "Zenodo",
+        "reviews_of": [],
+        "license": "cc-by-4.0",
+        "version": "1.0",
+        "views": 6,
+        "downloads": 2,
+        "citations": 0,
+        "releases": 1,
+        "sources": [
+          "Zenodo"
+        ]
+      }
+    ]
+  },
+  "outreach": {
+    "presentations": 1,
+    "presentation_list": [
+      {
+        "doi": "10.5281/zenodo.24370941",
+        "title": "Midterm consortium meeting TFF project \"Invasive Species Detection along Railway Corridors\"",
+        "type": "Presentation",
+        "publisher": "Zenodo",
+        "reviews_of": [],
+        "license": "cc-by-4.0",
+        "version": null,
+        "views": 86,
+        "downloads": 31,
+        "citations": 0,
+        "releases": 1,
+        "sources": [
+          "Zenodo"
+        ]
+      }
+    ],
+    "posters": 1,
+    "poster_list": [
+      {
+        "doi": "10.5281/zenodo.23190637",
+        "title": "Invasive species detection from high resolution aerial photographs",
+        "type": "Poster",
+        "publisher": "Zenodo",
+        "reviews_of": [],
+        "license": "cc-by-4.0",
+        "version": null,
+        "views": 145,
+        "downloads": 69,
+        "citations": 0,
+        "releases": 1,
+        "sources": [
+          "Zenodo"
+        ]
+      }
+    ],
+    "nanopubs": {
+      "total": 0,
+      "types": {},
+      "latest": []
+    }
+  },
+  "education": {
+    "repositories": [],
+    "list": [],
+    "resources": 0,
+    "open": 0,
+    "downloads": 0,
+    "oersi": [],
+    "dalia": []
+  },
+  "citations": {
+    "data": {
+      "outputs": 6,
+      "citations": 0,
+      "self_citations": 0,
+      "cited": []
+    },
+    "software": {
+      "outputs": 1,
+      "citations": 0,
+      "self_citations": 0,
+      "cited": []
+    }
+  },
+  "repositories": {
+    "accounts": [
+      {
+        "forge": "github",
+        "user": "RonaldVisser",
+        "sources": [
+          "Wikidata",
+          "ORCID"
+        ]
+      }
+    ],
+    "repositories": 10,
+    "with_citation_cff": 5,
+    "list": [
+      {
+        "forge": "GitHub",
+        "name": "Bomenluisteraar/Bomenluisteraar_treetalker",
+        "url": "https://github.com/Bomenluisteraar/Bomenluisteraar_treetalker",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 74,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "RonaldVisser/RomischeHolzbeschaffung",
+        "url": "https://github.com/RonaldVisser/RomischeHolzbeschaffung",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 24,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "ABMArchaeologists/ABMA_paper",
+        "url": "https://github.com/ABMArchaeologists/ABMA_paper",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 2,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "RonaldVisser/Download_ITRDB",
+        "url": "https://github.com/RonaldVisser/Download_ITRDB",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 2,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "RonaldVisser/Mining_Archaeological_Reports",
+        "url": "https://github.com/RonaldVisser/Mining_Archaeological_Reports",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 2,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "RonaldVisser/Grounded_R",
+        "url": "https://github.com/RonaldVisser/Grounded_R",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 45,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "RonaldVisser/IntegratieErfgoedRuimte",
+        "url": "https://github.com/RonaldVisser/IntegratieErfgoedRuimte",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 13,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "RonaldVisser/KADE_wiki",
+        "url": "https://github.com/RonaldVisser/KADE_wiki",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 7,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "RonaldVisser/RonaldVisser",
+        "url": "https://github.com/RonaldVisser/RonaldVisser",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 3,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "RonaldVisser/RuimtelijkeData",
+        "url": "https://github.com/RonaldVisser/RuimtelijkeData",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 3,
+        "mirrors": []
+      }
+    ]
+  },
+  "knowledge": {
+    "usernames": [],
+    "wikidata_edits": 0,
+    "wikidata_capped": false,
+    "wikipedia_edits": 0,
+    "wikipedias": [],
+    "commons": [],
+    "citations": {
+      "pages": [
+        {
+          "wiki": "de",
+          "title": "Udo Recker",
+          "url": "https://de.wikipedia.org/wiki/Udo_Recker"
+        },
+        {
+          "wiki": "en",
+          "title": "Dendroarchaeology",
+          "url": "https://en.wikipedia.org/wiki/Dendroarchaeology"
+        },
+        {
+          "wiki": "en",
+          "title": "Floor timber",
+          "url": "https://en.wikipedia.org/wiki/Floor_timber"
+        }
+      ],
+      "works_searched": 30,
+      "wikipedias": [
+        "da",
+        "de",
+        "en",
+        "fr",
+        "pt"
+      ]
+    },
+    "commons_open": 0,
+    "gbif": {
+      "occurrences": 0,
+      "identifications": 0
+    }
+  },
+  "social": {
+    "accounts": [
+      {
+        "handle": "RonaldVisser@akademienl.social",
+        "url": "https://akademienl.social/@RonaldVisser",
+        "platform": "fediverse",
+        "followers": 86,
+        "posts": 35,
+        "replies": 13,
+        "boosts_made": 43,
+        "favourites_received": 86,
+        "boosts_received": 24,
+        "top_post": {
+          "url": "https://akademienl.social/@RonaldVisser/116335474400956778",
+          "score": 18,
+          "favourites": 11,
+          "boosts": 7,
+          "date": "2026-04-02",
+          "text": null,
+          "not_quoted": "noindex"
+        },
+        "sources": [
+          "Wikidata",
+          "ORCID"
+        ]
+      },
+      {
+        "handle": "ronaldvisser.bsky.social",
+        "platform": "Bluesky",
+        "url": "https://bsky.app/profile/ronaldvisser.bsky.social",
+        "followers": 1920,
+        "posts": 37,
+        "favourites_received": 85,
+        "boosts_made": 47,
+        "top_post": {
+          "url": "https://bsky.app/profile/ronaldvisser.bsky.social/post/3mj4ncd3rmr2n",
+          "score": 15,
+          "favourites": 9,
+          "boosts": 6,
+          "date": "2026-04-10",
+          "text": "The proceedings of @caaint.bsky.social in 2023 are finally out! Proud of our nice book that brings together many different themes. All papers are recommended through @pciarchaeology.bsky.social"
+        },
+        "bridged": false,
+        "sources": [
+          "Wikidata"
+        ]
+      }
+    ],
+    "posts_total": 72,
+    "videos_total": 0
+  },
+  "blogs": {
+    "blogs": [],
+    "posts_total": 0,
+    "citations": 0,
+    "self_citations": 0
+  }
+}
