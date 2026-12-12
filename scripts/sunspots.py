@@ -29,8 +29,8 @@ import numpy as np
 import requests
 from PIL import Image
 
-sys.path.insert(0, str(Path(__file__).resolve().parent))
-from wrap import USER_AGENT  # noqa: E402
+sys.path.insert(0, str(Path(__file__).resolve().parent / "sources"))
+from web import USER_AGENT  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "data" / "sunspots.json"

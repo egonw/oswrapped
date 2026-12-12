@@ -31,8 +31,8 @@ import tomllib
 from pathlib import Path
 from xml.sax.saxutils import escape
 
-sys.path.insert(0, str(Path(__file__).resolve().parent))
-from wrap import is_open_data_licence  # noqa: E402
+sys.path.insert(0, str(Path(__file__).resolve().parent / "sources"))
+from common import is_open_data_licence  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "static" / "previews"
