@@ -19,7 +19,7 @@
 # they all pass and the repository variable AUTO_APPROVE is "true", the issue
 # gets the labels "approved" and "auto-approved" and request.yml is started
 # for it. Otherwise (a dry run) it only gets the label "looks ok", or
-# "needs review" when a check failed, and a maintainer decides.
+# "needs review" when a check failed, and is assigned to egonw, who decides.
 # The issue text is passed in environment variables only, never in the
 # script text of a step, so it cannot run as a command.
 name: Preview a wrap request
@@ -190,7 +190,9 @@ jobs:
             # A label put on with this token does not start request.yml, so start it here.
             gh workflow run request.yml --ref "$GITHUB_REF_NAME" -f issue="$ISSUE"
           elif [ "$DECISION" = approve ]; then
-            gh issue edit "$ISSUE" --remove-label "needs review" --add-label "looks ok"
+            gh issue edit "$ISSUE" --remove-label "needs review" --add-label "looks ok" \
+              --add-assignee egonw
           else
-            gh issue edit "$ISSUE" --remove-label "looks ok" --add-label "needs review"
+            gh issue edit "$ISSUE" --remove-label "looks ok" --add-label "needs review" \
+              --add-assignee egonw
           fi
