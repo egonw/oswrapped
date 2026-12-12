@@ -44,6 +44,8 @@ jobs:
       contains(github.event.issue.labels.*.name, 'wrap request') &&
       !contains(github.event.issue.labels.*.name, 'approved')
     runs-on: ubuntu-latest
+    # "issues" is a low-trust trigger. Extra permissions is needed
+    cache-mode: write
     env:
       GH_TOKEN: ${{ github.token }}
       GH_REPO: ${{ github.repository }}
