@@ -1,0 +1,507 @@
+{
+  "orcid": "0000-0003-2580-0701",
+  "year": 2026,
+  "name": "Bevan Weir",
+  "wikidata": "Q21394635",
+  "generated": "2026-12-12",
+  "created": "2026-12-12T12:14:49Z",
+  "articles": {
+    "works_total": 1,
+    "journal_articles": 1,
+    "cc_by_journal_articles": 1,
+    "cc_by_list": [
+      {
+        "title": "Using a ‘one strain-many compounds’ approach to screen a collection of diverse fungi from Aotearoa New Zealand for antibacterial activity against Escherichia coli",
+        "doi": "10.1099/mic.0.001641",
+        "openalex": "https://openalex.org/W7123337714",
+        "venue": "Microbiology",
+        "year": 2026,
+        "license": "cc-by"
+      }
+    ],
+    "oa_status": {
+      "gold": 1
+    },
+    "preprints": 0,
+    "preprint_list": [],
+    "citations_in_year": 1427,
+    "most_cited_in_year": [
+      {
+        "title": "Nuclear ribosomal internal transcribed spacer (ITS) region as a universal DNA barcode marker for Fungi",
+        "doi": "10.1073/pnas.1117018109",
+        "openalex": "https://openalex.org/W2110375946",
+        "venue": "Proceedings of the National Academy of Sciences",
+        "year": 2012,
+        "license": null,
+        "citations": 670
+      },
+      {
+        "title": "The Colletotrichum gloeosporioides species complex",
+        "doi": "10.3114/sim0011",
+        "openalex": "https://openalex.org/W2036839190",
+        "venue": "Studies in Mycology",
+        "year": 2012,
+        "license": "cc-by-nc-nd",
+        "citations": 142
+      },
+      {
+        "title": "Colletotrichum – current status and future directions",
+        "doi": "10.3114/sim0014",
+        "openalex": "https://openalex.org/W2088771820",
+        "venue": "Studies in Mycology",
+        "year": 2012,
+        "license": "cc-by-nc-nd",
+        "citations": 108
+      },
+      {
+        "title": "Fusarium: more than a node or a foot-shaped basal cell",
+        "doi": "10.1016/j.simyco.2021.100116",
+        "openalex": "https://openalex.org/W3194006911",
+        "venue": "Studies in Mycology",
+        "year": 2021,
+        "license": "cc-by",
+        "citations": 93
+      },
+      {
+        "title": "A polyphasic approach for studying Colletotrichum",
+        "doi": null,
+        "openalex": "https://openalex.org/W3014178848",
+        "venue": "Queensland Department of Agriculture and Fisheries archive of scientific and research publications (Queensland Department of Agriculture and Fisheries)",
+        "year": 2009,
+        "license": null,
+        "citations": 38
+      }
+    ],
+    "blog_posts_left_out": 0
+  },
+  "openalex": "A5058243678",
+  "methods": {
+    "protocols": [],
+    "registrations": [],
+    "workflows": [],
+    "plans": []
+  },
+  "biohackrxiv": [],
+  "reviews": {
+    "orcid": {
+      "total_all_years": 15,
+      "in_year": 1
+    },
+    "crossref": {
+      "total_all_years": 0,
+      "in_year": []
+    },
+    "received": [],
+    "written": []
+  },
+  "data": {
+    "records_total": 0,
+    "types": {},
+    "datasets": 0,
+    "open_datasets": 0,
+    "software": 0,
+    "software_releases": 0,
+    "licenses": {},
+    "sources": {},
+    "list": []
+  },
+  "outreach": {
+    "presentations": 0,
+    "presentation_list": [],
+    "posters": 0,
+    "poster_list": [],
+    "nanopubs": {
+      "total": 0,
+      "types": {},
+      "latest": []
+    }
+  },
+  "education": {
+    "repositories": [],
+    "list": [],
+    "resources": 0,
+    "open": 0,
+    "downloads": 0,
+    "oersi": [],
+    "dalia": []
+  },
+  "citations": {
+    "data": {
+      "outputs": 1,
+      "citations": 0,
+      "self_citations": 0,
+      "cited": []
+    },
+    "software": {
+      "outputs": 0,
+      "citations": 0,
+      "self_citations": 0,
+      "cited": []
+    }
+  },
+  "repositories": {
+    "accounts": [
+      {
+        "forge": "github",
+        "user": "onco-p53",
+        "sources": [
+          "Wikidata"
+        ]
+      }
+    ],
+    "repositories": 1,
+    "with_citation_cff": 0,
+    "list": [
+      {
+        "forge": "GitHub",
+        "name": "onco-p53/CIS",
+        "url": "https://github.com/onco-p53/CIS",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 4,
+        "mirrors": []
+      }
+    ]
+  },
+  "knowledge": {
+    "usernames": [],
+    "wikidata_edits": 0,
+    "wikidata_capped": false,
+    "wikipedia_edits": 0,
+    "wikipedias": [],
+    "commons": [],
+    "citations": {
+      "pages": [
+        {
+          "wiki": "de",
+          "title": "Colletotrichum lilii",
+          "url": "https://de.wikipedia.org/wiki/Colletotrichum_lilii"
+        },
+        {
+          "wiki": "de",
+          "title": "Kornblumen-Röhrling",
+          "url": "https://de.wikipedia.org/wiki/Kornblumen-R%C3%B6hrling"
+        },
+        {
+          "wiki": "de",
+          "title": "Internal transcribed spacer",
+          "url": "https://de.wikipedia.org/wiki/Internal_transcribed_spacer"
+        },
+        {
+          "wiki": "de",
+          "title": "DNA-Barcoding",
+          "url": "https://de.wikipedia.org/wiki/DNA-Barcoding"
+        },
+        {
+          "wiki": "de",
+          "title": "Forensische Mykologie",
+          "url": "https://de.wikipedia.org/wiki/Forensische_Mykologie"
+        },
+        {
+          "wiki": "en",
+          "title": "Colletotrichum",
+          "url": "https://en.wikipedia.org/wiki/Colletotrichum"
+        },
+        {
+          "wiki": "en",
+          "title": "List of Vaccinium diseases",
+          "url": "https://en.wikipedia.org/wiki/List_of_Vaccinium_diseases"
+        },
+        {
+          "wiki": "en",
+          "title": "List of apple diseases",
+          "url": "https://en.wikipedia.org/wiki/List_of_apple_diseases"
+        },
+        {
+          "wiki": "en",
+          "title": "List of grape diseases",
+          "url": "https://en.wikipedia.org/wiki/List_of_grape_diseases"
+        },
+        {
+          "wiki": "en",
+          "title": "List of peach and nectarine diseases",
+          "url": "https://en.wikipedia.org/wiki/List_of_peach_and_nectarine_diseases"
+        },
+        {
+          "wiki": "en",
+          "title": "List of strawberry diseases",
+          "url": "https://en.wikipedia.org/wiki/List_of_strawberry_diseases"
+        },
+        {
+          "wiki": "en",
+          "title": "Ross Beever",
+          "url": "https://en.wikipedia.org/wiki/Ross_Beever"
+        },
+        {
+          "wiki": "en",
+          "title": "Clavariadelphus",
+          "url": "https://en.wikipedia.org/wiki/Clavariadelphus"
+        },
+        {
+          "wiki": "en",
+          "title": "Internal transcribed spacer",
+          "url": "https://en.wikipedia.org/wiki/Internal_transcribed_spacer"
+        },
+        {
+          "wiki": "en",
+          "title": "Fusarium pseudoanthophilum",
+          "url": "https://en.wikipedia.org/wiki/Fusarium_pseudoanthophilum"
+        },
+        {
+          "wiki": "en",
+          "title": "Glomerella cingulata",
+          "url": "https://en.wikipedia.org/wiki/Glomerella_cingulata"
+        },
+        {
+          "wiki": "en",
+          "title": "Colletotrichum coccodes",
+          "url": "https://en.wikipedia.org/wiki/Colletotrichum_coccodes"
+        },
+        {
+          "wiki": "en",
+          "title": "Johanna Westerdijk",
+          "url": "https://en.wikipedia.org/wiki/Johanna_Westerdijk"
+        },
+        {
+          "wiki": "en",
+          "title": "Bitter rot of apple",
+          "url": "https://en.wikipedia.org/wiki/Bitter_rot_of_apple"
+        },
+        {
+          "wiki": "en",
+          "title": "Conserved sequence",
+          "url": "https://en.wikipedia.org/wiki/Conserved_sequence"
+        },
+        {
+          "wiki": "en",
+          "title": "Mike Wingfield",
+          "url": "https://en.wikipedia.org/wiki/Mike_Wingfield"
+        },
+        {
+          "wiki": "en",
+          "title": "DNA barcoding",
+          "url": "https://en.wikipedia.org/wiki/DNA_barcoding"
+        },
+        {
+          "wiki": "en",
+          "title": "Fungal DNA barcoding",
+          "url": "https://en.wikipedia.org/wiki/Fungal_DNA_barcoding"
+        },
+        {
+          "wiki": "en",
+          "title": "Ascospore",
+          "url": "https://en.wikipedia.org/wiki/Ascospore"
+        },
+        {
+          "wiki": "en",
+          "title": "Lichen systematics",
+          "url": "https://en.wikipedia.org/wiki/Lichen_systematics"
+        },
+        {
+          "wiki": "en",
+          "title": "Mesorhizobium plurifarium",
+          "url": "https://en.wikipedia.org/wiki/Mesorhizobium_plurifarium"
+        },
+        {
+          "wiki": "en",
+          "title": "Burkholderiaceae",
+          "url": "https://en.wikipedia.org/wiki/Burkholderiaceae"
+        },
+        {
+          "wiki": "en",
+          "title": "Robbsia andropogonis",
+          "url": "https://en.wikipedia.org/wiki/Robbsia_andropogonis"
+        },
+        {
+          "wiki": "en",
+          "title": "Conioscyphascus",
+          "url": "https://en.wikipedia.org/wiki/Conioscyphascus"
+        },
+        {
+          "wiki": "en",
+          "title": "Trichosphaeriales",
+          "url": "https://en.wikipedia.org/wiki/Trichosphaeriales"
+        },
+        {
+          "wiki": "en",
+          "title": "Psyllid yellows",
+          "url": "https://en.wikipedia.org/wiki/Psyllid_yellows"
+        },
+        {
+          "wiki": "en",
+          "title": "Pleurothecium",
+          "url": "https://en.wikipedia.org/wiki/Pleurothecium"
+        },
+        {
+          "wiki": "en",
+          "title": "Zebra chip",
+          "url": "https://en.wikipedia.org/wiki/Zebra_chip"
+        },
+        {
+          "wiki": "en",
+          "title": "Fuscosporellaceae",
+          "url": "https://en.wikipedia.org/wiki/Fuscosporellaceae"
+        },
+        {
+          "wiki": "en",
+          "title": "Amanda Black (soil chemist)",
+          "url": "https://en.wikipedia.org/wiki/Amanda_Black_%28soil_chemist%29"
+        },
+        {
+          "wiki": "en",
+          "title": "Liberibacter",
+          "url": "https://en.wikipedia.org/wiki/Liberibacter"
+        },
+        {
+          "wiki": "en",
+          "title": "Conioscypha",
+          "url": "https://en.wikipedia.org/wiki/Conioscypha"
+        },
+        {
+          "wiki": "en",
+          "title": "Savoryella",
+          "url": "https://en.wikipedia.org/wiki/Savoryella"
+        },
+        {
+          "wiki": "en",
+          "title": "Kauri dieback",
+          "url": "https://en.wikipedia.org/wiki/Kauri_dieback"
+        },
+        {
+          "wiki": "en",
+          "title": "Pseudomonas syringae",
+          "url": "https://en.wikipedia.org/wiki/Pseudomonas_syringae"
+        },
+        {
+          "wiki": "en",
+          "title": "Pleurotheciaceae",
+          "url": "https://en.wikipedia.org/wiki/Pleurotheciaceae"
+        },
+        {
+          "wiki": "en",
+          "title": "Savoryellaceae",
+          "url": "https://en.wikipedia.org/wiki/Savoryellaceae"
+        },
+        {
+          "wiki": "en",
+          "title": "Mesorhizobium huakuii",
+          "url": "https://en.wikipedia.org/wiki/Mesorhizobium_huakuii"
+        },
+        {
+          "wiki": "en",
+          "title": "International Collection of Microorganisms from Plants",
+          "url": "https://en.wikipedia.org/wiki/International_Collection_of_Microorganisms_from_Plants"
+        },
+        {
+          "wiki": "en",
+          "title": "New Zealand Fungarium",
+          "url": "https://en.wikipedia.org/wiki/New_Zealand_Fungarium"
+        },
+        {
+          "wiki": "en",
+          "title": "Kākāpō",
+          "url": "https://en.wikipedia.org/wiki/K%C4%81k%C4%81p%C5%8D"
+        },
+        {
+          "wiki": "fr",
+          "title": "Barcoding moléculaire",
+          "url": "https://fr.wikipedia.org/wiki/Barcoding_mol%C3%A9culaire"
+        },
+        {
+          "wiki": "fr",
+          "title": "Gyroporus cyanescens",
+          "url": "https://fr.wikipedia.org/wiki/Gyroporus_cyanescens"
+        },
+        {
+          "wiki": "fr",
+          "title": "Colletotrichum",
+          "url": "https://fr.wikipedia.org/wiki/Colletotrichum"
+        },
+        {
+          "wiki": "fr",
+          "title": "Johanna Westerdijk",
+          "url": "https://fr.wikipedia.org/wiki/Johanna_Westerdijk"
+        },
+        {
+          "wiki": "fr",
+          "title": "Chips zébrée",
+          "url": "https://fr.wikipedia.org/wiki/Chips_z%C3%A9br%C3%A9e"
+        },
+        {
+          "wiki": "pt",
+          "title": "Sequência conservada",
+          "url": "https://pt.wikipedia.org/wiki/Sequ%C3%AAncia_conservada"
+        }
+      ],
+      "works_searched": 63,
+      "wikipedias": [
+        "da",
+        "de",
+        "en",
+        "fr",
+        "pt"
+      ]
+    },
+    "commons_open": 0,
+    "gbif": {
+      "occurrences": 196,
+      "identifications": 164
+    }
+  },
+  "social": {
+    "accounts": [
+      {
+        "handle": "bevan@mastodon.nz",
+        "url": "https://mastodon.nz/@bevan",
+        "platform": "fediverse",
+        "followers": 362,
+        "posts": 6,
+        "replies": 3,
+        "boosts_made": 2,
+        "favourites_received": 1,
+        "boosts_received": 0,
+        "top_post": {
+          "url": "https://mastodon.nz/@bevan/116943269576328901",
+          "score": 1,
+          "favourites": 1,
+          "boosts": 0,
+          "date": "2026-07-18",
+          "text": null,
+          "not_quoted": "noindex"
+        },
+        "sources": [
+          "Wikidata"
+        ]
+      },
+      {
+        "handle": "rhizobia.nz",
+        "platform": "Bluesky",
+        "url": "https://bsky.app/profile/rhizobia.nz",
+        "followers": 1097,
+        "posts": 37,
+        "favourites_received": 207,
+        "boosts_made": 12,
+        "top_post": {
+          "url": "https://bsky.app/profile/rhizobia.nz/post/3n2ihwha3jc25",
+          "score": 51,
+          "favourites": 44,
+          "boosts": 7,
+          "date": "2026-11-17",
+          "text": "Did my bit today on my lunch break in Wellington and joined the RNZ staff rally against them loosing jobs over a management money screw up: www.rnz.co.nz/news/busines... #union #nzpol"
+        },
+        "bridged": false,
+        "sources": [
+          "Wikidata"
+        ]
+      }
+    ],
+    "posts_total": 43,
+    "videos_total": 0
+  },
+  "blogs": {
+    "blogs": [],
+    "posts_total": 0,
+    "citations": 0,
+    "self_citations": 0
+  }
+}
