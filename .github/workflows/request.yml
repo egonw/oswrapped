@@ -2,7 +2,8 @@
 # "approved" on an issue with the label "wrap request" (the issue form
 # .github/ISSUE_TEMPLATE/wrap-request.yml), scripts/request.py checks the
 # ORCID and the consent box, and:
-#   valid and new:   adds it to ORCID.txt (and the accounts to accounts.txt),
+#   valid and new:   adds it to ORCID.txt (and the accounts to accounts.txt,
+#                    the look of the preview card to cards.txt),
 #                    commits, starts "Make wraps and deploy" for it,
 #                    comments with the address of the wrap and closes the issue
 #   already listed:  comments with the address and closes the issue
@@ -73,7 +74,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add ORCID.txt accounts.txt
+          git add ORCID.txt accounts.txt cards.txt
           git commit -m "Add ORCID $ORCID (#$ISSUE)"
           git pull --rebase
           git push

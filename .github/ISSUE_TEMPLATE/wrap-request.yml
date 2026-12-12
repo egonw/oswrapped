@@ -30,6 +30,16 @@ body:
     validations:
       required: false
   - type: checkboxes
+    id: card
+    attributes:
+      label: Your preview image (optional)
+      description: |
+        The image shown when your page is shared on social media. Without a tick, it shows a
+        winter night, like the site.
+      options:
+        - label: "Day: a sky by day, with the sun (instead of night, with stars)"
+        - label: "Summer: green hills (instead of winter, with snow)"
+  - type: checkboxes
     id: consent
     attributes:
       label: Your page is public

@@ -4,8 +4,9 @@
 
 Reads the issue text (from the environment variable ISSUE_BODY, or from a
 file given as argument), checks the ORCID (its form and its check digit) and
-the consent box, and adds the ORCID to ORCID.txt and the account addresses to
-accounts.txt. Writes what happened as key=value lines to $GITHUB_OUTPUT (or
+the consent box, and adds the ORCID to ORCID.txt, the account addresses to
+accounts.txt, and the chosen look of the preview card (day, summer) to
+cards.txt. Writes what happened as key=value lines to $GITHUB_OUTPUT (or
 standard output) for the workflow .github/workflows/request.yml:
 
   result   added | exists | invalid
@@ -55,6 +56,12 @@ def sections(body):
     return {k: "\n".join(v).strip() for k, v in out.items()}
 
 
+def card_style(answer):
+    """The ticked looks of the preview card, as words for cards.txt: [], or "day" and/or "summer"."""
+    ticked = lambda word: re.search(rf"-\s*\[[xX]\]\s*\W*{word}:", answer)  # noqa: E731
+    return [w for w in ("day", "summer") if ticked(w.capitalize())]
+
+
 def site():
     cfg = tomllib.loads((ROOT / "hugo.toml").read_text())
     return cfg["baseURL"].rstrip("/") + "/", cfg.get("params", {}).get("year", 2026)
@@ -101,9 +108,19 @@ def handle(body):
         acc_file.write_text(text + ("" if text.endswith("\n") or not text else "\n")
                             + "".join(f"{orcid} {a}\n" for a in accounts))
 
+    card = card_style(answers.get("Your preview image (optional)", ""))
+    if card:
+        card_file = ROOT / "cards.txt"
+        text = card_file.read_text() if card_file.exists() else ""
+        card_file.write_text(text + ("" if text.endswith("\n") or not text else "\n")
+                             + f"{orcid} {' '.join(card)}\n")
+
     message = f"Thanks! {orcid} has been added. Your Open Science Wrapped {year} is being made, and will be at {url} in a few minutes."
     if accounts:
         message += f" Accounts added: {', '.join(accounts)}."
+    if card:
+        message += (f" Your preview image shows a {'summer' if 'summer' in card else 'winter'} "
+                    f"{'day' if 'day' in card else 'night'}.")
     if skipped:
         message += (f" Not added, because they do not look like a profile address on Mastodon, PeerTube or Bluesky: "
                     f"{', '.join(skipped)}.")

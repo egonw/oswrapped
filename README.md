@@ -52,9 +52,12 @@ Making wraps
 `content/wraps/<year>/<orcid>.md`. A wrap that exists is never changed unless
 `FORCE=1` is given, so the committed JSON is the record of that year.
 `scripts/preview.py` (run by the same make commands, or `make previews`) draws
-for each wrap a 1200×630 preview card in the night-sky style: the person's two
-highlights in large (as in the boxes on the front page) and the key numbers
-of the other four panels below them. It writes the card to
+for each wrap a 1200×630 preview card in the style of the site: the person's
+two highlights in large (as in the boxes on the front page) and the key
+numbers of the other four panels below them. The card shows a winter night,
+unless `cards.txt` asks for another look: a line with the ORCID and `day`
+and/or `summer` gives a sky by day with the sun, and/or green hills with
+leafy trees (and fireflies by night). It writes the card to
 `static/previews/<year>/<orcid>.svg` and converts it to PNG with
 `rsvg-convert` (Debian package `librsvg2-bin`), because social media do not
 show SVG. Cards are kept like wraps, unless `FORCE=1`.
@@ -263,8 +266,10 @@ To accept a request, put the label `approved` on the issue. The workflow
 `.github/workflows/request.yml` then runs `scripts/request.py`, which checks
 the ORCID (its form and check digit) and the consent box:
 
-* valid and new: the ORCID is added to `ORCID.txt`, and the accounts that look
-  like a Mastodon, PeerTube or Bluesky profile address to `accounts.txt`. The
+* valid and new: the ORCID is added to `ORCID.txt`, the accounts that look
+  like a Mastodon, PeerTube or Bluesky profile address to `accounts.txt`, and
+  the look of the preview card that the form's two optional boxes ask for
+  (day, summer) to `cards.txt` (the preview of the request already uses it). The
   change is committed, "Make wraps and deploy" is started for that ORCID, and
   the issue gets a comment with the address of the wrap and is closed. When
   sources fail while that wrap is made, "Make wraps and deploy" adds a

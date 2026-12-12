@@ -2,7 +2,8 @@
 """Make the preview cards (Open Graph images) of the wraps.
 
 For each wrap in data/wraps/<year>/<orcid>.json this writes a 1200x630 card
-in the night-sky style: the person's two highlights (their strongest figures,
+in the style of the site, a winter night unless cards.txt asks for a day
+and/or summer look for that ORCID: the person's two highlights (their strongest figures,
 as in the boxes on the front page) in large, and the key numbers of the other
 panels below them:
 
@@ -39,11 +40,52 @@ W, H = 1200, 630
 SITE = tomllib.loads((ROOT / "hugo.toml").read_text())["baseURL"].split("://", 1)[-1].rstrip("/")
 FONT = "'Noto Sans', 'DejaVu Sans', 'Liberation Sans', Arial, sans-serif"
 
-# The night colours of the site (assets/css/main.css).
-C = {"sky_top": "#02061a", "sky_mid": "#0b1638", "sky_low": "#1f3364",
-     "hill1": "#22365e", "hill2": "#2f4775", "hill3": "#4a6391", "tree": "#0d1a2e",
-     "ink": "#e6ecf8", "muted": "#9eabc6", "tile": "#111c3a",
-     "c1": "#ff8a66", "c2": "#7ea6ff", "c3": "#b997ff", "c4": "#47d39c", "c5": "#4fd3e6", "c6": "#f6c453", "c7": "#ff8fbf", "c8": "#b5e655"}
+# The colours of the site (assets/css/main.css), for the four looks of a card:
+# the text and tiles by night or day, and the scene by season and time.
+INK = {
+    "night": {"ink": "#e6ecf8", "muted": "#9eabc6", "tile": "#111c3a", "tile_opacity": ".9", "kicker": "#ff8a66",
+              "c1": "#ff8a66", "c2": "#7ea6ff", "c3": "#b997ff", "c4": "#47d39c", "c5": "#4fd3e6", "c6": "#f6c453",
+              "c7": "#ff8fbf", "c8": "#b5e655"},
+    "day": {"ink": "#16233b", "muted": "#55627a", "tile": "#ffffff", "tile_opacity": ".88", "kicker": "#ffffff",
+            "c1": "#e2532f", "c2": "#2a6df4", "c3": "#7c3aed", "c4": "#138a5e", "c5": "#0a7f94", "c6": "#a8650a",
+            "c7": "#b0306a", "c8": "#5f7f0e"},
+}
+SCENE = {
+    ("winter", "night"): {"sky_top": "#02061a", "sky_mid": "#0b1638", "sky_low": "#1f3364",
+                          "hill1": "#22365e", "hill2": "#2f4775", "hill3": "#4a6391", "tree": "#0d1a2e"},
+    ("winter", "day"): {"sky_top": "#3f86cf", "sky_mid": "#8cc2ea", "sky_low": "#dcecf7",
+                        "hill1": "#c4d8ec", "hill2": "#e1edf8", "hill3": "#f9fcff", "tree": "#3d6b5d"},
+    ("summer", "night"): {"sky_top": "#081232", "sky_mid": "#1a2a5e", "sky_low": "#423f78",
+                          "hill1": "#20404a", "hill2": "#1e4a3a", "hill3": "#2a5e42", "tree": "#0b1d16",
+                          "leafy": "#0f2a1d", "firefly": "#eaff7a"},
+    ("summer", "day"): {"sky_top": "#1c6dd0", "sky_mid": "#5babea", "sky_low": "#d2ebf7",
+                        "hill1": "#a3c9a6", "hill2": "#84bf68", "hill3": "#a8d884", "tree": "#2f5d36",
+                        "leafy": "#3d7a38"},
+}
+DEFAULT = ("winter", "night")
+# The colours of the card being drawn: set_look() changes them.
+C = {}
+
+
+def set_look(look):
+    """Use the colours of a look, (season, time)."""
+    C.clear()
+    C.update(INK[look[1]], **SCENE[look], season=look[0], time=look[1])
+
+
+set_look(DEFAULT)
+
+
+def looks():
+    """{ORCID: (season, time)} from cards.txt, for cards that are not a winter night."""
+    path = ROOT / "cards.txt"
+    out = {}
+    for line in path.read_text().splitlines() if path.exists() else []:
+        words = line.split("#", 1)[0].split()
+        if words:
+            out[words[0].upper()] = ("summer" if "summer" in words else "winter",
+                                     "day" if "day" in words else "night")
+    return out
 
 
 def stars():
@@ -65,21 +107,59 @@ def tree(x, y, h):
             f'L{x+w*.3:.1f} {y-h*.45:.1f} L{x+w*.55:.1f} {y-h*.45:.1f} Z"/>')
 
 
+def leafy(x, y, h):
+    r = h * 0.3
+    return (f'<rect x="{x - h * .05:.1f}" y="{y - h * .45:.1f}" width="{h * .1:.1f}" height="{h * .45:.1f}"/>'
+            f'<circle cx="{x}" cy="{y - h * .68:.1f}" r="{r:.1f}"/>'
+            f'<circle cx="{x - r * .7:.1f}" cy="{y - h * .5:.1f}" r="{r * .8:.1f}"/>'
+            f'<circle cx="{x + r * .7:.1f}" cy="{y - h * .52:.1f}" r="{r * .8:.1f}"/>')
+
+
+def sky():
+    """By night the stars, by day the sun: higher in summer."""
+    if C["time"] == "night":
+        return f'<g fill="#fff">{stars()}</g>'
+    cy = 78 if C["season"] == "summer" else 112
+    return (f'<g transform="translate(1088 {cy})"><circle r="96" fill="url(#sunglow)"/>'
+            f'<circle r="34" fill="url(#sundisk)"/></g>')
+
+
+def fireflies():
+    """Fireflies over the hills on a summer night, between the texts at the bottom."""
+    if C["season"] != "summer" or C["time"] != "night":
+        return ""
+    rnd = random.Random(1906)
+    flies = "".join(f'<circle cx="{rnd.uniform(350, 840):.0f}" cy="{rnd.uniform(545, 615):.0f}" '
+                    f'r="{rnd.uniform(1.8, 2.8):.1f}" opacity="{rnd.uniform(.6, 1):.2f}"/>' for _ in range(14))
+    return f'<g fill="{C["firefly"]}" filter="url(#glow)">{flies}</g>'
+
+
 def frame(body, label):
-    """The sky, stars and snowy hills around the content of a card."""
+    """The sky, with stars or the sun, and the hills around the content of a card."""
     trees = "".join(tree(x, y, h) for x, y, h in [(520, 584, 44), (548, 580, 58), (574, 586, 34)])
+    leafies = ("".join(leafy(x, y, h) for x, y, h in [(610, 586, 42), (484, 590, 34)])
+               if C["season"] == "summer" else "")
+    sun = "#fff6cf" if C["season"] == "summer" else "#ffe9a8"
     return f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="{escape(label, {'"': '&quot;'})}">
   <defs>
     <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0" stop-color="{C['sky_top']}"/><stop offset=".55" stop-color="{C['sky_mid']}"/><stop offset="1" stop-color="{C['sky_low']}"/>
     </linearGradient>
+    <radialGradient id="sunglow"><stop offset="0" stop-color="{sun}" stop-opacity=".95"/>
+      <stop offset=".3" stop-color="{sun}" stop-opacity=".45"/><stop offset="1" stop-color="{sun}" stop-opacity="0"/></radialGradient>
+    <radialGradient id="sundisk"><stop offset="0" stop-color="#fffbea"/><stop offset=".75" stop-color="#fff6d6"/>
+      <stop offset="1" stop-color="#ffd98a"/></radialGradient>
+    <filter id="glow" x="-200%" y="-200%" width="500%" height="500%"><feGaussianBlur stdDeviation="2.5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
   </defs>
   <rect width="{W}" height="{H}" fill="url(#sky)"/>
-  <g fill="#fff">{stars()}</g>
+  {sky()}
   <path fill="{C['hill1']}" d="M0 520 C 160 470 300 495 430 505 C 590 518 700 455 880 468 C 1020 478 1120 520 1200 500 L1200 630 L0 630 Z"/>
   <path fill="{C['hill2']}" d="M0 575 C 150 548 300 560 450 572 C 620 586 780 552 940 552 C 1060 552 1140 570 1200 566 L1200 630 L0 630 Z"/>
   <g fill="{C['tree']}">{trees}</g>
+  <g fill="{C.get('leafy', C['tree'])}">{leafies}</g>
   <path fill="{C['hill3']}" d="M0 610 C 220 592 440 616 660 620 C 860 624 1020 598 1200 604 L1200 630 L0 630 Z"/>
+  {fireflies()}
 {body}
 </svg>
 '''
@@ -233,14 +313,15 @@ def fit(s, size, width, factor=0.56):
 
 
 def tile(x, y, tw, th, colour):
-    return (f'  <rect x="{x}" y="{y}" width="{tw}" height="{th}" rx="14" fill="{C["tile"]}" fill-opacity=".9"/>\n'
+    return (f'  <rect x="{x}" y="{y}" width="{tw}" height="{th}" rx="14" fill="{C["tile"]}" fill-opacity="{C["tile_opacity"]}"/>\n'
             f'  <rect x="{x}" y="{y}" width="{tw}" height="6" rx="3" fill="{colour}"/>\n')
 
 
-def wrap_card(w):
+def wrap_card(w, look=DEFAULT):
+    set_look(look)
     year, name = w["year"], w["name"]
     size = 64 if len(name) <= 22 else 52 if len(name) <= 30 else 42
-    body = text(60, 82, f"OPEN SCIENCE WRAPPED {year}", 24, C["c1"], 700, spacing="4")
+    body = text(60, 82, f"OPEN SCIENCE WRAPPED {year}", 24, C["kicker"], 700, spacing="4")
     body += text(60, 82 + size + 12, name, size, C["ink"], 800)
     numbers = dict(zip(PANELS, key_numbers(w)))
     best = highlights(w)
@@ -280,6 +361,7 @@ def wrap_card(w):
 
 
 def site_card(year, count):
+    set_look(DEFAULT)
     body = text(600, 200, str(year), 30, C["c1"], 700, "middle", "6")
     body += text(600, 300, "Open Science Wrapped", 92, C["ink"], 800, "middle")
     body += text(600, 370, "A year of open science, one researcher at a time:", 30, C["muted"], 400, "middle")
@@ -314,10 +396,12 @@ def main():
     args = ap.parse_args()
 
     files = sorted((ROOT / "data" / "wraps").glob("*/*.json"))
+    chosen = looks()
     for f in files:
         w = json.loads(f.read_text())
         force = args.force and (not args.orcids or w["orcid"] in args.orcids)
-        write(OUT / str(w["year"]) / f"{w['orcid']}.svg", wrap_card(w), force)
+        look = chosen.get(w["orcid"], DEFAULT)
+        write(OUT / str(w["year"]) / f"{w['orcid']}.svg", wrap_card(w, look), force)
     years = sorted({int(f.parent.name) for f in files}) or [2026]
     write(OUT / "site.svg", site_card(years[-1], len(files)), args.force and not args.orcids)
 
