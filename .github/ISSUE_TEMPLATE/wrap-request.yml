@@ -46,3 +46,5 @@ body:
       options:
         - label: I am the person with this ORCID, and I agree that my Open Science Wrapped is published on a public web page.
           required: true
+        - label: I acknowledge that the website was built with the help of AI and that the profile generation does not involve AI
+          required: true
