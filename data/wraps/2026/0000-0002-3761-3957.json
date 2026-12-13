@@ -1,0 +1,316 @@
+{
+  "orcid": "0000-0002-3761-3957",
+  "year": 2026,
+  "name": "Jorge Saturno",
+  "wikidata": "Q56881459",
+  "generated": "2026-12-13",
+  "created": "2026-12-13T10:53:11Z",
+  "articles": {
+    "works_total": 14,
+    "journal_articles": 2,
+    "cc_by_journal_articles": 1,
+    "cc_by_list": [
+      {
+        "title": "Traceable calibration of MPSS in fast-scan mode: Recommendations for PNSD measurement at urban traffic hot spots",
+        "doi": "10.1080/02786826.2026.2726892",
+        "openalex": "https://openalex.org/W7221176431",
+        "venue": "Aerosol Science and Technology",
+        "year": 2026,
+        "license": "cc-by"
+      }
+    ],
+    "oa_status": {
+      "hybrid": 2
+    },
+    "preprints": 2,
+    "preprint_list": [
+      {
+        "title": "Traceable calibration of in-situ aerosol absorption instruments with monodisperse nigrosin",
+        "doi": "10.5194/egusphere-2026-1501",
+        "openalex": "https://openalex.org/W7164206711",
+        "venue": null,
+        "year": 2026,
+        "license": "cc-by"
+      },
+      {
+        "title": "A metrological calibration facility for particle number counters used in emission measurements",
+        "doi": "10.5194/ar-2026-33",
+        "openalex": "https://openalex.org/W7214358419",
+        "venue": null,
+        "year": 2026,
+        "license": "cc-by"
+      }
+    ],
+    "citations_in_year": 258,
+    "most_cited_in_year": [
+      {
+        "title": "The Amazon Tall Tower Observatory (ATTO): overview of pilot measurements on ecosystem ecology, meteorology, trace gases, and aerosols",
+        "doi": "10.5194/acp-15-10723-2015",
+        "openalex": "https://openalex.org/W2141039410",
+        "venue": "Atmospheric chemistry and physics",
+        "year": 2015,
+        "license": "cc-by",
+        "citations": 60
+      },
+      {
+        "title": "Long-term observations of cloud condensation nuclei in the Amazon rain forest – Part 1: Aerosol size distribution, hygroscopicity, and new model parametrizations for CCN prediction",
+        "doi": "10.5194/acp-16-15709-2016",
+        "openalex": "https://openalex.org/W2565043716",
+        "venue": "Atmospheric chemistry and physics",
+        "year": 2016,
+        "license": "cc-by",
+        "citations": 18
+      },
+      {
+        "title": "Amazon boundary layer aerosol concentration sustained by vertical transport during rainfall",
+        "doi": "10.1038/nature19819",
+        "openalex": "https://openalex.org/W2539196118",
+        "venue": "Nature",
+        "year": 2016,
+        "license": null,
+        "citations": 17
+      },
+      {
+        "title": "African biomass burning affects aerosol cycling over the Amazon",
+        "doi": "10.1038/s43247-023-00795-5",
+        "openalex": "https://openalex.org/W4372291580",
+        "venue": "Communications Earth & Environment",
+        "year": 2023,
+        "license": "cc-by",
+        "citations": 17
+      },
+      {
+        "title": "Strong impact of wildfires on the abundance and aging of black carbon in the lowermost stratosphere",
+        "doi": "10.1073/pnas.1806868115",
+        "openalex": "https://openalex.org/W2902829285",
+        "venue": "Proceedings of the National Academy of Sciences",
+        "year": 2018,
+        "license": "cc-by-nc-nd",
+        "citations": 16
+      }
+    ],
+    "blog_posts_left_out": 0
+  },
+  "openalex": "A5047584450",
+  "methods": {
+    "protocols": [],
+    "registrations": [],
+    "workflows": [],
+    "plans": []
+  },
+  "biohackrxiv": [],
+  "reviews": {
+    "orcid": {
+      "total_all_years": 1,
+      "in_year": 0
+    },
+    "crossref": {
+      "total_all_years": 0,
+      "in_year": []
+    },
+    "received": [
+      {
+        "doi": "10.5194/egusphere-2026-1501",
+        "title": "Traceable calibration of in-situ aerosol absorption instruments with monodisperse nigrosin",
+        "venue": null,
+        "reviews": [
+          "10.5194/egusphere-2026-1501-RC1",
+          "10.5194/egusphere-2026-1501-RC2",
+          "10.5194/egusphere-2026-1501-AC1",
+          "10.5194/egusphere-2026-1501-AC2",
+          "10.5194/egusphere-2026-1501-RC2",
+          "10.5194/egusphere-2026-1501-RC1"
+        ],
+        "sources": [
+          "Crossref"
+        ]
+      },
+      {
+        "doi": "10.5194/ar-2026-33",
+        "title": "A metrological calibration facility for particle number counters used in emission measurements",
+        "venue": null,
+        "reviews": [
+          "10.5194/ar-2026-33-RC1",
+          "10.5194/ar-2026-33-RC2",
+          "10.5194/ar-2026-33-RC1",
+          "10.5194/ar-2026-33-RC2"
+        ],
+        "sources": [
+          "Crossref"
+        ]
+      }
+    ],
+    "written": []
+  },
+  "data": {
+    "records_total": 7,
+    "types": {
+      "Text": 6,
+      "Dataset": 1
+    },
+    "datasets": 1,
+    "open_datasets": 1,
+    "software": 0,
+    "software_releases": 0,
+    "licenses": {
+      "cc-by-4.0": 1
+    },
+    "sources": {
+      "Zenodo": 7
+    },
+    "list": [
+      {
+        "doi": "10.5281/zenodo.18788096",
+        "title": "Dataset supporting the manuscript titled \"Traceable calibration of MPSS in fast-scan mode: Recommendations for PNSD measurement at urban traffic hot spots.\"",
+        "type": "Dataset",
+        "publisher": "Zenodo",
+        "reviews_of": [],
+        "license": "cc-by-4.0",
+        "version": null,
+        "views": 44,
+        "downloads": 28,
+        "citations": 0,
+        "releases": 1,
+        "sources": [
+          "Zenodo"
+        ]
+      }
+    ]
+  },
+  "outreach": {
+    "presentations": 0,
+    "presentation_list": [],
+    "posters": 0,
+    "poster_list": [],
+    "nanopubs": {
+      "total": 0,
+      "types": {},
+      "latest": []
+    }
+  },
+  "education": {
+    "repositories": [],
+    "list": [],
+    "resources": 0,
+    "open": 0,
+    "downloads": 0,
+    "oersi": [],
+    "dalia": []
+  },
+  "citations": {
+    "data": {
+      "outputs": 4,
+      "citations": 0,
+      "self_citations": 0,
+      "cited": []
+    },
+    "software": {
+      "outputs": 0,
+      "citations": 0,
+      "self_citations": 0,
+      "cited": []
+    }
+  },
+  "repositories": {
+    "accounts": [],
+    "repositories": 0,
+    "with_citation_cff": 0,
+    "list": []
+  },
+  "knowledge": {
+    "usernames": [],
+    "wikidata_edits": 0,
+    "wikidata_capped": false,
+    "wikipedia_edits": 0,
+    "wikipedias": [],
+    "commons": [],
+    "citations": {
+      "pages": [
+        {
+          "wiki": "en",
+          "title": "Amazon Tall Tower Observatory",
+          "url": "https://en.wikipedia.org/wiki/Amazon_Tall_Tower_Observatory"
+        },
+        {
+          "wiki": "en",
+          "title": "Fresh water",
+          "url": "https://en.wikipedia.org/wiki/Fresh_water"
+        },
+        {
+          "wiki": "en",
+          "title": "2014–2016 El Niño event",
+          "url": "https://en.wikipedia.org/wiki/2014%E2%80%932016_El_Ni%C3%B1o_event"
+        },
+        {
+          "wiki": "en",
+          "title": "Nyamuragira",
+          "url": "https://en.wikipedia.org/wiki/Nyamuragira"
+        },
+        {
+          "wiki": "en",
+          "title": "Aethalometer",
+          "url": "https://en.wikipedia.org/wiki/Aethalometer"
+        },
+        {
+          "wiki": "fr",
+          "title": "Tempête de sable",
+          "url": "https://fr.wikipedia.org/wiki/Temp%C3%AAte_de_sable"
+        },
+        {
+          "wiki": "pt",
+          "title": "Amazônia",
+          "url": "https://pt.wikipedia.org/wiki/Amaz%C3%B4nia"
+        }
+      ],
+      "works_searched": 77,
+      "wikipedias": [
+        "da",
+        "de",
+        "en",
+        "fr",
+        "pt"
+      ]
+    },
+    "commons_open": 0,
+    "gbif": {
+      "occurrences": 0,
+      "identifications": 0
+    }
+  },
+  "social": {
+    "accounts": [
+      {
+        "handle": "jorgeluis@mastodon.pub.solar",
+        "url": "https://mastodon.pub.solar/@jorgeluis",
+        "platform": "fediverse",
+        "followers": 1632,
+        "posts": 173,
+        "replies": 102,
+        "boosts_made": 150,
+        "favourites_received": 385,
+        "boosts_received": 167,
+        "top_post": {
+          "url": "https://mastodon.pub.solar/@jorgeluis/115865957899152727",
+          "score": 49,
+          "favourites": 34,
+          "boosts": 15,
+          "date": "2026-01-09",
+          "text": null,
+          "not_quoted": "noindex"
+        },
+        "sources": [
+          "Wikidata",
+          "ORCID"
+        ]
+      }
+    ],
+    "posts_total": 173,
+    "videos_total": 0
+  },
+  "blogs": {
+    "blogs": [],
+    "posts_total": 0,
+    "citations": 0,
+    "self_citations": 0
+  }
+}
