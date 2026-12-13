@@ -115,13 +115,35 @@ def leafy(x, y, h):
             f'<circle cx="{x + r * .7:.1f}" cy="{y - h * .52:.1f}" r="{r * .8:.1f}"/>')
 
 
+SUN_R = 34          # radius of the sun's disk on a card
+SPOT_SCALE = 3      # as in scripts/scene.py: sunspots drawn this much larger than they are
+
+
+def sunspots():
+    """The sunspots of data/sunspots.json (scripts/sunspots.py) on the sun's disk,
+    as on the page (scripts/scene.py, assets/css/main.css)."""
+    path = ROOT / "data" / "sunspots.json"
+    if not path.exists():
+        return ""
+    k = SUN_R / 30      # the page's sun has a disk of radius 30: its minimum sizes scaled
+    out = []
+    for s in json.loads(path.read_text()).get("spots", []):
+        x, y = s["x"] * SUN_R, s["y"] * SUN_R
+        out.append(f'<circle cx="{x:.2f}" cy="{y:.2f}" r="{max(.45 * k, s["r"] * SUN_R * SPOT_SCALE):.2f}" '
+                   f'fill="#b8742f" opacity=".75"/>')
+        if s.get("umbra", 0) > 0:
+            out.append(f'<circle cx="{x:.2f}" cy="{y:.2f}" r="{max(.3 * k, s["umbra"] * SUN_R * SPOT_SCALE):.2f}" '
+                       f'fill="#4a2508"/>')
+    return f'<g clip-path="url(#sunclip)">{"".join(out)}</g>' if out else ""
+
+
 def sky():
-    """By night the stars, by day the sun: higher in summer."""
+    """By night the stars, by day the sun with today's sunspots: higher in summer."""
     if C["time"] == "night":
         return f'<g fill="#fff">{stars()}</g>'
     cy = 78 if C["season"] == "summer" else 112
     return (f'<g transform="translate(1088 {cy})"><circle r="96" fill="url(#sunglow)"/>'
-            f'<circle r="34" fill="url(#sundisk)"/></g>')
+            f'<circle r="{SUN_R}" fill="url(#sundisk)"/>{sunspots()}</g>')
 
 
 def fireflies():
@@ -149,6 +171,7 @@ def frame(body, label):
       <stop offset=".3" stop-color="{sun}" stop-opacity=".45"/><stop offset="1" stop-color="{sun}" stop-opacity="0"/></radialGradient>
     <radialGradient id="sundisk"><stop offset="0" stop-color="#fffbea"/><stop offset=".75" stop-color="#fff6d6"/>
       <stop offset="1" stop-color="#ffd98a"/></radialGradient>
+    <clipPath id="sunclip"><circle r="{SUN_R}"/></clipPath>
     <filter id="glow" x="-200%" y="-200%" width="500%" height="500%"><feGaussianBlur stdDeviation="2.5" result="b"/>
       <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
   </defs>
