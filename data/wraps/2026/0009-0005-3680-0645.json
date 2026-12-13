@@ -299,10 +299,127 @@
     }
   },
   "repositories": {
-    "accounts": [],
-    "repositories": 0,
-    "with_citation_cff": 0,
-    "list": []
+    "accounts": [
+      {
+        "forge": "github",
+        "user": "johannehouweling",
+        "sources": [
+          "Wikidata"
+        ]
+      }
+    ],
+    "repositories": 12,
+    "with_citation_cff": 5,
+    "list": [
+      {
+        "forge": "GitHub",
+        "name": "johannehouweling/toxtempassistant",
+        "url": "https://github.com/johannehouweling/toxtempassistant",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 463,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "johannehouweling/FAIR-implementation-ecosystem-for-toxicology",
+        "url": "https://github.com/johannehouweling/FAIR-implementation-ecosystem-for-toxicology",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 383,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "VHP4Safety/virtual-human-platform",
+        "url": "https://github.com/VHP4Safety/virtual-human-platform",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 199,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "vitro-crate/isa-tox-ro-crate-profile",
+        "url": "https://github.com/vitro-crate/isa-tox-ro-crate-profile",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 22,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "abhishek-chattopadhyay/robot",
+        "url": "https://github.com/abhishek-chattopadhyay/robot",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 1,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "johannehouweling/vitro-crate",
+        "url": "https://github.com/johannehouweling/vitro-crate",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 1182,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "johannehouweling/rocrate-wizard",
+        "url": "https://github.com/johannehouweling/rocrate-wizard",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 149,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "VHP4Safety/biostudies-records",
+        "url": "https://github.com/VHP4Safety/biostudies-records",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 76,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "VHP4Safety/guidance-romp",
+        "url": "https://github.com/VHP4Safety/guidance-romp",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 25,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "VHP4Safety/ui-casestudy-config",
+        "url": "https://github.com/VHP4Safety/ui-casestudy-config",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 24,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "johannehouweling/FAIR-implementation-ecosystem-toxicology-timeline",
+        "url": "https://github.com/johannehouweling/FAIR-implementation-ecosystem-toxicology-timeline",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 5,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "VHP4Safety/cloud",
+        "url": "https://github.com/VHP4Safety/cloud",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 1,
+        "mirrors": []
+      }
+    ]
   },
   "knowledge": {
     "usernames": [],
