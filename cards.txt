@@ -2,3 +2,4 @@
 # the default winter night. One per line: the ORCID, then "day" and/or "summer".
 # Filled in from wrap requests (scripts/request.py); after a change by hand,
 # remake the card: make previews FORCE=1 (or scripts/preview.py --force ORCID).
+0000-0002-3761-3957 day
