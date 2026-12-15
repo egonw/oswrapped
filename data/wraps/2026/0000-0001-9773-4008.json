@@ -257,7 +257,38 @@
     "open": 1,
     "downloads": 32,
     "oersi": [],
-    "dalia": []
+    "dalia": [],
+    "elixir": [],
+    "elixir_updated": [
+      {
+        "title": "OBOAcademy/obook",
+        "url": "https://oboacademy.github.io/obook/",
+        "doi": null,
+        "license": "cc0-1.0",
+        "publisher": "Glittr.org",
+        "kind": null,
+        "sources": [
+          "ELIXIR"
+        ],
+        "modified": "2026-12-02"
+      }
+    ],
+    "updated_list": [
+      {
+        "title": "OBOAcademy/obook",
+        "url": "https://oboacademy.github.io/obook/",
+        "doi": null,
+        "license": "cc0-1.0",
+        "publisher": "Glittr.org",
+        "kind": null,
+        "sources": [
+          "ELIXIR"
+        ],
+        "modified": "2026-12-02",
+        "open": true
+      }
+    ],
+    "updated": 1
   },
   "citations": {
     "data": {

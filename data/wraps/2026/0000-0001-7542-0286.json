@@ -2867,6 +2867,62 @@
     "open": 0,
     "downloads": 0,
     "oersi": [],
-    "dalia": []
+    "dalia": [],
+    "elixir": [],
+    "elixir_updated": [
+      {
+        "title": "BiGCAT-UM/pils",
+        "url": "https://github.com/BiGCAT-UM/pils",
+        "doi": null,
+        "license": "cc-by-sa-4.0",
+        "publisher": "Glittr.org",
+        "kind": null,
+        "sources": [
+          "ELIXIR"
+        ],
+        "modified": "2026-02-13"
+      },
+      {
+        "title": "FAIRplus/the-fair-cookbook",
+        "url": "https://faircookbook.elixir-europe.org",
+        "doi": null,
+        "license": null,
+        "publisher": "Glittr.org",
+        "kind": null,
+        "sources": [
+          "ELIXIR"
+        ],
+        "modified": "2026-10-09"
+      }
+    ],
+    "updated_list": [
+      {
+        "title": "BiGCAT-UM/pils",
+        "url": "https://github.com/BiGCAT-UM/pils",
+        "doi": null,
+        "license": "cc-by-sa-4.0",
+        "publisher": "Glittr.org",
+        "kind": null,
+        "sources": [
+          "ELIXIR"
+        ],
+        "modified": "2026-02-13",
+        "open": true
+      },
+      {
+        "title": "FAIRplus/the-fair-cookbook",
+        "url": "https://faircookbook.elixir-europe.org",
+        "doi": null,
+        "license": null,
+        "publisher": "Glittr.org",
+        "kind": null,
+        "sources": [
+          "ELIXIR"
+        ],
+        "modified": "2026-10-09",
+        "open": false
+      }
+    ],
+    "updated": 2
   }
 }

@@ -807,6 +807,87 @@
     "open": 0,
     "downloads": 0,
     "oersi": [],
-    "dalia": []
+    "dalia": [],
+    "elixir": [],
+    "elixir_updated": [
+      {
+        "title": "datacarpentry/shell-genomics",
+        "url": "https://datacarpentry.org/shell-genomics",
+        "doi": null,
+        "license": null,
+        "publisher": "Glittr.org",
+        "kind": null,
+        "sources": [
+          "ELIXIR"
+        ],
+        "modified": "2026-11-24"
+      },
+      {
+        "title": "swcarpentry/python-novice-inflammation",
+        "url": "http://swcarpentry.github.io/python-novice-inflammation/",
+        "doi": null,
+        "license": null,
+        "publisher": "Glittr.org",
+        "kind": null,
+        "sources": [
+          "ELIXIR"
+        ],
+        "modified": "2026-11-19"
+      },
+      {
+        "title": "the-turing-way/the-turing-way",
+        "url": "https://book.the-turing-way.org",
+        "doi": null,
+        "license": null,
+        "publisher": "Glittr.org",
+        "kind": null,
+        "sources": [
+          "ELIXIR"
+        ],
+        "modified": "2026-12-02"
+      }
+    ],
+    "updated_list": [
+      {
+        "title": "the-turing-way/the-turing-way",
+        "url": "https://book.the-turing-way.org",
+        "doi": null,
+        "license": null,
+        "publisher": "Glittr.org",
+        "kind": null,
+        "sources": [
+          "ELIXIR"
+        ],
+        "modified": "2026-12-02",
+        "open": false
+      },
+      {
+        "title": "datacarpentry/shell-genomics",
+        "url": "https://datacarpentry.org/shell-genomics",
+        "doi": null,
+        "license": null,
+        "publisher": "Glittr.org",
+        "kind": null,
+        "sources": [
+          "ELIXIR"
+        ],
+        "modified": "2026-11-24",
+        "open": false
+      },
+      {
+        "title": "swcarpentry/python-novice-inflammation",
+        "url": "http://swcarpentry.github.io/python-novice-inflammation/",
+        "doi": null,
+        "license": null,
+        "publisher": "Glittr.org",
+        "kind": null,
+        "sources": [
+          "ELIXIR"
+        ],
+        "modified": "2026-11-19",
+        "open": false
+      }
+    ],
+    "updated": 3
   }
 }

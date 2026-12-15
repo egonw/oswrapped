@@ -478,6 +478,37 @@
     "open": 0,
     "downloads": 0,
     "oersi": [],
-    "dalia": []
+    "dalia": [],
+    "elixir": [],
+    "elixir_updated": [
+      {
+        "title": "the-turing-way/the-turing-way",
+        "url": "https://book.the-turing-way.org",
+        "doi": null,
+        "license": null,
+        "publisher": "Glittr.org",
+        "kind": null,
+        "sources": [
+          "ELIXIR"
+        ],
+        "modified": "2026-12-02"
+      }
+    ],
+    "updated_list": [
+      {
+        "title": "the-turing-way/the-turing-way",
+        "url": "https://book.the-turing-way.org",
+        "doi": null,
+        "license": null,
+        "publisher": "Glittr.org",
+        "kind": null,
+        "sources": [
+          "ELIXIR"
+        ],
+        "modified": "2026-12-02",
+        "open": false
+      }
+    ],
+    "updated": 1
   }
 }

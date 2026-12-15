@@ -174,7 +174,7 @@ sources, so a code may ask more than its own source; those are named too.
 | `reviews` | open peer review written and received (`reviews.crossref`, `.written`, `.received`) | Crossref, OpenAlex, DataCite, Zenodo |
 | `datacite-zenodo` | open data and software (`data`), slide decks and posters (`outreach`), open methods but protocols (`methods`), learning resources from DataCite and Zenodo (`education.repositories`) | DataCite, Zenodo |
 | `oer` | open educational resources from OERSI and DALIA (`education.oersi`, `.dalia`) | OERSI, DALIA |
-| `elixir` | training materials and courses from ELIXIR's training registries (`education.elixir`) | ELIXIR (BioSODA SPARQL endpoint) |
+| `elixir` | training materials and courses from ELIXIR's training registries (`education.elixir`), and the older ones updated in the year (`education.elixir_updated`) | ELIXIR (BioSODA SPARQL endpoint) |
 | `repositories` | public repositories worked on in the year and their CITATION.cff (`repositories`) | Wikidata and ORCID (the usernames), GitHub (needs `GITHUB_TOKEN`), GitLab.com, Codeberg |
 | `opencitations` | citations in the year of data and software of any year (`citations`) | OpenCitations, OpenAlex (the DOIs and its yearly counts) |
 | `nanopubs` | nanopublications (`outreach.nanopubs`) | Nanopub Query |
@@ -221,7 +221,9 @@ that was stopped half-way shows what it still lacks.
   ELIXIR's training registries, such as [TeSS](https://tess.elixir-europe.org/)
   (SPARQL at `biosoda.unil.ch/elixir-trainer/sparql`, by `schema:author` and
   `schema:contributor`; the year is that of `datePublished`, else of
-  `dateCreated`). `scripts/wrap.py` merges them into
+  `dateCreated`; older ones with a `dateModified` in the year are listed apart
+  as updated, like a software release, in `education.updated_list`, and not
+  counted with the others). `scripts/wrap.py` merges them into
   `education.list`, with each resource once (same DOI, of any version, address
   or title), after `datacite-zenodo`, after `oer` and after `elixir`. Only CC0, CC BY, CC BY-SA,
   public domain and free and open source licences (MIT, Apache, BSD, GPL,

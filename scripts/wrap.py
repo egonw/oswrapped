@@ -125,7 +125,7 @@ def make_wrap(orcid, year):
         oer_failed = True
     log(f"[{orcid}] ELIXIR training resources")
     try:
-        education["elixir"] = elixir.resources(orcid, year)
+        education.update(elixir=elixir.resources(orcid, year), elixir_updated=elixir.updated(orcid, year))
         elixir_failed = False
     except (requests.RequestException, ValueError) as e:
         log(f"[{orcid}] ELIXIR could not be asked: {e}")
@@ -277,8 +277,10 @@ def update_oer(wrap):
 
 def update_elixir(wrap):
     """ELIXIR: training materials and courses from ELIXIR's training registries
-    (open education, with the other learning resources)."""
-    education_part(wrap)["elixir"] = elixir.resources(wrap["orcid"], wrap["year"])
+    (open education, with the other learning resources), and the older ones
+    updated in the year."""
+    orcid, year = wrap["orcid"], wrap["year"]
+    education_part(wrap).update(elixir=elixir.resources(orcid, year), elixir_updated=elixir.updated(orcid, year))
     merge_education(wrap)
     return True
 

@@ -7,6 +7,7 @@
       <stop offset=".3" stop-color="#ffe9a8" stop-opacity=".45"/><stop offset="1" stop-color="#ffe9a8" stop-opacity="0"/></radialGradient>
     <radialGradient id="sundisk"><stop offset="0" stop-color="#fffbea"/><stop offset=".75" stop-color="#fff6d6"/>
       <stop offset="1" stop-color="#ffd98a"/></radialGradient>
+    <clipPath id="sunclip"><circle r="34"/></clipPath>
     <filter id="glow" x="-200%" y="-200%" width="500%" height="500%"><feGaussianBlur stdDeviation="2.5" result="b"/>
       <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
   </defs>

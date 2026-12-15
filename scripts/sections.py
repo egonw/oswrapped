@@ -351,7 +351,9 @@ def merge_education(wrap):
     """The open education section from the learning resources of each source
     (DataCite and Zenodo, OERSI, DALIA, ELIXIR), with each resource once: the same DOI
     (any version), address or title is the same resource. Done again after
-    every update of one of these sources."""
+    every update of one of these sources. Older resources updated in the year
+    (ELIXIR) go in "updated_list", each once, and not when already listed as
+    new in the year."""
     ed = wrap.get("education")
     if not ed:
         return
@@ -383,6 +385,23 @@ def merge_education(wrap):
         m["open"] = is_open_learning_licence(m.get("license"))
     merged.sort(key=lambda m: (not m["open"], -(m.get("downloads") or 0), norm_title(m["title"])))
     ed["list"] = merged
+    updated = []
+    for r in ed.get("elixir_updated") or []:
+        ks = keys(r)
+        if any(k in index for k in ks):
+            continue
+        m = {k: v for k, v in r.items() if k != "dois"}
+        m["sources"] = list(r["sources"])
+        m["open"] = is_open_learning_licence(m.get("license"))
+        updated.append(m)
+        for k in ks:
+            index[k] = m
+    # Open ones first, then the latest change first, then by title.
+    updated.sort(key=lambda m: norm_title(m["title"]))
+    updated.sort(key=lambda m: m.get("modified") or "", reverse=True)
+    updated.sort(key=lambda m: not m["open"])
+    ed["updated_list"] = updated
+    ed["updated"] = len(updated)
     ed["resources"] = len(merged)
     ed["open"] = sum(1 for m in merged if m["open"])
     ed["downloads"] = sum(m.get("downloads") or 0 for m in merged if m["open"])

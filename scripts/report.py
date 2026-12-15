@@ -22,7 +22,7 @@ PARTS = {
     "reviews": "open peer review written and received",
     "datacite-zenodo": "open data and software, slide decks, posters, other open methods and learning resources",
     "oer": "open educational resources in OERSI and DALIA",
-    "elixir": "training materials and courses in ELIXIR's training registries",
+    "elixir": "training materials and courses in ELIXIR's training registries, and the older ones updated in the year",
     "opencitations": "citations of your data and software in the year",
     "repositories": "code repositories worked on and their CITATION.cff",
     "nanopubs": "nanopublications",

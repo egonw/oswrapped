@@ -302,6 +302,7 @@
     {{ partial "stat.html" (dict "n" $n "label" (cond (eq $n 1) "openly licensed learning resource" "openly licensed learning resources") "note" "CC0, CC BY, CC BY-SA, open source") }}
     {{ partial "stat.html" (dict "n" (len (or .list slice)) "label" (cond (eq (len (or .list slice)) 1) "learning resource" "learning resources") "note" "any licence, each counted once") }}
     {{ with .downloads }}{{ partial "stat.html" (dict "n" . "label" "downloads" "note" "of the openly licensed ones, all versions") }}{{ end }}
+    {{ with .updated }}{{ partial "stat.html" (dict "n" . "label" (cond (eq . 1) "learning resource updated" "learning resources updated") "note" (printf "older ones, changed in %s" $year)) }}{{ end }}
   </div>
   </div>
   <div class="face back" hidden>
@@ -316,9 +317,13 @@
   </details>
   {{ end }}
   {{ if or $noDZ $noOER }}<p>{{ cond $noDZ (cond $noOER "DataCite, Zenodo, OERSI and DALIA" "DataCite and Zenodo") "OERSI and DALIA" }} could not be asked when this page was made.</p>{{ end }}
+  {{ with .updated_list }}
+  <h3>Updated in {{ $year }}</h3>
+  <ul class="works">{{ range . }}<li>{{ partial "learning.html" . }} <span class="badge">updated {{ (time .modified).Format "2 January" }}</span></li>{{ end }}</ul>
+  {{ end }}
   {{ if $noELIXIR }}<p>The ELIXIR training registries could not be asked when this page was made.</p>{{ end }}
   {{ if not (or .list $noDZ $noOER $noELIXIR) }}<p>No learning resources with this ORCID were published in {{ $year }} on Zenodo or at DataCite, or listed in OERSI, DALIA or the ELIXIR training registries.</p>{{ end }}
-  <p class="muted">Learning resources are the lessons on Zenodo and the records at DataCite of the type “Educational resource” or “Learning Object” (Figshare and many university repositories) with this ORCID, together with the resources in <a href="https://oersi.org/">OERSI</a>, the Open Educational Resources Search Index, and in <a href="https://search.dalia.education/">DALIA</a>, the knowledge graph of learning resources on research data management, with this ORCID as author, and the training materials and courses in the <a href="https://elixir-europe.org/platforms/training">ELIXIR</a> training registries, such as <a href="https://tess.elixir-europe.org/">TeSS</a>, with this ORCID as author or contributor, published in {{ $year }}. A resource in more than one of these, with the same DOI, address or title, is listed once. They count as open with CC0, CC BY, CC BY-SA, public domain or a free and open source licence (MIT, Apache, BSD, GPL, GNU FDL and the like); resources with an NC or ND licence, or without a licence, are listed but not counted. Downloads are those of Zenodo and DataCite, for all versions since the first was published.</p>
+  <p class="muted">Learning resources are the lessons on Zenodo and the records at DataCite of the type “Educational resource” or “Learning Object” (Figshare and many university repositories) with this ORCID, together with the resources in <a href="https://oersi.org/">OERSI</a>, the Open Educational Resources Search Index, and in <a href="https://search.dalia.education/">DALIA</a>, the knowledge graph of learning resources on research data management, with this ORCID as author, and the training materials and courses in the <a href="https://elixir-europe.org/platforms/training">ELIXIR</a> training registries, such as <a href="https://tess.elixir-europe.org/">TeSS</a>, with this ORCID as author or contributor, published in {{ $year }}. A resource in more than one of these, with the same DOI, address or title, is listed once. They count as open with CC0, CC BY, CC BY-SA, public domain or a free and open source licence (MIT, Apache, BSD, GPL, GNU FDL and the like); resources with an NC or ND licence, or without a licence, are listed but not counted. Downloads are those of Zenodo and DataCite, for all versions since the first was published. Updated are the older training materials and courses in the ELIXIR training registries that were changed in {{ $year }}, much like a new release of software; they are not counted with those of {{ $year }}.</p>
   </div>
 </section>
 {{ end }}
