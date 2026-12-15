@@ -7,7 +7,7 @@
 {{ $a := or $w.articles dict }}{{ $r := or $w.reviews dict }}{{ $d := or $w.data dict }}{{ $s := or $w.social dict }}
 {{ $missing := or $w.missing slice }}
 {{ $sourceNames := dict "person" "ORCID and Wikidata (name)" "openalex" "OpenAlex" "orcid" "ORCID (peer review records)"
-     "reviews" "open peer review (Crossref and others)" "datacite-zenodo" "DataCite and Zenodo" "oer" "OERSI and DALIA (open education)" "opencitations" "OpenCitations" "repositories" "GitHub, GitLab and Codeberg" "biohackrxiv" "BioHackrXiv index" "gbif" "GBIF"
+     "reviews" "open peer review (Crossref and others)" "datacite-zenodo" "DataCite and Zenodo" "oer" "OERSI and DALIA (open education)" "elixir" "ELIXIR training registries (open education)" "opencitations" "OpenCitations" "repositories" "GitHub, GitLab and Codeberg" "biohackrxiv" "BioHackrXiv index" "gbif" "GBIF"
      "nanopubs" "Nanopub Query" "wikimedia" "Wikimedia" "social" "social media" }}
 {{ $num := 0 }}
 {{- /* Accounts bridged with Bridgy Fed only mirror another account: not shown (older wraps may have them). */ -}}
@@ -287,10 +287,11 @@
 {{ end }}
 
 {{- /* Learning resources from DataCite and Zenodo ("repositories", code datacite-zenodo)
-       and from OERSI and DALIA (code oer), merged in "list" by scripts/wrap.py. A part
-       that was not collected has no key; absent in wraps made before this panel. */ -}}
+       from OERSI and DALIA (code oer) and from ELIXIR (code elixir), merged in "list" by
+       scripts/wrap.py. A part that was not collected has no key; absent in wraps made
+       before this panel. ELIXIR came later: only a failure (in "missing") is reported. */ -}}
 {{ with $w.education }}
-{{ $noDZ := not (isset . "repositories") }}{{ $noOER := not (isset . "oersi") }}
+{{ $noDZ := not (isset . "repositories") }}{{ $noOER := not (isset . "oersi") }}{{ $noELIXIR := in $missing "elixir" }}
 {{ $openOER := where (or .list slice) "open" true }}
 {{ $otherOER := where (or .list slice) "open" false }}
 <section class="block card education" tabindex="0" role="button" aria-pressed="false" aria-label="Open education: click to turn between the numbers and the details">
@@ -315,8 +316,9 @@
   </details>
   {{ end }}
   {{ if or $noDZ $noOER }}<p>{{ cond $noDZ (cond $noOER "DataCite, Zenodo, OERSI and DALIA" "DataCite and Zenodo") "OERSI and DALIA" }} could not be asked when this page was made.</p>{{ end }}
-  {{ if not (or .list $noDZ $noOER) }}<p>No learning resources with this ORCID were published in {{ $year }} on Zenodo or at DataCite, or listed in OERSI or DALIA.</p>{{ end }}
-  <p class="muted">Learning resources are the lessons on Zenodo and the records at DataCite of the type “Educational resource” or “Learning Object” (Figshare and many university repositories) with this ORCID, together with the resources in <a href="https://oersi.org/">OERSI</a>, the Open Educational Resources Search Index, and in <a href="https://search.dalia.education/">DALIA</a>, the knowledge graph of learning resources on research data management, with this ORCID as author, published in {{ $year }}. A resource in more than one of these, with the same DOI, address or title, is listed once. They count as open with CC0, CC BY, CC BY-SA, public domain or a free and open source licence (MIT, Apache, BSD, GPL, GNU FDL and the like); resources with an NC or ND licence, or without a licence, are listed but not counted. Downloads are those of Zenodo and DataCite, for all versions since the first was published.</p>
+  {{ if $noELIXIR }}<p>The ELIXIR training registries could not be asked when this page was made.</p>{{ end }}
+  {{ if not (or .list $noDZ $noOER $noELIXIR) }}<p>No learning resources with this ORCID were published in {{ $year }} on Zenodo or at DataCite, or listed in OERSI, DALIA or the ELIXIR training registries.</p>{{ end }}
+  <p class="muted">Learning resources are the lessons on Zenodo and the records at DataCite of the type “Educational resource” or “Learning Object” (Figshare and many university repositories) with this ORCID, together with the resources in <a href="https://oersi.org/">OERSI</a>, the Open Educational Resources Search Index, and in <a href="https://search.dalia.education/">DALIA</a>, the knowledge graph of learning resources on research data management, with this ORCID as author, and the training materials and courses in the <a href="https://elixir-europe.org/platforms/training">ELIXIR</a> training registries, such as <a href="https://tess.elixir-europe.org/">TeSS</a>, with this ORCID as author or contributor, published in {{ $year }}. A resource in more than one of these, with the same DOI, address or title, is listed once. They count as open with CC0, CC BY, CC BY-SA, public domain or a free and open source licence (MIT, Apache, BSD, GPL, GNU FDL and the like); resources with an NC or ND licence, or without a licence, are listed but not counted. Downloads are those of Zenodo and DataCite, for all versions since the first was published.</p>
   </div>
 </section>
 {{ end }}
@@ -479,7 +481,7 @@
   Datasets, software, licences and usage come from <a href="https://datacite.org/">DataCite</a> (CC0) and <a href="https://zenodo.org/">Zenodo</a> (CC0 metadata), and the citations of data and software from <a href="https://opencitations.net/">OpenCitations</a> (CC0) and OpenAlex. Code repositories come from the public APIs of <a href="https://github.com/">GitHub</a>, <a href="https://gitlab.com/">GitLab</a> and <a href="https://codeberg.org/">Codeberg</a>.
   Social media accounts come from <a href="https://www.wikidata.org/">Wikidata</a> (CC0) and ORCID, and their figures come from the public APIs of the fediverse servers (Mastodon, PeerTube) and of <a href="https://bsky.app/">Bluesky</a>. Blog posts come from <a href="https://rogue-scholar.org/">Rogue Scholar</a>, and the citations to them from OpenCitations and OpenAlex; they are left out of the works from OpenAlex.
   Preregistrations, workflows, notebooks and data management plans come from DataCite and Zenodo, and protocols from OpenAlex.
-  Learning resources come from DataCite and Zenodo, from <a href="https://oersi.org/">OERSI</a> and from <a href="https://search.dalia.education/">DALIA</a>.
+  Learning resources come from DataCite and Zenodo, from <a href="https://oersi.org/">OERSI</a>, from <a href="https://search.dalia.education/">DALIA</a> and from the <a href="https://tess.elixir-europe.org/">ELIXIR training registries</a>.
   Edits come from the MediaWiki API of <a href="https://www.wikidata.org/">Wikidata</a> and the Wikipedias and from <a href="https://xtools.wmcloud.org/">XTools</a>, uploads from <a href="https://commons.wikimedia.org/">Wikimedia Commons</a>, citations from Wikipedia's search, and biodiversity records from <a href="https://www.gbif.org/">GBIF</a>.
   Presentation slide decks and posters come from <a href="https://zenodo.org/">Zenodo</a> and DataCite, and nanopublications from the nanopublication network, asked through <a href="https://query.knowledgepixels.com/">Nanopub Query</a>.
   The figures are those that the sources gave on the date of the page; works missing from a source are missing here too.

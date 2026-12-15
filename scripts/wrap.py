@@ -17,7 +17,7 @@ With --only, only the named parts of the wrap are collected (again), each
 from its own source, and the rest of the wrap is kept as it is; the wrap is
 started if it does not exist yet. A part whose source fails is listed under
 "missing" in the wrap. The codes are person, openalex, biohackrxiv, orcid, reviews,
-datacite-zenodo, oer, opencitations, repositories, nanopubs, wikimedia, gbif, social and rogue-scholar (several with commas); the
+datacite-zenodo, oer, elixir, opencitations, repositories, nanopubs, wikimedia, gbif, social and rogue-scholar (several with commas); the
 README says which parts and sources each covers. "make wrap" runs them one by
 one, so that one failing source does not lose the others.
 
@@ -64,6 +64,7 @@ from sections import (articles_section, blogs_section, citations_section, datase
 import biohackrxiv
 import crossref
 import dalia
+import elixir
 import gbif
 import nanopubs
 import oersi
@@ -122,6 +123,13 @@ def make_wrap(orcid, year):
     except (requests.RequestException, ValueError) as e:
         log(f"[{orcid}] OERSI or DALIA could not be asked: {e}")
         oer_failed = True
+    log(f"[{orcid}] ELIXIR training resources")
+    try:
+        education["elixir"] = elixir.resources(orcid, year)
+        elixir_failed = False
+    except (requests.RequestException, ValueError) as e:
+        log(f"[{orcid}] ELIXIR could not be asked: {e}")
+        elixir_failed = True
     log(f"[{orcid}] Wikidata, Wikipedia and Wikimedia Commons")
     try:
         knowledge = knowledge_section(wd, works, year)
@@ -174,6 +182,8 @@ def make_wrap(orcid, year):
         missing += ["openalex", "rogue-scholar"]
     if oer_failed:
         missing.append("oer")
+    if elixir_failed:
+        missing.append("elixir")
     if missing:
         wrap["missing"] = sorted(missing, key=list(PARTS).index)
     merge_biohackrxiv(wrap)
@@ -265,6 +275,14 @@ def update_oer(wrap):
     return True
 
 
+def update_elixir(wrap):
+    """ELIXIR: training materials and courses from ELIXIR's training registries
+    (open education, with the other learning resources)."""
+    education_part(wrap)["elixir"] = elixir.resources(wrap["orcid"], wrap["year"])
+    merge_education(wrap)
+    return True
+
+
 def update_opencitations(wrap):
     """OpenCitations (and OpenAlex for the DOIs): citations of data and software in the year."""
     data_list = (wrap.get("data") or {}).get("list")
@@ -332,6 +350,7 @@ PARTS = {
     "reviews": update_reviews,
     "datacite-zenodo": update_datacite_zenodo,
     "oer": update_oer,
+    "elixir": update_elixir,
     "opencitations": update_opencitations,
     "repositories": update_repositories,
     "nanopubs": update_nanopubs,
@@ -356,7 +375,8 @@ SERVICES = {"api.openalex.org": "OpenAlex", "api.crossref.org": "Crossref", "pub
             "meta.wikimedia.org": "Wikimedia", "xtools.wmcloud.org": "XTools", "api.gbif.org": "GBIF",
             "public.api.bsky.app": "Bluesky", "api.opencitations.net": "OpenCitations",
             "api.github.com": "GitHub", "gitlab.com": "GitLab", "codeberg.org": "Codeberg", "index.biohackrxiv.org": "BioHackrXiv",
-            "rogue-scholar.org": "Rogue Scholar", "oersi.org": "OERSI", "search.dalia.education": "DALIA"}
+            "rogue-scholar.org": "Rogue Scholar", "oersi.org": "OERSI", "search.dalia.education": "DALIA",
+            "biosoda.unil.ch": "ELIXIR"}
 
 
 def describe_failure(e):

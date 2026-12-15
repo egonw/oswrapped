@@ -349,7 +349,7 @@ def repository_resource(i):
 
 def merge_education(wrap):
     """The open education section from the learning resources of each source
-    (DataCite and Zenodo, OERSI, DALIA), with each resource once: the same DOI
+    (DataCite and Zenodo, OERSI, DALIA, ELIXIR), with each resource once: the same DOI
     (any version), address or title is the same resource. Done again after
     every update of one of these sources."""
     ed = wrap.get("education")
@@ -365,7 +365,7 @@ def merge_education(wrap):
         return ks
 
     merged, index = [], {}
-    for group in ("repositories", "oersi", "dalia"):
+    for group in ("repositories", "oersi", "dalia", "elixir"):
         for r in ed.get(group) or []:
             ks = keys(r)
             m = next((index[k] for k in ks if k in index), None)

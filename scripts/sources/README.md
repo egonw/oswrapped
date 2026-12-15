@@ -25,6 +25,7 @@ day in `.cache`, as for `scripts/wrap.py`.
 | GitHub, GitLab and Codeberg | `forges.py` |
 | OERSI | `oersi.py` |
 | DALIA | `dalia.py` |
+| ELIXIR | `elixir.py` |
 | Nanopublication network | `nanopubs.py` |
 | Wikidata | `wikidata.py` |
 | XTools | `xtools.py` |
