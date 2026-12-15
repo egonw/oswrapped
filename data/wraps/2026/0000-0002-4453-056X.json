@@ -1,0 +1,240 @@
+{
+  "orcid": "0000-0002-4453-056X",
+  "year": 2026,
+  "name": "Merten Dahlkemper",
+  "wikidata": null,
+  "generated": "2026-12-15",
+  "created": "2026-12-15T13:15:53Z",
+  "articles": {
+    "works_total": 5,
+    "journal_articles": 0,
+    "cc_by_journal_articles": 0,
+    "cc_by_list": [],
+    "oa_status": {},
+    "preprints": 0,
+    "preprint_list": [],
+    "citations_in_year": 121,
+    "most_cited_in_year": [
+      {
+        "title": "How do physics students evaluate artificial intelligence responses on comprehension questions? A study on the perceived scientific accuracy and linguistic quality of ChatGPT",
+        "doi": "10.1103/physrevphyseducres.19.010142",
+        "openalex": "https://openalex.org/W4381805978",
+        "venue": "Physical Review Physics Education Research",
+        "year": 2023,
+        "license": "cc-by",
+        "citations": 77
+      },
+      {
+        "title": "Studying physics during the COVID-19 pandemic: Student assessments of learning achievement, perceived effectiveness of online recitations, and online laboratories",
+        "doi": "10.1103/physrevphyseducres.17.010117",
+        "openalex": "https://openalex.org/W3092218606",
+        "venue": "Physical Review Physics Education Research",
+        "year": 2021,
+        "license": "cc-by",
+        "citations": 23
+      },
+      {
+        "title": "Linking chromospheric activity and magnetic field properties for late-type dwarf stars",
+        "doi": "10.1093/mnras/stac1291",
+        "openalex": "https://openalex.org/W4229451012",
+        "venue": "Monthly Notices of the Royal Astronomical Society",
+        "year": 2022,
+        "license": "cc-by",
+        "citations": 11
+      },
+      {
+        "title": "Coordinating vector field equations and diagrams with a serious game in introductory physics",
+        "doi": "10.1088/1361-6404/abef5c",
+        "openalex": "https://openalex.org/W3048503750",
+        "venue": "European Journal of Physics",
+        "year": 2021,
+        "license": null,
+        "citations": 3
+      },
+      {
+        "title": "Lab courses for prospective physics teachers: what could we learn from the first COVID-19 lockdown?",
+        "doi": "10.1088/1361-6404/ac6ea1",
+        "openalex": "https://openalex.org/W4280654327",
+        "venue": "European Journal of Physics",
+        "year": 2022,
+        "license": "cc-by",
+        "citations": 2
+      }
+    ],
+    "blog_posts_left_out": 0
+  },
+  "openalex": "A5037410162",
+  "methods": {
+    "protocols": [],
+    "registrations": [],
+    "workflows": [],
+    "plans": []
+  },
+  "biohackrxiv": [],
+  "reviews": {
+    "orcid": {
+      "total_all_years": 0,
+      "in_year": 0
+    },
+    "crossref": {
+      "total_all_years": 0,
+      "in_year": []
+    },
+    "received": [],
+    "written": []
+  },
+  "data": {
+    "records_total": 3,
+    "types": {
+      "Presentation": 2,
+      "Dataset": 1
+    },
+    "datasets": 1,
+    "open_datasets": 1,
+    "software": 0,
+    "software_releases": 0,
+    "licenses": {
+      "cc-by-4.0": 1
+    },
+    "sources": {
+      "Zenodo": 3
+    },
+    "list": [
+      {
+        "doi": "10.5281/zenodo.18416931",
+        "title": "Quantitative Assessment of Research Data Management Practices - 2025",
+        "type": "Dataset",
+        "publisher": "Zenodo",
+        "reviews_of": [],
+        "license": "cc-by-4.0",
+        "version": "v1",
+        "views": 582,
+        "downloads": 698,
+        "citations": 0,
+        "releases": 1,
+        "sources": [
+          "Zenodo"
+        ]
+      }
+    ]
+  },
+  "outreach": {
+    "presentations": 2,
+    "presentation_list": [
+      {
+        "doi": "10.5281/zenodo.19351259",
+        "title": "SRDSN Spring Meeting 2026 - RDM Survey 2025",
+        "type": "Presentation",
+        "publisher": "Zenodo",
+        "reviews_of": [],
+        "license": "cc-by-4.0",
+        "version": null,
+        "views": 381,
+        "downloads": 372,
+        "citations": 0,
+        "releases": 1,
+        "sources": [
+          "Zenodo"
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.24397718",
+        "title": "Developing Discipline-Specific Best Practice Recommendations for Data Preservation in High-Energy Physics",
+        "type": "Presentation",
+        "publisher": "Zenodo",
+        "reviews_of": [],
+        "license": "cc-by-4.0",
+        "version": null,
+        "views": 31,
+        "downloads": 15,
+        "citations": 0,
+        "releases": 1,
+        "sources": [
+          "Zenodo"
+        ]
+      }
+    ],
+    "posters": 0,
+    "poster_list": [],
+    "nanopubs": {
+      "total": 0,
+      "types": {},
+      "latest": []
+    }
+  },
+  "education": {
+    "repositories": [],
+    "list": [],
+    "resources": 0,
+    "open": 0,
+    "downloads": 0,
+    "oersi": [],
+    "dalia": []
+  },
+  "citations": {
+    "data": {
+      "outputs": 1,
+      "citations": 0,
+      "self_citations": 0,
+      "cited": []
+    },
+    "software": {
+      "outputs": 0,
+      "citations": 0,
+      "self_citations": 0,
+      "cited": []
+    }
+  },
+  "repositories": {
+    "accounts": [],
+    "repositories": 0,
+    "with_citation_cff": 0,
+    "list": []
+  },
+  "knowledge": {
+    "usernames": [],
+    "wikidata_edits": 0,
+    "wikidata_capped": false,
+    "wikipedia_edits": 0,
+    "wikipedias": [],
+    "commons": [],
+    "citations": {
+      "pages": [
+        {
+          "wiki": "en",
+          "title": "Kepler-78",
+          "url": "https://en.wikipedia.org/wiki/Kepler-78"
+        },
+        {
+          "wiki": "en",
+          "title": "Beta Canum Venaticorum",
+          "url": "https://en.wikipedia.org/wiki/Beta_Canum_Venaticorum"
+        }
+      ],
+      "works_searched": 16,
+      "wikipedias": [
+        "da",
+        "de",
+        "en",
+        "fr",
+        "pt"
+      ]
+    },
+    "commons_open": 0,
+    "gbif": {
+      "occurrences": 0,
+      "identifications": 0
+    }
+  },
+  "social": {
+    "accounts": [],
+    "posts_total": 0,
+    "videos_total": 0
+  },
+  "blogs": {
+    "blogs": [],
+    "posts_total": 0,
+    "citations": 0,
+    "self_citations": 0
+  }
+}
