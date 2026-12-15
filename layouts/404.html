@@ -44,6 +44,13 @@
       + "Check the address for a typing error, or look up your ORCID iD at orcid.org.";
     return;
   }
+  // Hugo writes addresses in lower case, so an ORCID ending in X is served at
+  // ...x/: send an address in another case on to the wrap that does exist.
+  var here = (wraps[orcid] || []).filter(function (w) { return String(w[0]) === year; })[0];
+  if (here && here[1] !== location.pathname) {
+    location.replace(here[1] + location.search + location.hash);
+    return;
+  }
   title.textContent = "No Open Science Wrapped" + (year ? " " + year : "") + " yet";
   text.textContent = "";
   text.append("There is no wrap" + (year ? " for " + year : "") + " for ORCID ",
