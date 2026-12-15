@@ -1,0 +1,365 @@
+{
+  "orcid": "0000-0002-5177-0019",
+  "year": 2026,
+  "name": "Kenneth Rioja",
+  "wikidata": null,
+  "generated": "2026-12-15",
+  "created": "2026-12-15T12:58:26Z",
+  "articles": {
+    "works_total": 17,
+    "journal_articles": 0,
+    "cc_by_journal_articles": 0,
+    "cc_by_list": [],
+    "oa_status": {},
+    "preprints": 0,
+    "preprint_list": [],
+    "citations_in_year": 25,
+    "most_cited_in_year": [
+      {
+        "title": "Unraveling the link between media multitasking and attention across three samples.",
+        "doi": "10.1037/tmb0000106",
+        "openalex": "https://openalex.org/W4382498745",
+        "venue": "Technology Mind and Behavior",
+        "year": 2023,
+        "license": "cc-by-nc-nd",
+        "citations": 20
+      },
+      {
+        "title": "Attentional modulation as a mechanism for enhanced facial emotion discrimination: The case of action video game players",
+        "doi": "10.3758/s13415-022-01055-3",
+        "openalex": "https://openalex.org/W4317566632",
+        "venue": "Cognitive Affective & Behavioral Neuroscience",
+        "year": 2023,
+        "license": "cc-by",
+        "citations": 4
+      },
+      {
+        "title": "EVERSE Project: Tools and Resources for Research Software Quality",
+        "doi": "10.5281/zenodo.22231622",
+        "openalex": "https://openalex.org/W7204909634",
+        "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+        "year": 2026,
+        "license": "cc-by",
+        "citations": 1
+      }
+    ],
+    "blog_posts_left_out": 0
+  },
+  "openalex": "A5032724963",
+  "methods": {
+    "protocols": [],
+    "registrations": [],
+    "workflows": [],
+    "plans": []
+  },
+  "biohackrxiv": [],
+  "reviews": {
+    "orcid": {
+      "total_all_years": 0,
+      "in_year": 0
+    },
+    "crossref": {
+      "total_all_years": 0,
+      "in_year": []
+    },
+    "received": [],
+    "written": []
+  },
+  "data": {
+    "records_total": 19,
+    "types": {
+      "Text": 7,
+      "Presentation": 7,
+      "Poster": 3,
+      "Software": 2
+    },
+    "datasets": 0,
+    "open_datasets": 0,
+    "software": 2,
+    "software_releases": 3,
+    "licenses": {
+      "cc-zero": 1,
+      "cc-by-4.0": 1
+    },
+    "sources": {
+      "Zenodo": 19
+    },
+    "list": [
+      {
+        "doi": "10.5281/zenodo.16097920",
+        "title": "Training resources collected from research clusters within EVERSE project",
+        "type": "Software",
+        "publisher": "Zenodo",
+        "reviews_of": [],
+        "license": "cc-by-4.0",
+        "version": "v1.3",
+        "views": 269,
+        "downloads": 70,
+        "citations": 0,
+        "releases": 1,
+        "sources": [
+          "Zenodo"
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.21176105",
+        "title": "Minimum metadata model for Training Registry eXchange (TRX)",
+        "type": "Software",
+        "publisher": "Zenodo",
+        "reviews_of": [],
+        "license": "cc-zero",
+        "version": "v1.1.0",
+        "views": 243,
+        "downloads": 22,
+        "citations": 0,
+        "releases": 2,
+        "sources": [
+          "Zenodo"
+        ]
+      }
+    ]
+  },
+  "outreach": {
+    "presentations": 7,
+    "presentation_list": [
+      {
+        "doi": "10.5281/zenodo.20553814",
+        "title": "EVERSE Project: Providing Tools and Resources for Research Software Quality",
+        "type": "Presentation",
+        "publisher": "Zenodo",
+        "reviews_of": [],
+        "license": "cc-by-4.0",
+        "version": null,
+        "views": 108,
+        "downloads": 138,
+        "citations": 0,
+        "releases": 1,
+        "sources": [
+          "Zenodo"
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.20036138",
+        "title": "Tools and Guidelines for Research Software Engineering",
+        "type": "Presentation",
+        "publisher": "Zenodo",
+        "reviews_of": [],
+        "license": "cc-by-4.0",
+        "version": null,
+        "views": 60,
+        "downloads": 104,
+        "citations": 0,
+        "releases": 1,
+        "sources": [
+          "Zenodo"
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.22231622",
+        "title": "EVERSE Project: Tools and Resources for Research Software Quality",
+        "type": "Presentation",
+        "publisher": "Zenodo",
+        "reviews_of": [],
+        "license": "cc-by-4.0",
+        "version": null,
+        "views": 56,
+        "downloads": 86,
+        "citations": 0,
+        "releases": 1,
+        "sources": [
+          "Zenodo"
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.18878045",
+        "title": "Building Bridges Between Scientific Domains – TeSSHub as a Federated Training Catalogue Infrastructure",
+        "type": "Presentation",
+        "publisher": "Zenodo",
+        "reviews_of": [],
+        "license": "cc-by-4.0",
+        "version": "1.0",
+        "views": 135,
+        "downloads": 66,
+        "citations": 0,
+        "releases": 1,
+        "sources": [
+          "Zenodo"
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.20553730",
+        "title": "EVERSE Project: Providing Tools and Resources for Research Software Quality",
+        "type": "Presentation",
+        "publisher": "Zenodo",
+        "reviews_of": [],
+        "license": "cc-by-4.0",
+        "version": null,
+        "views": 75,
+        "downloads": 62,
+        "citations": 0,
+        "releases": 1,
+        "sources": [
+          "Zenodo"
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.18695268",
+        "title": "EVERSE Training – A training catalogue for Research Software Engineering curated by EVERSE",
+        "type": "Presentation",
+        "publisher": "Zenodo",
+        "reviews_of": [],
+        "license": "cc-by-4.0",
+        "version": null,
+        "views": 306,
+        "downloads": 59,
+        "citations": 0,
+        "releases": 1,
+        "sources": [
+          "Zenodo"
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.23536692",
+        "title": "Capacity Building and Recognition in the EVERSE Project",
+        "type": "Presentation",
+        "publisher": "Zenodo",
+        "reviews_of": [],
+        "license": "cc-by-4.0",
+        "version": null,
+        "views": 44,
+        "downloads": 37,
+        "citations": 0,
+        "releases": 1,
+        "sources": [
+          "Zenodo"
+        ]
+      }
+    ],
+    "posters": 3,
+    "poster_list": [
+      {
+        "doi": "10.5281/zenodo.18773075",
+        "title": "mTeSS-X: Scaling Training Portal Federation for RIs through Multi-Tenanting and Exchange - Poster 2nd OSCARS AGM 2026",
+        "type": "Poster",
+        "publisher": "Zenodo",
+        "reviews_of": [],
+        "license": "cc-by-4.0",
+        "version": "1.0",
+        "views": 655,
+        "downloads": 188,
+        "citations": 0,
+        "releases": 1,
+        "sources": [
+          "Zenodo"
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.22713484",
+        "title": "mTeSS-X: Scaling Training Portal Federation for RIs through Multi-Tenanting and Exchange",
+        "type": "Poster",
+        "publisher": "Zenodo",
+        "reviews_of": [],
+        "license": "cc-by-4.0",
+        "version": null,
+        "views": 120,
+        "downloads": 40,
+        "citations": 0,
+        "releases": 2,
+        "sources": [
+          "Zenodo"
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.22830391",
+        "title": "TeSSHub4EOSC — Provision of a training registry for EOSC nodes and science clusters",
+        "type": "Poster",
+        "publisher": "Zenodo",
+        "reviews_of": [],
+        "license": "cc-by-4.0",
+        "version": "1.0",
+        "views": 40,
+        "downloads": 19,
+        "citations": 0,
+        "releases": 1,
+        "sources": [
+          "Zenodo"
+        ]
+      }
+    ],
+    "nanopubs": {
+      "total": 0,
+      "types": {},
+      "latest": []
+    }
+  },
+  "education": {
+    "repositories": [],
+    "list": [],
+    "resources": 0,
+    "open": 0,
+    "downloads": 0,
+    "oersi": [],
+    "dalia": []
+  },
+  "citations": {
+    "data": {
+      "outputs": 0,
+      "citations": 0,
+      "self_citations": 0,
+      "cited": []
+    },
+    "software": {
+      "outputs": 3,
+      "citations": 0,
+      "self_citations": 0,
+      "cited": []
+    }
+  },
+  "repositories": {
+    "accounts": [],
+    "repositories": 0,
+    "with_citation_cff": 0,
+    "list": []
+  },
+  "knowledge": {
+    "usernames": [],
+    "wikidata_edits": 0,
+    "wikidata_capped": false,
+    "wikipedia_edits": 0,
+    "wikipedias": [],
+    "commons": [],
+    "citations": {
+      "pages": [
+        {
+          "wiki": "en",
+          "title": "Continuous partial attention",
+          "url": "https://en.wikipedia.org/wiki/Continuous_partial_attention"
+        }
+      ],
+      "works_searched": 28,
+      "wikipedias": [
+        "da",
+        "de",
+        "en",
+        "fr",
+        "pt"
+      ]
+    },
+    "commons_open": 0,
+    "gbif": {
+      "occurrences": 0,
+      "identifications": 0
+    }
+  },
+  "social": {
+    "accounts": [],
+    "posts_total": 0,
+    "videos_total": 0
+  },
+  "blogs": {
+    "blogs": [],
+    "posts_total": 0,
+    "citations": 0,
+    "self_citations": 0
+  }
+}
