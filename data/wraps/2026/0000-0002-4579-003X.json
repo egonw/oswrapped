@@ -391,15 +391,23 @@
     ]
   },
   "knowledge": {
-    "usernames": [],
-    "wikidata_edits": 0,
+    "usernames": [
+      "da5nsy"
+    ],
+    "wikidata_edits": 22,
     "wikidata_capped": false,
-    "wikipedia_edits": 0,
-    "wikipedias": [],
+    "wikipedia_edits": 14,
+    "wikipedias": [
+      {
+        "wiki": "en",
+        "host": "en.wikipedia.org",
+        "edits": 14
+      }
+    ],
     "commons": [],
     "citations": {
       "pages": [],
-      "works_searched": 30,
+      "works_searched": 31,
       "wikipedias": [
         "da",
         "de",
