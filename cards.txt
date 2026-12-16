@@ -4,3 +4,4 @@
 # remake the card: make previews FORCE=1 (or scripts/preview.py --force ORCID).
 0000-0002-3761-3957 day
 0009-0005-3680-0645 day
+0000-0001-6534-6609 day
