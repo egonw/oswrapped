@@ -1,0 +1,287 @@
+{
+  "orcid": "0009-0008-6542-9998",
+  "year": 2026,
+  "name": "Lukas Fuchsgruber",
+  "wikidata": "Q124301128",
+  "generated": "2026-12-16",
+  "created": "2026-12-16T19:17:30Z",
+  "articles": {
+    "works_total": 0,
+    "journal_articles": 0,
+    "cc_by_journal_articles": 0,
+    "cc_by_list": [],
+    "oa_status": {},
+    "preprints": 0,
+    "preprint_list": [],
+    "citations_in_year": 0,
+    "most_cited_in_year": [],
+    "blog_posts_left_out": 0
+  },
+  "openalex": null,
+  "methods": {
+    "protocols": [],
+    "registrations": [],
+    "workflows": [],
+    "plans": []
+  },
+  "biohackrxiv": [],
+  "reviews": {
+    "orcid": {
+      "total_all_years": 0,
+      "in_year": 0
+    },
+    "crossref": {
+      "total_all_years": 0,
+      "in_year": []
+    },
+    "received": [],
+    "written": []
+  },
+  "data": {
+    "records_total": 1,
+    "types": {
+      "Presentation": 1
+    },
+    "datasets": 0,
+    "open_datasets": 0,
+    "software": 0,
+    "software_releases": 0,
+    "licenses": {},
+    "sources": {
+      "Zenodo": 1
+    },
+    "list": []
+  },
+  "outreach": {
+    "presentations": 1,
+    "presentation_list": [
+      {
+        "doi": "10.5281/zenodo.19454486",
+        "title": "Kritische Arbeit mit Sammlungsdaten auf Wikidata",
+        "type": "Presentation",
+        "publisher": "Zenodo",
+        "reviews_of": [],
+        "license": "cc-by-4.0",
+        "version": null,
+        "views": 497,
+        "downloads": 101,
+        "citations": 0,
+        "releases": 1,
+        "sources": [
+          "Zenodo"
+        ]
+      }
+    ],
+    "posters": 0,
+    "poster_list": [],
+    "nanopubs": {
+      "total": 0,
+      "types": {},
+      "latest": []
+    }
+  },
+  "education": {
+    "repositories": [],
+    "list": [],
+    "updated_list": [],
+    "updated": 0,
+    "resources": 0,
+    "open": 0,
+    "downloads": 0,
+    "oersi": [],
+    "dalia": [],
+    "elixir": [],
+    "elixir_updated": []
+  },
+  "citations": {
+    "data": {
+      "outputs": 0,
+      "citations": 0,
+      "self_citations": 0,
+      "cited": []
+    },
+    "software": {
+      "outputs": 0,
+      "citations": 0,
+      "self_citations": 0,
+      "cited": []
+    }
+  },
+  "repositories": {
+    "accounts": [
+      {
+        "forge": "github",
+        "user": "nullmuseum",
+        "sources": [
+          "Wikidata"
+        ]
+      }
+    ],
+    "repositories": 0,
+    "with_citation_cff": 0,
+    "list": []
+  },
+  "knowledge": {
+    "usernames": [
+      "Lukas Fuchsgruber (WMDE)"
+    ],
+    "wikidata_edits": 0,
+    "wikidata_capped": false,
+    "wikipedia_edits": 0,
+    "wikipedias": [],
+    "commons": [
+      {
+        "title": "File:WMDE Open Heritage Statement Workshop 2026.pdf",
+        "url": "https://commons.wikimedia.org/wiki/File:WMDE_Open_Heritage_Statement_Workshop_2026.pdf",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/WMDE_Open_Heritage_Statement_Workshop_2026.pdf/page1-250px-WMDE_Open_Heritage_Statement_Workshop_2026.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:2026-03-13 WikiKult-Seminar Orientalische Sprachen Editathon Bericht.webm",
+        "url": "https://commons.wikimedia.org/wiki/File:2026-03-13_WikiKult-Seminar_Orientalische_Sprachen_Editathon_Bericht.webm",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/2026-03-13_WikiKult-Seminar_Orientalische_Sprachen_Editathon_Bericht.webm/250px-2026-03-13_WikiKult-Seminar_Orientalische_Sprachen_Editathon_Bericht.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
+        "license": "CC BY 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:Kritische Arbeit mit Sammlungsdaten auf Wikidata.pdf",
+        "url": "https://commons.wikimedia.org/wiki/File:Kritische_Arbeit_mit_Sammlungsdaten_auf_Wikidata.pdf",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Kritische_Arbeit_mit_Sammlungsdaten_auf_Wikidata.pdf/page1-250px-Kritische_Arbeit_mit_Sammlungsdaten_auf_Wikidata.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:Lucy Patterson, Lukas Fuchsgruber, Kritische Arbeit mit Sammlungsdaten, Art History Loves Wiki 2026.webm",
+        "url": "https://commons.wikimedia.org/wiki/File:Lucy_Patterson,_Lukas_Fuchsgruber,_Kritische_Arbeit_mit_Sammlungsdaten,_Art_History_Loves_Wiki_2026.webm",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Lucy_Patterson%2C_Lukas_Fuchsgruber%2C_Kritische_Arbeit_mit_Sammlungsdaten%2C_Art_History_Loves_Wiki_2026.webm/250px-Lucy_Patterson%2C_Lukas_Fuchsgruber%2C_Kritische_Arbeit_mit_Sammlungsdaten%2C_Art_History_Loves_Wiki_2026.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
+        "license": "CC BY 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:Wikidata in Museen, Archiven und Bibliotheken.pdf",
+        "url": "https://commons.wikimedia.org/wiki/File:Wikidata_in_Museen,_Archiven_und_Bibliotheken.pdf",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Wikidata_in_Museen%2C_Archiven_und_Bibliotheken.pdf/page1-250px-Wikidata_in_Museen%2C_Archiven_und_Bibliotheken.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:WikiKult Netzwerktreffen 2026 Gruppenfoto.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:WikiKult_Netzwerktreffen_2026_Gruppenfoto.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/WikiKult_Netzwerktreffen_2026_Gruppenfoto.jpg/250px-WikiKult_Netzwerktreffen_2026_Gruppenfoto.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:Präsentation Wikidata-Handreichung beim WikiKult Netzwerktreffen 2026.pdf",
+        "url": "https://commons.wikimedia.org/wiki/File:Pr%C3%A4sentation_Wikidata-Handreichung_beim_WikiKult_Netzwerktreffen_2026.pdf",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Pr%C3%A4sentation_Wikidata-Handreichung_beim_WikiKult_Netzwerktreffen_2026.pdf/page1-250px-Pr%C3%A4sentation_Wikidata-Handreichung_beim_WikiKult_Netzwerktreffen_2026.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:WikiKult Netzwerktreffen 2026 Barcamp SPARQL Workshop Alexander Winkler.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:WikiKult_Netzwerktreffen_2026_Barcamp_SPARQL_Workshop_Alexander_Winkler.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/WikiKult_Netzwerktreffen_2026_Barcamp_SPARQL_Workshop_Alexander_Winkler.jpg/250px-WikiKult_Netzwerktreffen_2026_Barcamp_SPARQL_Workshop_Alexander_Winkler.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:Florian Thiery WikiKult Netzwerktreffen 2026.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Florian_Thiery_WikiKult_Netzwerktreffen_2026.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Florian_Thiery_WikiKult_Netzwerktreffen_2026.jpg/250px-Florian_Thiery_WikiKult_Netzwerktreffen_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:Sabine von Mering WikiKult Netzwerktreffen 2026.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Sabine_von_Mering_WikiKult_Netzwerktreffen_2026.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Sabine_von_Mering_WikiKult_Netzwerktreffen_2026.jpg/250px-Sabine_von_Mering_WikiKult_Netzwerktreffen_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY 4.0",
+        "open": true,
+        "missing": false
+      }
+    ],
+    "citations": {
+      "pages": [],
+      "works_searched": 0,
+      "wikipedias": [
+        "da",
+        "de",
+        "en",
+        "fr",
+        "pt"
+      ]
+    },
+    "commons_open": 10,
+    "gbif": {
+      "occurrences": 0,
+      "identifications": 0
+    }
+  },
+  "social": {
+    "accounts": [
+      {
+        "handle": "lukasfx@chaos.social",
+        "url": "https://chaos.social/@lukasfx",
+        "platform": "fediverse",
+        "followers": 798,
+        "posts": 166,
+        "replies": 64,
+        "boosts_made": 446,
+        "favourites_received": 842,
+        "boosts_received": 583,
+        "top_post": {
+          "url": "https://chaos.social/@lukasfx/116363190078210218",
+          "score": 352,
+          "favourites": 237,
+          "boosts": 115,
+          "date": "2026-04-07",
+          "text": null,
+          "not_quoted": "noindex"
+        },
+        "sources": [
+          "Wikidata"
+        ]
+      },
+      {
+        "handle": "feedgruber.bsky.social",
+        "platform": "Bluesky",
+        "url": "https://bsky.app/profile/feedgruber.bsky.social",
+        "followers": 510,
+        "posts": 25,
+        "favourites_received": 44,
+        "boosts_made": 7,
+        "top_post": {
+          "url": "https://bsky.app/profile/feedgruber.bsky.social/post/3mh6armrimk25",
+          "score": 10,
+          "favourites": 7,
+          "boosts": 3,
+          "date": "2026-03-16",
+          "text": "Mein Buch \"Museen und die Utopie der Vernetzung\" geht auf Tour nach Leipzig und Wien! \n\nBuchvorstellung bei Leipzig liest 21.3. im Grassi Museum und in Wien 26.3. im Belvedere\n\nwww.leipzig.de/kultur-und-f...\n\nwww.darthist.at/newsreader/b...\n\n# Buchmesse / openGLAM\n@transcript-ver"
+        },
+        "bridged": false,
+        "sources": [
+          "Wikidata"
+        ]
+      }
+    ],
+    "posts_total": 191,
+    "videos_total": 0
+  },
+  "blogs": {
+    "blogs": [],
+    "posts_total": 0,
+    "citations": 0,
+    "self_citations": 0
+  }
+}
