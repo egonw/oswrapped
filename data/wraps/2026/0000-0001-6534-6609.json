@@ -1,0 +1,762 @@
+{
+  "orcid": "0000-0001-6534-6609",
+  "year": 2026,
+  "name": "Mitja M. Zdouc",
+  "wikidata": "Q111804041",
+  "generated": "2026-12-16",
+  "created": "2026-12-16T15:18:52Z",
+  "articles": {
+    "works_total": 10,
+    "journal_articles": 4,
+    "cc_by_journal_articles": 3,
+    "cc_by_list": [
+      {
+        "title": "New insights into the microbiome of the deep-sea sponge Inflatella pellicula and the secondary metabolic potential of metagenome-assembled genomes and the wider microbiome",
+        "doi": "10.1099/mgen.0.001602",
+        "openalex": "https://openalex.org/W7123358751",
+        "venue": "Microbial Genomics",
+        "year": 2026,
+        "license": "cc-by"
+      },
+      {
+        "title": "Charting the Biosynthetic Landscape of Hybrid Polyketide-Nonribosomal Peptide-Specialized Lipids",
+        "doi": "10.1021/jacsau.6c00386",
+        "openalex": "https://openalex.org/W7163889535",
+        "venue": "JACS Au",
+        "year": 2026,
+        "license": "cc-by"
+      },
+      {
+        "title": "MIBiG 5.0: advancing biosynthetic gene cluster curation through global collaboration",
+        "doi": "10.1093/nar/gkag1161",
+        "openalex": "https://openalex.org/W7250713060",
+        "venue": "Nucleic Acids Research",
+        "year": 2026,
+        "license": "cc-by"
+      }
+    ],
+    "oa_status": {
+      "gold": 4
+    },
+    "preprints": 0,
+    "preprint_list": [],
+    "citations_in_year": 1299,
+    "most_cited_in_year": [
+      {
+        "title": "antiSMASH 8.0: extended gene cluster detection capabilities and analyses of chemistry, enzymology, and regulation",
+        "doi": "10.1093/nar/gkaf334",
+        "openalex": "https://openalex.org/W4409781688",
+        "venue": "Nucleic Acids Research",
+        "year": 2025,
+        "license": "cc-by",
+        "citations": 837
+      },
+      {
+        "title": "MIBiG 4.0: advancing biosynthetic gene cluster curation through global collaboration",
+        "doi": "10.1093/nar/gkae1115",
+        "openalex": "https://openalex.org/W4405220977",
+        "venue": "Nucleic Acids Research",
+        "year": 2024,
+        "license": "cc-by",
+        "citations": 225
+      },
+      {
+        "title": "MIBiG 3.0: a community-driven effort to annotate experimentally validated biosynthetic gene clusters",
+        "doi": "10.1093/nar/gkac1049",
+        "openalex": "https://openalex.org/W4309305948",
+        "venue": "Nucleic Acids Research",
+        "year": 2022,
+        "license": "cc-by",
+        "citations": 136
+      },
+      {
+        "title": "Multilaboratory Untargeted Mass Spectrometry Metabolomics Collaboration to Identify Bottlenecks and Comprehensively Annotate A Single Dataset",
+        "doi": "10.1021/acs.analchem.4c05577",
+        "openalex": "https://openalex.org/W4412572177",
+        "venue": "Analytical Chemistry",
+        "year": 2025,
+        "license": "cc-by",
+        "citations": 22
+      },
+      {
+        "title": "A biaryl-linked tripeptide from Planomonospora reveals a widespread class of minimal RiPP gene clusters",
+        "doi": "10.1016/j.chembiol.2020.11.009",
+        "openalex": "https://openalex.org/W3111861200",
+        "venue": "Cell chemical biology",
+        "year": 2020,
+        "license": null,
+        "citations": 17
+      }
+    ],
+    "blog_posts_left_out": 0
+  },
+  "openalex": "A5078965540",
+  "methods": {
+    "protocols": [],
+    "registrations": [],
+    "workflows": [],
+    "plans": []
+  },
+  "biohackrxiv": [],
+  "reviews": {
+    "orcid": {
+      "total_all_years": 1,
+      "in_year": 0
+    },
+    "crossref": {
+      "total_all_years": 0,
+      "in_year": []
+    },
+    "received": [],
+    "written": []
+  },
+  "data": {
+    "records_total": 10,
+    "types": {
+      "Software": 7,
+      "Dataset": 2,
+      "Text": 1
+    },
+    "datasets": 2,
+    "open_datasets": 2,
+    "software": 7,
+    "software_releases": 59,
+    "licenses": {
+      "mit-license": 6,
+      "cc-by-4.0": 2,
+      "cc-zero": 1
+    },
+    "sources": {
+      "Zenodo": 10
+    },
+    "list": [
+      {
+        "doi": "10.5281/zenodo.19856372",
+        "title": "Supplementary data for \"Many roads to symbiosis: parallel evolution of host-association in marine Acidobacteriota\"",
+        "type": "Dataset",
+        "publisher": "Zenodo",
+        "reviews_of": [],
+        "license": "cc-by-4.0",
+        "version": null,
+        "views": 249,
+        "downloads": 2,
+        "citations": 0,
+        "releases": 1,
+        "sources": [
+          "Zenodo"
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.18936216",
+        "title": "Metadata and MAGs for \"Global biosynthetic potential of Acidobacteriota\" paper",
+        "type": "Dataset",
+        "publisher": "Zenodo",
+        "reviews_of": [],
+        "license": "cc-by-4.0",
+        "version": null,
+        "views": 58,
+        "downloads": 2,
+        "citations": 0,
+        "releases": 1,
+        "sources": [
+          "Zenodo"
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.14933931",
+        "title": "mite_web",
+        "type": "Software",
+        "publisher": "Zenodo",
+        "reviews_of": [],
+        "license": "mit-license",
+        "version": "2.0.0.beta.26",
+        "views": 6293,
+        "downloads": 1203,
+        "citations": 0,
+        "releases": 28,
+        "sources": [
+          "Zenodo"
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.13294303",
+        "title": "mite_data",
+        "type": "Software",
+        "publisher": "Zenodo",
+        "reviews_of": [],
+        "license": "cc-zero",
+        "version": "1.33",
+        "views": 4887,
+        "downloads": 1093,
+        "citations": 0,
+        "releases": 12,
+        "sources": [
+          "Zenodo"
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.13941744",
+        "title": "mite_extras",
+        "type": "Software",
+        "publisher": "Zenodo",
+        "reviews_of": [],
+        "license": "mit-license",
+        "version": "1.6.7",
+        "views": 2909,
+        "downloads": 730,
+        "citations": 0,
+        "releases": 2,
+        "sources": [
+          "Zenodo"
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.13294150",
+        "title": "mite_schema",
+        "type": "Software",
+        "publisher": "Zenodo",
+        "reviews_of": [],
+        "license": "mit-license",
+        "version": "1.9.0",
+        "views": 2237,
+        "downloads": 517,
+        "citations": 0,
+        "releases": 2,
+        "sources": [
+          "Zenodo"
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.7565700",
+        "title": "fermo",
+        "type": "Software",
+        "publisher": "Zenodo",
+        "reviews_of": [],
+        "license": "mit-license",
+        "version": "1.2.1",
+        "views": 2277,
+        "downloads": 476,
+        "citations": 0,
+        "releases": 2,
+        "sources": [
+          "Zenodo"
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.17453501",
+        "title": "mite_web_extras",
+        "type": "Software",
+        "publisher": "Zenodo",
+        "reviews_of": [],
+        "license": "mit-license",
+        "version": "1.33",
+        "views": 1861,
+        "downloads": 329,
+        "citations": 0,
+        "releases": 11,
+        "sources": [
+          "Zenodo"
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.11259126",
+        "title": "fermo_core",
+        "type": "Software",
+        "publisher": "Zenodo",
+        "reviews_of": [],
+        "license": "mit-license",
+        "version": "0.7.1",
+        "views": 1090,
+        "downloads": 247,
+        "citations": 0,
+        "releases": 2,
+        "sources": [
+          "Zenodo"
+        ]
+      }
+    ]
+  },
+  "outreach": {
+    "presentations": 0,
+    "presentation_list": [],
+    "posters": 0,
+    "poster_list": [],
+    "nanopubs": {
+      "total": 169,
+      "types": {
+        "assertion templates": 45,
+        "approvesOf": 28,
+        "ViewDisplay": 16,
+        "Property": 16,
+        "ActivatedViewDisplay": 14,
+        "ObjectProperty": 13,
+        "hasAdmin": 8,
+        "Class": 7,
+        "hasTeamMember": 7,
+        "MaintainedResource": 6,
+        "AgendaItem": 6,
+        "disapprovesOf": 5,
+        "UnlistedTemplate": 5,
+        "Sample": 5,
+        "NCIT_C14329": 4,
+        "isRelevantFor": 4,
+        "event participations": 4,
+        "SpaceMemberRole": 3,
+        "hasRole": 3,
+        "DatatypeProperty": 3,
+        "NanopubService": 3,
+        "DraftNanopub": 3,
+        "DeactivatedViewDisplay": 2,
+        "introductions": 2,
+        "Group": 2,
+        "Space": 2,
+        "ontology&label=Sample": 2,
+        "samplingIntention": 2,
+        "ExampleNanopub": 2,
+        "RevokedRoleInstantiation": 1,
+        "service": 1,
+        "nanodash-2.x": 1,
+        "nanopub-query-1.1": 1,
+        "ActivatedPresetAssignment": 1,
+        "PresetAssignment": 1,
+        "Intention": 1,
+        "Q604733": 1,
+        "image": 1,
+        "hasDefaultLicense": 1
+      },
+      "latest": [
+        {
+          "uri": "https://w3id.org/np/RAATwJYX1iThfY4iLU4PX1GZNP2qNV6upbkyak3RGA2Bw",
+          "date": "2026-12-14",
+          "label": "Approval of: RARPopyM1_",
+          "types": [
+            "http://purl.org/nanopub/x/approvesOf"
+          ]
+        },
+        {
+          "uri": "https://w3id.org/np/RAEQHwl-QdlIf4Wx-MvKSCzu5KNleNXjPldKzUD2YR9Dk",
+          "date": "2026-12-14",
+          "label": "Approval of: RA11s7BM3T",
+          "types": [
+            "http://purl.org/nanopub/x/approvesOf"
+          ]
+        },
+        {
+          "uri": "https://w3id.org/np/RA4AmaQZUjI045COnYPzAWmYcdoTHCr6T-cCvAGcdoFaA",
+          "date": "2026-12-14",
+          "label": "Describing a microorganism with strain ID ZLS-2-21 of taxon Arthrobacter (genus)",
+          "types": [
+            "http://purl.obolibrary.org/obo/NCIT_C14329"
+          ]
+        },
+        {
+          "uri": "https://w3id.org/np/RAonbdGSZRgNvGgQuMkwwvq7axrtSFx_67jqz3jSn0qoY",
+          "date": "2026-12-14",
+          "label": "Describing a microorganism with strain ID ZLS-2-15 of taxon Arthrobacter (genus)",
+          "types": [
+            "http://purl.obolibrary.org/obo/NCIT_C14329"
+          ]
+        },
+        {
+          "uri": "https://w3id.org/np/RASWgtYD_hCLzOX4eZaqEL1_fUAGfRpMGdDGvIv1zHvWQ",
+          "date": "2026-12-14",
+          "label": "Describing a microorganism with strain ID ZLS-2-10 of taxon Arthrobacter (genus)",
+          "types": [
+            "http://purl.obolibrary.org/obo/NCIT_C14329"
+          ]
+        },
+        {
+          "uri": "https://w3id.org/np/RAFgGn5tTj8dhhcrWR7x8qnnfJOsXVlMSs6IaBdTQrFao",
+          "date": "2026-12-14",
+          "label": "Describing a microorganism with strain ID ZLS-1-9 of taxon Bacillus (genus)",
+          "types": [
+            "http://purl.obolibrary.org/obo/NCIT_C14329"
+          ]
+        },
+        {
+          "uri": "https://w3id.org/np/RAFzFfXbLJeHzAgT65hFWr97xOvi3Tj_9R4pR4mHQvJ5k",
+          "date": "2026-12-13",
+          "label": "NPs4NPs: Nanopublications for Natural Products displays view: viewVersion",
+          "types": [
+            "https://w3id.org/kpxl/gen/terms/ActivatedViewDisplay",
+            "https://w3id.org/kpxl/gen/terms/ViewDisplay"
+          ]
+        },
+        {
+          "uri": "https://w3id.org/np/RA9iYPZJM9a3tfiz4rYlpedPUqM-l1yrTopUFiVRWJWyc",
+          "date": "2026-12-13",
+          "label": "NPs4NPs: Nanopublications for Natural Products displays view: open-ended-space-info-view",
+          "types": [
+            "https://w3id.org/kpxl/gen/terms/ActivatedViewDisplay",
+            "https://w3id.org/kpxl/gen/terms/ViewDisplay"
+          ]
+        },
+        {
+          "uri": "https://w3id.org/np/RAfUazT1PP1ubVKPo7yAVc1PwRc_5S9hEB6rwKRguyFiI",
+          "date": "2026-12-13",
+          "label": "NPs4NPs: Nanopublications for Natural Products deactivates view: ActivatedViewDisplay",
+          "types": [
+            "https://w3id.org/kpxl/gen/terms/DeactivatedViewDisplay",
+            "https://w3id.org/kpxl/gen/terms/ViewDisplay"
+          ]
+        },
+        {
+          "uri": "https://w3id.org/np/RAFPDKDYFbxwKeFMoCfuaz6CxDHwuBgz7Z9vHJnDKFdjw",
+          "date": "2026-12-13",
+          "label": "NPs4NPs: Nanopublications for Natural Products displays view: maintained-templates-view",
+          "types": [
+            "https://w3id.org/kpxl/gen/terms/ActivatedViewDisplay",
+            "https://w3id.org/kpxl/gen/terms/ViewDisplay"
+          ]
+        },
+        {
+          "uri": "https://w3id.org/np/RAR7QYkidBqsFCC5OKVrp9uCWmtHK5mVwgyQmLzZDwozI",
+          "date": "2026-12-13",
+          "label": "NPs4NPs: Nanopublications for Natural Products displays view: activated view display",
+          "types": [
+            "https://w3id.org/kpxl/gen/terms/ActivatedViewDisplay",
+            "https://w3id.org/kpxl/gen/terms/ViewDisplay"
+          ]
+        },
+        {
+          "uri": "https://w3id.org/np/RAI-9N4Q8enf9JJt-MTWyMyLQpbCjmU9oV6fjA2wLVveU",
+          "date": "2026-12-12",
+          "label": "Approval of: RAKmTvzmE9",
+          "types": [
+            "http://purl.org/nanopub/x/approvesOf"
+          ]
+        },
+        {
+          "uri": "https://w3id.org/np/RAPWR3xHI7OwpMqzf7lZpT1k4T1oWfM2oXPUb-UCgfVEA",
+          "date": "2026-12-12",
+          "label": "Approval of: RAlZ0ScdTc",
+          "types": [
+            "http://purl.org/nanopub/x/approvesOf"
+          ]
+        },
+        {
+          "uri": "https://w3id.org/np/RAETptQRHQ9g9eTDeV8zhOLYixNQOQGAjZgBg_z57V9CE",
+          "date": "2026-12-11",
+          "label": "NPs4NPs: Nanopublications for Natural Products has admin Marnix Medema",
+          "types": [
+            "https://w3id.org/kpxl/gen/terms/hasAdmin"
+          ]
+        },
+        {
+          "uri": "https://w3id.org/np/RA7rfF1A2ymdAzV5aRgLMM3EO6t9Sh0QadjgeYeG90NKA",
+          "date": "2026-12-11",
+          "label": "Approval of: RAW8RnqU8M",
+          "types": [
+            "http://purl.org/nanopub/x/approvesOf"
+          ]
+        }
+      ]
+    }
+  },
+  "education": {
+    "repositories": [],
+    "list": [],
+    "updated_list": [],
+    "updated": 0,
+    "resources": 0,
+    "open": 0,
+    "downloads": 0,
+    "oersi": [],
+    "dalia": [],
+    "elixir": [],
+    "elixir_updated": []
+  },
+  "citations": {
+    "data": {
+      "outputs": 4,
+      "citations": 1,
+      "self_citations": 0,
+      "cited": [
+        {
+          "doi": "10.6084/m9.figshare.33269484",
+          "title": "Global biosynthetic potential of the phylum Acidobacteriota",
+          "citations": 1,
+          "self_citations": 0
+        }
+      ]
+    },
+    "software": {
+      "outputs": 9,
+      "citations": 0,
+      "self_citations": 0,
+      "cited": []
+    }
+  },
+  "repositories": {
+    "accounts": [
+      {
+        "forge": "github",
+        "user": "mmzdouc",
+        "sources": [
+          "ORCID"
+        ]
+      }
+    ],
+    "repositories": 21,
+    "with_citation_cff": 10,
+    "list": [
+      {
+        "forge": "GitHub",
+        "name": "mite-standard/mite_data",
+        "url": "https://github.com/mite-standard/mite_data",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 1247,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "mite-standard/mite_web",
+        "url": "https://github.com/mite-standard/mite_web",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 186,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "zdouc-lab/zdouc-lab-website",
+        "url": "https://github.com/zdouc-lab/zdouc-lab-website",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 78,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "mite-standard/mite_web_extras",
+        "url": "https://github.com/mite-standard/mite_web_extras",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 50,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "fermo-metabolomics/FERMO",
+        "url": "https://github.com/fermo-metabolomics/FERMO",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 20,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "fermo-metabolomics/fermo_core",
+        "url": "https://github.com/fermo-metabolomics/fermo_core",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 20,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "mite-standard/mite_extras",
+        "url": "https://github.com/mite-standard/mite_extras",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 18,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "mite-standard/mite_schema",
+        "url": "https://github.com/mite-standard/mite_schema",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 7,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "biopragmatics/bioregistry",
+        "url": "https://github.com/biopragmatics/bioregistry",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 2,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "zdouc-lab/NASA_TOPS-OS101",
+        "url": "https://github.com/zdouc-lab/NASA_TOPS-OS101",
+        "fork": true,
+        "citation_cff": true,
+        "contributions": 1,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "nps4nps/protocols",
+        "url": "https://github.com/nps4nps/protocols",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 91,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "zdouc-lab/onboarding",
+        "url": "https://github.com/zdouc-lab/onboarding",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 81,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "nps4nps/nps4nps_web",
+        "url": "https://github.com/nps4nps/nps4nps_web",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 76,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "zdouc-lab/.github",
+        "url": "https://github.com/zdouc-lab/.github",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 13,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "nps4nps/.github",
+        "url": "https://github.com/nps4nps/.github",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 12,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "fermo-metabolomics/fermo_docs",
+        "url": "https://github.com/fermo-metabolomics/fermo_docs",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 10,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "zdouc-lab/NP-nanopubs-vis",
+        "url": "https://github.com/zdouc-lab/NP-nanopubs-vis",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 5,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "stsowa/BisCEET",
+        "url": "https://github.com/stsowa/BisCEET",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 3,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "zdouc-lab/csv-to-nanopublications",
+        "url": "https://github.com/zdouc-lab/csv-to-nanopublications",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 3,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "mite-standard/.github",
+        "url": "https://github.com/mite-standard/.github",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 1,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "nps4nps/forum",
+        "url": "https://github.com/nps4nps/forum",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 1,
+        "mirrors": []
+      }
+    ]
+  },
+  "knowledge": {
+    "usernames": [],
+    "wikidata_edits": 0,
+    "wikidata_capped": false,
+    "wikipedia_edits": 0,
+    "wikipedias": [],
+    "commons": [],
+    "citations": {
+      "pages": [
+        {
+          "wiki": "en",
+          "title": "Metabolic gene cluster",
+          "url": "https://en.wikipedia.org/wiki/Metabolic_gene_cluster"
+        },
+        {
+          "wiki": "en",
+          "title": "DIAMOND (biotechnology)",
+          "url": "https://en.wikipedia.org/wiki/DIAMOND_%28biotechnology%29"
+        }
+      ],
+      "works_searched": 31,
+      "wikipedias": [
+        "da",
+        "de",
+        "en",
+        "fr",
+        "pt"
+      ]
+    },
+    "commons_open": 0,
+    "gbif": {
+      "occurrences": 0,
+      "identifications": 0
+    }
+  },
+  "social": {
+    "accounts": [
+      {
+        "handle": "mmzdouc.bsky.social",
+        "platform": "Bluesky",
+        "url": "https://bsky.app/profile/mmzdouc.bsky.social",
+        "followers": 419,
+        "posts": 42,
+        "favourites_received": 137,
+        "boosts_made": 4,
+        "top_post": {
+          "url": "https://bsky.app/profile/mmzdouc.bsky.social/post/3mn5ndisafk2r",
+          "score": 35,
+          "favourites": 29,
+          "boosts": 6,
+          "date": "2026-05-31",
+          "text": "After a short hiatus from social media, I am back with some exciting news: I have recently been appointed assistant professor for Natural Product Research at the University of Vienna and have started my own research group: ZdoucLab.org!"
+        },
+        "bridged": false,
+        "sources": [
+          "ORCID"
+        ]
+      }
+    ],
+    "posts_total": 42,
+    "videos_total": 0
+  },
+  "blogs": {
+    "blogs": [],
+    "posts_total": 0,
+    "citations": 0,
+    "self_citations": 0
+  }
+}

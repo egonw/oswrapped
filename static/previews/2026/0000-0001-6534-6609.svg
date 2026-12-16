@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="Open Science Wrapped 2026 of Mitja M. Zdouc: 59 software releases; 169 nanopublications; 3 CC-BY journal articles (and 0 preprints); 0 open methods (protocols, workflows, registrations); 0 Wikidata edits (0 Wikipedia edits, cited on 2 pages); 42 posts on open social media (on 1 account)">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3f86cf"/><stop offset=".55" stop-color="#8cc2ea"/><stop offset="1" stop-color="#dcecf7"/>
+    </linearGradient>
+    <radialGradient id="sunglow"><stop offset="0" stop-color="#ffe9a8" stop-opacity=".95"/>
+      <stop offset=".3" stop-color="#ffe9a8" stop-opacity=".45"/><stop offset="1" stop-color="#ffe9a8" stop-opacity="0"/></radialGradient>
+    <radialGradient id="sundisk"><stop offset="0" stop-color="#fffbea"/><stop offset=".75" stop-color="#fff6d6"/>
+      <stop offset="1" stop-color="#ffd98a"/></radialGradient>
+    <clipPath id="sunclip"><circle r="34"/></clipPath>
+    <filter id="glow" x="-200%" y="-200%" width="500%" height="500%"><feGaussianBlur stdDeviation="2.5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="1200" height="630" fill="url(#sky)"/>
+  <g transform="translate(1088 112)"><circle r="96" fill="url(#sunglow)"/><circle r="34" fill="url(#sundisk)"/><g clip-path="url(#sunclip)"><circle cx="-12.89" cy="-10.46" r="0.57" fill="#b8742f" opacity=".75"/><circle cx="-12.89" cy="-10.46" r="0.34" fill="#4a2508"/><circle cx="-26.16" cy="10.50" r="0.51" fill="#b8742f" opacity=".75"/><circle cx="-26.16" cy="10.50" r="0.34" fill="#4a2508"/><circle cx="-27.91" cy="9.52" r="0.51" fill="#b8742f" opacity=".75"/><circle cx="-27.91" cy="9.52" r="0.34" fill="#4a2508"/></g></g>
+  <path fill="#c4d8ec" d="M0 520 C 160 470 300 495 430 505 C 590 518 700 455 880 468 C 1020 478 1120 520 1200 500 L1200 630 L0 630 Z"/>
+  <path fill="#e1edf8" d="M0 575 C 150 548 300 560 450 572 C 620 586 780 552 940 552 C 1060 552 1140 570 1200 566 L1200 630 L0 630 Z"/>
+  <g fill="#3d6b5d"><path d="M520 540 L509.8 564.2 L514.5 564.2 L507.1 581.8 L517.8 581.8 L517.8 584 L522.2 584 L522.2 581.8 L532.9 581.8 L525.5 564.2 L530.2 564.2 Z"/><path d="M548 522 L534.6 553.9 L540.7 553.9 L530.9 577.1 L545.1 577.1 L545.1 580 L550.9 580 L550.9 577.1 L565.1 577.1 L555.3 553.9 L561.4 553.9 Z"/><path d="M574 552 L566.1 570.7 L569.7 570.7 L564.0 584.3 L572.3 584.3 L572.3 586 L575.7 586 L575.7 584.3 L584.0 584.3 L578.3 570.7 L581.9 570.7 Z"/></g>
+  <g fill="#3d6b5d"></g>
+  <path fill="#f9fcff" d="M0 610 C 220 592 440 616 660 620 C 860 624 1020 598 1200 604 L1200 630 L0 630 Z"/>
+  
+  <text x="60" y="82" font-family="'Noto Sans', 'DejaVu Sans', 'Liberation Sans', Arial, sans-serif" font-size="24" font-weight="700" fill="#ffffff" text-anchor="start" letter-spacing="4">OPEN SCIENCE WRAPPED 2026</text>
+  <text x="60" y="158" font-family="'Noto Sans', 'DejaVu Sans', 'Liberation Sans', Arial, sans-serif" font-size="64" font-weight="800" fill="#16233b" text-anchor="start">Mitja M. Zdouc</text>
+  <rect x="60" y="186" width="532" height="196" rx="14" fill="#ffffff" fill-opacity=".88"/>
+  <rect x="60" y="186" width="532" height="6" rx="3" fill="#5f7f0e"/>
+  <text x="88" y="290" font-family="'Noto Sans', 'DejaVu Sans', 'Liberation Sans', Arial, sans-serif" font-size="92" font-weight="800" fill="#5f7f0e" text-anchor="start">59</text>
+  <text x="88" y="338" font-family="'Noto Sans', 'DejaVu Sans', 'Liberation Sans', Arial, sans-serif" font-size="30" font-weight="600" fill="#16233b" text-anchor="start">software releases</text>
+  <rect x="608" y="186" width="532" height="196" rx="14" fill="#ffffff" fill-opacity=".88"/>
+  <rect x="608" y="186" width="532" height="6" rx="3" fill="#0a7f94"/>
+  <text x="636" y="290" font-family="'Noto Sans', 'DejaVu Sans', 'Liberation Sans', Arial, sans-serif" font-size="92" font-weight="800" fill="#0a7f94" text-anchor="start">169</text>
+  <text x="636" y="338" font-family="'Noto Sans', 'DejaVu Sans', 'Liberation Sans', Arial, sans-serif" font-size="30" font-weight="600" fill="#16233b" text-anchor="start">nanopublications</text>
+  <rect x="60" y="398" width="258" height="136" rx="14" fill="#ffffff" fill-opacity=".88"/>
+  <rect x="60" y="398" width="258" height="6" rx="3" fill="#e2532f"/>
+  <text x="80" y="460" font-family="'Noto Sans', 'DejaVu Sans', 'Liberation Sans', Arial, sans-serif" font-size="48" font-weight="800" fill="#e2532f" text-anchor="start">3</text>
+  <text x="80" y="492" font-family="'Noto Sans', 'DejaVu Sans', 'Liberation Sans', Arial, sans-serif" font-size="17" font-weight="600" fill="#16233b" text-anchor="start">CC-BY journal articles</text>
+  <text x="80" y="518" font-family="'Noto Sans', 'DejaVu Sans', 'Liberation Sans', Arial, sans-serif" font-size="16" font-weight="400" fill="#55627a" text-anchor="start">and 0 preprints</text>
+  <rect x="334" y="398" width="258" height="136" rx="14" fill="#ffffff" fill-opacity=".88"/>
+  <rect x="334" y="398" width="258" height="6" rx="3" fill="#a8650a"/>
+  <text x="354" y="460" font-family="'Noto Sans', 'DejaVu Sans', 'Liberation Sans', Arial, sans-serif" font-size="48" font-weight="800" fill="#a8650a" text-anchor="start">0</text>
+  <text x="354" y="492" font-family="'Noto Sans', 'DejaVu Sans', 'Liberation Sans', Arial, sans-serif" font-size="20" font-weight="600" fill="#16233b" text-anchor="start">open methods</text>
+  <text x="354" y="518" font-family="'Noto Sans', 'DejaVu Sans', 'Liberation Sans', Arial, sans-serif" font-size="12" font-weight="400" fill="#55627a" text-anchor="start">protocols, workflows, registrations</text>
+  <rect x="608" y="398" width="258" height="136" rx="14" fill="#ffffff" fill-opacity=".88"/>
+  <rect x="608" y="398" width="258" height="6" rx="3" fill="#b0306a"/>
+  <text x="628" y="460" font-family="'Noto Sans', 'DejaVu Sans', 'Liberation Sans', Arial, sans-serif" font-size="48" font-weight="800" fill="#b0306a" text-anchor="start">0</text>
+  <text x="628" y="492" font-family="'Noto Sans', 'DejaVu Sans', 'Liberation Sans', Arial, sans-serif" font-size="20" font-weight="600" fill="#16233b" text-anchor="start">Wikidata edits</text>
+  <text x="628" y="518" font-family="'Noto Sans', 'DejaVu Sans', 'Liberation Sans', Arial, sans-serif" font-size="12" font-weight="400" fill="#55627a" text-anchor="start">0 Wikipedia edits, cited on 2 pages</text>
+  <rect x="882" y="398" width="258" height="136" rx="14" fill="#ffffff" fill-opacity=".88"/>
+  <rect x="882" y="398" width="258" height="6" rx="3" fill="#7c3aed"/>
+  <text x="902" y="460" font-family="'Noto Sans', 'DejaVu Sans', 'Liberation Sans', Arial, sans-serif" font-size="48" font-weight="800" fill="#7c3aed" text-anchor="start">42</text>
+  <text x="902" y="492" font-family="'Noto Sans', 'DejaVu Sans', 'Liberation Sans', Arial, sans-serif" font-size="14" font-weight="600" fill="#16233b" text-anchor="start">posts on open social media</text>
+  <text x="902" y="518" font-family="'Noto Sans', 'DejaVu Sans', 'Liberation Sans', Arial, sans-serif" font-size="16" font-weight="400" fill="#55627a" text-anchor="start">on 1 account</text>
+  <text x="60" y="590" font-family="'Noto Sans', 'DejaVu Sans', 'Liberation Sans', Arial, sans-serif" font-size="20" font-weight="400" fill="#55627a" text-anchor="start">ORCID 0000-0001-6534-6609</text>
+  <text x="1140" y="590" font-family="'Noto Sans', 'DejaVu Sans', 'Liberation Sans', Arial, sans-serif" font-size="20" font-weight="600" fill="#16233b" text-anchor="end">egonw.github.io/oswrapped</text>
+
+</svg>
