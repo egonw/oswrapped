@@ -1,0 +1,407 @@
+{
+  "orcid": "0000-0003-3384-5328",
+  "year": 2026,
+  "name": "Stanislava Kralova",
+  "wikidata": "Q91338738",
+  "generated": "2026-12-18",
+  "created": "2026-12-18T14:08:50Z",
+  "articles": {
+    "works_total": 5,
+    "journal_articles": 3,
+    "cc_by_journal_articles": 3,
+    "cc_by_list": [
+      {
+        "title": "Three novel Rothia species associated with Antarctic birds harbour novel biosynthetic gene clusters",
+        "doi": "10.1093/femsec/fiag056",
+        "openalex": "https://openalex.org/W7162800302",
+        "venue": "FEMS Microbiology Ecology",
+        "year": 2026,
+        "license": "cc-by"
+      },
+      {
+        "title": "Kineochelins—A New Group of Siderophores From an Antarctic Bacterium",
+        "doi": "10.1111/1751-7915.70386",
+        "openalex": "https://openalex.org/W7162795629",
+        "venue": "Microbial Biotechnology",
+        "year": 2026,
+        "license": "cc-by"
+      },
+      {
+        "title": "MIBiG 5.0: advancing biosynthetic gene cluster curation through global collaboration",
+        "doi": "10.1093/nar/gkag1161",
+        "openalex": "https://openalex.org/W7250713060",
+        "venue": "Nucleic Acids Research",
+        "year": 2026,
+        "license": "cc-by"
+      }
+    ],
+    "oa_status": {
+      "gold": 3
+    },
+    "preprints": 0,
+    "preprint_list": [],
+    "citations_in_year": 184,
+    "most_cited_in_year": [
+      {
+        "title": "The fish pathogen Flavobacterium columnare represents four distinct species: Flavobacterium columnare, Flavobacterium covae sp. nov., Flavobacterium davisii sp. nov. and Flavobacterium oreochromis sp. nov., and emended description of Flavobacterium columnare",
+        "doi": "10.1016/j.syapm.2021.126293",
+        "openalex": "https://openalex.org/W4200412033",
+        "venue": "Systematic and Applied Microbiology",
+        "year": 2021,
+        "license": null,
+        "citations": 35
+      },
+      {
+        "title": "Antarctic bacterial natural products: from genomic insights to drug discovery",
+        "doi": "10.1039/d4np00045e",
+        "openalex": "https://openalex.org/W4407922666",
+        "venue": "Natural Product Reports",
+        "year": 2025,
+        "license": "cc-by",
+        "citations": 16
+      },
+      {
+        "title": "Role of fatty acids in cold adaptation of Antarctic psychrophilic Flavobacterium spp.",
+        "doi": "10.1016/j.syapm.2017.06.001",
+        "openalex": "https://openalex.org/W2733610127",
+        "venue": "Systematic and Applied Microbiology",
+        "year": 2017,
+        "license": null,
+        "citations": 16
+      },
+      {
+        "title": "Staphylococcus edaphicus sp. nov., Isolated in Antarctica, Harbors the mecC Gene and Genomic Islands with a Suspected Role in Adaptation to Extreme Environments",
+        "doi": "10.1128/aem.01746-17",
+        "openalex": "https://openalex.org/W2765440774",
+        "venue": "Applied and Environmental Microbiology",
+        "year": 2017,
+        "license": null,
+        "citations": 9
+      },
+      {
+        "title": "Description and Comparative Genomics of Macrococcus caseolyticus subsp. hominis subsp. nov., Macrococcus goetzii sp. nov., Macrococcus epidermidis sp. nov., and Macrococcus bohemicus sp. nov., Novel Macrococci From Human Clinical Material With Virulence Potential and Suspected Uptake of Foreign DNA by Natural Transformation",
+        "doi": "10.3389/fmicb.2018.01178",
+        "openalex": "https://openalex.org/W2804518388",
+        "venue": "Frontiers in Microbiology",
+        "year": 2018,
+        "license": "cc-by",
+        "citations": 9
+      }
+    ],
+    "blog_posts_left_out": 0
+  },
+  "openalex": "A5033858234",
+  "methods": {
+    "protocols": [],
+    "registrations": [],
+    "workflows": [],
+    "plans": []
+  },
+  "biohackrxiv": [],
+  "reviews": {
+    "orcid": {
+      "total_all_years": 1,
+      "in_year": 0
+    },
+    "crossref": {
+      "total_all_years": 0,
+      "in_year": []
+    },
+    "received": [],
+    "written": []
+  },
+  "data": {
+    "records_total": 3,
+    "types": {
+      "Text": 2,
+      "Software": 1
+    },
+    "datasets": 0,
+    "open_datasets": 0,
+    "software": 1,
+    "software_releases": 1,
+    "licenses": {
+      "mit-license": 1
+    },
+    "sources": {
+      "Zenodo": 3
+    },
+    "list": [
+      {
+        "doi": "10.5281/zenodo.25193380",
+        "title": "dDDH: Local GBDP Formula 2 (d4)-based digital DNA-DNA hybridization estimator",
+        "type": "Software",
+        "publisher": "Zenodo",
+        "reviews_of": [],
+        "license": "mit-license",
+        "version": null,
+        "views": 8,
+        "downloads": 1,
+        "citations": 0,
+        "releases": 1,
+        "sources": [
+          "Zenodo"
+        ]
+      }
+    ]
+  },
+  "outreach": {
+    "presentations": 0,
+    "presentation_list": [],
+    "posters": 0,
+    "poster_list": [],
+    "nanopubs": {
+      "total": 197,
+      "types": {
+        "Sample": 132,
+        "CHEBI_26619": 36,
+        "NCIT_C82948": 14,
+        "NCIT_C14329": 7,
+        "samplingIntention": 6,
+        "image": 1,
+        "introductions": 1
+      },
+      "latest": [
+        {
+          "uri": "https://w3id.org/np/RAlE0kF2so30cko6MMJM6TjdF89fRLEQu0vZ-Sg5DmI9o",
+          "date": "2026-12-15",
+          "label": "Dereplicated Medelamine A for Streptomyces (genus)active permafrost layer",
+          "types": [
+            "http://purl.obolibrary.org/obo/CHEBI_26619"
+          ]
+        },
+        {
+          "uri": "https://w3id.org/np/RAqnZOJOKoxw41MaTCdBsQjzsmq2292NxAcVz-XQ1BMik",
+          "date": "2026-12-15",
+          "label": "Dereplicated Phevalin for Streptomyces (genus)active permafrost layer",
+          "types": [
+            "http://purl.obolibrary.org/obo/CHEBI_26619"
+          ]
+        },
+        {
+          "uri": "https://w3id.org/np/RAYTqBrtLcDo8Now-z2HTO08dC77UEPXkxU1ujHuk0YR8",
+          "date": "2026-12-15",
+          "label": "Dereplicated Mer-N5075-A for Streptomyces (genus)active permafrost layer",
+          "types": [
+            "http://purl.obolibrary.org/obo/CHEBI_26619"
+          ]
+        },
+        {
+          "uri": "https://w3id.org/np/RA03z6cC4EGha8-lLILCYTujfO6n_XCMox_fHRxj-X-Qc",
+          "date": "2026-12-15",
+          "label": "Dereplicated Streptopyrazinone B for Streptomyces (genus)active permafrost layer",
+          "types": [
+            "http://purl.obolibrary.org/obo/CHEBI_26619"
+          ]
+        },
+        {
+          "uri": "https://w3id.org/np/RAPSUs6H3QPj02D-40dAyZa8f6pUdMopRy9g1CZ1hpjRU",
+          "date": "2026-12-15",
+          "label": "Dereplicated N-acetylphenylalaninol for Streptomyces (genus)active permafrost layer",
+          "types": [
+            "http://purl.obolibrary.org/obo/CHEBI_26619"
+          ]
+        },
+        {
+          "uri": "https://w3id.org/np/RAHVA6PdR1q7JGzyK4qJ-hjEPnQsPD7gVf5s3dS5STH5E",
+          "date": "2026-12-15",
+          "label": "Dereplicated KF77-AG6, an antipain-related metabolite for Streptomyces (genus)active permafrost layer",
+          "types": [
+            "http://purl.obolibrary.org/obo/CHEBI_26619"
+          ]
+        },
+        {
+          "uri": "https://w3id.org/np/RAnnRz4nyybMyZNZkdfGqMjRLWa8Uf0oAhSj44jrqSsic",
+          "date": "2026-12-15",
+          "label": "Dereplicated Arglecin for Streptomyces (genus)active permafrost layer",
+          "types": [
+            "http://purl.obolibrary.org/obo/CHEBI_26619"
+          ]
+        },
+        {
+          "uri": "https://w3id.org/np/RAHzKQ_FKo6qIYTRdlJRP9XAVE2hfxMwhdRyPmoF3UB2A",
+          "date": "2026-12-15",
+          "label": "Dereplicated Argvalin for Streptomyces (genus)active permafrost layer",
+          "types": [
+            "http://purl.obolibrary.org/obo/CHEBI_26619"
+          ]
+        },
+        {
+          "uri": "https://w3id.org/np/RA239LzFg5HSdDnpx6wUK3WRlB5Faf8sd1j01BeyInx9Q",
+          "date": "2026-12-15",
+          "label": "Dereplicated Aureofuscin for Streptomyces (genus)active permafrost layer",
+          "types": [
+            "http://purl.obolibrary.org/obo/CHEBI_26619"
+          ]
+        },
+        {
+          "uri": "https://w3id.org/np/RA8-KpLiGW0UIdIkrb-zpbf7rffv7XfKjss0sBVyOGr0s",
+          "date": "2026-12-15",
+          "label": "Extracting Mixture for metabolomic profiling with ID P9446-ISP2-H2-MetOH",
+          "types": [
+            "http://purl.obolibrary.org/obo/NCIT_C82948"
+          ]
+        },
+        {
+          "uri": "https://w3id.org/np/RABl8SmJErijXbSG-n3sGmI0QZvOpbMjNul4ftn-0CeeM",
+          "date": "2026-12-15",
+          "label": "Dereplicated staurosporine for Streptomyces (genus)active permafrost layer",
+          "types": [
+            "http://purl.obolibrary.org/obo/CHEBI_26619"
+          ]
+        },
+        {
+          "uri": "https://w3id.org/np/RAVlwVCVSWEwdOL0xDGdWgRb6MlyDwPRH3kLIJz-m8Iog",
+          "date": "2026-12-15",
+          "label": "Extracting Mixture for metabolomic profiling with ID P12447-TSB-MetOH",
+          "types": [
+            "http://purl.obolibrary.org/obo/NCIT_C82948"
+          ]
+        },
+        {
+          "uri": "https://w3id.org/np/RAYxYUM_iwbyrZDUL7M8tJPMUURo0ZNC6Q7OvcTDAHT7w",
+          "date": "2026-12-15",
+          "label": "Describing a microorganism with strain ID P12447 of taxon Streptomyces (genus)",
+          "types": [
+            "http://purl.obolibrary.org/obo/NCIT_C14329"
+          ]
+        },
+        {
+          "uri": "https://w3id.org/np/RAhbMAWOf6e1iXjUiGpjuxiPl1EdYekg4EtSY99cE5-Ws",
+          "date": "2026-12-15",
+          "label": "Sampling from polar desert ecosystem with sample ID LC7",
+          "types": [
+            "https://w3id.org/spaces/biodiversity/r/ontology/Sample"
+          ]
+        },
+        {
+          "uri": "https://w3id.org/np/RAYhW2gPFUboU3bLx-Of3JNjetAeRVDR87QnrOqIwb_X0",
+          "date": "2026-12-15",
+          "label": "Sampling from polar desert ecosystem with sample ID BH2",
+          "types": [
+            "https://w3id.org/spaces/biodiversity/r/ontology/Sample"
+          ]
+        }
+      ]
+    }
+  },
+  "education": {
+    "repositories": [],
+    "list": [],
+    "updated_list": [],
+    "updated": 0,
+    "resources": 0,
+    "open": 0,
+    "downloads": 0,
+    "oersi": [],
+    "dalia": [],
+    "elixir": [],
+    "elixir_updated": []
+  },
+  "citations": {
+    "data": {
+      "outputs": 0,
+      "citations": 0,
+      "self_citations": 0,
+      "cited": []
+    },
+    "software": {
+      "outputs": 1,
+      "citations": 0,
+      "self_citations": 0,
+      "cited": []
+    }
+  },
+  "repositories": {
+    "accounts": [],
+    "repositories": 0,
+    "with_citation_cff": 0,
+    "list": []
+  },
+  "knowledge": {
+    "usernames": [],
+    "wikidata_edits": 0,
+    "wikidata_capped": false,
+    "wikipedia_edits": 0,
+    "wikipedias": [],
+    "commons": [],
+    "citations": {
+      "pages": [
+        {
+          "wiki": "en",
+          "title": "Massilia (bacterium)",
+          "url": "https://en.wikipedia.org/wiki/Massilia_%28bacterium%29"
+        },
+        {
+          "wiki": "en",
+          "title": "Hymenobacter coccineus",
+          "url": "https://en.wikipedia.org/wiki/Hymenobacter_coccineus"
+        },
+        {
+          "wiki": "en",
+          "title": "Flavobacterium flabelliforme",
+          "url": "https://en.wikipedia.org/wiki/Flavobacterium_flabelliforme"
+        },
+        {
+          "wiki": "en",
+          "title": "Violacein",
+          "url": "https://en.wikipedia.org/wiki/Violacein"
+        },
+        {
+          "wiki": "en",
+          "title": "Staphylococcus",
+          "url": "https://en.wikipedia.org/wiki/Staphylococcus"
+        },
+        {
+          "wiki": "en",
+          "title": "List of organisms named after famous people (born 1800–1899)",
+          "url": "https://en.wikipedia.org/wiki/List_of_organisms_named_after_famous_people_%28born_1800%E2%80%931899%29"
+        },
+        {
+          "wiki": "en",
+          "title": "Pseudomonas leptonychotis",
+          "url": "https://en.wikipedia.org/wiki/Pseudomonas_leptonychotis"
+        },
+        {
+          "wiki": "en",
+          "title": "Geodia barretti",
+          "url": "https://en.wikipedia.org/wiki/Geodia_barretti"
+        },
+        {
+          "wiki": "en",
+          "title": "Bioprospecting",
+          "url": "https://en.wikipedia.org/wiki/Bioprospecting"
+        },
+        {
+          "wiki": "en",
+          "title": "Trebonia",
+          "url": "https://en.wikipedia.org/wiki/Trebonia"
+        }
+      ],
+      "works_searched": 45,
+      "wikipedias": [
+        "da",
+        "de",
+        "en",
+        "fr",
+        "pt"
+      ]
+    },
+    "commons_open": 0,
+    "gbif": {
+      "occurrences": 0,
+      "identifications": 0
+    }
+  },
+  "social": {
+    "accounts": [],
+    "posts_total": 0,
+    "videos_total": 0
+  },
+  "blogs": {
+    "blogs": [],
+    "posts_total": 0,
+    "citations": 0,
+    "self_citations": 0
+  }
+}
