@@ -1,0 +1,458 @@
+{
+  "orcid": "0000-0001-8356-1708",
+  "year": 2026,
+  "name": "Daniel Prieto",
+  "wikidata": "Q61073118",
+  "generated": "2026-12-20",
+  "created": "2026-12-20T15:46:35Z",
+  "articles": {
+    "works_total": 12,
+    "journal_articles": 4,
+    "cc_by_journal_articles": 2,
+    "cc_by_list": [
+      {
+        "title": "PKD2L1 channels segregated to the apical compartment are the dual-mode pH sensor in cerebrospinal fluid-contacting neurons",
+        "doi": "10.7554/elife.109372.4",
+        "openalex": "https://openalex.org/W7118169559",
+        "venue": "eLife",
+        "year": 2026,
+        "license": "cc-by"
+      },
+      {
+        "title": "Disruption of hemocyte differentiation and distribution in Drosophila Ptr23c mutants",
+        "doi": "10.1007/s00427-026-00735-1",
+        "openalex": "https://openalex.org/W4411988888",
+        "venue": "Discover Developmental Biology",
+        "year": 2026,
+        "license": "cc-by"
+      }
+    ],
+    "oa_status": {
+      "hybrid": 3,
+      "gold": 1
+    },
+    "preprints": 1,
+    "preprint_list": [
+      {
+        "title": "A filopodia-based dendritic mechanosensory compartment in CSF-contacting neurons",
+        "doi": "10.64898/2026.04.09.713694",
+        "openalex": "https://openalex.org/W7153252999",
+        "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+        "year": 2026,
+        "license": "cc-by"
+      }
+    ],
+    "citations_in_year": 88,
+    "most_cited_in_year": [
+      {
+        "title": "Large expert-curated database for benchmarking document similarity detection in biomedical literature search",
+        "doi": "10.1093/database/baz085",
+        "openalex": "https://openalex.org/W2973059055",
+        "venue": "Database",
+        "year": 2019,
+        "license": "cc-by",
+        "citations": 16
+      },
+      {
+        "title": "A fast, low cost, and highly efficient fluorescent DNA labeling method using methyl green",
+        "doi": "10.1007/s00418-014-1215-0",
+        "openalex": "https://openalex.org/W2090697206",
+        "venue": "Histochemistry and Cell Biology",
+        "year": 2014,
+        "license": null,
+        "citations": 10
+      },
+      {
+        "title": "The implication of size scaling of physiological rates on growth allometry of bivalve mollusks: a comparative study in mixed populations of two congeneric clam species",
+        "doi": "10.1007/s10750-025-05919-w",
+        "openalex": "https://openalex.org/W4411177159",
+        "venue": "Hydrobiologia",
+        "year": 2025,
+        "license": "cc-by",
+        "citations": 9
+      },
+      {
+        "title": "S100-A9 protein in exosomes from chronic lymphocytic leukemia cells promotes NF-κB activity during disease progression",
+        "doi": "10.1182/blood-2017-02-769851",
+        "openalex": "https://openalex.org/W2622196654",
+        "venue": "Blood",
+        "year": 2017,
+        "license": null,
+        "citations": 7
+      },
+      {
+        "title": "Nature more than nurture affects the growth rate of mussels",
+        "doi": "10.1038/s41598-020-60312-y",
+        "openalex": "https://openalex.org/W3006736753",
+        "venue": "Scientific Reports",
+        "year": 2020,
+        "license": "cc-by",
+        "citations": 5
+      }
+    ],
+    "blog_posts_left_out": 0
+  },
+  "openalex": "A5077866046",
+  "methods": {
+    "protocols": [],
+    "registrations": [],
+    "workflows": [],
+    "plans": []
+  },
+  "biohackrxiv": [],
+  "reviews": {
+    "orcid": {
+      "total_all_years": 13,
+      "in_year": 1
+    },
+    "crossref": {
+      "total_all_years": 1,
+      "in_year": [
+        {
+          "doi": "10.7554/elife.109372.1.sa0",
+          "title": "Author response: PKD2L1 channels segregated to the apical compartment are the exclusive dual-mode pH sensor in cerebrospinal fluid-contacting neurons",
+          "publisher": "eLife Sciences Publications, Ltd",
+          "review_of": [
+            "10.7554/eLife.109372.1"
+          ]
+        }
+      ]
+    },
+    "received": [
+      {
+        "doi": "10.7554/elife.109372.1",
+        "title": "PKD2L1 channels segregated to the apical compartment are the exclusive dual-mode pH sensor in cerebrospinal fluid-contacting neurons",
+        "venue": null,
+        "reviews": [
+          "10.7554/eLife.109372.1.sa2",
+          "10.7554/eLife.109372.1.sa3",
+          "10.7554/eLife.109372.1.sa0",
+          "10.7554/eLife.109372.1.sa1"
+        ],
+        "sources": [
+          "Crossref"
+        ]
+      },
+      {
+        "doi": "10.7554/elife.109372.4",
+        "title": "PKD2L1 channels segregated to the apical compartment are the dual-mode pH sensor in cerebrospinal fluid-contacting neurons",
+        "venue": "eLife",
+        "reviews": [
+          "10.7554/eLife.109372.4.sa2",
+          "10.7554/eLife.109372.4.sa3",
+          "10.7554/eLife.109372.4.sa0",
+          "10.7554/eLife.109372.4.sa1"
+        ],
+        "sources": [
+          "Crossref"
+        ]
+      },
+      {
+        "doi": "10.7554/elife.109372.2",
+        "title": "PKD2L1 channels segregated to the apical compartment are the exclusive dual-mode pH sensor in cerebrospinal fluid-contacting neurons",
+        "venue": null,
+        "reviews": [
+          "10.7554/eLife.109372.2.sa2",
+          "10.7554/eLife.109372.2.sa3",
+          "10.7554/eLife.109372.2.sa0",
+          "10.7554/eLife.109372.2.sa1"
+        ],
+        "sources": [
+          "Crossref"
+        ]
+      },
+      {
+        "doi": "10.7554/elife.109372.3",
+        "title": "PKD2L1 channels segregated to the apical compartment are the dual-mode pH sensor in cerebrospinal fluid-contacting neurons",
+        "venue": null,
+        "reviews": [
+          "10.7554/eLife.109372.3.sa3",
+          "10.7554/eLife.109372.3.sa2",
+          "10.7554/eLife.109372.3.sa1",
+          "10.7554/eLife.109372.3.sa0"
+        ],
+        "sources": [
+          "Crossref"
+        ]
+      }
+    ],
+    "written": [
+      {
+        "doi": "10.7554/elife.109372.1.sa0",
+        "title": "Author response: PKD2L1 channels segregated to the apical compartment are the exclusive dual-mode pH sensor in cerebrospinal fluid-contacting neurons",
+        "venue": "eLife Sciences Publications, Ltd",
+        "review_of": [
+          "10.7554/eLife.109372.1"
+        ],
+        "sources": [
+          "Crossref"
+        ]
+      },
+      {
+        "doi": "10.7554/elife.109372.2.sa0",
+        "title": "Author response: PKD2L1 channels segregated to the apical compartment are the exclusive dual-mode pH sensor in cerebrospinal fluid-contacting neurons",
+        "venue": "eLife",
+        "review_of": [],
+        "sources": [
+          "OpenAlex"
+        ]
+      },
+      {
+        "doi": "10.7554/elife.109372.3.sa0",
+        "title": "Author response: PKD2L1 channels segregated to the apical compartment are the dual-mode pH sensor in cerebrospinal fluid-contacting neurons",
+        "venue": "eLife",
+        "review_of": [],
+        "sources": [
+          "OpenAlex"
+        ]
+      },
+      {
+        "doi": "10.7554/elife.109372.4.sa3",
+        "title": "Author response: PKD2L1 channels segregated to the apical compartment are the dual-mode pH sensor in cerebrospinal fluid-contacting neurons",
+        "venue": "eLife",
+        "review_of": [],
+        "sources": [
+          "OpenAlex"
+        ]
+      }
+    ]
+  },
+  "data": {
+    "records_total": 3,
+    "types": {
+      "Dataset": 2,
+      "Software": 1
+    },
+    "datasets": 2,
+    "open_datasets": 1,
+    "software": 1,
+    "software_releases": 1,
+    "licenses": {
+      "cc-by-4.0": 2,
+      "cc-by-nc-4.0": 1
+    },
+    "sources": {
+      "DataCite": 1,
+      "Zenodo": 2
+    },
+    "list": [
+      {
+        "doi": "10.5281/zenodo.23325181",
+        "title": "Dataset for Connexins are essential for the contribution of latent progenitors to healing after spinal cord injury",
+        "type": "Dataset",
+        "publisher": "Zenodo",
+        "reviews_of": [],
+        "license": "cc-by-nc-4.0",
+        "version": null,
+        "views": 50,
+        "downloads": 14,
+        "citations": 0,
+        "releases": 1,
+        "sources": [
+          "Zenodo"
+        ]
+      },
+      {
+        "doi": "10.60895/redata/zpxgq2",
+        "title": "Mechanostimulation data of ApPr of CSF-cN",
+        "type": "Dataset",
+        "publisher": "Repositorio de datos abiertos de investigación de Uruguay",
+        "license": "cc-by-4.0",
+        "views": 0,
+        "downloads": 0,
+        "citations": 1,
+        "releases": 1,
+        "sources": [
+          "DataCite"
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.21537478",
+        "title": "Calcium imaging analysis pipeline: linear baseline correction and responsiveness detection",
+        "type": "Software",
+        "publisher": "Zenodo",
+        "reviews_of": [],
+        "license": "cc-by-4.0",
+        "version": null,
+        "views": 85,
+        "downloads": 8,
+        "citations": 0,
+        "releases": 1,
+        "sources": [
+          "Zenodo"
+        ]
+      }
+    ]
+  },
+  "outreach": {
+    "presentations": 0,
+    "presentation_list": [],
+    "posters": 0,
+    "poster_list": [],
+    "nanopubs": {
+      "total": 0,
+      "types": {},
+      "latest": []
+    }
+  },
+  "education": {
+    "repositories": [],
+    "list": [],
+    "updated_list": [],
+    "updated": 0,
+    "resources": 0,
+    "open": 0,
+    "downloads": 0,
+    "oersi": [],
+    "dalia": [],
+    "elixir": [],
+    "elixir_updated": []
+  },
+  "citations": {
+    "data": {
+      "outputs": 3,
+      "citations": 1,
+      "self_citations": 0,
+      "cited": [
+        {
+          "doi": "10.5281/zenodo.23325181",
+          "title": "Dataset for Connexins are essential for the contribution of latent progenitors to healing after spinal cord injury",
+          "citations": 1,
+          "self_citations": 0
+        }
+      ]
+    },
+    "software": {
+      "outputs": 1,
+      "citations": 0,
+      "self_citations": 0,
+      "cited": []
+    }
+  },
+  "repositories": {
+    "accounts": [],
+    "repositories": 0,
+    "with_citation_cff": 0,
+    "list": []
+  },
+  "knowledge": {
+    "usernames": [],
+    "wikidata_edits": 0,
+    "wikidata_capped": false,
+    "wikipedia_edits": 0,
+    "wikipedias": [],
+    "commons": [],
+    "citations": {
+      "pages": [
+        {
+          "wiki": "en",
+          "title": "Methyl green",
+          "url": "https://en.wikipedia.org/wiki/Methyl_green"
+        },
+        {
+          "wiki": "en",
+          "title": "S100A9",
+          "url": "https://en.wikipedia.org/wiki/S100A9"
+        },
+        {
+          "wiki": "en",
+          "title": "Staining",
+          "url": "https://en.wikipedia.org/wiki/Staining"
+        },
+        {
+          "wiki": "en",
+          "title": "Lipoprotein lipase",
+          "url": "https://en.wikipedia.org/wiki/Lipoprotein_lipase"
+        },
+        {
+          "wiki": "en",
+          "title": "Exosome (vesicle)",
+          "url": "https://en.wikipedia.org/wiki/Exosome_%28vesicle%29"
+        },
+        {
+          "wiki": "en",
+          "title": "MARCKS",
+          "url": "https://en.wikipedia.org/wiki/MARCKS"
+        },
+        {
+          "wiki": "en",
+          "title": "Recombinant DNA",
+          "url": "https://en.wikipedia.org/wiki/Recombinant_DNA"
+        },
+        {
+          "wiki": "en",
+          "title": "Cell migration",
+          "url": "https://en.wikipedia.org/wiki/Cell_migration"
+        },
+        {
+          "wiki": "en",
+          "title": "Cell culture",
+          "url": "https://en.wikipedia.org/wiki/Cell_culture"
+        },
+        {
+          "wiki": "fr",
+          "title": "Vert de méthyle",
+          "url": "https://fr.wikipedia.org/wiki/Vert_de_m%C3%A9thyle"
+        },
+        {
+          "wiki": "pt",
+          "title": "Migração celular",
+          "url": "https://pt.wikipedia.org/wiki/Migra%C3%A7%C3%A3o_celular"
+        },
+        {
+          "wiki": "pt",
+          "title": "ADN recombinante",
+          "url": "https://pt.wikipedia.org/wiki/ADN_recombinante"
+        }
+      ],
+      "works_searched": 41,
+      "wikipedias": [
+        "da",
+        "de",
+        "en",
+        "fr",
+        "pt"
+      ]
+    },
+    "commons_open": 0,
+    "gbif": {
+      "occurrences": 0,
+      "identifications": 0
+    }
+  },
+  "social": {
+    "accounts": [
+      {
+        "handle": "dprieto@mastodon.uy",
+        "url": "https://mastodon.uy/@dprieto",
+        "platform": "fediverse",
+        "followers": 248,
+        "posts": 64,
+        "replies": 39,
+        "boosts_made": 81,
+        "favourites_received": 303,
+        "boosts_received": 140,
+        "top_post": {
+          "url": "https://mastodon.uy/@dprieto/117531399676160951",
+          "score": 43,
+          "favourites": 31,
+          "boosts": 12,
+          "date": "2026-10-30",
+          "text": null,
+          "not_quoted": "noindex"
+        },
+        "sources": [
+          "ORCID"
+        ]
+      }
+    ],
+    "posts_total": 64,
+    "videos_total": 0
+  },
+  "blogs": {
+    "blogs": [],
+    "posts_total": 0,
+    "citations": 0,
+    "self_citations": 0
+  }
+}
