@@ -1,0 +1,749 @@
+{
+  "orcid": "0000-0002-9472-918X",
+  "year": 2026,
+  "name": "Elena Del Pup",
+  "wikidata": "Q135102736",
+  "generated": "2026-12-21",
+  "created": "2026-12-21T15:27:38Z",
+  "articles": {
+    "works_total": 16,
+    "journal_articles": 2,
+    "cc_by_journal_articles": 2,
+    "cc_by_list": [
+      {
+        "title": "plantiSMASH 2.0: Improvements to Detection, Annotation, and Prioritization of Plant Biosynthetic Gene Clusters",
+        "doi": "10.1016/j.jmb.2026.169798",
+        "openalex": "https://openalex.org/W4415649299",
+        "venue": "Journal of Molecular Biology",
+        "year": 2026,
+        "license": "cc-by"
+      },
+      {
+        "title": "MIBiG 5.0: advancing biosynthetic gene cluster curation through global collaboration",
+        "doi": "10.1093/nar/gkag1161",
+        "openalex": "https://openalex.org/W7250713060",
+        "venue": "Nucleic Acids Research",
+        "year": 2026,
+        "license": "cc-by"
+      }
+    ],
+    "oa_status": {
+      "hybrid": 1,
+      "gold": 1
+    },
+    "preprints": 4,
+    "preprint_list": [
+      {
+        "title": "PlantMetWiki: a FAIR knowledge graph for plant metabolic pathway cross-species representation and integration",
+        "doi": "10.64898/2026.07.22.733699",
+        "openalex": "https://openalex.org/W7171374821",
+        "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+        "year": 2026,
+        "license": "cc-by"
+      },
+      {
+        "title": "PLANTMETBENCH: A MULTIMODAL KNOWLEDGE GRAPH BENCHMARK FOR BIOSYNTHESIS PREDICTION",
+        "doi": "10.26434/chemrxiv.15011165/v2",
+        "openalex": "https://openalex.org/W7224105538",
+        "venue": "ChemRxiv",
+        "year": 2026,
+        "license": "cc-by"
+      },
+      {
+        "title": "Developing Open Standards for a Semantic Framework in Plant Specialized Metabolism",
+        "doi": "10.37044/osf.io/4nya5_v1",
+        "openalex": "https://openalex.org/W7248832095",
+        "venue": "BioHackrXiv (OSF Preprints)",
+        "year": 2026,
+        "license": "cc-by"
+      },
+      {
+        "title": "BioHackEU26 Project 3 Report: Developing Open Standards for a Semantic Framework in Plant Specialized Metabolism",
+        "doi": "10.5281/zenodo.24980967",
+        "openalex": "https://openalex.org/W7248860661",
+        "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+        "year": 2026,
+        "license": "cc-by"
+      }
+    ],
+    "citations_in_year": 329,
+    "most_cited_in_year": [
+      {
+        "title": "MIBiG 4.0: advancing biosynthetic gene cluster curation through global collaboration",
+        "doi": "10.1093/nar/gkae1115",
+        "openalex": "https://openalex.org/W4405220977",
+        "venue": "Nucleic Acids Research",
+        "year": 2024,
+        "license": "cc-by",
+        "citations": 233
+      },
+      {
+        "title": "plantiSMASH 2.0: Improvements to Detection, Annotation, and Prioritization of Plant Biosynthetic Gene Clusters",
+        "doi": "10.1016/j.jmb.2026.169798",
+        "openalex": "https://openalex.org/W4415649299",
+        "venue": "Journal of Molecular Biology",
+        "year": 2026,
+        "license": "cc-by",
+        "citations": 24
+      },
+      {
+        "title": "MEANtools integrates multi-omics data to identify metabolites and predict biosynthetic pathways",
+        "doi": "10.1371/journal.pbio.3003307",
+        "openalex": "https://openalex.org/W4412727372",
+        "venue": "PLoS Biology",
+        "year": 2025,
+        "license": "cc-by",
+        "citations": 19
+      },
+      {
+        "title": "Pairing omics to decode the diversity of plant specialized metabolism",
+        "doi": "10.1016/j.pbi.2024.102657",
+        "openalex": "https://openalex.org/W4404211370",
+        "venue": "Current Opinion in Plant Biology",
+        "year": 2024,
+        "license": "cc-by",
+        "citations": 19
+      },
+      {
+        "title": "Effective data visualization strategies in untargeted metabolomics",
+        "doi": "10.1039/d4np00039k",
+        "openalex": "https://openalex.org/W4404903580",
+        "venue": "Natural Product Reports",
+        "year": 2025,
+        "license": "cc-by",
+        "citations": 16
+      }
+    ],
+    "blog_posts_left_out": 0
+  },
+  "openalex": "A5093213582",
+  "methods": {
+    "protocols": [],
+    "registrations": [],
+    "workflows": [],
+    "plans": []
+  },
+  "biohackrxiv": [
+    {
+      "title": "Developing Open Standards for a Semantic Framework in Plant Specialized Metabolism",
+      "doi": "10.37044/osf.io/4nya5_v1",
+      "venue": "BioHackrXiv",
+      "year": 2026,
+      "license": "cc-by",
+      "source": "BioHackrXiv"
+    }
+  ],
+  "reviews": {
+    "orcid": {
+      "total_all_years": 0,
+      "in_year": 0
+    },
+    "crossref": {
+      "total_all_years": 0,
+      "in_year": []
+    },
+    "received": [],
+    "written": []
+  },
+  "data": {
+    "records_total": 11,
+    "types": {
+      "Dataset": 3,
+      "Software": 3,
+      "Poster": 2,
+      "Presentation": 2,
+      "Text": 1
+    },
+    "datasets": 3,
+    "open_datasets": 3,
+    "software": 3,
+    "software_releases": 3,
+    "licenses": {
+      "cc-by-4.0": 2,
+      "other-open": 1,
+      "apgl-v3": 1,
+      "mit-license": 1,
+      "gpl-3.0": 1
+    },
+    "sources": {
+      "Zenodo": 11
+    },
+    "list": [
+      {
+        "doi": "10.5281/zenodo.17967619",
+        "title": "PlantMetWiki RDF",
+        "type": "Dataset",
+        "publisher": "Zenodo",
+        "reviews_of": [],
+        "license": "other-open",
+        "version": "3.4.1",
+        "views": 2867,
+        "downloads": 1045,
+        "citations": 0,
+        "releases": 10,
+        "sources": [
+          "Zenodo"
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.20345133",
+        "title": "PlantMetWiki BGC crosslinks: MIBiG and plantiSMASH to RDF",
+        "type": "Dataset",
+        "publisher": "Zenodo",
+        "reviews_of": [],
+        "license": "cc-by-4.0",
+        "version": "v1.1.1",
+        "views": 1404,
+        "downloads": 93,
+        "citations": 0,
+        "releases": 7,
+        "sources": [
+          "Zenodo"
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.25388109",
+        "title": "plantiSMASH 2.0.4 biosynthetic gene clusters for Solanum lycopersicum SL4.0 / ITAG4.0 (Solyc identifiers)",
+        "type": "Dataset",
+        "publisher": "Zenodo",
+        "reviews_of": [],
+        "license": "cc-by-4.0",
+        "version": "1.0.0",
+        "views": 34,
+        "downloads": 25,
+        "citations": 0,
+        "releases": 1,
+        "sources": [
+          "Zenodo"
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.18404067",
+        "title": "PlantCyc to WikiPathways: BioCyc flat-file to GPML2021 conversion pipeline",
+        "type": "Software",
+        "publisher": "Zenodo",
+        "reviews_of": [],
+        "license": "apgl-v3",
+        "version": "plantcyc17.0.0-gpml2021-v3",
+        "views": 1242,
+        "downloads": 123,
+        "citations": 0,
+        "releases": 1,
+        "sources": [
+          "Zenodo"
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.20346904",
+        "title": "pathway-lod/Snorql-UI: Snorql UI 1.0",
+        "type": "Software",
+        "publisher": "Zenodo",
+        "reviews_of": [],
+        "license": "gpl-3.0",
+        "version": "v1.0.0",
+        "views": 400,
+        "downloads": 31,
+        "citations": 0,
+        "releases": 1,
+        "sources": [
+          "Zenodo"
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.20487550",
+        "title": "pathway-lod/gpml-to-rdf: PlantMetWiki RDF creation",
+        "type": "Software",
+        "publisher": "Zenodo",
+        "reviews_of": [],
+        "license": "mit-license",
+        "version": "1.0.0",
+        "views": 305,
+        "downloads": 27,
+        "citations": 0,
+        "releases": 1,
+        "sources": [
+          "Zenodo"
+        ]
+      }
+    ]
+  },
+  "outreach": {
+    "presentations": 2,
+    "presentation_list": [
+      {
+        "doi": "10.5281/zenodo.24101406",
+        "title": "Presentation BioHackathon Project 3",
+        "type": "Presentation",
+        "publisher": "Zenodo",
+        "reviews_of": [],
+        "license": "cc-by-4.0",
+        "version": null,
+        "views": 18,
+        "downloads": 14,
+        "citations": 0,
+        "releases": 1,
+        "sources": [
+          "Zenodo"
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.24190641",
+        "title": "Final Presentation BioHackathon",
+        "type": "Presentation",
+        "publisher": "Zenodo",
+        "reviews_of": [],
+        "license": "cc-by-4.0",
+        "version": null,
+        "views": 105,
+        "downloads": 3,
+        "citations": 0,
+        "releases": 1,
+        "sources": [
+          "Zenodo"
+        ]
+      }
+    ],
+    "posters": 2,
+    "poster_list": [
+      {
+        "doi": "10.5281/zenodo.22227815",
+        "title": "Poster ECCB2026, Geneva (Switzerland) A-ELIXIR.01: Building a community-driven linked knowledge graph for plant specialized metabolism",
+        "type": "Poster",
+        "publisher": "Zenodo",
+        "reviews_of": [],
+        "license": "cc-by-4.0",
+        "version": null,
+        "views": 368,
+        "downloads": 42,
+        "citations": 0,
+        "releases": 1,
+        "sources": [
+          "Zenodo"
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.25148377",
+        "title": "PlantMetBench NeurIPS poster for ML4Molecules, Paris 2026",
+        "type": "Poster",
+        "publisher": "Zenodo",
+        "reviews_of": [],
+        "license": "cc-by-4.0",
+        "version": null,
+        "views": 59,
+        "downloads": 19,
+        "citations": 0,
+        "releases": 1,
+        "sources": [
+          "Zenodo"
+        ]
+      }
+    ],
+    "nanopubs": {
+      "total": 17,
+      "types": {
+        "Community": 4,
+        "Space": 4,
+        "SIO_001394": 3,
+        "Statement": 3,
+        "isRelevantFor": 3,
+        "event participations": 2,
+        "StatusUpdate": 1,
+        "NewsArticle": 1,
+        "ActivatedViewDisplay": 1,
+        "ViewDisplay": 1,
+        "introductions": 1,
+        "type": 1,
+        "label": 1
+      },
+      "latest": [
+        {
+          "uri": "https://w3id.org/np/RA_SYQcKFLJMACpXtKaFIwS7Yx0ngoRwqrtqX1RmDWukA",
+          "date": "2026-12-16",
+          "label": "We have a monumental tree in Wageningen: the biggest magnolia tree in the Netherlands. What is th...",
+          "types": [
+            "http://semanticscience.org/resource/SIO_001394",
+            "https://schema.org/Statement"
+          ]
+        },
+        {
+          "uri": "https://w3id.org/np/RAL9gj7bwHA0Y5ff1ahsst4l2QZpTgSu9vV5xX_fRthhg",
+          "date": "2026-12-16",
+          "label": "We have a monumental tree in Wageningen: the biggest magnolia tree in the Netherlands. What is th...",
+          "types": [
+            "http://semanticscience.org/resource/SIO_001394",
+            "https://schema.org/Statement"
+          ]
+        },
+        {
+          "uri": "https://w3id.org/np/RA4MAZfWS-UPZc3MP0FXJJZRvYXFOjCvcUlw4SmWVHcXE",
+          "date": "2026-12-16",
+          "label": "Nanoarguments might be interesting for PlantMetWiki but only once we have a nanopublication templ...",
+          "types": [
+            "http://semanticscience.org/resource/SIO_001394",
+            "https://schema.org/Statement"
+          ]
+        },
+        {
+          "uri": "https://w3id.org/np/RAIq6qWgWqHS8G8LnrlzA8SoeR7uglD3569vLVH8Y8zb4",
+          "date": "2026-06-24",
+          "label": "Elena Del Pup is participant in Knowledge Pixels Incubator Office Hour 24 June 2026",
+          "types": [
+            "http://www.wikidata.org/entity/P1344"
+          ]
+        },
+        {
+          "uri": "https://w3id.org/np/RA4Ydgg_iM57vlkJX572dg6mFLBq0OFKJ-jJuAu65wOXY",
+          "date": "2026-06-03",
+          "label": "Status update",
+          "types": [
+            "https://w3id.org/kpxl/gen/terms/StatusUpdate"
+          ]
+        },
+        {
+          "uri": "https://w3id.org/np/RAoIiKghx9OsWyCOxnb8J_gHxEpLISD-aNyPlbtuAuzaU",
+          "date": "2026-06-03",
+          "label": "Elena Del Pup is participant in Knowledge Pixels Incubator Office Hour 3 June 2026",
+          "types": [
+            "http://www.wikidata.org/entity/P1344"
+          ]
+        },
+        {
+          "uri": "https://w3id.org/np/RAOKW02Qly5lB91Kefd8ENOKJxdppdo3uK4tHNgR5UBxY",
+          "date": "2026-04-22",
+          "label": "Workshop “Biosynthesis of Natural Products: From Genes to Molecules to Data",
+          "types": [
+            "http://schema.org/NewsArticle"
+          ]
+        },
+        {
+          "uri": "https://w3id.org/np/RAeYxPVRgeRn0fTMenoXOT3DGc9uMeKyZWqkkuUf0yQrU",
+          "date": "2026-04-22",
+          "label": null,
+          "types": [
+            "https://w3id.org/kpxl/gen/terms/isRelevantFor"
+          ]
+        },
+        {
+          "uri": "https://w3id.org/np/RAXg-N4Ts8ai8r3flKF2AkCQMH1V5j5a218lKukMpr-uw",
+          "date": "2026-04-22",
+          "label": null,
+          "types": [
+            "https://w3id.org/kpxl/gen/terms/isRelevantFor"
+          ]
+        },
+        {
+          "uri": "https://w3id.org/np/RAcyENoff2nFi6aWsScQ4Bjyaw8L1f5zjl0RF1joUlhcM",
+          "date": "2026-04-22",
+          "label": null,
+          "types": [
+            "https://w3id.org/kpxl/gen/terms/isRelevantFor"
+          ]
+        },
+        {
+          "uri": "https://w3id.org/np/RAqtm82CUIPvgANx8Ywn-o6yDJcadpbWRL92fLYuOI_nU",
+          "date": "2026-03-23",
+          "label": "PlantMetWiki displays view: simple message view",
+          "types": [
+            "https://w3id.org/kpxl/gen/terms/ActivatedViewDisplay",
+            "https://w3id.org/kpxl/gen/terms/ViewDisplay"
+          ]
+        },
+        {
+          "uri": "https://w3id.org/np/RAKmeDfpjyRyKS6bCs17G4eOGXBeCNaBD9_pl-s3kywzQ",
+          "date": "2026-03-23",
+          "label": "PlantMetWiki",
+          "types": [
+            "https://w3id.org/kpxl/gen/terms/Community",
+            "https://w3id.org/kpxl/gen/terms/Space"
+          ]
+        },
+        {
+          "uri": "https://w3id.org/np/RAlaTBmweUeyQxOuHocp_dYOW-ORItJaNiGLMQIAulk1k",
+          "date": "2026-03-23",
+          "label": "PlantMetWiki",
+          "types": [
+            "https://w3id.org/kpxl/gen/terms/Community",
+            "https://w3id.org/kpxl/gen/terms/Space"
+          ]
+        },
+        {
+          "uri": "https://w3id.org/np/RAu1vhL-ip-aqLn_fUX_OF5NTpOSZDJ6-pxpC6x1-7-cA",
+          "date": "2026-03-23",
+          "label": "PlantMetWiki",
+          "types": [
+            "https://w3id.org/kpxl/gen/terms/Community",
+            "https://w3id.org/kpxl/gen/terms/Space"
+          ]
+        },
+        {
+          "uri": "https://w3id.org/np/RA0rSfMiI9KHnP-lZ-8eoGEoreCkaXVptl_Rjfz2HeN7Q",
+          "date": "2026-03-23",
+          "label": "PlantMetWiki",
+          "types": [
+            "https://w3id.org/kpxl/gen/terms/Community",
+            "https://w3id.org/kpxl/gen/terms/Space"
+          ]
+        }
+      ]
+    }
+  },
+  "education": {
+    "repositories": [],
+    "list": [],
+    "updated_list": [],
+    "updated": 0,
+    "resources": 0,
+    "open": 0,
+    "downloads": 0,
+    "oersi": [],
+    "dalia": [],
+    "elixir": [],
+    "elixir_updated": []
+  },
+  "citations": {
+    "data": {
+      "outputs": 3,
+      "citations": 1,
+      "self_citations": 0,
+      "cited": [
+        {
+          "doi": "10.5281/zenodo.17967619",
+          "title": "PlantMetWiki RDF",
+          "citations": 1,
+          "self_citations": 0
+        }
+      ]
+    },
+    "software": {
+      "outputs": 5,
+      "citations": 1,
+      "self_citations": 0,
+      "cited": [
+        {
+          "doi": "10.5281/zenodo.24971431",
+          "title": "pathway-lod/lod-pathways-community: 1.0.0",
+          "citations": 1,
+          "self_citations": 0
+        }
+      ]
+    }
+  },
+  "repositories": {
+    "accounts": [
+      {
+        "forge": "github",
+        "user": "elenadelpup",
+        "sources": [
+          "Wikidata"
+        ]
+      }
+    ],
+    "repositories": 18,
+    "with_citation_cff": 5,
+    "list": [
+      {
+        "forge": "GitHub",
+        "name": "pathway-lod/Cyc_to_wiki",
+        "url": "https://github.com/pathway-lod/Cyc_to_wiki",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 99,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "pathway-lod/map-to-rdf",
+        "url": "https://github.com/pathway-lod/map-to-rdf",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 37,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "pathway-lod/intome",
+        "url": "https://github.com/pathway-lod/intome",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 16,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "pathway-lod/sparql-examples-pmw",
+        "url": "https://github.com/pathway-lod/sparql-examples-pmw",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 15,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "pathway-lod/SPARQLQueries",
+        "url": "https://github.com/pathway-lod/SPARQLQueries",
+        "fork": true,
+        "citation_cff": true,
+        "contributions": 5,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "pathway-lod/gpml-to-rdf",
+        "url": "https://github.com/pathway-lod/gpml-to-rdf",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 172,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "elenadelpup/PlantMetWiki-manuscript-Overleaf",
+        "url": "https://github.com/elenadelpup/PlantMetWiki-manuscript-Overleaf",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 114,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "pathway-lod/lod-pathways-community",
+        "url": "https://github.com/pathway-lod/lod-pathways-community",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 104,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "pathway-lod/developing-open-standards",
+        "url": "https://github.com/pathway-lod/developing-open-standards",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 68,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "pathway-lod/gnn-benchmark-for-biosynthesis-prediction",
+        "url": "https://github.com/pathway-lod/gnn-benchmark-for-biosynthesis-prediction",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 59,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "pathway-lod/Snorql-UI",
+        "url": "https://github.com/pathway-lod/Snorql-UI",
+        "fork": true,
+        "citation_cff": false,
+        "contributions": 10,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "elenadelpup/plant-knowledge-wiki",
+        "url": "https://github.com/elenadelpup/plant-knowledge-wiki",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 6,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "vdhooftcompmet/group-website",
+        "url": "https://github.com/vdhooftcompmet/group-website",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 4,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "pathway-lod/SPARQLTutorials",
+        "url": "https://github.com/pathway-lod/SPARQLTutorials",
+        "fork": true,
+        "citation_cff": false,
+        "contributions": 3,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "plantismash/webserver",
+        "url": "https://github.com/plantismash/webserver",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 3,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "pathway-lod/mi-submission-system",
+        "url": "https://github.com/pathway-lod/mi-submission-system",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 1,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "plantismash/documentation",
+        "url": "https://github.com/plantismash/documentation",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 1,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "vdhooftcompmet/vdhooftcompmet.github.io",
+        "url": "https://github.com/vdhooftcompmet/vdhooftcompmet.github.io",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 1,
+        "mirrors": []
+      }
+    ]
+  },
+  "knowledge": {
+    "usernames": [],
+    "wikidata_edits": 0,
+    "wikidata_capped": false,
+    "wikipedia_edits": 0,
+    "wikipedias": [],
+    "commons": [],
+    "citations": {
+      "pages": [
+        {
+          "wiki": "en",
+          "title": "Metabolic gene cluster",
+          "url": "https://en.wikipedia.org/wiki/Metabolic_gene_cluster"
+        }
+      ],
+      "works_searched": 25,
+      "wikipedias": [
+        "da",
+        "de",
+        "en",
+        "fr",
+        "pt"
+      ]
+    },
+    "commons_open": 0,
+    "gbif": {
+      "occurrences": 0,
+      "identifications": 0
+    }
+  },
+  "social": {
+    "accounts": [],
+    "posts_total": 0,
+    "videos_total": 0
+  },
+  "blogs": {
+    "blogs": [],
+    "posts_total": 0,
+    "citations": 0,
+    "self_citations": 0
+  }
+}
