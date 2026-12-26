@@ -1,16 +1,46 @@
 {
-  "observed": "2026-12-25 13:30 UTC",
+  "observed": "2026-12-26 12:45 UTC",
   "image": "https://sdo.gsfc.nasa.gov/assets/img/latest/latest_1024_HMIIF.jpg",
-  "archive": "https://sdo.gsfc.nasa.gov/assets/img/browse/2026/12/25/20261225_133000_1024_HMIIF.jpg",
+  "archive": "https://sdo.gsfc.nasa.gov/assets/img/browse/2026/12/26/20261226_124500_1024_HMIIF.jpg",
   "credit": "NASA/SDO and the AIA, EVE, and HMI science teams",
   "instrument": "SDO/HMI Intensitygram (flattened)",
   "disk_radius_px": 483.8,
   "spots": [
     {
-      "x": -0.8303,
-      "y": 0.1368,
-      "r": 0.0093,
-      "umbra": 0.0045
+      "x": -0.6901,
+      "y": 0.1318,
+      "r": 0.0115,
+      "umbra": 0.0052
+    },
+    {
+      "x": -0.8594,
+      "y": 0.0657,
+      "r": 0.0049,
+      "umbra": 0.0031
+    },
+    {
+      "x": -0.4047,
+      "y": -0.3306,
+      "r": 0.0037,
+      "umbra": 0.0023
+    },
+    {
+      "x": -0.3647,
+      "y": -0.3305,
+      "r": 0.0029,
+      "umbra": 0.0
+    },
+    {
+      "x": -0.3967,
+      "y": -0.3309,
+      "r": 0.002,
+      "umbra": 0.0
+    },
+    {
+      "x": -0.8935,
+      "y": 0.0873,
+      "r": 0.002,
+      "umbra": 0.0
     }
   ]
 }
