@@ -1,0 +1,273 @@
+{
+  "orcid": "0000-0003-4967-2900",
+  "year": 2026,
+  "name": "Djoerd Hiemstra",
+  "wikidata": "Q60242487",
+  "generated": "2026-12-29",
+  "created": "2026-12-29T07:44:30Z",
+  "missing": [
+    "elixir"
+  ],
+  "articles": {
+    "works_total": 7,
+    "journal_articles": 0,
+    "cc_by_journal_articles": 0,
+    "cc_by_list": [],
+    "oa_status": {},
+    "preprints": 0,
+    "preprint_list": [],
+    "citations_in_year": 186,
+    "most_cited_in_year": [
+      {
+        "title": "A survey of pre-retrieval query performance predictors",
+        "doi": "10.1145/1458082.1458311",
+        "openalex": "https://openalex.org/W2068902033",
+        "venue": "ACM International Conference on Information and Knowledge Management (CIKM)",
+        "year": 2008,
+        "license": null,
+        "citations": 21
+      },
+      {
+        "title": "Impact and development of an Open Web Index for open web search",
+        "doi": "10.1002/asi.24818",
+        "openalex": "https://openalex.org/W4385634976",
+        "venue": "Journal of the Association for Information Science and Technology",
+        "year": 2023,
+        "license": "cc-by-nc",
+        "citations": 15
+      },
+      {
+        "title": "The Recent Applications of Machine Learning in Rail Track Maintenance: A Survey",
+        "doi": "10.1007/978-3-030-18744-6_6",
+        "openalex": "https://openalex.org/W2945645763",
+        "venue": "Lecture Notes in Computer Science",
+        "year": 2019,
+        "license": null,
+        "citations": 11
+      },
+      {
+        "title": "The Open Web Index: Crawling and Indexing the Web for Public Use",
+        "doi": "10.1007/978-3-031-56069-9_10",
+        "openalex": "https://openalex.org/W4393090185",
+        "venue": "Lecture Notes in Computer Science",
+        "year": 2024,
+        "license": null,
+        "citations": 10
+      },
+      {
+        "title": "Query log analysis in the context of information retrieval for children",
+        "doi": "10.1145/1835449.1835646",
+        "openalex": "https://openalex.org/W1989943527",
+        "venue": "International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR)",
+        "year": 2010,
+        "license": null,
+        "citations": 10
+      }
+    ],
+    "blog_posts_left_out": 0
+  },
+  "openalex": "A5108167267",
+  "methods": {
+    "protocols": [],
+    "registrations": [],
+    "workflows": [],
+    "plans": []
+  },
+  "biohackrxiv": [],
+  "reviews": {
+    "orcid": {
+      "total_all_years": 0,
+      "in_year": 0
+    },
+    "crossref": {
+      "total_all_years": 0,
+      "in_year": []
+    },
+    "received": [],
+    "written": []
+  },
+  "data": {
+    "records_total": 1,
+    "types": {
+      "Software": 1
+    },
+    "datasets": 0,
+    "open_datasets": 0,
+    "software": 1,
+    "software_releases": 1,
+    "licenses": {
+      "mit": 1
+    },
+    "sources": {
+      "DataCite": 1
+    },
+    "list": [
+      {
+        "doi": "10.34973/0j6f-gh58",
+        "title": "Improving Access to Web-Scale Indexes",
+        "type": "Software",
+        "publisher": "Radboud University",
+        "license": "mit",
+        "views": 0,
+        "downloads": 0,
+        "citations": 4,
+        "releases": 1,
+        "sources": [
+          "DataCite"
+        ]
+      }
+    ]
+  },
+  "outreach": {
+    "presentations": 0,
+    "presentation_list": [],
+    "posters": 0,
+    "poster_list": [],
+    "nanopubs": {
+      "total": 0,
+      "types": {},
+      "latest": []
+    }
+  },
+  "education": {
+    "repositories": [],
+    "list": [],
+    "updated_list": [],
+    "updated": 0,
+    "resources": 0,
+    "open": 0,
+    "downloads": 0,
+    "oersi": [],
+    "dalia": []
+  },
+  "citations": {
+    "data": {
+      "outputs": 1,
+      "citations": 0,
+      "self_citations": 0,
+      "cited": []
+    },
+    "software": {
+      "outputs": 1,
+      "citations": 0,
+      "self_citations": 0,
+      "cited": []
+    }
+  },
+  "repositories": {
+    "accounts": [
+      {
+        "forge": "github",
+        "user": "djoerd",
+        "sources": [
+          "Wikidata"
+        ]
+      }
+    ],
+    "repositories": 0,
+    "with_citation_cff": 0,
+    "list": []
+  },
+  "knowledge": {
+    "usernames": [],
+    "wikidata_edits": 0,
+    "wikidata_capped": false,
+    "wikipedia_edits": 0,
+    "wikipedias": [],
+    "commons": [],
+    "citations": {
+      "pages": [
+        {
+          "wiki": "en",
+          "title": "Query likelihood model",
+          "url": "https://en.wikipedia.org/wiki/Query_likelihood_model"
+        },
+        {
+          "wiki": "en",
+          "title": "Language model",
+          "url": "https://en.wikipedia.org/wiki/Language_model"
+        },
+        {
+          "wiki": "en",
+          "title": "Learning to rank",
+          "url": "https://en.wikipedia.org/wiki/Learning_to_rank"
+        },
+        {
+          "wiki": "pt",
+          "title": "Aprendizado para ranqueamento",
+          "url": "https://pt.wikipedia.org/wiki/Aprendizado_para_ranqueamento"
+        }
+      ],
+      "works_searched": 150,
+      "wikipedias": [
+        "da",
+        "de",
+        "en",
+        "fr",
+        "pt"
+      ]
+    },
+    "commons_open": 0,
+    "gbif": {
+      "occurrences": 0,
+      "identifications": 0
+    }
+  },
+  "social": {
+    "accounts": [
+      {
+        "handle": "djoerd@social.edu.nl",
+        "url": "https://social.edu.nl/@djoerd",
+        "platform": "fediverse",
+        "followers": 344,
+        "posts": 2,
+        "replies": 1,
+        "boosts_made": 411,
+        "favourites_received": 0,
+        "boosts_received": 0,
+        "top_post": {
+          "url": "https://social.edu.nl/@djoerd/117609112333333985",
+          "score": 0,
+          "favourites": 0,
+          "boosts": 0,
+          "date": "2026-11-13",
+          "text": "RE:   https://  idf.social/@djoerd/11760910545  8140105    Computing Science Day!"
+        },
+        "sources": [
+          "Wikidata",
+          "ORCID"
+        ]
+      },
+      {
+        "handle": "djoerd@idf.social",
+        "url": "https://idf.social/@djoerd",
+        "platform": "fediverse",
+        "followers": 1545,
+        "posts": 247,
+        "replies": 141,
+        "boosts_made": 2153,
+        "favourites_received": 526,
+        "boosts_received": 298,
+        "top_post": {
+          "url": "https://idf.social/@djoerd/117404242568547132",
+          "score": 36,
+          "favourites": 19,
+          "boosts": 17,
+          "date": "2026-10-08",
+          "text": "There were 60,000 (sixty thousand!) paper submissions to  # ICLR2027   (15th International Conference on Learning Representations). This is crazy. Some are arguing for using AI for reviewing, which is completely insane. Maybe, instead, we should organize conferences by only invit"
+        },
+        "sources": [
+          "Wikidata"
+        ]
+      }
+    ],
+    "posts_total": 249,
+    "videos_total": 0
+  },
+  "blogs": {
+    "blogs": [],
+    "posts_total": 0,
+    "citations": 0,
+    "self_citations": 0
+  }
+}
