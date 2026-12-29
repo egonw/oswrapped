@@ -1,0 +1,2059 @@
+{
+  "orcid": "0000-0001-8747-1670",
+  "year": 2026,
+  "name": "Jan Ainali",
+  "wikidata": "Q23899609",
+  "generated": "2026-12-29",
+  "created": "2026-12-29T09:39:16Z",
+  "missing": [
+    "elixir"
+  ],
+  "articles": {
+    "works_total": 0,
+    "journal_articles": 0,
+    "cc_by_journal_articles": 0,
+    "cc_by_list": [],
+    "oa_status": {},
+    "preprints": 0,
+    "preprint_list": [],
+    "citations_in_year": 0,
+    "most_cited_in_year": [],
+    "blog_posts_left_out": 0
+  },
+  "openalex": "A5106624599",
+  "methods": {
+    "protocols": [],
+    "registrations": [],
+    "workflows": [],
+    "plans": []
+  },
+  "biohackrxiv": [],
+  "reviews": {
+    "orcid": {
+      "total_all_years": 0,
+      "in_year": 0
+    },
+    "crossref": {
+      "total_all_years": 0,
+      "in_year": []
+    },
+    "received": [],
+    "written": []
+  },
+  "data": {
+    "records_total": 0,
+    "types": {},
+    "datasets": 0,
+    "open_datasets": 0,
+    "software": 0,
+    "software_releases": 0,
+    "licenses": {},
+    "sources": {},
+    "list": []
+  },
+  "outreach": {
+    "presentations": 0,
+    "presentation_list": [],
+    "posters": 0,
+    "poster_list": [],
+    "nanopubs": {
+      "total": 0,
+      "types": {},
+      "latest": []
+    }
+  },
+  "education": {
+    "repositories": [],
+    "list": [],
+    "updated_list": [],
+    "updated": 0,
+    "resources": 0,
+    "open": 0,
+    "downloads": 0,
+    "oersi": [],
+    "dalia": []
+  },
+  "citations": {
+    "data": {
+      "outputs": 0,
+      "citations": 0,
+      "self_citations": 0,
+      "cited": []
+    },
+    "software": {
+      "outputs": 0,
+      "citations": 0,
+      "self_citations": 0,
+      "cited": []
+    }
+  },
+  "repositories": {
+    "accounts": [
+      {
+        "forge": "github",
+        "user": "ainali",
+        "sources": [
+          "Wikidata"
+        ]
+      },
+      {
+        "forge": "codeberg",
+        "user": "Ainali",
+        "sources": [
+          "Wikidata"
+        ]
+      }
+    ],
+    "repositories": 16,
+    "with_citation_cff": 2,
+    "list": [
+      {
+        "forge": "GitHub",
+        "name": "Ainali/wikiproject-mainpage-analysis",
+        "url": "https://github.com/Ainali/wikiproject-mainpage-analysis",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 201,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "govdirectory/website",
+        "url": "https://github.com/govdirectory/website",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 73,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "Ainali/Wikipedia-quiz",
+        "url": "https://github.com/Ainali/Wikipedia-quiz",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 20,
+        "mirrors": [
+          "https://codeberg.org/Ainali/Wikipedia-quiz"
+        ]
+      },
+      {
+        "forge": "GitHub",
+        "name": "governance-game/governance-game",
+        "url": "https://github.com/governance-game/governance-game",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 16,
+        "mirrors": []
+      },
+      {
+        "forge": "Codeberg",
+        "name": "Ainali/ideas",
+        "url": "https://codeberg.org/Ainali/ideas",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 14,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "OpenRefine/openrefine.org",
+        "url": "https://github.com/OpenRefine/openrefine.org",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 4,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "standard-for-public-code/standard-for-public-code",
+        "url": "https://github.com/standard-for-public-code/standard-for-public-code",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 4,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "governance-game/jekyll-theme",
+        "url": "https://github.com/governance-game/jekyll-theme",
+        "fork": true,
+        "citation_cff": false,
+        "contributions": 2,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "PierreMesure/wdrd",
+        "url": "https://github.com/PierreMesure/wdrd",
+        "fork": true,
+        "citation_cff": false,
+        "contributions": 2,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "ptsouchlos/modern-cv",
+        "url": "https://github.com/ptsouchlos/modern-cv",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 2,
+        "mirrors": []
+      },
+      {
+        "forge": "Codeberg",
+        "name": "Ainali/.profile",
+        "url": "https://codeberg.org/Ainali/.profile",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 1,
+        "mirrors": []
+      },
+      {
+        "forge": "Codeberg",
+        "name": "Ainali/sparql-minimizer",
+        "url": "https://codeberg.org/Ainali/sparql-minimizer",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 1,
+        "mirrors": []
+      },
+      {
+        "forge": "Codeberg",
+        "name": "Ainali/wikimaniamenu",
+        "url": "https://codeberg.org/Ainali/wikimaniamenu",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 1,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "OpenRefine/CommonsExtension",
+        "url": "https://github.com/OpenRefine/CommonsExtension",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 1,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "standard-for-public-code/community-implementation-guide-standard",
+        "url": "https://github.com/standard-for-public-code/community-implementation-guide-standard",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 1,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "standard-for-public-code/community-translations-standard",
+        "url": "https://github.com/standard-for-public-code/community-translations-standard",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 1,
+        "mirrors": []
+      }
+    ]
+  },
+  "knowledge": {
+    "usernames": [
+      "Ainali"
+    ],
+    "wikidata_edits": 10264,
+    "wikidata_capped": false,
+    "wikipedia_edits": 2088,
+    "wikipedias": [
+      {
+        "wiki": "sv",
+        "host": "sv.wikipedia.org",
+        "edits": 2004
+      },
+      {
+        "wiki": "abstract",
+        "host": "abstract.wikipedia.org",
+        "edits": 52
+      },
+      {
+        "wiki": "en",
+        "host": "en.wikipedia.org",
+        "edits": 29
+      },
+      {
+        "wiki": "pt",
+        "host": "pt.wikipedia.org",
+        "edits": 2
+      },
+      {
+        "wiki": "kcg",
+        "host": "kcg.wikipedia.org",
+        "edits": 1
+      }
+    ],
+    "commons": [
+      {
+        "title": "File:CPH logo capacity-building vertical.svg",
+        "url": "https://commons.wikimedia.org/wiki/File:CPH_logo_capacity-building_vertical.svg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/CPH_logo_capacity-building_vertical.svg/250px-CPH_logo_capacity-building_vertical.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:CPH logo international-partnerships horizontal.svg",
+        "url": "https://commons.wikimedia.org/wiki/File:CPH_logo_international-partnerships_horizontal.svg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/CPH_logo_international-partnerships_horizontal.svg/250px-CPH_logo_international-partnerships_horizontal.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:WP374 - Oulu Löyly, Susanna Ånäs.mp3",
+        "url": "https://commons.wikimedia.org/wiki/File:WP374_-_Oulu_L%C3%B6yly,_Susanna_%C3%85n%C3%A4s.mp3",
+        "thumb": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:Bysjön.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Bysj%C3%B6n.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Bysj%C3%B6n.jpg/250px-Bysj%C3%B6n.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:Public beach Sjöbacken, Ockelbo Municipality.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Public_beach_Sj%C3%B6backen,_Ockelbo_Municipality.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Public_beach_Sj%C3%B6backen%2C_Ockelbo_Municipality.jpg/250px-Public_beach_Sj%C3%B6backen%2C_Ockelbo_Municipality.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:Ockelbo station 2026.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Ockelbo_station_2026.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Ockelbo_station_2026.jpg/250px-Ockelbo_station_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 3.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:Ockelbo station 2026 (82392).jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Ockelbo_station_2026_(82392).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Ockelbo_station_2026_%2882392%29.jpg/250px-Ockelbo_station_2026_%2882392%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 3.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:Ockelbo station 2026 (20394).jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Ockelbo_station_2026_(20394).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Ockelbo_station_2026_%2820394%29.jpg/250px-Ockelbo_station_2026_%2820394%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 3.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:CPH capacity-building slide-image-example.png",
+        "url": "https://commons.wikimedia.org/wiki/File:CPH_capacity-building_slide-image-example.png",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/CPH_capacity-building_slide-image-example.png/250px-CPH_capacity-building_slide-image-example.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:WP375 - ur bild är tiden.mp3",
+        "url": "https://commons.wikimedia.org/wiki/File:WP375_-_ur_bild_%C3%A4r_tiden.mp3",
+        "thumb": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:Biblioteket i Ockelbo.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Biblioteket_i_Ockelbo.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Biblioteket_i_Ockelbo.jpg/250px-Biblioteket_i_Ockelbo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 3.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:Govdirectory-collaborating-impact-poster.pdf",
+        "url": "https://commons.wikimedia.org/wiki/File:Govdirectory-collaborating-impact-poster.pdf",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Govdirectory-collaborating-impact-poster.pdf/page1-250px-Govdirectory-collaborating-impact-poster.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:Linnea-Tynningö.webm",
+        "url": "https://commons.wikimedia.org/wiki/File:Linnea-Tynning%C3%B6.webm",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Linnea-Tynning%C3%B6.webm/250px-Linnea-Tynning%C3%B6.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:Ljubljana castle funicular.webm",
+        "url": "https://commons.wikimedia.org/wiki/File:Ljubljana_castle_funicular.webm",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Ljubljana_castle_funicular.webm/250px-Ljubljana_castle_funicular.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:WP376 - pre-Wikimania 2026.mp3",
+        "url": "https://commons.wikimedia.org/wiki/File:WP376_-_pre-Wikimania_2026.mp3",
+        "thumb": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:WP377 - inför Wikimania 2026.mp3",
+        "url": "https://commons.wikimedia.org/wiki/File:WP377_-_inf%C3%B6r_Wikimania_2026.mp3",
+        "thumb": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:Putting CommonsDB into use - Wikimania 2026 Slide Deck.pdf",
+        "url": "https://commons.wikimedia.org/wiki/File:Putting_CommonsDB_into_use_-_Wikimania_2026_Slide_Deck.pdf",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Putting_CommonsDB_into_use_-_Wikimania_2026_Slide_Deck.pdf/page1-250px-Putting_CommonsDB_into_use_-_Wikimania_2026_Slide_Deck.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:WP378 - c'est la vie.mp3",
+        "url": "https://commons.wikimedia.org/wiki/File:WP378_-_c%27est_la_vie.mp3",
+        "thumb": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:WP379 - Lingua Libre.mp3",
+        "url": "https://commons.wikimedia.org/wiki/File:WP379_-_Lingua_Libre.mp3",
+        "thumb": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:Vasaparken-klimatdemonstration.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Vasaparken-klimatdemonstration.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Vasaparken-klimatdemonstration.jpg/250px-Vasaparken-klimatdemonstration.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:Vasaparken klimatdemonstration mot scenen.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Vasaparken_klimatdemonstration_mot_scenen.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Vasaparken_klimatdemonstration_mot_scenen.jpg/250px-Vasaparken_klimatdemonstration_mot_scenen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:WP380 - nytt fokus.mp3",
+        "url": "https://commons.wikimedia.org/wiki/File:WP380_-_nytt_fokus.mp3",
+        "thumb": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:Wij Herrgård 2026.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Wij_Herrg%C3%A5rd_2026.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Wij_Herrg%C3%A5rd_2026.jpg/250px-Wij_Herrg%C3%A5rd_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:Ockelbo kyrka 20260613.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Ockelbo_kyrka_20260613.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Ockelbo_kyrka_20260613.jpg/250px-Ockelbo_kyrka_20260613.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:WP381 - läsare på tapeten.mp3",
+        "url": "https://commons.wikimedia.org/wiki/File:WP381_-_l%C3%A4sare_p%C3%A5_tapeten.mp3",
+        "thumb": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:WP382 - grafgrävare.mp3",
+        "url": "https://commons.wikimedia.org/wiki/File:WP382_-_grafgr%C3%A4vare.mp3",
+        "thumb": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:Keskiputouksen voimalaitos 2026 wide.webm",
+        "url": "https://commons.wikimedia.org/wiki/File:Keskiputouksen_voimalaitos_2026_wide.webm",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Keskiputouksen_voimalaitos_2026_wide.webm/250px-Keskiputouksen_voimalaitos_2026_wide.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:Keskiputouksen voimalaitos 2026 narrow shot.webm",
+        "url": "https://commons.wikimedia.org/wiki/File:Keskiputouksen_voimalaitos_2026_narrow_shot.webm",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Keskiputouksen_voimalaitos_2026_narrow_shot.webm/250px-Keskiputouksen_voimalaitos_2026_narrow_shot.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:Banners at climate march.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Banners_at_climate_march.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Banners_at_climate_march.jpg/250px-Banners_at_climate_march.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 3.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:Inflated stage at climate march.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Inflated_stage_at_climate_march.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Inflated_stage_at_climate_march.jpg/250px-Inflated_stage_at_climate_march.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 3.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:Scientist rebellion flag.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Scientist_rebellion_flag.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Scientist_rebellion_flag.jpg/250px-Scientist_rebellion_flag.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 3.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:Climate March Vijzelstraat 20260912 142118.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Climate_March_Vijzelstraat_20260912_142118.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Climate_March_Vijzelstraat_20260912_142118.jpg/250px-Climate_March_Vijzelstraat_20260912_142118.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:Climate march Stadhouderskade 20260912 144919.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Climate_march_Stadhouderskade_20260912_144919.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Climate_march_Stadhouderskade_20260912_144919.jpg/250px-Climate_march_Stadhouderskade_20260912_144919.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:Climate March Museiplein 20260912 152143.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Climate_March_Museiplein_20260912_152143.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Climate_March_Museiplein_20260912_152143.jpg/250px-Climate_March_Museiplein_20260912_152143.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:Climate March Dam 20260912 135159.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Climate_March_Dam_20260912_135159.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Climate_March_Dam_20260912_135159.jpg/250px-Climate_March_Dam_20260912_135159.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:Climate march Rob Jetten masks 20260912 140526.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Climate_march_Rob_Jetten_masks_20260912_140526.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Climate_march_Rob_Jetten_masks_20260912_140526.jpg/250px-Climate_march_Rob_Jetten_masks_20260912_140526.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:Wikimania 2026 – Unpopular Opinions & Wild Ideas - The Wikimedia movement should not use, guide, encourage or even support non-free software.webm",
+        "url": "https://commons.wikimedia.org/wiki/File:Wikimania_2026_%E2%80%93_Unpopular_Opinions_%26_Wild_Ideas_-_The_Wikimedia_movement_should_not_use,_guide,_encourage_or_even_support_non-free_software.webm",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Wikimania_2026_%E2%80%93_Unpopular_Opinions_%26_Wild_Ideas_-_The_Wikimedia_movement_should_not_use%2C_guide%2C_encourage_or_even_support_non-free_software.webm/250px-Wikimania_2026_%E2%80%93_Unpopular_Opinions_%26_Wild_Ideas_-_The_Wikimedia_movement_should_not_use%2C_guide%2C_encourage_or_even_support_non-free_software.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:WP383 - uppdrag granskning.mp3",
+        "url": "https://commons.wikimedia.org/wiki/File:WP383_-_uppdrag_granskning.mp3",
+        "thumb": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:WP384 - namn och motiv.mp3",
+        "url": "https://commons.wikimedia.org/wiki/File:WP384_-_namn_och_motiv.mp3",
+        "thumb": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:WP385 - förnuft och känsla.mp3",
+        "url": "https://commons.wikimedia.org/wiki/File:WP385_-_f%C3%B6rnuft_och_k%C3%A4nsla.mp3",
+        "thumb": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:WP386 - full funktion.mp3",
+        "url": "https://commons.wikimedia.org/wiki/File:WP386_-_full_funktion.mp3",
+        "thumb": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:WP387 - flöda tryggt.mp3",
+        "url": "https://commons.wikimedia.org/wiki/File:WP387_-_fl%C3%B6da_tryggt.mp3",
+        "thumb": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:WP388 - en diff i arkivet.mp3",
+        "url": "https://commons.wikimedia.org/wiki/File:WP388_-_en_diff_i_arkivet.mp3",
+        "thumb": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:WP389 - kristi avbrott.mp3",
+        "url": "https://commons.wikimedia.org/wiki/File:WP389_-_kristi_avbrott.mp3",
+        "thumb": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:WP390 - delad glädje.mp3",
+        "url": "https://commons.wikimedia.org/wiki/File:WP390_-_delad_gl%C3%A4dje.mp3",
+        "thumb": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:WP391 - lön för mödan.mp3",
+        "url": "https://commons.wikimedia.org/wiki/File:WP391_-_l%C3%B6n_f%C3%B6r_m%C3%B6dan.mp3",
+        "thumb": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:WP392 - du verkar ställa en fråga.mp3",
+        "url": "https://commons.wikimedia.org/wiki/File:WP392_-_du_verkar_st%C3%A4lla_en_fr%C3%A5ga.mp3",
+        "thumb": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:WP393 - A+A=B.mp3",
+        "url": "https://commons.wikimedia.org/wiki/File:WP393_-_A%2BA%3DB.mp3",
+        "thumb": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:WP394 - stilikon.mp3",
+        "url": "https://commons.wikimedia.org/wiki/File:WP394_-_stilikon.mp3",
+        "thumb": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:WP395 - omdirigering till 2027.mp3",
+        "url": "https://commons.wikimedia.org/wiki/File:WP395_-_omdirigering_till_2027.mp3",
+        "thumb": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:CommonsDB Wikimedia hackathon - narrated showcase video.webm",
+        "url": "https://commons.wikimedia.org/wiki/File:CommonsDB_Wikimedia_hackathon_-_narrated_showcase_video.webm",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/CommonsDB_Wikimedia_hackathon_-_narrated_showcase_video.webm/250px-CommonsDB_Wikimedia_hackathon_-_narrated_showcase_video.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:Table header of license template data file.png",
+        "url": "https://commons.wikimedia.org/wiki/File:Table_header_of_license_template_data_file.png",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Table_header_of_license_template_data_file.png/250px-Table_header_of_license_template_data_file.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:WP367 - naturrutan.mp3",
+        "url": "https://commons.wikimedia.org/wiki/File:WP367_-_naturrutan.mp3",
+        "thumb": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:VisualEditor Insert Chart-en.png",
+        "url": "https://commons.wikimedia.org/wiki/File:VisualEditor_Insert_Chart-en.png",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/VisualEditor_Insert_Chart-en.png/250px-VisualEditor_Insert_Chart-en.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:WP368 - Abstract Wikipedia James Forrester.mp3",
+        "url": "https://commons.wikimedia.org/wiki/File:WP368_-_Abstract_Wikipedia_James_Forrester.mp3",
+        "thumb": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:Trolleybus in Salzburg.webm",
+        "url": "https://commons.wikimedia.org/wiki/File:Trolleybus_in_Salzburg.webm",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Trolleybus_in_Salzburg.webm/250px-Trolleybus_in_Salzburg.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:WP369 - fabricerat och faktoriserat.mp3",
+        "url": "https://commons.wikimedia.org/wiki/File:WP369_-_fabricerat_och_faktoriserat.mp3",
+        "thumb": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:Gävle kommun - Näset naturreservat - 2026-05-23 09-43-36 001.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:G%C3%A4vle_kommun_-_N%C3%A4set_naturreservat_-_2026-05-23_09-43-36_001.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/G%C3%A4vle_kommun_-_N%C3%A4set_naturreservat_-_2026-05-23_09-43-36_001.jpg/250px-G%C3%A4vle_kommun_-_N%C3%A4set_naturreservat_-_2026-05-23_09-43-36_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:Gävle kommun - Näset naturreservat - 2026-05-23 09-43-36 002.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:G%C3%A4vle_kommun_-_N%C3%A4set_naturreservat_-_2026-05-23_09-43-36_002.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/G%C3%A4vle_kommun_-_N%C3%A4set_naturreservat_-_2026-05-23_09-43-36_002.jpg/250px-G%C3%A4vle_kommun_-_N%C3%A4set_naturreservat_-_2026-05-23_09-43-36_002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:Gävle kommun - Näset naturreservat - 2026-05-23 09-43-36 003.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:G%C3%A4vle_kommun_-_N%C3%A4set_naturreservat_-_2026-05-23_09-43-36_003.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/G%C3%A4vle_kommun_-_N%C3%A4set_naturreservat_-_2026-05-23_09-43-36_003.jpg/250px-G%C3%A4vle_kommun_-_N%C3%A4set_naturreservat_-_2026-05-23_09-43-36_003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:Gävle kommun - Näset naturreservat - 2026-05-23 09-43-36 004.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:G%C3%A4vle_kommun_-_N%C3%A4set_naturreservat_-_2026-05-23_09-43-36_004.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/G%C3%A4vle_kommun_-_N%C3%A4set_naturreservat_-_2026-05-23_09-43-36_004.jpg/250px-G%C3%A4vle_kommun_-_N%C3%A4set_naturreservat_-_2026-05-23_09-43-36_004.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:Gävle kommun - Näset naturreservat - 2026-05-23 09-43-36 005.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:G%C3%A4vle_kommun_-_N%C3%A4set_naturreservat_-_2026-05-23_09-43-36_005.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/G%C3%A4vle_kommun_-_N%C3%A4set_naturreservat_-_2026-05-23_09-43-36_005.jpg/250px-G%C3%A4vle_kommun_-_N%C3%A4set_naturreservat_-_2026-05-23_09-43-36_005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:Gävle kommun - Näset naturreservat - 2026-05-23 10-15-34 001.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:G%C3%A4vle_kommun_-_N%C3%A4set_naturreservat_-_2026-05-23_10-15-34_001.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/G%C3%A4vle_kommun_-_N%C3%A4set_naturreservat_-_2026-05-23_10-15-34_001.jpg/250px-G%C3%A4vle_kommun_-_N%C3%A4set_naturreservat_-_2026-05-23_10-15-34_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:Gävle kommun - Björkehorns naturreservat - 2025-08-24 001.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:G%C3%A4vle_kommun_-_Bj%C3%B6rkehorns_naturreservat_-_2025-08-24_001.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/G%C3%A4vle_kommun_-_Bj%C3%B6rkehorns_naturreservat_-_2025-08-24_001.jpg/250px-G%C3%A4vle_kommun_-_Bj%C3%B6rkehorns_naturreservat_-_2025-08-24_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:Gävle kommun - Björkehorns naturreservat - 2025-08-24 002.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:G%C3%A4vle_kommun_-_Bj%C3%B6rkehorns_naturreservat_-_2025-08-24_002.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/G%C3%A4vle_kommun_-_Bj%C3%B6rkehorns_naturreservat_-_2025-08-24_002.jpg/250px-G%C3%A4vle_kommun_-_Bj%C3%B6rkehorns_naturreservat_-_2025-08-24_002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:Gävle kommun - Björkehorns naturreservat - 2025-08-24 003.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:G%C3%A4vle_kommun_-_Bj%C3%B6rkehorns_naturreservat_-_2025-08-24_003.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/G%C3%A4vle_kommun_-_Bj%C3%B6rkehorns_naturreservat_-_2025-08-24_003.jpg/250px-G%C3%A4vle_kommun_-_Bj%C3%B6rkehorns_naturreservat_-_2025-08-24_003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:Gävle kommun - Björkehorns naturreservat - 2025-08-24 004.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:G%C3%A4vle_kommun_-_Bj%C3%B6rkehorns_naturreservat_-_2025-08-24_004.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/G%C3%A4vle_kommun_-_Bj%C3%B6rkehorns_naturreservat_-_2025-08-24_004.jpg/250px-G%C3%A4vle_kommun_-_Bj%C3%B6rkehorns_naturreservat_-_2025-08-24_004.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:Gävle kommun - Björkehorns naturreservat - 2025-08-24 005.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:G%C3%A4vle_kommun_-_Bj%C3%B6rkehorns_naturreservat_-_2025-08-24_005.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/G%C3%A4vle_kommun_-_Bj%C3%B6rkehorns_naturreservat_-_2025-08-24_005.jpg/250px-G%C3%A4vle_kommun_-_Bj%C3%B6rkehorns_naturreservat_-_2025-08-24_005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:Botrychium boreale 314110644.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Botrychium_boreale_314110644.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Botrychium_boreale_314110644.jpg/250px-Botrychium_boreale_314110644.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:Botrychium boreale 314102153.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Botrychium_boreale_314102153.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Botrychium_boreale_314102153.jpg/250px-Botrychium_boreale_314102153.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:Botrychium boreale 221496212.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Botrychium_boreale_221496212.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Botrychium_boreale_221496212.jpg/250px-Botrychium_boreale_221496212.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:Botrychium boreale 221496121.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Botrychium_boreale_221496121.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Botrychium_boreale_221496121.jpg/250px-Botrychium_boreale_221496121.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:CPH logo vertical.svg",
+        "url": "https://commons.wikimedia.org/wiki/File:CPH_logo_vertical.svg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/CPH_logo_vertical.svg/250px-CPH_logo_vertical.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:CPH logo horizontal.svg",
+        "url": "https://commons.wikimedia.org/wiki/File:CPH_logo_horizontal.svg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/CPH_logo_horizontal.svg/250px-CPH_logo_horizontal.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:CPH logo hub short vertical.svg",
+        "url": "https://commons.wikimedia.org/wiki/File:CPH_logo_hub_short_vertical.svg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/CPH_logo_hub_short_vertical.svg/250px-CPH_logo_hub_short_vertical.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:CPH logo metabase short vertical.svg",
+        "url": "https://commons.wikimedia.org/wiki/File:CPH_logo_metabase_short_vertical.svg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/CPH_logo_metabase_short_vertical.svg/250px-CPH_logo_metabase_short_vertical.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:CPH logo helpdesk short vertical.svg",
+        "url": "https://commons.wikimedia.org/wiki/File:CPH_logo_helpdesk_short_vertical.svg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/CPH_logo_helpdesk_short_vertical.svg/250px-CPH_logo_helpdesk_short_vertical.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:CPH logo hub short horisontal.svg",
+        "url": "https://commons.wikimedia.org/wiki/File:CPH_logo_hub_short_horizontal.svg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/CPH_logo_hub_short_horizontal.svg/250px-CPH_logo_hub_short_horizontal.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:CPH logo metabase short horisontal.svg",
+        "url": "https://commons.wikimedia.org/wiki/File:CPH_logo_metabase_short_horizontal.svg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/CPH_logo_metabase_short_horizontal.svg/250px-CPH_logo_metabase_short_horizontal.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:CPH logo template vertical.png",
+        "url": "https://commons.wikimedia.org/wiki/File:CPH_logo_template_vertical.png",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/CPH_logo_template_vertical.png/250px-CPH_logo_template_vertical.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:CPH logo template short vertical.png",
+        "url": "https://commons.wikimedia.org/wiki/File:CPH_logo_template_short_vertical.png",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/CPH_logo_template_short_vertical.png/250px-CPH_logo_template_short_vertical.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:CPH logo template horisontal.png",
+        "url": "https://commons.wikimedia.org/wiki/File:CPH_logo_template_horizontal.png",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/CPH_logo_template_horizontal.png/250px-CPH_logo_template_horizontal.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:CPH logo template short horisontal.png",
+        "url": "https://commons.wikimedia.org/wiki/File:CPH_logo_template_short_horizontal.png",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/CPH_logo_template_short_horizontal.png/250px-CPH_logo_template_short_horizontal.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:CPH logo template short vertical.svg",
+        "url": "https://commons.wikimedia.org/wiki/File:CPH_logo_template_short_vertical.svg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/CPH_logo_template_short_vertical.svg/250px-CPH_logo_template_short_vertical.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:CPH logo template short horizontal.svg",
+        "url": "https://commons.wikimedia.org/wiki/File:CPH_logo_template_short_horizontal.svg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/CPH_logo_template_short_horizontal.svg/250px-CPH_logo_template_short_horizontal.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:CPH logo template horizontal.svg",
+        "url": "https://commons.wikimedia.org/wiki/File:CPH_logo_template_horizontal.svg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/CPH_logo_template_horizontal.svg/250px-CPH_logo_template_horizontal.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:CPH logo template vertical.svg",
+        "url": "https://commons.wikimedia.org/wiki/File:CPH_logo_template_vertical.svg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/CPH_logo_template_vertical.svg/250px-CPH_logo_template_vertical.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:CPH symbol.svg",
+        "url": "https://commons.wikimedia.org/wiki/File:CPH_symbol.svg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/CPH_symbol.svg/250px-CPH_symbol.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:WP370 - spöklänkar.mp3",
+        "url": "https://commons.wikimedia.org/wiki/File:WP370_-_sp%C3%B6kl%C3%A4nkar.mp3",
+        "thumb": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:WP371 - WikiPortraits.mp3",
+        "url": "https://commons.wikimedia.org/wiki/File:WP371_-_WikiPortraits.mp3",
+        "thumb": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:CPH Helpdesk Meeting-image-example.png",
+        "url": "https://commons.wikimedia.org/wiki/File:CPH_Helpdesk_Meeting-image-example.png",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/CPH_Helpdesk_Meeting-image-example.png/250px-CPH_Helpdesk_Meeting-image-example.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:CPH Hub Connector-image-example.png",
+        "url": "https://commons.wikimedia.org/wiki/File:CPH_Hub_Connector-image-example.png",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/CPH_Hub_Connector-image-example.png/250px-CPH_Hub_Connector-image-example.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:CPH Hub slide-image-example.png",
+        "url": "https://commons.wikimedia.org/wiki/File:CPH_Hub_slide-image-example.png",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/CPH_Hub_slide-image-example.png/250px-CPH_Hub_slide-image-example.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:WP372 - alla goda ting är t.mp3",
+        "url": "https://commons.wikimedia.org/wiki/File:WP372_-_alla_goda_ting_%C3%A4r_t.mp3",
+        "thumb": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:Documentation for May the Source Be With You group.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Documentation_for_May_the_Source_Be_With_You_group.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Documentation_for_May_the_Source_Be_With_You_group.jpg/250px-Documentation_for_May_the_Source_Be_With_You_group.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 3.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:Final view May the Source Be With You.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Final_view_May_the_Source_Be_With_You.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Final_view_May_the_Source_Be_With_You.jpg/250px-Final_view_May_the_Source_Be_With_You.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 3.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:WP373 - AIa baja.mp3",
+        "url": "https://commons.wikimedia.org/wiki/File:WP373_-_AIa_baja.mp3",
+        "thumb": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:CPH logo international-partnerships vertical.svg",
+        "url": "https://commons.wikimedia.org/wiki/File:CPH_logo_international-partnerships_vertical.svg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/CPH_logo_international-partnerships_vertical.svg/250px-CPH_logo_international-partnerships_vertical.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:CPH logo capacity-building horizontal.svg",
+        "url": "https://commons.wikimedia.org/wiki/File:CPH_logo_capacity-building_horizontal.svg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/CPH_logo_capacity-building_horizontal.svg/250px-CPH_logo_capacity-building_horizontal.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:CommonsDB-flyer-bleed.pdf",
+        "url": "https://commons.wikimedia.org/wiki/File:CommonsDB-flyer-bleed.pdf",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/CommonsDB-flyer-bleed.pdf/page1-250px-CommonsDB-flyer-bleed.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:WP353 - en ping är ingen pong.mp3",
+        "url": "https://commons.wikimedia.org/wiki/File:WP353_-_en_ping_%C3%A4r_ingen_pong.mp3",
+        "thumb": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:WP354 - tusen ord - en bild.mp3",
+        "url": "https://commons.wikimedia.org/wiki/File:WP354_-_tusen_ord_-_en_bild.mp3",
+        "thumb": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:WMSE CommonsDB declaration workflow.svg",
+        "url": "https://commons.wikimedia.org/wiki/File:WMSE_CommonsDB_declaration_workflow.svg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/WMSE_CommonsDB_declaration_workflow.svg/250px-WMSE_CommonsDB_declaration_workflow.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:WP356 - Wikidata notability reform.mp3",
+        "url": "https://commons.wikimedia.org/wiki/File:WP356_-_Wikidata_notability_reform.mp3",
+        "thumb": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:WP357 - vild och ofri.mp3",
+        "url": "https://commons.wikimedia.org/wiki/File:WP357_-_vild_och_ofri.mp3",
+        "thumb": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:Mapillary (52qpurmufjdcf3yms84zl7) (ainali) 2017-06-01 13H48M39S191.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Mapillary_(52qpurmufjdcf3yms84zl7)_(ainali)_2017-06-01_13H48M39S191.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Mapillary_%2852qpurmufjdcf3yms84zl7%29_%28ainali%29_2017-06-01_13H48M39S191.jpg/250px-Mapillary_%2852qpurmufjdcf3yms84zl7%29_%28ainali%29_2017-06-01_13H48M39S191.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:Mapillary (52qpurmufjdcf3yms84zl7) (ainali) 2017-06-01 13H48M51S161.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Mapillary_(52qpurmufjdcf3yms84zl7)_(ainali)_2017-06-01_13H48M51S161.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Mapillary_%2852qpurmufjdcf3yms84zl7%29_%28ainali%29_2017-06-01_13H48M51S161.jpg/250px-Mapillary_%2852qpurmufjdcf3yms84zl7%29_%28ainali%29_2017-06-01_13H48M51S161.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:Mapillary (52qpurmufjdcf3yms84zl7) (ainali) 2017-06-01 13H49M03S135.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Mapillary_(52qpurmufjdcf3yms84zl7)_(ainali)_2017-06-01_13H49M03S135.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Mapillary_%2852qpurmufjdcf3yms84zl7%29_%28ainali%29_2017-06-01_13H49M03S135.jpg/250px-Mapillary_%2852qpurmufjdcf3yms84zl7%29_%28ainali%29_2017-06-01_13H49M03S135.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:Mapillary (52qpurmufjdcf3yms84zl7) (ainali) 2017-06-01 13H49M06S217.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Mapillary_(52qpurmufjdcf3yms84zl7)_(ainali)_2017-06-01_13H49M06S217.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Mapillary_%2852qpurmufjdcf3yms84zl7%29_%28ainali%29_2017-06-01_13H49M06S217.jpg/250px-Mapillary_%2852qpurmufjdcf3yms84zl7%29_%28ainali%29_2017-06-01_13H49M06S217.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:Mapillary (52qpurmufjdcf3yms84zl7) (ainali) 2017-06-01 13H49M18S317.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Mapillary_(52qpurmufjdcf3yms84zl7)_(ainali)_2017-06-01_13H49M18S317.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Mapillary_%2852qpurmufjdcf3yms84zl7%29_%28ainali%29_2017-06-01_13H49M18S317.jpg/250px-Mapillary_%2852qpurmufjdcf3yms84zl7%29_%28ainali%29_2017-06-01_13H49M18S317.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:Mapillary (52qpurmufjdcf3yms84zl7) (ainali) 2017-06-01 13H49M24S183.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Mapillary_(52qpurmufjdcf3yms84zl7)_(ainali)_2017-06-01_13H49M24S183.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Mapillary_%2852qpurmufjdcf3yms84zl7%29_%28ainali%29_2017-06-01_13H49M24S183.jpg/250px-Mapillary_%2852qpurmufjdcf3yms84zl7%29_%28ainali%29_2017-06-01_13H49M24S183.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:Mapillary (52qpurmufjdcf3yms84zl7) (ainali) 2017-06-01 13H49M28S214.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Mapillary_(52qpurmufjdcf3yms84zl7)_(ainali)_2017-06-01_13H49M28S214.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Mapillary_%2852qpurmufjdcf3yms84zl7%29_%28ainali%29_2017-06-01_13H49M28S214.jpg/250px-Mapillary_%2852qpurmufjdcf3yms84zl7%29_%28ainali%29_2017-06-01_13H49M28S214.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:Mapillary (52qpurmufjdcf3yms84zl7) (ainali) 2017-06-01 13H49M36S179.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Mapillary_(52qpurmufjdcf3yms84zl7)_(ainali)_2017-06-01_13H49M36S179.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Mapillary_%2852qpurmufjdcf3yms84zl7%29_%28ainali%29_2017-06-01_13H49M36S179.jpg/250px-Mapillary_%2852qpurmufjdcf3yms84zl7%29_%28ainali%29_2017-06-01_13H49M36S179.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:Mapillary (52qpurmufjdcf3yms84zl7) (ainali) 2017-06-01 13H49M44S279.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Mapillary_(52qpurmufjdcf3yms84zl7)_(ainali)_2017-06-01_13H49M44S279.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Mapillary_%2852qpurmufjdcf3yms84zl7%29_%28ainali%29_2017-06-01_13H49M44S279.jpg/250px-Mapillary_%2852qpurmufjdcf3yms84zl7%29_%28ainali%29_2017-06-01_13H49M44S279.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:Mapillary (52qpurmufjdcf3yms84zl7) (ainali) 2017-06-01 13H49M48S208.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Mapillary_(52qpurmufjdcf3yms84zl7)_(ainali)_2017-06-01_13H49M48S208.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Mapillary_%2852qpurmufjdcf3yms84zl7%29_%28ainali%29_2017-06-01_13H49M48S208.jpg/250px-Mapillary_%2852qpurmufjdcf3yms84zl7%29_%28ainali%29_2017-06-01_13H49M48S208.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:Mapillary (52qpurmufjdcf3yms84zl7) (ainali) 2017-06-01 13H50M00S143.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Mapillary_(52qpurmufjdcf3yms84zl7)_(ainali)_2017-06-01_13H50M00S143.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Mapillary_%2852qpurmufjdcf3yms84zl7%29_%28ainali%29_2017-06-01_13H50M00S143.jpg/250px-Mapillary_%2852qpurmufjdcf3yms84zl7%29_%28ainali%29_2017-06-01_13H50M00S143.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:Mapillary (52qpurmufjdcf3yms84zl7) (ainali) 2017-06-01 13H50M08S107.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Mapillary_(52qpurmufjdcf3yms84zl7)_(ainali)_2017-06-01_13H50M08S107.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Mapillary_%2852qpurmufjdcf3yms84zl7%29_%28ainali%29_2017-06-01_13H50M08S107.jpg/250px-Mapillary_%2852qpurmufjdcf3yms84zl7%29_%28ainali%29_2017-06-01_13H50M08S107.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:Mapillary (52qpurmufjdcf3yms84zl7) (ainali) 2017-06-01 13H50M12S344.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Mapillary_(52qpurmufjdcf3yms84zl7)_(ainali)_2017-06-01_13H50M12S344.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Mapillary_%2852qpurmufjdcf3yms84zl7%29_%28ainali%29_2017-06-01_13H50M12S344.jpg/250px-Mapillary_%2852qpurmufjdcf3yms84zl7%29_%28ainali%29_2017-06-01_13H50M12S344.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:Mapillary (52qpurmufjdcf3yms84zl7) (ainali) 2017-06-01 13H50M26S234.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Mapillary_(52qpurmufjdcf3yms84zl7)_(ainali)_2017-06-01_13H50M26S234.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Mapillary_%2852qpurmufjdcf3yms84zl7%29_%28ainali%29_2017-06-01_13H50M26S234.jpg/250px-Mapillary_%2852qpurmufjdcf3yms84zl7%29_%28ainali%29_2017-06-01_13H50M26S234.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:Mapillary (52qpurmufjdcf3yms84zl7) (ainali) 2017-06-01 13H50M32S208.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Mapillary_(52qpurmufjdcf3yms84zl7)_(ainali)_2017-06-01_13H50M32S208.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Mapillary_%2852qpurmufjdcf3yms84zl7%29_%28ainali%29_2017-06-01_13H50M32S208.jpg/250px-Mapillary_%2852qpurmufjdcf3yms84zl7%29_%28ainali%29_2017-06-01_13H50M32S208.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:Mapillary (52qpurmufjdcf3yms84zl7) (ainali) 2017-06-01 13H50M40S199.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Mapillary_(52qpurmufjdcf3yms84zl7)_(ainali)_2017-06-01_13H50M40S199.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Mapillary_%2852qpurmufjdcf3yms84zl7%29_%28ainali%29_2017-06-01_13H50M40S199.jpg/250px-Mapillary_%2852qpurmufjdcf3yms84zl7%29_%28ainali%29_2017-06-01_13H50M40S199.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:Mapillary (52qpurmufjdcf3yms84zl7) (ainali) 2017-06-01 13H50M44S204.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Mapillary_(52qpurmufjdcf3yms84zl7)_(ainali)_2017-06-01_13H50M44S204.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Mapillary_%2852qpurmufjdcf3yms84zl7%29_%28ainali%29_2017-06-01_13H50M44S204.jpg/250px-Mapillary_%2852qpurmufjdcf3yms84zl7%29_%28ainali%29_2017-06-01_13H50M44S204.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:Mapillary (52qpurmufjdcf3yms84zl7) (ainali) 2017-06-01 13H50M48S297.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Mapillary_(52qpurmufjdcf3yms84zl7)_(ainali)_2017-06-01_13H50M48S297.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Mapillary_%2852qpurmufjdcf3yms84zl7%29_%28ainali%29_2017-06-01_13H50M48S297.jpg/250px-Mapillary_%2852qpurmufjdcf3yms84zl7%29_%28ainali%29_2017-06-01_13H50M48S297.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:Mapillary (52qpurmufjdcf3yms84zl7) (ainali) 2017-06-01 13H50M52S294.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Mapillary_(52qpurmufjdcf3yms84zl7)_(ainali)_2017-06-01_13H50M52S294.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Mapillary_%2852qpurmufjdcf3yms84zl7%29_%28ainali%29_2017-06-01_13H50M52S294.jpg/250px-Mapillary_%2852qpurmufjdcf3yms84zl7%29_%28ainali%29_2017-06-01_13H50M52S294.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:Mapillary (52qpurmufjdcf3yms84zl7) (ainali) 2017-06-01 13H50M58S160.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Mapillary_(52qpurmufjdcf3yms84zl7)_(ainali)_2017-06-01_13H50M58S160.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Mapillary_%2852qpurmufjdcf3yms84zl7%29_%28ainali%29_2017-06-01_13H50M58S160.jpg/250px-Mapillary_%2852qpurmufjdcf3yms84zl7%29_%28ainali%29_2017-06-01_13H50M58S160.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:Mapillary (52qpurmufjdcf3yms84zl7) (ainali) 2017-06-01 13H51M02S190.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Mapillary_(52qpurmufjdcf3yms84zl7)_(ainali)_2017-06-01_13H51M02S190.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Mapillary_%2852qpurmufjdcf3yms84zl7%29_%28ainali%29_2017-06-01_13H51M02S190.jpg/250px-Mapillary_%2852qpurmufjdcf3yms84zl7%29_%28ainali%29_2017-06-01_13H51M02S190.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:Mapillary (52qpurmufjdcf3yms84zl7) (ainali) 2017-06-01 13H51M08S196.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Mapillary_(52qpurmufjdcf3yms84zl7)_(ainali)_2017-06-01_13H51M08S196.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Mapillary_%2852qpurmufjdcf3yms84zl7%29_%28ainali%29_2017-06-01_13H51M08S196.jpg/250px-Mapillary_%2852qpurmufjdcf3yms84zl7%29_%28ainali%29_2017-06-01_13H51M08S196.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:Mapillary (52qpurmufjdcf3yms84zl7) (ainali) 2017-06-01 13H51M14S262.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Mapillary_(52qpurmufjdcf3yms84zl7)_(ainali)_2017-06-01_13H51M14S262.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Mapillary_%2852qpurmufjdcf3yms84zl7%29_%28ainali%29_2017-06-01_13H51M14S262.jpg/250px-Mapillary_%2852qpurmufjdcf3yms84zl7%29_%28ainali%29_2017-06-01_13H51M14S262.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:CommonsDB at the NWE European Hackathon.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:CommonsDB_at_the_NWE_European_Hackathon.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/CommonsDB_at_the_NWE_European_Hackathon.jpg/250px-CommonsDB_at_the_NWE_European_Hackathon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:Stickers table NWE hackathon.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Stickers_table_NWE_hackathon.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Stickers_table_NWE_hackathon.jpg/250px-Stickers_table_NWE_hackathon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:FOSS Backstage 2026.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:FOSS_Backstage_2026.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/FOSS_Backstage_2026.jpg/250px-FOSS_Backstage_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:FOSS Backstage 2026 (56552).jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:FOSS_Backstage_2026_(56552).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/FOSS_Backstage_2026_%2856552%29.jpg/250px-FOSS_Backstage_2026_%2856552%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:FOSS Backstage 2026 (28978).jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:FOSS_Backstage_2026_(28978).jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/FOSS_Backstage_2026_%2828978%29.jpg/250px-FOSS_Backstage_2026_%2828978%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:FOSS Backstage sticker exchange.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:FOSS_Backstage_sticker_exchange.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/FOSS_Backstage_sticker_exchange.jpg/250px-FOSS_Backstage_sticker_exchange.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:WP358 - Northwestern Europe Hackathon.mp3",
+        "url": "https://commons.wikimedia.org/wiki/File:WP358_-_Northwestern_Europe_Hackathon.mp3",
+        "thumb": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:CommonsDB Wikimedia Nortwestern Europe hackathon - showcase video.webm",
+        "url": "https://commons.wikimedia.org/wiki/File:CommonsDB_Wikimedia_Nortwestern_Europe_hackathon_-_showcase_video.webm",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/CommonsDB_Wikimedia_Nortwestern_Europe_hackathon_-_showcase_video.webm/250px-CommonsDB_Wikimedia_Nortwestern_Europe_hackathon_-_showcase_video.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:WP359 - agent Q16.mp3",
+        "url": "https://commons.wikimedia.org/wiki/File:WP359_-_agent_Q16.mp3",
+        "thumb": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:WP360 - Wikibase Cloud Martyn Ranyard.mp3",
+        "url": "https://commons.wikimedia.org/wiki/File:WP360_-_Wikibase_Cloud_Martyn_Ranyard.mp3",
+        "thumb": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:WP361 - nyhetstorkat.mp3",
+        "url": "https://commons.wikimedia.org/wiki/File:WP361_-_nyhetstorkat.mp3",
+        "thumb": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:WP362 - en runda till.mp3",
+        "url": "https://commons.wikimedia.org/wiki/File:WP362_-_en_runda_till.mp3",
+        "thumb": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:WP363 - jätten Vägnr.mp3",
+        "url": "https://commons.wikimedia.org/wiki/File:WP363_-_j%C3%A4tten_V%C3%A4gnr.mp3",
+        "thumb": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:CommonsDB - Global GLAM call.pdf",
+        "url": "https://commons.wikimedia.org/wiki/File:CommonsDB_-_Global_GLAM_call.pdf",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/CommonsDB_-_Global_GLAM_call.pdf/page1-250px-CommonsDB_-_Global_GLAM_call.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:WP365 - gemen som i gemenSkap.mp3",
+        "url": "https://commons.wikimedia.org/wiki/File:WP365_-_gemen_som_i_gemenSkap.mp3",
+        "thumb": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:CommonsDB Wikimedia hackathon - showcase video.webm",
+        "url": "https://commons.wikimedia.org/wiki/File:CommonsDB_Wikimedia_hackathon_-_showcase_video.webm",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/CommonsDB_Wikimedia_hackathon_-_showcase_video.webm/250px-CommonsDB_Wikimedia_hackathon_-_showcase_video.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:WP366 - byråkraterna regerar.mp3",
+        "url": "https://commons.wikimedia.org/wiki/File:WP366_-_byr%C3%A5kraterna_regerar.mp3",
+        "thumb": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:Gävle kommun - Svartstensudden - 2026-05-06 23-50-19 001.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:G%C3%A4vle_kommun_-_Svartstensudden_-_2026-05-06_23-50-19_001.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/G%C3%A4vle_kommun_-_Svartstensudden_-_2026-05-06_23-50-19_001.jpg/250px-G%C3%A4vle_kommun_-_Svartstensudden_-_2026-05-06_23-50-19_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:Gävle kommun - Svartstensudden - 2026-05-06 23-50-19 002.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:G%C3%A4vle_kommun_-_Svartstensudden_-_2026-05-06_23-50-19_002.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/G%C3%A4vle_kommun_-_Svartstensudden_-_2026-05-06_23-50-19_002.jpg/250px-G%C3%A4vle_kommun_-_Svartstensudden_-_2026-05-06_23-50-19_002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:LL-Q9027 (swe)-Ainali-kvadrerat.wav",
+        "url": "https://commons.wikimedia.org/wiki/File:LL-Q9027_(swe)-Ainali-kvadrerat.wav",
+        "thumb": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:LL-Q9027 (swe)-Ainali-balkongkraftverks.wav",
+        "url": "https://commons.wikimedia.org/wiki/File:LL-Q9027_(swe)-Ainali-balkongkraftverks.wav",
+        "thumb": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:LL-Q9027 (swe)-Ainali-talkats.wav",
+        "url": "https://commons.wikimedia.org/wiki/File:LL-Q9027_(swe)-Ainali-talkats.wav",
+        "thumb": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:LL-Q9027 (swe)-Ainali-kvadrerats.wav",
+        "url": "https://commons.wikimedia.org/wiki/File:LL-Q9027_(swe)-Ainali-kvadrerats.wav",
+        "thumb": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:LL-Q9027 (swe)-Ainali-reinkarnerat.wav",
+        "url": "https://commons.wikimedia.org/wiki/File:LL-Q9027_(swe)-Ainali-reinkarnerat.wav",
+        "thumb": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:LL-Q9027 (swe)-Ainali-reinkarnera.wav",
+        "url": "https://commons.wikimedia.org/wiki/File:LL-Q9027_(swe)-Ainali-reinkarnera.wav",
+        "thumb": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:LL-Q9027 (swe)-Ainali-smärtades.wav",
+        "url": "https://commons.wikimedia.org/wiki/File:LL-Q9027_(swe)-Ainali-sm%C3%A4rtades.wav",
+        "thumb": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:LL-Q9027 (swe)-Ainali-reinkarnerades.wav",
+        "url": "https://commons.wikimedia.org/wiki/File:LL-Q9027_(swe)-Ainali-reinkarnerades.wav",
+        "thumb": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:LL-Q9027 (swe)-Ainali-skålas.wav",
+        "url": "https://commons.wikimedia.org/wiki/File:LL-Q9027_(swe)-Ainali-sk%C3%A5las.wav",
+        "thumb": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:LL-Q9027 (swe)-Ainali-reinkarnerats.wav",
+        "url": "https://commons.wikimedia.org/wiki/File:LL-Q9027_(swe)-Ainali-reinkarnerats.wav",
+        "thumb": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:LL-Q9027 (swe)-Ainali-smärtas.wav",
+        "url": "https://commons.wikimedia.org/wiki/File:LL-Q9027_(swe)-Ainali-sm%C3%A4rtas.wav",
+        "thumb": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:LL-Q9027 (swe)-Ainali-smärtade.wav",
+        "url": "https://commons.wikimedia.org/wiki/File:LL-Q9027_(swe)-Ainali-sm%C3%A4rtade.wav",
+        "thumb": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:LL-Q9027 (swe)-Ainali-refrakterades.wav",
+        "url": "https://commons.wikimedia.org/wiki/File:LL-Q9027_(swe)-Ainali-refrakterades.wav",
+        "thumb": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:LL-Q9027 (swe)-Ainali-refrakteras.wav",
+        "url": "https://commons.wikimedia.org/wiki/File:LL-Q9027_(swe)-Ainali-refrakteras.wav",
+        "thumb": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:LL-Q9027 (swe)-Ainali-skåla.wav",
+        "url": "https://commons.wikimedia.org/wiki/File:LL-Q9027_(swe)-Ainali-sk%C3%A5la.wav",
+        "thumb": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:LL-Q9027 (swe)-Ainali-smärtat.wav",
+        "url": "https://commons.wikimedia.org/wiki/File:LL-Q9027_(swe)-Ainali-sm%C3%A4rtat.wav",
+        "thumb": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:LL-Q9027 (swe)-Ainali-skålar.wav",
+        "url": "https://commons.wikimedia.org/wiki/File:LL-Q9027_(swe)-Ainali-sk%C3%A5lar.wav",
+        "thumb": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:LL-Q9027 (swe)-Ainali-refrakterat.wav",
+        "url": "https://commons.wikimedia.org/wiki/File:LL-Q9027_(swe)-Ainali-refrakterat.wav",
+        "thumb": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:LL-Q9027 (swe)-Ainali-smärta.wav",
+        "url": "https://commons.wikimedia.org/wiki/File:LL-Q9027_(swe)-Ainali-sm%C3%A4rta.wav",
+        "thumb": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:LL-Q9027 (swe)-Ainali-smärtats.wav",
+        "url": "https://commons.wikimedia.org/wiki/File:LL-Q9027_(swe)-Ainali-sm%C3%A4rtats.wav",
+        "thumb": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:LL-Q9027 (swe)-Ainali-reinkarnerar.wav",
+        "url": "https://commons.wikimedia.org/wiki/File:LL-Q9027_(swe)-Ainali-reinkarnerar.wav",
+        "thumb": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:LL-Q9027 (swe)-Ainali-reinkarneras.wav",
+        "url": "https://commons.wikimedia.org/wiki/File:LL-Q9027_(swe)-Ainali-reinkarneras.wav",
+        "thumb": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:LL-Q9027 (swe)-Ainali-skålats.wav",
+        "url": "https://commons.wikimedia.org/wiki/File:LL-Q9027_(swe)-Ainali-sk%C3%A5lats.wav",
+        "thumb": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:LL-Q9027 (swe)-Ainali-reinkarnerade.wav",
+        "url": "https://commons.wikimedia.org/wiki/File:LL-Q9027_(swe)-Ainali-reinkarnerade.wav",
+        "thumb": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:LL-Q9027 (swe)-Ainali-skålade.wav",
+        "url": "https://commons.wikimedia.org/wiki/File:LL-Q9027_(swe)-Ainali-sk%C3%A5lade.wav",
+        "thumb": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:LL-Q9027 (swe)-Ainali-skålat.wav",
+        "url": "https://commons.wikimedia.org/wiki/File:LL-Q9027_(swe)-Ainali-sk%C3%A5lat.wav",
+        "thumb": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:LL-Q9027 (swe)-Ainali-refrakterade.wav",
+        "url": "https://commons.wikimedia.org/wiki/File:LL-Q9027_(swe)-Ainali-refrakterade.wav",
+        "thumb": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:LL-Q9027 (swe)-Ainali-smärtar.wav",
+        "url": "https://commons.wikimedia.org/wiki/File:LL-Q9027_(swe)-Ainali-sm%C3%A4rtar.wav",
+        "thumb": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:LL-Q9027 (swe)-Ainali-skålades.wav",
+        "url": "https://commons.wikimedia.org/wiki/File:LL-Q9027_(swe)-Ainali-sk%C3%A5lades.wav",
+        "thumb": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:LL-Q9027 (swe)-Ainali-refraktera.wav",
+        "url": "https://commons.wikimedia.org/wiki/File:LL-Q9027_(swe)-Ainali-refraktera.wav",
+        "thumb": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:LL-Q9027 (swe)-Ainali-refrakterar.wav",
+        "url": "https://commons.wikimedia.org/wiki/File:LL-Q9027_(swe)-Ainali-refrakterar.wav",
+        "thumb": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:WP338 - årskrönika 2025.mp3",
+        "url": "https://commons.wikimedia.org/wiki/File:WP338_-_%C3%A5rskr%C3%B6nika_2025.mp3",
+        "thumb": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:Hamrånge kyrka vinter 2026.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Hamr%C3%A5nge_kyrka_vinter_2026.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Hamr%C3%A5nge_kyrka_vinter_2026.jpg/250px-Hamr%C3%A5nge_kyrka_vinter_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:WP339 - en spaning på 2026.mp3",
+        "url": "https://commons.wikimedia.org/wiki/File:WP339_-_en_spaning_p%C3%A5_2026.mp3",
+        "thumb": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:WP340 - släktskt.mp3",
+        "url": "https://commons.wikimedia.org/wiki/File:WP340_-_sl%C3%A4ktskt.mp3",
+        "thumb": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:WP341 - Wikimedia Futures Lab, Derk-Jan Hartman.mp3",
+        "url": "https://commons.wikimedia.org/wiki/File:WP341_-_Wikimedia_Futures_Lab,_Derk-Jan_Hartman.mp3",
+        "thumb": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:Hypothesis wall.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Hypothesis_wall.jpg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Hypothesis_wall.jpg/250px-Hypothesis_wall.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:WP342 - Wikimedia Futures Lab, Mayur मयूर.mp3",
+        "url": "https://commons.wikimedia.org/wiki/File:WP342_-_Wikimedia_Futures_Lab,_Mayur_%E0%A4%AE%E0%A4%AF%E0%A5%82%E0%A4%B0.mp3",
+        "thumb": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:WP343 - Wikimedia Futures Lab, Netha Hussain.mp3",
+        "url": "https://commons.wikimedia.org/wiki/File:WP343_-_Wikimedia_Futures_Lab,_Netha_Hussain.mp3",
+        "thumb": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:WP344 - abstrakta platser.mp3",
+        "url": "https://commons.wikimedia.org/wiki/File:WP344_-_abstrakta_platser.mp3",
+        "thumb": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:WP345 - Wikimedia Futures Lab, Jeromi Mikhael.mp3",
+        "url": "https://commons.wikimedia.org/wiki/File:WP345_-_Wikimedia_Futures_Lab,_Jeromi_Mikhael.mp3",
+        "thumb": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:WP346 - Wikimedia Futures Lab, Benjamin Mako Hill.mp3",
+        "url": "https://commons.wikimedia.org/wiki/File:WP346_-_Wikimedia_Futures_Lab,_Benjamin_Mako_Hill.mp3",
+        "thumb": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:WP347 - Wikimedia Futures Lab, Chinmayee Mishra.mp3",
+        "url": "https://commons.wikimedia.org/wiki/File:WP347_-_Wikimedia_Futures_Lab,_Chinmayee_Mishra.mp3",
+        "thumb": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:WP348 - Wikimedia Futures Lab, Bernadette Meehan.mp3",
+        "url": "https://commons.wikimedia.org/wiki/File:WP348_-_Wikimedia_Futures_Lab,_Bernadette_Meehan.mp3",
+        "thumb": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:Bernadette Meehan.wav",
+        "url": "https://commons.wikimedia.org/wiki/File:Bernadette_Meehan.wav",
+        "thumb": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:WP349 - Wikimedia Futures Lab, Frank Schulenburg.mp3",
+        "url": "https://commons.wikimedia.org/wiki/File:WP349_-_Wikimedia_Futures_Lab,_Frank_Schulenburg.mp3",
+        "thumb": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:WP350 - Wikimedia Futures Lab, Claudia Garád.mp3",
+        "url": "https://commons.wikimedia.org/wiki/File:WP350_-_Wikimedia_Futures_Lab,_Claudia_Gar%C3%A1d.mp3",
+        "thumb": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:WP351 - Wikimedia Futures Lab, Eva Martin.mp3",
+        "url": "https://commons.wikimedia.org/wiki/File:WP351_-_Wikimedia_Futures_Lab,_Eva_Martin.mp3",
+        "thumb": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:WP352 - källa behövs.mp3",
+        "url": "https://commons.wikimedia.org/wiki/File:WP352_-_k%C3%A4lla_beh%C3%B6vs.mp3",
+        "thumb": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:CommonsDB-robot-sticker-hexagon.svg",
+        "url": "https://commons.wikimedia.org/wiki/File:CommonsDB-robot-sticker-hexagon.svg",
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/CommonsDB-robot-sticker-hexagon.svg/250px-CommonsDB-robot-sticker-hexagon.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:LL-Q9027 (swe)-Ainali-talkas.wav",
+        "url": "https://commons.wikimedia.org/wiki/File:LL-Q9027_(swe)-Ainali-talkas.wav",
+        "thumb": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:LL-Q9027 (swe)-Ainali-balkongkraftverk.wav",
+        "url": "https://commons.wikimedia.org/wiki/File:LL-Q9027_(swe)-Ainali-balkongkraftverk.wav",
+        "thumb": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:LL-Q9027 (swe)-Ainali-talka.wav",
+        "url": "https://commons.wikimedia.org/wiki/File:LL-Q9027_(swe)-Ainali-talka.wav",
+        "thumb": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:LL-Q9027 (swe)-Ainali-kvadrera.wav",
+        "url": "https://commons.wikimedia.org/wiki/File:LL-Q9027_(swe)-Ainali-kvadrera.wav",
+        "thumb": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:LL-Q9027 (swe)-Ainali-balkongkraftverket.wav",
+        "url": "https://commons.wikimedia.org/wiki/File:LL-Q9027_(swe)-Ainali-balkongkraftverket.wav",
+        "thumb": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:LL-Q9027 (swe)-Ainali-kvadreras.wav",
+        "url": "https://commons.wikimedia.org/wiki/File:LL-Q9027_(swe)-Ainali-kvadreras.wav",
+        "thumb": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:LL-Q9027 (swe)-Ainali-kvadrerades.wav",
+        "url": "https://commons.wikimedia.org/wiki/File:LL-Q9027_(swe)-Ainali-kvadrerades.wav",
+        "thumb": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:LL-Q9027 (swe)-Ainali-balkongkraftverken.wav",
+        "url": "https://commons.wikimedia.org/wiki/File:LL-Q9027_(swe)-Ainali-balkongkraftverken.wav",
+        "thumb": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:LL-Q9027 (swe)-Ainali-talkat.wav",
+        "url": "https://commons.wikimedia.org/wiki/File:LL-Q9027_(swe)-Ainali-talkat.wav",
+        "thumb": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:LL-Q9027 (swe)-Ainali-balkongkraftverkens.wav",
+        "url": "https://commons.wikimedia.org/wiki/File:LL-Q9027_(swe)-Ainali-balkongkraftverkens.wav",
+        "thumb": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:LL-Q9027 (swe)-Ainali-balkongkraftverkets.wav",
+        "url": "https://commons.wikimedia.org/wiki/File:LL-Q9027_(swe)-Ainali-balkongkraftverkets.wav",
+        "thumb": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:LL-Q9027 (swe)-Ainali-kvadrerade.wav",
+        "url": "https://commons.wikimedia.org/wiki/File:LL-Q9027_(swe)-Ainali-kvadrerade.wav",
+        "thumb": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:LL-Q9027 (swe)-Ainali-talkades.wav",
+        "url": "https://commons.wikimedia.org/wiki/File:LL-Q9027_(swe)-Ainali-talkades.wav",
+        "thumb": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:LL-Q9027 (swe)-Ainali-talkar.wav",
+        "url": "https://commons.wikimedia.org/wiki/File:LL-Q9027_(swe)-Ainali-talkar.wav",
+        "thumb": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:LL-Q9027 (swe)-Ainali-talkade.wav",
+        "url": "https://commons.wikimedia.org/wiki/File:LL-Q9027_(swe)-Ainali-talkade.wav",
+        "thumb": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:LL-Q9027 (swe)-Ainali-gott nytt år.wav",
+        "url": "https://commons.wikimedia.org/wiki/File:LL-Q9027_(swe)-Ainali-gott_nytt_%C3%A5r.wav",
+        "thumb": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      },
+      {
+        "title": "File:LL-Q9027 (swe)-Ainali-kvadrerar.wav",
+        "url": "https://commons.wikimedia.org/wiki/File:LL-Q9027_(swe)-Ainali-kvadrerar.wav",
+        "thumb": "https://commons.wikimedia.org/w/resources/assets/file-type-icons/fileicon-ogg.png",
+        "license": "CC BY-SA 4.0",
+        "open": true,
+        "missing": false
+      }
+    ],
+    "citations": {
+      "pages": [],
+      "works_searched": 3,
+      "wikipedias": [
+        "da",
+        "de",
+        "en",
+        "fr",
+        "pt"
+      ]
+    },
+    "commons_open": 214,
+    "gbif": {
+      "occurrences": 0,
+      "identifications": 0
+    }
+  },
+  "social": {
+    "accounts": [
+      {
+        "handle": "ainali@social.coop",
+        "url": "https://social.coop/@ainali",
+        "platform": "fediverse",
+        "followers": 1205,
+        "posts": 522,
+        "replies": 333,
+        "boosts_made": 660,
+        "favourites_received": 1141,
+        "boosts_received": 336,
+        "top_post": {
+          "url": "https://social.coop/@ainali/117325174221113097",
+          "score": 43,
+          "favourites": 25,
+          "boosts": 18,
+          "date": "2026-09-24",
+          "text": "A few minutes ago, for a brief while, there was 123,456,789 data entities in  # Wikidata  ."
+        },
+        "sources": [
+          "Wikidata",
+          "added by hand",
+          "ORCID"
+        ]
+      }
+    ],
+    "posts_total": 522,
+    "videos_total": 0
+  },
+  "blogs": {
+    "blogs": [],
+    "posts_total": 0,
+    "citations": 0,
+    "self_citations": 0
+  }
+}
