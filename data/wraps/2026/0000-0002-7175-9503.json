@@ -1,0 +1,315 @@
+{
+  "orcid": "0000-0002-7175-9503",
+  "year": 2026,
+  "name": "Florian Echtler",
+  "wikidata": "Q56878485",
+  "generated": "2026-12-30",
+  "created": "2026-12-30T17:20:26Z",
+  "missing": [
+    "elixir"
+  ],
+  "articles": {
+    "works_total": 2,
+    "journal_articles": 0,
+    "cc_by_journal_articles": 0,
+    "cc_by_list": [],
+    "oa_status": {},
+    "preprints": 0,
+    "preprint_list": [],
+    "citations_in_year": 127,
+    "most_cited_in_year": [
+      {
+        "title": "Transparency of CHI Research Artifacts: Results of a Self-Reported Survey",
+        "doi": "10.1145/3313831.3376448",
+        "openalex": "https://openalex.org/W3030678554",
+        "venue": "CHI Conference on Human Factors in Computing Systems",
+        "year": 2020,
+        "license": null,
+        "citations": 15
+      },
+      {
+        "title": "Open Source, Open Science, and the Replication Crisis in HCI",
+        "doi": "10.1145/3170427.3188395",
+        "openalex": "https://openalex.org/W2796100064",
+        "venue": "CHI Conference Extended Abstracts on Human Factors in Computing Systems (CHI EA)",
+        "year": 2018,
+        "license": null,
+        "citations": 14
+      },
+      {
+        "title": "Mobile-sandbox: having a deeper look into android applications",
+        "doi": "10.1145/2480362.2480701",
+        "openalex": "https://openalex.org/W2104839588",
+        "venue": "ACM Symposium on Applied Computing",
+        "year": 2013,
+        "license": null,
+        "citations": 11
+      },
+      {
+        "title": "Manual, Hybrid, and Automatic Privacy Covers for Smart Home Cameras",
+        "doi": "10.1145/3643834.3661569",
+        "openalex": "https://openalex.org/W4400142451",
+        "venue": "Designing Interactive Systems Conference",
+        "year": 2024,
+        "license": "cc-by",
+        "citations": 11
+      },
+      {
+        "title": "Frankie: Exploring how Self-Tracking Technologies can go from Data-Centred to Human-Centred",
+        "doi": "10.1145/3568444.3568470",
+        "openalex": "https://openalex.org/W4313547869",
+        "venue": "International Conference on Mobile and Ubiquitous Multimedia (MUM)",
+        "year": 2022,
+        "license": null,
+        "citations": 7
+      }
+    ],
+    "blog_posts_left_out": 0
+  },
+  "openalex": "A5059378596",
+  "methods": {
+    "protocols": [],
+    "registrations": [],
+    "workflows": [],
+    "plans": []
+  },
+  "biohackrxiv": [],
+  "reviews": {
+    "orcid": {
+      "total_all_years": 15,
+      "in_year": 0
+    },
+    "crossref": {
+      "total_all_years": 0,
+      "in_year": []
+    },
+    "received": [],
+    "written": []
+  },
+  "data": {
+    "records_total": 0,
+    "types": {},
+    "datasets": 0,
+    "open_datasets": 0,
+    "software": 0,
+    "software_releases": 0,
+    "licenses": {},
+    "sources": {},
+    "list": []
+  },
+  "outreach": {
+    "presentations": 0,
+    "presentation_list": [],
+    "posters": 0,
+    "poster_list": [],
+    "nanopubs": {
+      "total": 0,
+      "types": {},
+      "latest": []
+    }
+  },
+  "education": {
+    "repositories": [],
+    "list": [],
+    "updated_list": [],
+    "updated": 0,
+    "resources": 0,
+    "open": 0,
+    "downloads": 0,
+    "oersi": [],
+    "dalia": []
+  },
+  "citations": {
+    "data": {
+      "outputs": 0,
+      "citations": 0,
+      "self_citations": 0,
+      "cited": []
+    },
+    "software": {
+      "outputs": 0,
+      "citations": 0,
+      "self_citations": 0,
+      "cited": []
+    }
+  },
+  "repositories": {
+    "accounts": [
+      {
+        "forge": "github",
+        "user": "floe",
+        "sources": [
+          "ORCID"
+        ]
+      }
+    ],
+    "repositories": 11,
+    "with_citation_cff": 0,
+    "list": [
+      {
+        "forge": "GitHub",
+        "name": "floe/surfacestreams",
+        "url": "https://github.com/floe/surfacestreams",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 45,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "journalovi/journalovi.github.io",
+        "url": "https://github.com/journalovi/journalovi.github.io",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 19,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "journalovi/2024-rein-rebound",
+        "url": "https://github.com/journalovi/2024-rein-rebound",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 4,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "journalovi/2024-dibartolomeo-benchmark",
+        "url": "https://github.com/journalovi/2024-dibartolomeo-benchmark",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 3,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "floe/aframe-ar-example",
+        "url": "https://github.com/floe/aframe-ar-example",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 2,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "floe/pollendetector",
+        "url": "https://github.com/floe/pollendetector",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 2,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "journalovi/2025-sailynoja-visual-predictive-checks",
+        "url": "https://github.com/journalovi/2025-sailynoja-visual-predictive-checks",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 2,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "dresden-elektronik/raspbee2-rtc",
+        "url": "https://github.com/dresden-elektronik/raspbee2-rtc",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 1,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "floe/floe",
+        "url": "https://github.com/floe/floe",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 1,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "floe/surfacecast",
+        "url": "https://github.com/floe/surfacecast",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 1,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "idcrook/psychic-winner",
+        "url": "https://github.com/idcrook/psychic-winner",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 1,
+        "mirrors": []
+      }
+    ]
+  },
+  "knowledge": {
+    "usernames": [],
+    "wikidata_edits": 0,
+    "wikidata_capped": false,
+    "wikipedia_edits": 0,
+    "wikipedias": [],
+    "commons": [],
+    "citations": {
+      "pages": [
+        {
+          "wiki": "de",
+          "title": "Superblock (Stadtplanung)",
+          "url": "https://de.wikipedia.org/wiki/Superblock_%28Stadtplanung%29"
+        }
+      ],
+      "works_searched": 92,
+      "wikipedias": [
+        "da",
+        "de",
+        "en",
+        "fr",
+        "pt"
+      ]
+    },
+    "commons_open": 0,
+    "gbif": {
+      "occurrences": 0,
+      "identifications": 0
+    }
+  },
+  "social": {
+    "accounts": [
+      {
+        "handle": "floe@hci.social",
+        "url": "https://hci.social/@floe",
+        "platform": "fediverse",
+        "followers": 1488,
+        "posts": 324,
+        "replies": 237,
+        "boosts_made": 2076,
+        "favourites_received": 645,
+        "boosts_received": 102,
+        "top_post": {
+          "url": "https://hci.social/@floe/117473415696072151",
+          "score": 36,
+          "favourites": 25,
+          "boosts": 11,
+          "date": "2026-10-20",
+          "text": "One of my colleagues has a hang for bringing weird snacks and leaving them in the coffee kitchen, and this time he&#39;s outdone himself: this is the _nastiest_ thing I&#39;ve tasted in a long time 😖😵‍💫🤢"
+        },
+        "sources": [
+          "added by hand",
+          "ORCID"
+        ]
+      }
+    ],
+    "posts_total": 324,
+    "videos_total": 0
+  },
+  "blogs": {
+    "blogs": [],
+    "posts_total": 0,
+    "citations": 0,
+    "self_citations": 0
+  }
+}
