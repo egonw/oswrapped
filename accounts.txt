@@ -18,3 +18,4 @@
 0000-0003-1419-2405 https://hachyderm.io/@mfenner
 0000-0003-1419-2405 https://bsky.app/profile/mfenner.bsky.social
 0000-0001-8747-1670 https://social.coop/@ainali
+0000-0002-7175-9503 https://hci.social/@floe
