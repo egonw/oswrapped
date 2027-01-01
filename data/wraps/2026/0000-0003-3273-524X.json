@@ -3,11 +3,8 @@
   "year": 2026,
   "name": "Dr. Mohammed Sallam",
   "wikidata": null,
-  "generated": "2026-12-31",
+  "generated": "2027-01-01",
   "created": "2026-12-31T12:29:24Z",
-  "missing": [
-    "elixir"
-  ],
   "articles": {
     "works_total": 7,
     "journal_articles": 4,
@@ -53,7 +50,7 @@
         "license": "cc-by"
       }
     ],
-    "citations_in_year": 577,
+    "citations_in_year": 581,
     "most_cited_in_year": [
       {
         "title": "Pharmacy workforce: a systematic review of key drivers of pharmacists’ satisfaction and retention",
@@ -89,7 +86,7 @@
         "venue": "Cureus",
         "year": 2023,
         "license": "cc-by",
-        "citations": 41
+        "citations": 42
       },
       {
         "title": "Current Developments in Malaria Vaccination: A Concise Review on Implementation, Challenges, and Future Directions",
@@ -113,8 +110,8 @@
   "biohackrxiv": [],
   "reviews": {
     "orcid": {
-      "total_all_years": 798,
-      "in_year": 444
+      "total_all_years": 801,
+      "in_year": 447
     },
     "crossref": {
       "total_all_years": 0,
@@ -154,7 +151,9 @@
     "open": 0,
     "downloads": 0,
     "oersi": [],
-    "dalia": []
+    "dalia": [],
+    "elixir": [],
+    "elixir_updated": []
   },
   "citations": {
     "data": {

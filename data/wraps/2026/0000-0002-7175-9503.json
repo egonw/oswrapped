@@ -3,11 +3,8 @@
   "year": 2026,
   "name": "Florian Echtler",
   "wikidata": "Q56878485",
-  "generated": "2026-12-30",
+  "generated": "2027-01-01",
   "created": "2026-12-30T17:20:26Z",
-  "missing": [
-    "elixir"
-  ],
   "articles": {
     "works_total": 2,
     "journal_articles": 0,
@@ -117,7 +114,9 @@
     "open": 0,
     "downloads": 0,
     "oersi": [],
-    "dalia": []
+    "dalia": [],
+    "elixir": [],
+    "elixir_updated": []
   },
   "citations": {
     "data": {
@@ -255,13 +254,7 @@
     "wikipedias": [],
     "commons": [],
     "citations": {
-      "pages": [
-        {
-          "wiki": "de",
-          "title": "Superblock (Stadtplanung)",
-          "url": "https://de.wikipedia.org/wiki/Superblock_%28Stadtplanung%29"
-        }
-      ],
+      "pages": [],
       "works_searched": 92,
       "wikipedias": [
         "da",
@@ -286,8 +279,8 @@
         "followers": 1488,
         "posts": 324,
         "replies": 237,
-        "boosts_made": 2076,
-        "favourites_received": 645,
+        "boosts_made": 2074,
+        "favourites_received": 646,
         "boosts_received": 102,
         "top_post": {
           "url": "https://hci.social/@floe/117473415696072151",

@@ -3,10 +3,10 @@
   "year": 2026,
   "name": "Elena Del Pup",
   "wikidata": "Q135102736",
-  "generated": "2026-12-21",
+  "generated": "2027-01-01",
   "created": "2026-12-21T15:27:38Z",
   "articles": {
-    "works_total": 16,
+    "works_total": 17,
     "journal_articles": 2,
     "cc_by_journal_articles": 2,
     "cc_by_list": [
@@ -31,7 +31,7 @@
       "hybrid": 1,
       "gold": 1
     },
-    "preprints": 4,
+    "preprints": 5,
     "preprint_list": [
       {
         "title": "PlantMetWiki: a FAIR knowledge graph for plant metabolic pathway cross-species representation and integration",
@@ -59,14 +59,22 @@
       },
       {
         "title": "BioHackEU26 Project 3 Report: Developing Open Standards for a Semantic Framework in Plant Specialized Metabolism",
-        "doi": "10.5281/zenodo.24980967",
+        "doi": "10.5281/zenodo.25443088",
         "openalex": "https://openalex.org/W7248860661",
         "venue": "Zenodo (CERN European Organization for Nuclear Research)",
         "year": 2026,
         "license": "cc-by"
+      },
+      {
+        "title": "NPs4NPs: the Nanopublications for Natural Product Research Community Initiative",
+        "doi": "10.26434/chemrxiv.15014544/v1",
+        "openalex": "https://openalex.org/W7253838831",
+        "venue": "ChemRxiv",
+        "year": 2026,
+        "license": "cc-by"
       }
     ],
-    "citations_in_year": 329,
+    "citations_in_year": 347,
     "most_cited_in_year": [
       {
         "title": "MIBiG 4.0: advancing biosynthetic gene cluster curation through global collaboration",
@@ -75,7 +83,7 @@
         "venue": "Nucleic Acids Research",
         "year": 2024,
         "license": "cc-by",
-        "citations": 233
+        "citations": 246
       },
       {
         "title": "plantiSMASH 2.0: Improvements to Detection, Annotation, and Prioritization of Plant Biosynthetic Gene Clusters",
@@ -84,16 +92,7 @@
         "venue": "Journal of Molecular Biology",
         "year": 2026,
         "license": "cc-by",
-        "citations": 24
-      },
-      {
-        "title": "MEANtools integrates multi-omics data to identify metabolites and predict biosynthetic pathways",
-        "doi": "10.1371/journal.pbio.3003307",
-        "openalex": "https://openalex.org/W4412727372",
-        "venue": "PLoS Biology",
-        "year": 2025,
-        "license": "cc-by",
-        "citations": 19
+        "citations": 25
       },
       {
         "title": "Pairing omics to decode the diversity of plant specialized metabolism",
@@ -101,6 +100,15 @@
         "openalex": "https://openalex.org/W4404211370",
         "venue": "Current Opinion in Plant Biology",
         "year": 2024,
+        "license": "cc-by",
+        "citations": 21
+      },
+      {
+        "title": "MEANtools integrates multi-omics data to identify metabolites and predict biosynthetic pathways",
+        "doi": "10.1371/journal.pbio.3003307",
+        "openalex": "https://openalex.org/W4412727372",
+        "venue": "PLoS Biology",
+        "year": 2025,
         "license": "cc-by",
         "citations": 19
       },
@@ -177,8 +185,8 @@
         "reviews_of": [],
         "license": "other-open",
         "version": "3.4.1",
-        "views": 2867,
-        "downloads": 1045,
+        "views": 2905,
+        "downloads": 1081,
         "citations": 0,
         "releases": 10,
         "sources": [
@@ -193,8 +201,8 @@
         "reviews_of": [],
         "license": "cc-by-4.0",
         "version": "v1.1.1",
-        "views": 1404,
-        "downloads": 93,
+        "views": 1420,
+        "downloads": 96,
         "citations": 0,
         "releases": 7,
         "sources": [
@@ -209,8 +217,8 @@
         "reviews_of": [],
         "license": "cc-by-4.0",
         "version": "1.0.0",
-        "views": 34,
-        "downloads": 25,
+        "views": 81,
+        "downloads": 39,
         "citations": 0,
         "releases": 1,
         "sources": [
@@ -225,8 +233,8 @@
         "reviews_of": [],
         "license": "apgl-v3",
         "version": "plantcyc17.0.0-gpml2021-v3",
-        "views": 1242,
-        "downloads": 123,
+        "views": 1250,
+        "downloads": 124,
         "citations": 0,
         "releases": 1,
         "sources": [
@@ -241,8 +249,8 @@
         "reviews_of": [],
         "license": "gpl-3.0",
         "version": "v1.0.0",
-        "views": 400,
-        "downloads": 31,
+        "views": 403,
+        "downloads": 33,
         "citations": 0,
         "releases": 1,
         "sources": [
@@ -257,8 +265,8 @@
         "reviews_of": [],
         "license": "mit-license",
         "version": "1.0.0",
-        "views": 305,
-        "downloads": 27,
+        "views": 312,
+        "downloads": 32,
         "citations": 0,
         "releases": 1,
         "sources": [
@@ -279,7 +287,7 @@
         "license": "cc-by-4.0",
         "version": null,
         "views": 18,
-        "downloads": 14,
+        "downloads": 17,
         "citations": 0,
         "releases": 1,
         "sources": [
@@ -313,8 +321,8 @@
         "reviews_of": [],
         "license": "cc-by-4.0",
         "version": null,
-        "views": 368,
-        "downloads": 42,
+        "views": 380,
+        "downloads": 46,
         "citations": 0,
         "releases": 1,
         "sources": [
@@ -329,8 +337,8 @@
         "reviews_of": [],
         "license": "cc-by-4.0",
         "version": null,
-        "views": 59,
-        "downloads": 19,
+        "views": 98,
+        "downloads": 33,
         "citations": 0,
         "releases": 1,
         "sources": [
@@ -538,7 +546,7 @@
         ]
       }
     ],
-    "repositories": 18,
+    "repositories": 19,
     "with_citation_cff": 5,
     "list": [
       {
@@ -620,6 +628,15 @@
         "fork": false,
         "citation_cff": false,
         "contributions": 68,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "elenadelpup/personal-website",
+        "url": "https://github.com/elenadelpup/personal-website",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 67,
         "mirrors": []
       },
       {
@@ -720,7 +737,7 @@
           "url": "https://en.wikipedia.org/wiki/Metabolic_gene_cluster"
         }
       ],
-      "works_searched": 25,
+      "works_searched": 26,
       "wikipedias": [
         "da",
         "de",

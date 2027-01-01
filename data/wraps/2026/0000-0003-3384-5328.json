@@ -3,26 +3,26 @@
   "year": 2026,
   "name": "Stanislava Kralova",
   "wikidata": "Q91338738",
-  "generated": "2026-12-18",
+  "generated": "2027-01-01",
   "created": "2026-12-18T14:08:50Z",
   "articles": {
-    "works_total": 5,
+    "works_total": 6,
     "journal_articles": 3,
     "cc_by_journal_articles": 3,
     "cc_by_list": [
-      {
-        "title": "Three novel Rothia species associated with Antarctic birds harbour novel biosynthetic gene clusters",
-        "doi": "10.1093/femsec/fiag056",
-        "openalex": "https://openalex.org/W7162800302",
-        "venue": "FEMS Microbiology Ecology",
-        "year": 2026,
-        "license": "cc-by"
-      },
       {
         "title": "Kineochelins—A New Group of Siderophores From an Antarctic Bacterium",
         "doi": "10.1111/1751-7915.70386",
         "openalex": "https://openalex.org/W7162795629",
         "venue": "Microbial Biotechnology",
+        "year": 2026,
+        "license": "cc-by"
+      },
+      {
+        "title": "Three novel Rothia species associated with Antarctic birds harbour novel biosynthetic gene clusters",
+        "doi": "10.1093/femsec/fiag056",
+        "openalex": "https://openalex.org/W7162800302",
+        "venue": "FEMS Microbiology Ecology",
         "year": 2026,
         "license": "cc-by"
       },
@@ -38,9 +38,18 @@
     "oa_status": {
       "gold": 3
     },
-    "preprints": 0,
-    "preprint_list": [],
-    "citations_in_year": 184,
+    "preprints": 1,
+    "preprint_list": [
+      {
+        "title": "NPs4NPs: the Nanopublications for Natural Product Research Community Initiative",
+        "doi": "10.26434/chemrxiv.15014544/v1",
+        "openalex": "https://openalex.org/W7253838831",
+        "venue": "ChemRxiv",
+        "year": 2026,
+        "license": "cc-by"
+      }
+    ],
+    "citations_in_year": 190,
     "most_cited_in_year": [
       {
         "title": "The fish pathogen Flavobacterium columnare represents four distinct species: Flavobacterium columnare, Flavobacterium covae sp. nov., Flavobacterium davisii sp. nov. and Flavobacterium oreochromis sp. nov., and emended description of Flavobacterium columnare",
@@ -49,7 +58,7 @@
         "venue": "Systematic and Applied Microbiology",
         "year": 2021,
         "license": null,
-        "citations": 35
+        "citations": 36
       },
       {
         "title": "Antarctic bacterial natural products: from genomic insights to drug discovery",
@@ -58,7 +67,7 @@
         "venue": "Natural Product Reports",
         "year": 2025,
         "license": "cc-by",
-        "citations": 16
+        "citations": 18
       },
       {
         "title": "Role of fatty acids in cold adaptation of Antarctic psychrophilic Flavobacterium spp.",
@@ -79,12 +88,12 @@
         "citations": 9
       },
       {
-        "title": "Description and Comparative Genomics of Macrococcus caseolyticus subsp. hominis subsp. nov., Macrococcus goetzii sp. nov., Macrococcus epidermidis sp. nov., and Macrococcus bohemicus sp. nov., Novel Macrococci From Human Clinical Material With Virulence Potential and Suspected Uptake of Foreign DNA by Natural Transformation",
-        "doi": "10.3389/fmicb.2018.01178",
-        "openalex": "https://openalex.org/W2804518388",
-        "venue": "Frontiers in Microbiology",
-        "year": 2018,
-        "license": "cc-by",
+        "title": "Description of Massilia rubra sp. nov., Massilia aquatica sp. nov., Massilia mucilaginosa sp. nov., Massilia frigida sp. nov., and one Massilia genomospecies isolated from Antarctic streams, lakes and regoliths",
+        "doi": "10.1016/j.syapm.2020.126112",
+        "openalex": "https://openalex.org/W3040817488",
+        "venue": "Systematic and Applied Microbiology",
+        "year": 2020,
+        "license": null,
         "citations": 9
       }
     ],
@@ -136,7 +145,7 @@
         "license": "mit-license",
         "version": null,
         "views": 8,
-        "downloads": 1,
+        "downloads": 4,
         "citations": 0,
         "releases": 1,
         "sources": [
@@ -329,13 +338,13 @@
       "pages": [
         {
           "wiki": "en",
-          "title": "Massilia (bacterium)",
-          "url": "https://en.wikipedia.org/wiki/Massilia_%28bacterium%29"
+          "title": "Hymenobacter coccineus",
+          "url": "https://en.wikipedia.org/wiki/Hymenobacter_coccineus"
         },
         {
           "wiki": "en",
-          "title": "Hymenobacter coccineus",
-          "url": "https://en.wikipedia.org/wiki/Hymenobacter_coccineus"
+          "title": "Massilia (bacterium)",
+          "url": "https://en.wikipedia.org/wiki/Massilia_%28bacterium%29"
         },
         {
           "wiki": "en",
@@ -378,7 +387,7 @@
           "url": "https://en.wikipedia.org/wiki/Trebonia"
         }
       ],
-      "works_searched": 45,
+      "works_searched": 46,
       "wikipedias": [
         "da",
         "de",

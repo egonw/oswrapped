@@ -3,11 +3,8 @@
   "year": 2026,
   "name": "Djoerd Hiemstra",
   "wikidata": "Q60242487",
-  "generated": "2026-12-29",
+  "generated": "2027-01-01",
   "created": "2026-12-29T07:44:30Z",
-  "missing": [
-    "elixir"
-  ],
   "articles": {
     "works_total": 7,
     "journal_articles": 0,
@@ -16,7 +13,7 @@
     "oa_status": {},
     "preprints": 0,
     "preprint_list": [],
-    "citations_in_year": 186,
+    "citations_in_year": 187,
     "most_cited_in_year": [
       {
         "title": "A survey of pre-retrieval query performance predictors",
@@ -138,7 +135,9 @@
     "open": 0,
     "downloads": 0,
     "oersi": [],
-    "dalia": []
+    "dalia": [],
+    "elixir": [],
+    "elixir_updated": []
   },
   "citations": {
     "data": {
@@ -216,13 +215,35 @@
   "social": {
     "accounts": [
       {
+        "handle": "djoerd@idf.social",
+        "url": "https://idf.social/@djoerd",
+        "platform": "fediverse",
+        "followers": 1545,
+        "posts": 234,
+        "replies": 134,
+        "boosts_made": 2138,
+        "favourites_received": 519,
+        "boosts_received": 300,
+        "top_post": {
+          "url": "https://idf.social/@djoerd/117404242568547132",
+          "score": 35,
+          "favourites": 19,
+          "boosts": 16,
+          "date": "2026-10-08",
+          "text": "There were 60,000 (sixty thousand!) paper submissions to  # ICLR2027   (15th International Conference on Learning Representations). This is crazy. Some are arguing for using AI for reviewing, which is completely insane. Maybe, instead, we should organize conferences by only invit"
+        },
+        "sources": [
+          "Wikidata"
+        ]
+      },
+      {
         "handle": "djoerd@social.edu.nl",
         "url": "https://social.edu.nl/@djoerd",
         "platform": "fediverse",
         "followers": 344,
         "posts": 2,
         "replies": 1,
-        "boosts_made": 411,
+        "boosts_made": 414,
         "favourites_received": 0,
         "boosts_received": 0,
         "top_post": {
@@ -237,31 +258,9 @@
           "Wikidata",
           "ORCID"
         ]
-      },
-      {
-        "handle": "djoerd@idf.social",
-        "url": "https://idf.social/@djoerd",
-        "platform": "fediverse",
-        "followers": 1545,
-        "posts": 247,
-        "replies": 141,
-        "boosts_made": 2153,
-        "favourites_received": 526,
-        "boosts_received": 298,
-        "top_post": {
-          "url": "https://idf.social/@djoerd/117404242568547132",
-          "score": 36,
-          "favourites": 19,
-          "boosts": 17,
-          "date": "2026-10-08",
-          "text": "There were 60,000 (sixty thousand!) paper submissions to  # ICLR2027   (15th International Conference on Learning Representations). This is crazy. Some are arguing for using AI for reviewing, which is completely insane. Maybe, instead, we should organize conferences by only invit"
-        },
-        "sources": [
-          "Wikidata"
-        ]
       }
     ],
-    "posts_total": 249,
+    "posts_total": 236,
     "videos_total": 0
   },
   "blogs": {

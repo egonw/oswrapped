@@ -3,7 +3,7 @@
   "year": 2026,
   "name": "Merten Dahlkemper",
   "wikidata": null,
-  "generated": "2026-12-15",
+  "generated": "2027-01-01",
   "created": "2026-12-15T13:15:53Z",
   "articles": {
     "works_total": 5,
@@ -13,7 +13,7 @@
     "oa_status": {},
     "preprints": 0,
     "preprint_list": [],
-    "citations_in_year": 121,
+    "citations_in_year": 134,
     "most_cited_in_year": [
       {
         "title": "How do physics students evaluate artificial intelligence responses on comprehension questions? A study on the perceived scientific accuracy and linguistic quality of ChatGPT",
@@ -22,7 +22,7 @@
         "venue": "Physical Review Physics Education Research",
         "year": 2023,
         "license": "cc-by",
-        "citations": 77
+        "citations": 86
       },
       {
         "title": "Studying physics during the COVID-19 pandemic: Student assessments of learning achievement, perceived effectiveness of online recitations, and online laboratories",
@@ -31,7 +31,7 @@
         "venue": "Physical Review Physics Education Research",
         "year": 2021,
         "license": "cc-by",
-        "citations": 23
+        "citations": 25
       },
       {
         "title": "Linking chromospheric activity and magnetic field properties for late-type dwarf stars",
@@ -49,7 +49,7 @@
         "venue": "European Journal of Physics",
         "year": 2021,
         "license": null,
-        "citations": 3
+        "citations": 4
       },
       {
         "title": "Lab courses for prospective physics teachers: what could we learn from the first COVID-19 lockdown?",
@@ -58,7 +58,7 @@
         "venue": "European Journal of Physics",
         "year": 2022,
         "license": "cc-by",
-        "citations": 2
+        "citations": 3
       }
     ],
     "blog_posts_left_out": 0
@@ -108,8 +108,8 @@
         "reviews_of": [],
         "license": "cc-by-4.0",
         "version": "v1",
-        "views": 582,
-        "downloads": 698,
+        "views": 602,
+        "downloads": 752,
         "citations": 0,
         "releases": 1,
         "sources": [
@@ -129,8 +129,8 @@
         "reviews_of": [],
         "license": "cc-by-4.0",
         "version": null,
-        "views": 381,
-        "downloads": 372,
+        "views": 389,
+        "downloads": 426,
         "citations": 0,
         "releases": 1,
         "sources": [
@@ -145,8 +145,8 @@
         "reviews_of": [],
         "license": "cc-by-4.0",
         "version": null,
-        "views": 31,
-        "downloads": 15,
+        "views": 34,
+        "downloads": 22,
         "citations": 0,
         "releases": 1,
         "sources": [

@@ -3,11 +3,8 @@
   "year": 2026,
   "name": "Jan Ainali",
   "wikidata": "Q23899609",
-  "generated": "2026-12-29",
+  "generated": "2027-01-01",
   "created": "2026-12-29T09:39:16Z",
-  "missing": [
-    "elixir"
-  ],
   "articles": {
     "works_total": 0,
     "journal_articles": 0,
@@ -71,7 +68,9 @@
     "open": 0,
     "downloads": 0,
     "oersi": [],
-    "dalia": []
+    "dalia": [],
+    "elixir": [],
+    "elixir_updated": []
   },
   "citations": {
     "data": {
@@ -113,7 +112,7 @@
         "url": "https://github.com/Ainali/wikiproject-mainpage-analysis",
         "fork": false,
         "citation_cff": true,
-        "contributions": 201,
+        "contributions": 203,
         "mirrors": []
       },
       {
@@ -259,14 +258,14 @@
     "usernames": [
       "Ainali"
     ],
-    "wikidata_edits": 10264,
+    "wikidata_edits": 10297,
     "wikidata_capped": false,
-    "wikipedia_edits": 2088,
+    "wikipedia_edits": 2091,
     "wikipedias": [
       {
         "wiki": "sv",
         "host": "sv.wikipedia.org",
-        "edits": 2004
+        "edits": 2007
       },
       {
         "wiki": "abstract",
@@ -2026,12 +2025,12 @@
         "handle": "ainali@social.coop",
         "url": "https://social.coop/@ainali",
         "platform": "fediverse",
-        "followers": 1205,
+        "followers": 1208,
         "posts": 522,
         "replies": 333,
-        "boosts_made": 660,
+        "boosts_made": 663,
         "favourites_received": 1141,
-        "boosts_received": 336,
+        "boosts_received": 335,
         "top_post": {
           "url": "https://social.coop/@ainali/117325174221113097",
           "score": 43,

@@ -3,7 +3,7 @@
   "year": 2026,
   "name": "Lukas Fuchsgruber",
   "wikidata": "Q124301128",
-  "generated": "2026-12-16",
+  "generated": "2027-01-01",
   "created": "2026-12-16T19:17:30Z",
   "articles": {
     "works_total": 0,
@@ -63,8 +63,8 @@
         "reviews_of": [],
         "license": "cc-by-4.0",
         "version": null,
-        "views": 497,
-        "downloads": 101,
+        "views": 509,
+        "downloads": 107,
         "citations": 0,
         "releases": 1,
         "sources": [
@@ -234,12 +234,12 @@
         "handle": "lukasfx@chaos.social",
         "url": "https://chaos.social/@lukasfx",
         "platform": "fediverse",
-        "followers": 798,
-        "posts": 166,
-        "replies": 64,
-        "boosts_made": 446,
-        "favourites_received": 842,
-        "boosts_received": 583,
+        "followers": 805,
+        "posts": 171,
+        "replies": 65,
+        "boosts_made": 461,
+        "favourites_received": 867,
+        "boosts_received": 588,
         "top_post": {
           "url": "https://chaos.social/@lukasfx/116363190078210218",
           "score": 352,
@@ -275,7 +275,7 @@
         ]
       }
     ],
-    "posts_total": 191,
+    "posts_total": 196,
     "videos_total": 0
   },
   "blogs": {

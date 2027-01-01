@@ -3,10 +3,10 @@
   "year": 2026,
   "name": "Mitja M. Zdouc",
   "wikidata": "Q111804041",
-  "generated": "2026-12-16",
+  "generated": "2027-01-01",
   "created": "2026-12-16T15:18:52Z",
   "articles": {
-    "works_total": 10,
+    "works_total": 11,
     "journal_articles": 4,
     "cc_by_journal_articles": 3,
     "cc_by_list": [
@@ -38,9 +38,18 @@
     "oa_status": {
       "gold": 4
     },
-    "preprints": 0,
-    "preprint_list": [],
-    "citations_in_year": 1299,
+    "preprints": 1,
+    "preprint_list": [
+      {
+        "title": "NPs4NPs: the Nanopublications for Natural Product Research Community Initiative",
+        "doi": "10.26434/chemrxiv.15014544/v1",
+        "openalex": "https://openalex.org/W7253838831",
+        "venue": "ChemRxiv",
+        "year": 2026,
+        "license": "cc-by"
+      }
+    ],
+    "citations_in_year": 1399,
     "most_cited_in_year": [
       {
         "title": "antiSMASH 8.0: extended gene cluster detection capabilities and analyses of chemistry, enzymology, and regulation",
@@ -49,7 +58,7 @@
         "venue": "Nucleic Acids Research",
         "year": 2025,
         "license": "cc-by",
-        "citations": 837
+        "citations": 898
       },
       {
         "title": "MIBiG 4.0: advancing biosynthetic gene cluster curation through global collaboration",
@@ -58,7 +67,7 @@
         "venue": "Nucleic Acids Research",
         "year": 2024,
         "license": "cc-by",
-        "citations": 225
+        "citations": 246
       },
       {
         "title": "MIBiG 3.0: a community-driven effort to annotate experimentally validated biosynthetic gene clusters",
@@ -67,7 +76,7 @@
         "venue": "Nucleic Acids Research",
         "year": 2022,
         "license": "cc-by",
-        "citations": 136
+        "citations": 146
       },
       {
         "title": "Multilaboratory Untargeted Mass Spectrometry Metabolomics Collaboration to Identify Bottlenecks and Comprehensively Annotate A Single Dataset",
@@ -138,7 +147,7 @@
         "reviews_of": [],
         "license": "cc-by-4.0",
         "version": null,
-        "views": 249,
+        "views": 254,
         "downloads": 2,
         "citations": 0,
         "releases": 1,
@@ -154,7 +163,7 @@
         "reviews_of": [],
         "license": "cc-by-4.0",
         "version": null,
-        "views": 58,
+        "views": 64,
         "downloads": 2,
         "citations": 0,
         "releases": 1,
@@ -170,8 +179,8 @@
         "reviews_of": [],
         "license": "mit-license",
         "version": "2.0.0.beta.26",
-        "views": 6293,
-        "downloads": 1203,
+        "views": 6450,
+        "downloads": 1211,
         "citations": 0,
         "releases": 28,
         "sources": [
@@ -186,8 +195,8 @@
         "reviews_of": [],
         "license": "cc-zero",
         "version": "1.33",
-        "views": 4887,
-        "downloads": 1093,
+        "views": 5022,
+        "downloads": 1113,
         "citations": 0,
         "releases": 12,
         "sources": [
@@ -202,8 +211,8 @@
         "reviews_of": [],
         "license": "mit-license",
         "version": "1.6.7",
-        "views": 2909,
-        "downloads": 730,
+        "views": 2967,
+        "downloads": 734,
         "citations": 0,
         "releases": 2,
         "sources": [
@@ -218,8 +227,8 @@
         "reviews_of": [],
         "license": "mit-license",
         "version": "1.9.0",
-        "views": 2237,
-        "downloads": 517,
+        "views": 2300,
+        "downloads": 522,
         "citations": 0,
         "releases": 2,
         "sources": [
@@ -234,8 +243,8 @@
         "reviews_of": [],
         "license": "mit-license",
         "version": "1.2.1",
-        "views": 2277,
-        "downloads": 476,
+        "views": 2317,
+        "downloads": 490,
         "citations": 0,
         "releases": 2,
         "sources": [
@@ -250,8 +259,8 @@
         "reviews_of": [],
         "license": "mit-license",
         "version": "1.33",
-        "views": 1861,
-        "downloads": 329,
+        "views": 1921,
+        "downloads": 339,
         "citations": 0,
         "releases": 11,
         "sources": [
@@ -266,8 +275,8 @@
         "reviews_of": [],
         "license": "mit-license",
         "version": "0.7.1",
-        "views": 1090,
-        "downloads": 247,
+        "views": 1142,
+        "downloads": 260,
         "citations": 0,
         "releases": 2,
         "sources": [
@@ -282,23 +291,23 @@
     "posters": 0,
     "poster_list": [],
     "nanopubs": {
-      "total": 169,
+      "total": 174,
       "types": {
         "assertion templates": 45,
-        "approvesOf": 28,
+        "approvesOf": 29,
         "ViewDisplay": 16,
         "Property": 16,
         "ActivatedViewDisplay": 14,
         "ObjectProperty": 13,
         "hasAdmin": 8,
+        "Sample": 7,
         "Class": 7,
         "hasTeamMember": 7,
+        "NCIT_C14329": 6,
         "MaintainedResource": 6,
         "AgendaItem": 6,
         "disapprovesOf": 5,
         "UnlistedTemplate": 5,
-        "Sample": 5,
-        "NCIT_C14329": 4,
         "isRelevantFor": 4,
         "event participations": 4,
         "SpaceMemberRole": 3,
@@ -326,6 +335,102 @@
       },
       "latest": [
         {
+          "uri": "https://w3id.org/np/RAw-nLzlYssMiSzBqYkySknqW3dqx8VFuVY8-b1P2WRT0",
+          "date": "2026-12-31",
+          "label": "Sampling from montane forest with sample ID eae2c6cb-7d0f-467c-9b49-bedb0db615ac",
+          "types": [
+            "https://w3id.org/spaces/biodiversity/r/ontology/Sample"
+          ]
+        },
+        {
+          "uri": "https://w3id.org/np/RA317mTdgRDHDxRZ2SFMr8mxPRSZ1qW-6eeV6dAMcEao4",
+          "date": "2026-12-28",
+          "label": "Sampling from woodland clearing with sample ID 25186bbd-f2f1-4016-8451-c7d2aabaebb3",
+          "types": [
+            "https://w3id.org/spaces/biodiversity/r/ontology/Sample"
+          ]
+        },
+        {
+          "uri": "https://w3id.org/np/RAVN4Ukfhk0IhL8YLPAZ-rPx94z9h5_8OrwKoPFq5gV4g",
+          "date": "2026-12-28",
+          "label": "Sampling from forest biome with sample ID d54a6571-1512-4e00-b177-35c949146a02",
+          "types": [
+            "https://w3id.org/spaces/biodiversity/r/ontology/Sample"
+          ]
+        },
+        {
+          "uri": "https://w3id.org/np/RAJ_dAGjjaojehnbg2ZH0DNL4sZvI25ora0UhG8PkPVs4",
+          "date": "2026-12-28",
+          "label": "Sampling from moor with sample ID d12f3d93-5e11-4de5-9aef-6294168da92c",
+          "types": [
+            "https://w3id.org/spaces/biodiversity/r/ontology/Sample"
+          ]
+        },
+        {
+          "uri": "https://w3id.org/np/RAtExIDxxUDlZwiXMdZnO-d0dkDuC1IYvzPWExUByzou8",
+          "date": "2026-12-21",
+          "label": "Approval of: RA3atWIGJP",
+          "types": [
+            "http://purl.org/nanopub/x/approvesOf"
+          ]
+        },
+        {
+          "uri": "https://w3id.org/np/RAOfYXvo5PsvPgngwP_zrVPnKu7vxrBWCdaYmIw4RfdI4",
+          "date": "2026-12-17",
+          "label": "Describing a microorganism with strain ID ZLS-1-9 of taxon Bacillus (genus)",
+          "types": [
+            "http://purl.obolibrary.org/obo/NCIT_C14329"
+          ]
+        },
+        {
+          "uri": "https://w3id.org/np/RAwTTU6HX9ZSEBLHuBoiobGfdgLaeJHWic9FvxJ-bCRXk",
+          "date": "2026-12-17",
+          "label": "Describing a microorganism with strain ID ZLS-2-10 of taxon Arthrobacter (genus)",
+          "types": [
+            "http://purl.obolibrary.org/obo/NCIT_C14329"
+          ]
+        },
+        {
+          "uri": "https://w3id.org/np/RAjBLoGawHVRZ9TZ8i9StzZoOufIyvShrpwl-j5Q4rSc0",
+          "date": "2026-12-17",
+          "label": "Describing a microorganism with strain ID ZLS-2-21 of taxon Arthrobacter (genus)",
+          "types": [
+            "http://purl.obolibrary.org/obo/NCIT_C14329"
+          ]
+        },
+        {
+          "uri": "https://w3id.org/np/RAbE5u_uNpC373dQjGHnXCoUoaKwawYzvRD2UJoqyfqZ4",
+          "date": "2026-12-17",
+          "label": "Describing a microorganism with strain ID ZLS-2-15 of taxon Arthrobacter (genus)",
+          "types": [
+            "http://purl.obolibrary.org/obo/NCIT_C14329"
+          ]
+        },
+        {
+          "uri": "https://w3id.org/np/RAHejSdyqsHB57xSKx1EYFCrQoQa52yYKWAK3hCVxcFUw",
+          "date": "2026-12-17",
+          "label": "Describing a microorganism with strain ID ZLS-2-24 of taxon Arthrobacter (genus)",
+          "types": [
+            "http://purl.obolibrary.org/obo/NCIT_C14329"
+          ]
+        },
+        {
+          "uri": "https://w3id.org/np/RAIb8PXbNIbav_vhJ04CUSDrZ7dk5iUhDia5SVP7JdVCI",
+          "date": "2026-12-17",
+          "label": "Describing a microorganism with strain ID ZLS-2-23 of taxon Arthrobacter (genus)",
+          "types": [
+            "http://purl.obolibrary.org/obo/NCIT_C14329"
+          ]
+        },
+        {
+          "uri": "https://w3id.org/np/RAO-IMw_UovScvwJFVuga-_GG8Bub-iYxpNl0qL7OBOlk",
+          "date": "2026-12-17",
+          "label": "Sampling from village biome with sample ID 5b7f61cc-6c14-48b3-b800-6682dc550023",
+          "types": [
+            "https://w3id.org/spaces/biodiversity/r/ontology/Sample"
+          ]
+        },
+        {
           "uri": "https://w3id.org/np/RAATwJYX1iThfY4iLU4PX1GZNP2qNV6upbkyak3RGA2Bw",
           "date": "2026-12-14",
           "label": "Approval of: RARPopyM1_",
@@ -342,112 +447,12 @@
           ]
         },
         {
-          "uri": "https://w3id.org/np/RA4AmaQZUjI045COnYPzAWmYcdoTHCr6T-cCvAGcdoFaA",
-          "date": "2026-12-14",
-          "label": "Describing a microorganism with strain ID ZLS-2-21 of taxon Arthrobacter (genus)",
-          "types": [
-            "http://purl.obolibrary.org/obo/NCIT_C14329"
-          ]
-        },
-        {
-          "uri": "https://w3id.org/np/RAonbdGSZRgNvGgQuMkwwvq7axrtSFx_67jqz3jSn0qoY",
-          "date": "2026-12-14",
-          "label": "Describing a microorganism with strain ID ZLS-2-15 of taxon Arthrobacter (genus)",
-          "types": [
-            "http://purl.obolibrary.org/obo/NCIT_C14329"
-          ]
-        },
-        {
-          "uri": "https://w3id.org/np/RASWgtYD_hCLzOX4eZaqEL1_fUAGfRpMGdDGvIv1zHvWQ",
-          "date": "2026-12-14",
-          "label": "Describing a microorganism with strain ID ZLS-2-10 of taxon Arthrobacter (genus)",
-          "types": [
-            "http://purl.obolibrary.org/obo/NCIT_C14329"
-          ]
-        },
-        {
-          "uri": "https://w3id.org/np/RAFgGn5tTj8dhhcrWR7x8qnnfJOsXVlMSs6IaBdTQrFao",
-          "date": "2026-12-14",
-          "label": "Describing a microorganism with strain ID ZLS-1-9 of taxon Bacillus (genus)",
-          "types": [
-            "http://purl.obolibrary.org/obo/NCIT_C14329"
-          ]
-        },
-        {
           "uri": "https://w3id.org/np/RAFzFfXbLJeHzAgT65hFWr97xOvi3Tj_9R4pR4mHQvJ5k",
           "date": "2026-12-13",
           "label": "NPs4NPs: Nanopublications for Natural Products displays view: viewVersion",
           "types": [
             "https://w3id.org/kpxl/gen/terms/ActivatedViewDisplay",
             "https://w3id.org/kpxl/gen/terms/ViewDisplay"
-          ]
-        },
-        {
-          "uri": "https://w3id.org/np/RA9iYPZJM9a3tfiz4rYlpedPUqM-l1yrTopUFiVRWJWyc",
-          "date": "2026-12-13",
-          "label": "NPs4NPs: Nanopublications for Natural Products displays view: open-ended-space-info-view",
-          "types": [
-            "https://w3id.org/kpxl/gen/terms/ActivatedViewDisplay",
-            "https://w3id.org/kpxl/gen/terms/ViewDisplay"
-          ]
-        },
-        {
-          "uri": "https://w3id.org/np/RAfUazT1PP1ubVKPo7yAVc1PwRc_5S9hEB6rwKRguyFiI",
-          "date": "2026-12-13",
-          "label": "NPs4NPs: Nanopublications for Natural Products deactivates view: ActivatedViewDisplay",
-          "types": [
-            "https://w3id.org/kpxl/gen/terms/DeactivatedViewDisplay",
-            "https://w3id.org/kpxl/gen/terms/ViewDisplay"
-          ]
-        },
-        {
-          "uri": "https://w3id.org/np/RAFPDKDYFbxwKeFMoCfuaz6CxDHwuBgz7Z9vHJnDKFdjw",
-          "date": "2026-12-13",
-          "label": "NPs4NPs: Nanopublications for Natural Products displays view: maintained-templates-view",
-          "types": [
-            "https://w3id.org/kpxl/gen/terms/ActivatedViewDisplay",
-            "https://w3id.org/kpxl/gen/terms/ViewDisplay"
-          ]
-        },
-        {
-          "uri": "https://w3id.org/np/RAR7QYkidBqsFCC5OKVrp9uCWmtHK5mVwgyQmLzZDwozI",
-          "date": "2026-12-13",
-          "label": "NPs4NPs: Nanopublications for Natural Products displays view: activated view display",
-          "types": [
-            "https://w3id.org/kpxl/gen/terms/ActivatedViewDisplay",
-            "https://w3id.org/kpxl/gen/terms/ViewDisplay"
-          ]
-        },
-        {
-          "uri": "https://w3id.org/np/RAI-9N4Q8enf9JJt-MTWyMyLQpbCjmU9oV6fjA2wLVveU",
-          "date": "2026-12-12",
-          "label": "Approval of: RAKmTvzmE9",
-          "types": [
-            "http://purl.org/nanopub/x/approvesOf"
-          ]
-        },
-        {
-          "uri": "https://w3id.org/np/RAPWR3xHI7OwpMqzf7lZpT1k4T1oWfM2oXPUb-UCgfVEA",
-          "date": "2026-12-12",
-          "label": "Approval of: RAlZ0ScdTc",
-          "types": [
-            "http://purl.org/nanopub/x/approvesOf"
-          ]
-        },
-        {
-          "uri": "https://w3id.org/np/RAETptQRHQ9g9eTDeV8zhOLYixNQOQGAjZgBg_z57V9CE",
-          "date": "2026-12-11",
-          "label": "NPs4NPs: Nanopublications for Natural Products has admin Marnix Medema",
-          "types": [
-            "https://w3id.org/kpxl/gen/terms/hasAdmin"
-          ]
-        },
-        {
-          "uri": "https://w3id.org/np/RA7rfF1A2ymdAzV5aRgLMM3EO6t9Sh0QadjgeYeG90NKA",
-          "date": "2026-12-11",
-          "label": "Approval of: RAW8RnqU8M",
-          "types": [
-            "http://purl.org/nanopub/x/approvesOf"
           ]
         }
       ]
@@ -524,7 +529,7 @@
         "url": "https://github.com/zdouc-lab/zdouc-lab-website",
         "fork": false,
         "citation_cff": true,
-        "contributions": 78,
+        "contributions": 83,
         "mirrors": []
       },
       {
@@ -596,7 +601,7 @@
         "url": "https://github.com/nps4nps/protocols",
         "fork": false,
         "citation_cff": false,
-        "contributions": 91,
+        "contributions": 93,
         "mirrors": []
       },
       {
@@ -605,7 +610,7 @@
         "url": "https://github.com/zdouc-lab/onboarding",
         "fork": false,
         "citation_cff": false,
-        "contributions": 81,
+        "contributions": 86,
         "mirrors": []
       },
       {
@@ -711,7 +716,7 @@
           "url": "https://en.wikipedia.org/wiki/DIAMOND_%28biotechnology%29"
         }
       ],
-      "works_searched": 31,
+      "works_searched": 32,
       "wikipedias": [
         "da",
         "de",
@@ -732,9 +737,9 @@
         "handle": "mmzdouc.bsky.social",
         "platform": "Bluesky",
         "url": "https://bsky.app/profile/mmzdouc.bsky.social",
-        "followers": 419,
-        "posts": 42,
-        "favourites_received": 137,
+        "followers": 420,
+        "posts": 52,
+        "favourites_received": 167,
         "boosts_made": 4,
         "top_post": {
           "url": "https://bsky.app/profile/mmzdouc.bsky.social/post/3mn5ndisafk2r",
@@ -750,7 +755,7 @@
         ]
       }
     ],
-    "posts_total": 42,
+    "posts_total": 52,
     "videos_total": 0
   },
   "blogs": {
