@@ -4,7 +4,7 @@
   "name": "Christian Meesters",
   "wikidata": "Q130758826",
   "openalex": "A5012037743",
-  "generated": "2026-12-06",
+  "generated": "2027-01-01",
   "created": "2026-12-06T14:18:46Z",
   "articles": {
     "works_total": 7,
@@ -23,7 +23,7 @@
         "source": "BioHackrXiv"
       }
     ],
-    "citations_in_year": 875,
+    "citations_in_year": 981,
     "most_cited_in_year": [
       {
         "title": "Sustainable data analysis with Snakemake",
@@ -32,7 +32,7 @@
         "venue": "F1000Research",
         "year": 2021,
         "license": "cc-by",
-        "citations": 648
+        "citations": 729
       },
       {
         "title": "Estimating reliability: A comparison of Cronbach's α, McDonald's ωt and the greatest lower bound",
@@ -41,7 +41,7 @@
         "venue": "Social Sciences & Humanities Open",
         "year": 2022,
         "license": "cc-by-nc-nd",
-        "citations": 170
+        "citations": 193
       },
       {
         "title": "Genome-wide Association Study Identifies Genetic Variation in Neurocan as a Susceptibility Factor for Bipolar Disorder",
@@ -62,11 +62,11 @@
         "citations": 8
       },
       {
-        "title": "Identification of Antagonistic Action of Pyrrolizidine Alkaloids in Muscarinic Acetylcholine Receptor M1 by Computational Target Prediction Analysis",
-        "doi": "10.3390/ph17010080",
-        "openalex": "https://openalex.org/W4390672761",
-        "venue": "Pharmaceuticals",
-        "year": 2024,
+        "title": "Considerations for designing chemical screening strategies in plant biology",
+        "doi": "10.3389/fpls.2015.00131",
+        "openalex": "https://openalex.org/W2092457922",
+        "venue": "Frontiers in Plant Science",
+        "year": 2015,
         "license": "cc-by",
         "citations": 6
       }
@@ -121,8 +121,8 @@
         "reviews_of": [],
         "license": "cc-by-4.0",
         "version": null,
-        "views": 53,
-        "downloads": 9,
+        "views": 60,
+        "downloads": 10,
         "citations": 0,
         "releases": 1,
         "sources": [
@@ -137,8 +137,8 @@
         "reviews_of": [],
         "license": "cc-by-sa-4.0",
         "version": "v1.5.0",
-        "views": 52,
-        "downloads": 31,
+        "views": 65,
+        "downloads": 34,
         "citations": 0,
         "releases": 2,
         "sources": [
@@ -158,8 +158,8 @@
         "reviews_of": [],
         "license": "cc-by-4.0",
         "version": null,
-        "views": 53,
-        "downloads": 24,
+        "views": 58,
+        "downloads": 34,
         "citations": 0,
         "releases": 1,
         "sources": [
@@ -177,8 +177,8 @@
         "reviews_of": [],
         "license": "cc-by-4.0",
         "version": null,
-        "views": 864,
-        "downloads": 240,
+        "views": 883,
+        "downloads": 254,
         "citations": 0,
         "releases": 1,
         "sources": [
@@ -187,34 +187,36 @@
       }
     ],
     "nanopubs": {
-      "total": 81,
+      "total": 92,
       "types": {
+        "plansToAttend": 9,
         "ActivatedViewDisplay": 9,
         "ViewDisplay": 9,
-        "plansToAttend": 8,
-        "event participations": 7,
+        "event participations": 8,
+        "Statement": 7,
         "Dataset": 7,
         "comments": 6,
         "Message": 4,
         "assertion templates": 4,
+        "SIO_001394": 3,
+        "Question": 3,
         "In-Person-Event": 3,
         "OSCEvent": 3,
         "grlc-query": 3,
         "hasRead": 3,
-        "Statement": 2,
+        "citations (CiTO)": 2,
+        "scholarly works": 2,
+        "SIO_000284": 2,
         "SocialMediaPosting": 2,
         "Collection": 2,
         "event observations": 2,
         "SoftwareSourceCode": 2,
-        "SIO_000284": 1,
-        "Question": 1,
+        "AgendaItem": 1,
         "MaintainedResource": 1,
         "Software": 1,
         "Q604733": 1,
         "ReadAction": 1,
         "Q189756": 1,
-        "citations (CiTO)": 1,
-        "scholarly works": 1,
         "FAIR-Training-Material": 1,
         "approvesOf": 1,
         "SpaceMemberRole": 1,
@@ -224,6 +226,99 @@
         "image": 1
       },
       "latest": [
+        {
+          "uri": "https://w3id.org/np/RA_PBmPYt2vGS0BCJKl_W08TNU6IdiVEpS1n_cyOjkpH0",
+          "date": "2026-12-27",
+          "label": "This evidence statement cites a blog which shows that some papers get published with placeholders...",
+          "types": [
+            "http://semanticscience.org/resource/SIO_001394",
+            "https://schema.org/Statement"
+          ]
+        },
+        {
+          "uri": "https://w3id.org/np/RAZj1T1OBHSzNNTC1lFKMefMG1a3a3TcW79gtFp_OKMMk",
+          "date": "2026-12-21",
+          "label": null,
+          "types": [
+            "http://purl.org/spar/cito/cites",
+            "http://purl.org/spar/fabio/ScholarlyWork"
+          ]
+        },
+        {
+          "uri": "https://w3id.org/np/RAS0TcTRtRabIrv8hN_Q5erVbUYdrlOrSeiCCFgW80gHw",
+          "date": "2026-12-15",
+          "label": "Christian Meesters is participant in Nano Session #37",
+          "types": [
+            "http://www.wikidata.org/entity/P1344"
+          ]
+        },
+        {
+          "uri": "https://w3id.org/np/RAxmzjqBtc72hPkgOUTmUfr_YtjZZkDCTl080Bp6Wpdww",
+          "date": "2026-12-15",
+          "label": "For a thread to make sense - don't we need to gather evidence and stances beforehand? Ultimately,...",
+          "types": [
+            "https://schema.org/Question"
+          ]
+        },
+        {
+          "uri": "https://w3id.org/np/RAGKw7E0NhJZCUTo5dgGt7Fu--yaB442I8uL39RfyfsRU",
+          "date": "2026-12-15",
+          "label": "I agree, yet: Don't we need to elaborate on that? Because \"inner-science communication\" is a bit ...",
+          "types": [
+            "https://schema.org/Question"
+          ]
+        },
+        {
+          "uri": "https://w3id.org/np/RAG9TR4eJ_ejWLpnDJ5NHS63gssHlPEsiDO6tgvjGZc6U",
+          "date": "2026-12-15",
+          "label": "just to test again - arguments have been exchanged already",
+          "types": [
+            "https://schema.org/Statement"
+          ]
+        },
+        {
+          "uri": "https://w3id.org/np/RA_l1pKMBJBFZuKqyawLZ1IB99scl4KkMgohsCxx5z8UY",
+          "date": "2026-12-15",
+          "label": "parents and children alike read too little",
+          "types": [
+            "http://semanticscience.org/resource/SIO_000284",
+            "https://schema.org/Statement"
+          ]
+        },
+        {
+          "uri": "https://w3id.org/np/RAbjoskrN9x1gqXqz4vk7Gtf-qpqhGNvwV5lUlBS7W5zE",
+          "date": "2026-12-14",
+          "label": "Agenda item: Workflow provenance with Snakemake & Nanopubs",
+          "types": [
+            "https://w3id.org/kpxl/gen/terms/AgendaItem"
+          ]
+        },
+        {
+          "uri": "https://w3id.org/np/RA83mEaL1RpM_o6voDA7iTG53ruG3OdvsU8p3HORWoR3k",
+          "date": "2026-12-14",
+          "label": "Plan to attend: Nano Session #37",
+          "types": [
+            "https://w3id.org/kpxl/gen/terms/plansToAttend"
+          ]
+        },
+        {
+          "uri": "https://w3id.org/np/RAgkwj1wXhQeN2CFRuVZEG799gY2ZbgGOGEausbtlvtTo",
+          "date": "2026-12-11",
+          "label": "Just /some/ evidence",
+          "types": [
+            "http://semanticscience.org/resource/SIO_001394",
+            "https://schema.org/Statement"
+          ]
+        },
+        {
+          "uri": "https://w3id.org/np/RAkbEqTT5I9lMFIqnUdpzVW5oypGWF2AzCJ92L70bi9Gk",
+          "date": "2026-12-11",
+          "label": "blog article: \"Hundreds of papers report randomly generated numbers as data\"",
+          "types": [
+            "http://semanticscience.org/resource/SIO_001394",
+            "https://schema.org/Statement"
+          ]
+        },
         {
           "uri": "https://w3id.org/np/RA8IW2lesZpdPBtwiLKtJl6YXwvITiwyUhGu1VZvqvE2Q",
           "date": "2026-12-02",
@@ -255,98 +350,6 @@
           "label": "How can we make a community (i.e. a scientific sub-domain, e.g. users of a certain method) adopt ...",
           "types": [
             "https://schema.org/Question"
-          ]
-        },
-        {
-          "uri": "https://w3id.org/np/RAvL--2gEqL7OH-7-V9Nvav5OnNi3yIUgED9QHGZQLzyI",
-          "date": "2026-11-02",
-          "label": "Snakemake Hackathon 2027",
-          "types": [
-            "https://w3id.org/fair/3pff/In-Person-Event",
-            "https://w3id.org/np/RApotRhDip5_Jc5gsSLvEf-wGuYkh5nhcadX_y4ni8Gc4/OSCEvent"
-          ]
-        },
-        {
-          "uri": "https://w3id.org/np/RA3ucsfFh5oL1X3JGtZbCe3C7sbsk4V5DtnKiaDOLjv-k",
-          "date": "2026-10-29",
-          "label": "Plan to attend: Nano Session #36",
-          "types": [
-            "https://w3id.org/kpxl/gen/terms/plansToAttend"
-          ]
-        },
-        {
-          "uri": "https://w3id.org/np/RAzz2e4AwNyTiChj3ILMsAGcBzlHAeoZ2l8M_F9WNCjxo",
-          "date": "2026-10-20",
-          "label": "Empowering Life Scientists: What HPC Support Should Look Like",
-          "types": [
-            "https://schema.org/SocialMediaPosting"
-          ]
-        },
-        {
-          "uri": "https://w3id.org/np/RAIUi74wbMoaSznucbl5YgMTVHP9igvI0oP0-RcGOVBzs",
-          "date": "2026-10-20",
-          "label": "The 2nd Snakemake Hackathon",
-          "types": [
-            "https://schema.org/SocialMediaPosting"
-          ]
-        },
-        {
-          "uri": "https://w3id.org/np/RA5d1_LOj8DCYWAH5v_UXtYI0CJrhCQBvN6QPqkp8chGY",
-          "date": "2026-09-08",
-          "label": "Comment on: RA4Tq346HF",
-          "types": [
-            "http://www.w3.org/2000/01/rdf-schema#comment"
-          ]
-        },
-        {
-          "uri": "https://w3id.org/np/RA5Hcl8TmQX-x_9Cq8tBsOLN7t3FENYHsEf4fyW6HA2P4",
-          "date": "2026-09-07",
-          "label": "Will not be able to attend - family business again. Yet, I really like to know, where the templat...",
-          "types": [
-            "http://schema.org/Message"
-          ]
-        },
-        {
-          "uri": "https://w3id.org/np/RAlY_3i_o_N3RxYyK768V2xqwkdVzg7HbGs1KZQKPL7ac",
-          "date": "2026-08-29",
-          "label": "Snakemake Workflow Catalog",
-          "types": [
-            "http://purl.org/dc/dcmitype/Collection",
-            "https://w3id.org/kpxl/gen/terms/MaintainedResource"
-          ]
-        },
-        {
-          "uri": "https://w3id.org/np/RAxZrXRoEWukf-htPfccpYWXl5cGZ0UPJCeyiliTX3Qcc",
-          "date": "2026-08-22",
-          "label": "Software: snakemake-report-plugin-nanopub",
-          "types": [
-            "http://purl.org/dc/dcmitype/Software"
-          ]
-        },
-        {
-          "uri": "https://w3id.org/np/RASupe59FA10izXlZT9lXo72q8o7I9qMGkWIKJayNIDBk",
-          "date": "2026-07-03",
-          "label": "Presentation: Software provenance with Snakemake",
-          "types": [
-            "http://www.wikidata.org/entity/Q604733"
-          ]
-        },
-        {
-          "uri": "https://w3id.org/np/RAsl3P0Rn_Mpj9k4zhTixr4AV9jRrZkNpUcbTbSnBTZ94",
-          "date": "2026-06-30",
-          "label": "Christian Meesters displays view: Past events view",
-          "types": [
-            "https://w3id.org/kpxl/gen/terms/ActivatedViewDisplay",
-            "https://w3id.org/kpxl/gen/terms/ViewDisplay"
-          ]
-        },
-        {
-          "uri": "https://w3id.org/np/RAm8KFHmfnHXr0vpu4lcj3W8D5bfoYcBAQTA72KiwGjlI",
-          "date": "2026-06-30",
-          "label": "Christian Meesters displays view: User posts view",
-          "types": [
-            "https://w3id.org/kpxl/gen/terms/ActivatedViewDisplay",
-            "https://w3id.org/kpxl/gen/terms/ViewDisplay"
           ]
         }
       ]
@@ -395,54 +398,54 @@
   "social": {
     "accounts": [
       {
-        "handle": "rupdecat@mastodon.m1234.de",
-        "url": "https://mastodon.m1234.de/@rupdecat",
-        "platform": "fediverse",
-        "followers": 94,
-        "posts": 210,
-        "replies": 101,
-        "boosts_made": 1049,
-        "favourites_received": 279,
-        "boosts_received": 39,
-        "top_post": {
-          "url": "https://mastodon.m1234.de/@rupdecat/117568205671549311",
-          "score": 12,
-          "favourites": 5,
-          "boosts": 7,
-          "date": "2026-11-06",
-          "text": null,
-          "not_quoted": "noindex"
-        },
-        "sources": [
-          "Wikidata"
-        ]
-      },
-      {
         "handle": "rupdecat@fediscience.org",
         "url": "https://fediscience.org/@rupdecat",
         "platform": "fediverse",
-        "followers": 838,
-        "posts": 757,
-        "replies": 540,
-        "boosts_made": 1136,
-        "favourites_received": 1351,
-        "boosts_received": 334,
+        "followers": 843,
+        "posts": 792,
+        "replies": 564,
+        "boosts_made": 1199,
+        "favourites_received": 1424,
+        "boosts_received": 382,
         "top_post": {
-          "url": "https://fediscience.org/@rupdecat/116403710623723374",
-          "score": 50,
-          "favourites": 35,
-          "boosts": 15,
-          "date": "2026-04-14",
-          "text": "During the  # OSR26UK   I had interesting discussions about  # bullying   in academics and that institutions often stay silent, protecting the bully rather than the victim(s).  Now, I learned that there is a word for it: “organizational betrayal”. And tons of research about the i"
+          "url": "https://fediscience.org/@rupdecat/117809283566812205",
+          "score": 82,
+          "favourites": 41,
+          "boosts": 41,
+          "date": "2026-12-18",
+          "text": "RE:   https://  genomic.social/@yokofakun/1178  08543768111571    Whether it&#39;s ethical to take unpublished results from a researcher and fuel the AI hype is - IMO - easy to answer: Heck, NO!  The real question from my point of view: How can we protect ourselves as scientist? "
         },
         "sources": [
           "Wikidata",
           "added by hand",
           "ORCID"
         ]
+      },
+      {
+        "handle": "rupdecat@mastodon.m1234.de",
+        "url": "https://mastodon.m1234.de/@rupdecat",
+        "platform": "fediverse",
+        "followers": 93,
+        "posts": 220,
+        "replies": 105,
+        "boosts_made": 1118,
+        "favourites_received": 306,
+        "boosts_received": 51,
+        "top_post": {
+          "url": "https://mastodon.m1234.de/@rupdecat/117774909977718968",
+          "score": 18,
+          "favourites": 11,
+          "boosts": 7,
+          "date": "2026-12-12",
+          "text": null,
+          "not_quoted": "noindex"
+        },
+        "sources": [
+          "Wikidata"
+        ]
       }
     ],
-    "posts_total": 967,
+    "posts_total": 1012,
     "videos_total": 0
   },
   "biohackrxiv": [
@@ -480,7 +483,7 @@
         ]
       }
     ],
-    "repositories": 23,
+    "repositories": 24,
     "with_citation_cff": 2,
     "list": [
       {
@@ -516,7 +519,7 @@
         "url": "https://github.com/snakemake/snakemake-executor-plugin-slurm",
         "fork": false,
         "citation_cff": false,
-        "contributions": 67,
+        "contributions": 68,
         "mirrors": []
       },
       {
@@ -535,6 +538,15 @@
         "fork": false,
         "citation_cff": false,
         "contributions": 40,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "cmeesters/nanopub-cito-creator",
+        "url": "https://github.com/cmeesters/nanopub-cito-creator",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 29,
         "mirrors": []
       },
       {
@@ -638,15 +650,6 @@
       },
       {
         "forge": "GitHub",
-        "name": "cmeesters/nanopub-cito-creator",
-        "url": "https://github.com/cmeesters/nanopub-cito-creator",
-        "fork": false,
-        "citation_cff": false,
-        "contributions": 1,
-        "mirrors": []
-      },
-      {
-        "forge": "GitHub",
         "name": "conda-forge/staged-recipes",
         "url": "https://github.com/conda-forge/staged-recipes",
         "fork": false,
@@ -689,6 +692,15 @@
         "citation_cff": false,
         "contributions": 1,
         "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "wikipathways/rWikiPathways",
+        "url": "https://github.com/wikipathways/rWikiPathways",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 1,
+        "mirrors": []
       }
     ]
   },
@@ -711,8 +723,8 @@
         "license": "cc-by-4.0",
         "publisher": "Zenodo",
         "kind": null,
-        "views": 143,
-        "downloads": 73,
+        "views": 153,
+        "downloads": 75,
         "sources": [
           "Zenodo"
         ]
@@ -726,8 +738,8 @@
         "license": "cc-by-4.0",
         "publisher": "Zenodo",
         "kind": null,
-        "views": 143,
-        "downloads": 73,
+        "views": 153,
+        "downloads": 75,
         "sources": [
           "Zenodo"
         ],
@@ -736,7 +748,7 @@
     ],
     "resources": 1,
     "open": 1,
-    "downloads": 73,
+    "downloads": 75,
     "oersi": [],
     "dalia": [],
     "elixir": [],

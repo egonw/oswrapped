@@ -4,10 +4,10 @@
   "name": "Marvin Martens",
   "wikidata": "Q42369611",
   "openalex": "A5046933371",
-  "generated": "2026-12-06",
+  "generated": "2027-01-01",
   "created": "2026-12-06T12:31:10Z",
   "articles": {
-    "works_total": 33,
+    "works_total": 39,
     "journal_articles": 5,
     "cc_by_journal_articles": 5,
     "cc_by_list": [
@@ -28,18 +28,18 @@
         "license": "cc-by"
       },
       {
-        "title": "Promoting co-creation and flexibility in transdisciplinary research projects on alternatives - the agile approach of the virtual human platform for safety assessment project",
-        "doi": "10.1016/j.namjnl.2026.100154",
-        "openalex": "https://openalex.org/W7225449940",
-        "venue": "NAM journal.",
-        "year": 2026,
-        "license": "cc-by"
-      },
-      {
         "title": "The Secretome of a Cachexia-Inducing Lung Tumor Impairs Mitochondrial Function and Skeletal Muscle Differentiation",
         "doi": "10.3390/cancers18132130",
         "openalex": "https://openalex.org/W7166691898",
         "venue": "Cancers",
+        "year": 2026,
+        "license": "cc-by"
+      },
+      {
+        "title": "Promoting co-creation and flexibility in transdisciplinary research projects on alternatives - the agile approach of the virtual human platform for safety assessment project",
+        "doi": "10.1016/j.namjnl.2026.100154",
+        "openalex": "https://openalex.org/W7225449940",
+        "venue": "NAM Journal",
         "year": 2026,
         "license": "cc-by"
       },
@@ -56,12 +56,12 @@
       "gold": 3,
       "hybrid": 2
     },
-    "preprints": 5,
+    "preprints": 8,
     "preprint_list": [
       {
         "title": "INTOXICOM Workshop Report: Advancing FAIR toxicology research output across Europe: ELIXIR & FAIRsharing studies",
         "doi": "10.37044/osf.io/64dfv_v1",
-        "openalex": "https://openalex.org/W7160328509",
+        "openalex": "https://openalex.org/W7160004947",
         "venue": "BioHackrXiv (OSF Preprints)",
         "year": 2026,
         "license": "cc-by"
@@ -91,15 +91,39 @@
         "license": "cc-by"
       },
       {
+        "title": "BioHackEU26 Project 3 Report: Developing Open Standards for a Semantic Framework in Plant Specialized Metabolism",
+        "doi": "10.5281/zenodo.25443088",
+        "openalex": "https://openalex.org/W7248860661",
+        "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+        "year": 2026,
+        "license": "cc-by"
+      },
+      {
+        "title": "AOP-Wiki RDF Dashboard: following the AOP-Wiki across releases with transparent SPARQL queries",
+        "doi": "10.64898/2026.12.28.777156",
+        "openalex": "https://openalex.org/W7255225603",
+        "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+        "year": 2026,
+        "license": "cc-by"
+      },
+      {
         "title": "INTOXICOM Workshop Report: Systems Biology Models for Toxicology",
         "doi": "10.37044/osf.io/zf2qj_v1",
         "venue": "BioHackrXiv",
         "year": 2026,
         "license": "cc-by",
         "source": "BioHackrXiv"
+      },
+      {
+        "title": "Developing Open Standards for a Semantic Framework in Plant Specialized Metabolism",
+        "doi": "10.37044/osf.io/4nya5_v1",
+        "venue": "BioHackrXiv",
+        "year": 2026,
+        "license": "cc-by",
+        "source": "BioHackrXiv"
       }
     ],
-    "citations_in_year": 708,
+    "citations_in_year": 789,
     "most_cited_in_year": [
       {
         "title": "WikiPathways 2024: next generation pathway database",
@@ -108,7 +132,7 @@
         "venue": "Nucleic Acids Research",
         "year": 2023,
         "license": "cc-by",
-        "citations": 293
+        "citations": 319
       },
       {
         "title": "WikiPathways: connecting communities",
@@ -117,7 +141,7 @@
         "venue": "Nucleic Acids Research",
         "year": 2020,
         "license": "cc-by",
-        "citations": 98
+        "citations": 111
       },
       {
         "title": "Adverse outcome pathways: opportunities, limitations and open questions",
@@ -126,7 +150,7 @@
         "venue": "Archives of Toxicology",
         "year": 2017,
         "license": null,
-        "citations": 59
+        "citations": 62
       },
       {
         "title": "WikiPathways: a multifaceted pathway database bridging metabolomics to other omics research",
@@ -135,7 +159,7 @@
         "venue": "Nucleic Acids Research",
         "year": 2017,
         "license": "cc-by",
-        "citations": 53
+        "citations": 59
       },
       {
         "title": "The FAIR AOP roadmap for 2025: Advancing findability, accessibility, interoperability, and re-usability of adverse outcome pathways",
@@ -144,7 +168,7 @@
         "venue": "Computational Toxicology",
         "year": 2025,
         "license": "cc-by",
-        "citations": 26
+        "citations": 28
       }
     ],
     "blog_posts_left_out": 0
@@ -161,8 +185,8 @@
         "reviews_of": [],
         "license": "cc-by-4.0",
         "version": "v1.0.1",
-        "views": 1969,
-        "downloads": 91,
+        "views": 1991,
+        "downloads": 94,
         "citations": 0,
         "releases": 5,
         "sources": [
@@ -190,7 +214,7 @@
       "types": {},
       "latest": []
     },
-    "presentations": 1,
+    "presentations": 2,
     "presentation_list": [
       {
         "doi": "10.5281/zenodo.22753469",
@@ -200,8 +224,24 @@
         "reviews_of": [],
         "license": "cc-by-4.0",
         "version": null,
-        "views": 202,
-        "downloads": 50,
+        "views": 214,
+        "downloads": 61,
+        "citations": 0,
+        "releases": 1,
+        "sources": [
+          "Zenodo"
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.25732287",
+        "title": "AOP-Wiki content analysis with the AOP-Wiki RDF Dashboard",
+        "type": "Presentation",
+        "publisher": "Zenodo",
+        "reviews_of": [],
+        "license": "cc-by-4.0",
+        "version": null,
+        "views": 2,
+        "downloads": 0,
         "citations": 0,
         "releases": 1,
         "sources": [
@@ -219,8 +259,8 @@
         "reviews_of": [],
         "license": "cc-by-4.0",
         "version": null,
-        "views": 119,
-        "downloads": 26,
+        "views": 128,
+        "downloads": 29,
         "citations": 0,
         "releases": 1,
         "sources": [
@@ -235,8 +275,8 @@
         "reviews_of": [],
         "license": "cc-by-4.0",
         "version": null,
-        "views": 148,
-        "downloads": 17,
+        "views": 163,
+        "downloads": 26,
         "citations": 0,
         "releases": 1,
         "sources": [
@@ -251,8 +291,8 @@
         "reviews_of": [],
         "license": "cc-by-4.0",
         "version": null,
-        "views": 78,
-        "downloads": 16,
+        "views": 94,
+        "downloads": 21,
         "citations": 0,
         "releases": 1,
         "sources": [
@@ -267,24 +307,8 @@
         "reviews_of": [],
         "license": "cc-by-4.0",
         "version": null,
-        "views": 21,
-        "downloads": 15,
-        "citations": 0,
-        "releases": 1,
-        "sources": [
-          "Zenodo"
-        ]
-      },
-      {
-        "doi": "10.5281/zenodo.23650109",
-        "title": "Semantic modelling of Adverse Outcome Pathways and the implementation in reproducible workflows",
-        "type": "Poster",
-        "publisher": "Zenodo",
-        "reviews_of": [],
-        "license": "cc-by-4.0",
-        "version": null,
-        "views": 19,
-        "downloads": 14,
+        "views": 33,
+        "downloads": 20,
         "citations": 0,
         "releases": 1,
         "sources": [
@@ -299,8 +323,8 @@
         "reviews_of": [],
         "license": "cc-by-4.0",
         "version": null,
-        "views": 20,
-        "downloads": 13,
+        "views": 32,
+        "downloads": 17,
         "citations": 0,
         "releases": 1,
         "sources": [
@@ -315,8 +339,24 @@
         "reviews_of": [],
         "license": "cc-by-4.0",
         "version": null,
-        "views": 182,
-        "downloads": 12,
+        "views": 192,
+        "downloads": 17,
+        "citations": 0,
+        "releases": 1,
+        "sources": [
+          "Zenodo"
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.23650109",
+        "title": "Semantic modelling of Adverse Outcome Pathways and the implementation in reproducible workflows",
+        "type": "Poster",
+        "publisher": "Zenodo",
+        "reviews_of": [],
+        "license": "cc-by-4.0",
+        "version": null,
+        "views": 22,
+        "downloads": 16,
         "citations": 0,
         "releases": 1,
         "sources": [
@@ -331,8 +371,8 @@
         "reviews_of": [],
         "license": "cc-by-4.0",
         "version": null,
-        "views": 23,
-        "downloads": 10,
+        "views": 28,
+        "downloads": 15,
         "citations": 0,
         "releases": 1,
         "sources": [
@@ -405,7 +445,7 @@
           "url": "https://pt.wikipedia.org/wiki/WikiPathways"
         }
       ],
-      "works_searched": 94,
+      "works_searched": 99,
       "wikipedias": [
         "da",
         "de",
@@ -429,7 +469,7 @@
         "followers": 26,
         "posts": 1,
         "replies": 0,
-        "boosts_made": 1,
+        "boosts_made": 2,
         "favourites_received": 6,
         "boosts_received": 8,
         "top_post": {
@@ -458,6 +498,14 @@
       "source": "BioHackrXiv"
     },
     {
+      "title": "Developing Open Standards for a Semantic Framework in Plant Specialized Metabolism",
+      "doi": "10.37044/osf.io/4nya5_v1",
+      "venue": "BioHackrXiv",
+      "year": 2026,
+      "license": "cc-by",
+      "source": "BioHackrXiv"
+    },
+    {
       "title": "INTOXICOM Workshop Report: Advancing FAIR toxicology research output across Europe: ELIXIR &amp;amp; FAIRsharing studies",
       "doi": "10.37044/osf.io/64dfv_v1",
       "venue": "BioHackrXiv",
@@ -468,7 +516,7 @@
   ],
   "citations": {
     "data": {
-      "outputs": 14,
+      "outputs": 16,
       "citations": 3,
       "self_citations": 0,
       "cited": [
@@ -493,13 +541,25 @@
       ]
     },
     "software": {
-      "outputs": 8,
-      "citations": 2,
+      "outputs": 9,
+      "citations": 4,
       "self_citations": 0,
       "cited": [
         {
+          "doi": "10.5281/zenodo.21384259",
+          "title": "AOP-Wiki RDF Dashboard",
+          "citations": 1,
+          "self_citations": 0
+        },
+        {
           "doi": "10.5281/zenodo.22256442",
           "title": "Extraction and analysis of the VHP4Safety project board (Scrum@VHP4S)",
+          "citations": 1,
+          "self_citations": 0
+        },
+        {
+          "doi": "10.5281/zenodo.21914317",
+          "title": "Molecular AOP Analyser: Key Event enrichment of gene-expression data against molecular Adverse Outcome Pathways",
           "citations": 1,
           "self_citations": 0
         },
@@ -522,25 +582,34 @@
         ]
       }
     ],
-    "repositories": 60,
-    "with_citation_cff": 26,
+    "repositories": 64,
+    "with_citation_cff": 29,
     "list": [
-      {
-        "forge": "GitHub",
-        "name": "marvinm2/molAOP-builder",
-        "url": "https://github.com/marvinm2/molAOP-builder",
-        "fork": false,
-        "citation_cff": true,
-        "contributions": 678,
-        "mirrors": []
-      },
       {
         "forge": "GitHub",
         "name": "marvinm2/AOP-Wiki-RDF-dashboard",
         "url": "https://github.com/marvinm2/AOP-Wiki-RDF-dashboard",
         "fork": false,
         "citation_cff": true,
-        "contributions": 634,
+        "contributions": 703,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "marvinm2/molAOP-builder",
+        "url": "https://github.com/marvinm2/molAOP-builder",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 687,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "marvinm2/AOPWikiRDF",
+        "url": "https://github.com/marvinm2/AOPWikiRDF",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 421,
         "mirrors": []
       },
       {
@@ -554,20 +623,11 @@
       },
       {
         "forge": "GitHub",
-        "name": "marvinm2/AOPWikiRDF",
-        "url": "https://github.com/marvinm2/AOPWikiRDF",
+        "name": "marvinm2/AOP-Wiki-Snorql-UI",
+        "url": "https://github.com/marvinm2/AOP-Wiki-Snorql-UI",
         "fork": false,
         "citation_cff": true,
-        "contributions": 314,
-        "mirrors": []
-      },
-      {
-        "forge": "GitHub",
-        "name": "wikipathways/SPARQLQueries",
-        "url": "https://github.com/wikipathways/SPARQLQueries",
-        "fork": false,
-        "citation_cff": true,
-        "contributions": 92,
+        "contributions": 158,
         "mirrors": []
       },
       {
@@ -576,7 +636,34 @@
         "url": "https://github.com/TGX-UM/tgx-monitor",
         "fork": false,
         "citation_cff": true,
-        "contributions": 52,
+        "contributions": 99,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "wikipathways/SPARQLQueries",
+        "url": "https://github.com/wikipathways/SPARQLQueries",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 94,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "marvinm2/AOP-Wiki-Queries",
+        "url": "https://github.com/marvinm2/AOP-Wiki-Queries",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 65,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "marvinm2/AOP-Wiki_multi-endpoint",
+        "url": "https://github.com/marvinm2/AOP-Wiki_multi-endpoint",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 54,
         "mirrors": []
       },
       {
@@ -586,15 +673,6 @@
         "fork": false,
         "citation_cff": true,
         "contributions": 43,
-        "mirrors": []
-      },
-      {
-        "forge": "GitHub",
-        "name": "marvinm2/AOP-Wiki_multi-endpoint",
-        "url": "https://github.com/marvinm2/AOP-Wiki_multi-endpoint",
-        "fork": false,
-        "citation_cff": true,
-        "contributions": 42,
         "mirrors": []
       },
       {
@@ -617,20 +695,11 @@
       },
       {
         "forge": "GitHub",
-        "name": "marvinm2/AOP-Wiki-Queries",
-        "url": "https://github.com/marvinm2/AOP-Wiki-Queries",
-        "fork": false,
-        "citation_cff": true,
-        "contributions": 29,
-        "mirrors": []
-      },
-      {
-        "forge": "GitHub",
         "name": "wikipathways/wikipathways-database",
         "url": "https://github.com/wikipathways/wikipathways-database",
         "fork": false,
         "citation_cff": true,
-        "contributions": 29,
+        "contributions": 30,
         "mirrors": []
       },
       {
@@ -680,6 +749,15 @@
       },
       {
         "forge": "GitHub",
+        "name": "marvinm2/AOP-Wiki-API",
+        "url": "https://github.com/marvinm2/AOP-Wiki-API",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 10,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
         "name": "TGX-UM/intro-bioinformatics-biomedical-sciences",
         "url": "https://github.com/TGX-UM/intro-bioinformatics-biomedical-sciences",
         "fork": false,
@@ -707,11 +785,29 @@
       },
       {
         "forge": "GitHub",
+        "name": "TGX-UM/omics-to-aop-paper",
+        "url": "https://github.com/TGX-UM/omics-to-aop-paper",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 7,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
         "name": "TGX-UM/R-ODAF-Shiny",
         "url": "https://github.com/TGX-UM/R-ODAF-Shiny",
         "fork": false,
         "citation_cff": true,
         "contributions": 6,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "wikipathways/wikipathways-data-release",
+        "url": "https://github.com/wikipathways/wikipathways-data-release",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 3,
         "mirrors": []
       },
       {
@@ -752,29 +848,11 @@
       },
       {
         "forge": "GitHub",
-        "name": "wikipathways/wikipathways-data-release",
-        "url": "https://github.com/wikipathways/wikipathways-data-release",
-        "fork": false,
-        "citation_cff": true,
-        "contributions": 1,
-        "mirrors": []
-      },
-      {
-        "forge": "GitHub",
         "name": "wikipathways/curation-portal",
         "url": "https://github.com/wikipathways/curation-portal",
         "fork": false,
         "citation_cff": false,
         "contributions": 314,
-        "mirrors": []
-      },
-      {
-        "forge": "GitHub",
-        "name": "marvinm2/AOP-Wiki-Snorql-UI",
-        "url": "https://github.com/marvinm2/AOP-Wiki-Snorql-UI",
-        "fork": false,
-        "citation_cff": false,
-        "contributions": 149,
         "mirrors": []
       },
       {
@@ -801,7 +879,7 @@
         "url": "https://github.com/VHP4Safety/cloud",
         "fork": false,
         "citation_cff": false,
-        "contributions": 35,
+        "contributions": 37,
         "mirrors": []
       },
       {
@@ -824,18 +902,18 @@
       },
       {
         "forge": "GitHub",
-        "name": "VHP4Safety/MCT8-docking",
-        "url": "https://github.com/VHP4Safety/MCT8-docking",
-        "fork": false,
+        "name": "wikipathways/Snorql-UI",
+        "url": "https://github.com/wikipathways/Snorql-UI",
+        "fork": true,
         "citation_cff": false,
-        "contributions": 22,
+        "contributions": 25,
         "mirrors": []
       },
       {
         "forge": "GitHub",
-        "name": "wikipathways/Snorql-UI",
-        "url": "https://github.com/wikipathways/Snorql-UI",
-        "fork": true,
+        "name": "VHP4Safety/MCT8-docking",
+        "url": "https://github.com/VHP4Safety/MCT8-docking",
+        "fork": false,
         "citation_cff": false,
         "contributions": 22,
         "mirrors": []
@@ -874,6 +952,15 @@
         "fork": false,
         "citation_cff": false,
         "contributions": 14,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "VHP4Safety/vhp-service-tests",
+        "url": "https://github.com/VHP4Safety/vhp-service-tests",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 13,
         "mirrors": []
       },
       {
@@ -932,8 +1019,8 @@
       },
       {
         "forge": "GitHub",
-        "name": "marvinm2/AOP-Wiki-API",
-        "url": "https://github.com/marvinm2/AOP-Wiki-API",
+        "name": "TGX-UM/nanosafety-snorql-ui",
+        "url": "https://github.com/TGX-UM/nanosafety-snorql-ui",
         "fork": false,
         "citation_cff": false,
         "contributions": 6,
@@ -944,15 +1031,6 @@
         "name": "marvinm2/sandbox-wp-db",
         "url": "https://github.com/marvinm2/sandbox-wp-db",
         "fork": true,
-        "citation_cff": false,
-        "contributions": 5,
-        "mirrors": []
-      },
-      {
-        "forge": "GitHub",
-        "name": "TGX-UM/nanosafety-snorql-ui",
-        "url": "https://github.com/TGX-UM/nanosafety-snorql-ui",
-        "fork": false,
         "citation_cff": false,
         "contributions": 5,
         "mirrors": []
@@ -1013,6 +1091,24 @@
       },
       {
         "forge": "GitHub",
+        "name": "InSilicoVida-Research-Lab/aopo",
+        "url": "https://github.com/InSilicoVida-Research-Lab/aopo",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 2,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "marvinm2/capstone-oxs-aopwiki",
+        "url": "https://github.com/marvinm2/capstone-oxs-aopwiki",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 2,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
         "name": "perma-id/w3id.org",
         "url": "https://github.com/perma-id/w3id.org",
         "fork": false,
@@ -1068,23 +1164,23 @@
     ]
   },
   "data": {
-    "records_total": 28,
+    "records_total": 31,
     "types": {
       "Poster": 9,
-      "Dataset": 7,
-      "Software": 7,
+      "Dataset": 8,
+      "Software": 8,
+      "Presentation": 2,
       "Text": 2,
-      "Presentation": 1,
       "Workflow": 1,
       "Model": 1
     },
-    "datasets": 7,
-    "open_datasets": 6,
-    "software": 7,
-    "software_releases": 13,
+    "datasets": 8,
+    "open_datasets": 7,
+    "software": 8,
+    "software_releases": 18,
     "licenses": {
-      "cc-by-4.0": 5,
-      "mit-license": 4,
+      "cc-by-4.0": 6,
+      "mit-license": 5,
       "cc-by-sa-4.0": 2,
       "gpl-2.0": 2,
       "cc-zero": 1,
@@ -1092,7 +1188,7 @@
     },
     "sources": {
       "DataCite": 1,
-      "Zenodo": 27
+      "Zenodo": 30
     },
     "list": [
       {
@@ -1103,8 +1199,8 @@
         "reviews_of": [],
         "license": "cc-by-4.0",
         "version": "2026-12",
-        "views": 4156,
-        "downloads": 11727,
+        "views": 4349,
+        "downloads": 12075,
         "citations": 0,
         "releases": 13,
         "sources": [
@@ -1119,8 +1215,8 @@
         "reviews_of": [],
         "license": "cc-by-4.0",
         "version": "20261010",
-        "views": 1334,
-        "downloads": 1391,
+        "views": 1381,
+        "downloads": 1446,
         "citations": 0,
         "releases": 6,
         "sources": [
@@ -1135,26 +1231,10 @@
         "reviews_of": [],
         "license": "cc-zero",
         "version": "2026-12-02",
-        "views": 918,
-        "downloads": 353,
+        "views": 990,
+        "downloads": 396,
         "citations": 0,
         "releases": 8,
-        "sources": [
-          "Zenodo"
-        ]
-      },
-      {
-        "doi": "10.5281/zenodo.21804828",
-        "title": "TFLink Linksets",
-        "type": "Dataset",
-        "publisher": "Zenodo",
-        "reviews_of": [],
-        "license": "cc-by-nc-4.0",
-        "version": "v1.0-SS",
-        "views": 204,
-        "downloads": 72,
-        "citations": 0,
-        "releases": 1,
         "sources": [
           "Zenodo"
         ]
@@ -1166,11 +1246,27 @@
         "publisher": "Zenodo",
         "reviews_of": [],
         "license": "cc-by-sa-4.0",
-        "version": "2026-07-27",
-        "views": 282,
-        "downloads": 66,
+        "version": "2026-12-16",
+        "views": 367,
+        "downloads": 135,
         "citations": 0,
-        "releases": 2,
+        "releases": 5,
+        "sources": [
+          "Zenodo"
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.24215047",
+        "title": "FAIR implementation ecosystem for toxicology",
+        "type": "Dataset",
+        "publisher": "Zenodo",
+        "reviews_of": [],
+        "license": "cc-by-sa-4.0",
+        "version": "2.3.1",
+        "views": 595,
+        "downloads": 99,
+        "citations": 0,
+        "releases": 36,
         "sources": [
           "Zenodo"
         ]
@@ -1183,26 +1279,42 @@
         "reviews_of": [],
         "license": "cc-by-4.0",
         "version": null,
-        "views": 371,
-        "downloads": 57,
+        "views": 403,
+        "downloads": 83,
         "citations": 0,
-        "releases": 3,
+        "releases": 4,
         "sources": [
           "Zenodo"
         ]
       },
       {
-        "doi": "10.5281/zenodo.24215047",
-        "title": "FAIR implementation ecosystem for toxicology",
+        "doi": "10.5281/zenodo.21804828",
+        "title": "TFLink Linksets",
         "type": "Dataset",
         "publisher": "Zenodo",
         "reviews_of": [],
-        "license": "cc-by-sa-4.0",
-        "version": "1.2.3",
-        "views": 249,
-        "downloads": 31,
+        "license": "cc-by-nc-4.0",
+        "version": "v1.0-SS",
+        "views": 212,
+        "downloads": 73,
         "citations": 0,
-        "releases": 6,
+        "releases": 1,
+        "sources": [
+          "Zenodo"
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.25690880",
+        "title": "omics-to-aop-paper: analysis code and results for the AOP 472 transcriptomics case study",
+        "type": "Dataset",
+        "publisher": "Zenodo",
+        "reviews_of": [],
+        "license": "cc-by-4.0",
+        "version": "v1.0.0",
+        "views": 24,
+        "downloads": 0,
+        "citations": 0,
+        "releases": 1,
         "sources": [
           "Zenodo"
         ]
@@ -1215,8 +1327,8 @@
         "reviews_of": [],
         "license": "gpl-2.0",
         "version": "6.1.0",
-        "views": 343,
-        "downloads": 45,
+        "views": 370,
+        "downloads": 49,
         "citations": 0,
         "releases": 3,
         "sources": [
@@ -1231,24 +1343,8 @@
         "reviews_of": [],
         "license": "mit-license",
         "version": "1.1.0",
-        "views": 301,
-        "downloads": 36,
-        "citations": 0,
-        "releases": 2,
-        "sources": [
-          "Zenodo"
-        ]
-      },
-      {
-        "doi": "10.5281/zenodo.19555913",
-        "title": "RNA-seq figure pipeline for mitochondrial impairment in mouse cachexia",
-        "type": "Software",
-        "publisher": "Zenodo",
-        "reviews_of": [],
-        "license": "mit-license",
-        "version": "v1.1.0",
-        "views": 439,
-        "downloads": 26,
+        "views": 311,
+        "downloads": 38,
         "citations": 0,
         "releases": 2,
         "sources": [
@@ -1262,9 +1358,25 @@
         "publisher": "Zenodo",
         "reviews_of": [],
         "license": "mit-license",
-        "version": "v1.4",
-        "views": 288,
-        "downloads": 20,
+        "version": "v2.2",
+        "views": 310,
+        "downloads": 31,
+        "citations": 0,
+        "releases": 4,
+        "sources": [
+          "Zenodo"
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.19555913",
+        "title": "RNA-seq figure pipeline for mitochondrial impairment in mouse cachexia",
+        "type": "Software",
+        "publisher": "Zenodo",
+        "reviews_of": [],
+        "license": "mit-license",
+        "version": "v1.1.0",
+        "views": 451,
+        "downloads": 31,
         "citations": 0,
         "releases": 2,
         "sources": [
@@ -1279,8 +1391,8 @@
         "reviews_of": [],
         "license": "gpl-2.0",
         "version": "2.10.0",
-        "views": 228,
-        "downloads": 10,
+        "views": 243,
+        "downloads": 15,
         "citations": 0,
         "releases": 2,
         "sources": [
@@ -1294,11 +1406,11 @@
         "publisher": "Zenodo",
         "reviews_of": [],
         "license": "mit-license",
-        "version": "v1.0",
-        "views": 172,
-        "downloads": 5,
+        "version": "v1.1",
+        "views": 201,
+        "downloads": 12,
         "citations": 0,
-        "releases": 1,
+        "releases": 2,
         "sources": [
           "Zenodo"
         ]
@@ -1311,10 +1423,26 @@
         "reviews_of": [],
         "license": "cc-by-4.0",
         "version": "2025",
-        "views": 160,
-        "downloads": 3,
+        "views": 165,
+        "downloads": 5,
         "citations": 0,
         "releases": 1,
+        "sources": [
+          "Zenodo"
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.25570769",
+        "title": "Oxidative stress in AOP-Wiki: analysis for the CAPSTONE ES&T Feature",
+        "type": "Software",
+        "publisher": "Zenodo",
+        "reviews_of": [],
+        "license": "mit-license",
+        "version": "v1.1",
+        "views": 30,
+        "downloads": 2,
+        "citations": 0,
+        "releases": 2,
         "sources": [
           "Zenodo"
         ]
@@ -1327,8 +1455,8 @@
         "reviews_of": [],
         "license": "cc-by-4.0",
         "version": "v1.0.1",
-        "views": 1969,
-        "downloads": 91,
+        "views": 1991,
+        "downloads": 94,
         "citations": 0,
         "releases": 5,
         "sources": [

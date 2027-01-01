@@ -3,11 +3,11 @@
   "year": 2026,
   "name": "Lenka Fiala",
   "wikidata": "Q89311642",
-  "generated": "2026-12-06",
+  "generated": "2027-01-01",
   "created": "2026-12-06T18:31:40Z",
   "articles": {
-    "works_total": 29,
-    "journal_articles": 6,
+    "works_total": 30,
+    "journal_articles": 7,
     "cc_by_journal_articles": 2,
     "cc_by_list": [
       {
@@ -30,10 +30,10 @@
     "oa_status": {
       "green": 2,
       "hybrid": 2,
-      "closed": 1,
+      "closed": 2,
       "gold": 1
     },
-    "preprints": 13,
+    "preprints": 9,
     "preprint_list": [
       {
         "title": "Protocol for the development of a tool (INSPECT-IPD) to identify problematic randomised controlled trials when individual participant data are available",
@@ -44,22 +44,6 @@
         "license": "cc-by"
       },
       {
-        "title": "I4R: Early Childhood Interventions",
-        "doi": null,
-        "openalex": "https://openalex.org/W7128874208",
-        "venue": "OSF Preprints (OSF Preprints)",
-        "year": 2026,
-        "license": null
-      },
-      {
-        "title": "I4R: Tropical Diseases",
-        "doi": "10.17605/osf.io/9qnx3",
-        "openalex": "https://openalex.org/W7133493570",
-        "venue": "OSF Preprints (OSF Preprints)",
-        "year": 2026,
-        "license": null
-      },
-      {
         "title": "Non-Robustness in Log-Like Specifications",
         "doi": "10.31222/osf.io/juda7_v2",
         "openalex": "https://openalex.org/W7137022550",
@@ -68,10 +52,18 @@
         "license": "cc-by"
       },
       {
-        "title": "What Happens to Workers at Firms that Automate?",
-        "doi": null,
-        "openalex": "https://openalex.org/W7159554511",
-        "venue": "OSF Preprints (OSF Preprints)",
+        "title": "Reproduction of \"Insights into the accuracy of social scientists’ forecasts of societal change\"",
+        "doi": "10.17605/osf.io/mepbv",
+        "openalex": "https://openalex.org/W7128389726",
+        "venue": "Open Science Framework",
+        "year": 2026,
+        "license": null
+      },
+      {
+        "title": "Reproductions of \"When combinations of humans and AI are useful: A systematic review and meta-analysis\"",
+        "doi": "10.17605/osf.io/u6gea",
+        "openalex": "https://openalex.org/W7160503467",
+        "venue": "Open Science Framework",
         "year": 2026,
         "license": null
       },
@@ -79,7 +71,7 @@
         "title": "Reproduction of \"Self-orienting in human and machine learning\"",
         "doi": "10.17605/osf.io/9qa3x",
         "openalex": "https://openalex.org/W7165036868",
-        "venue": null,
+        "venue": "Open Science Framework",
         "year": 2026,
         "license": null
       },
@@ -87,7 +79,7 @@
         "title": "A mother’s voice - replication",
         "doi": "10.17605/osf.io/5ckgz",
         "openalex": "https://openalex.org/W7204578433",
-        "venue": null,
+        "venue": "Open Science Framework",
         "year": 2026,
         "license": null
       },
@@ -108,39 +100,15 @@
         "license": "cc-by"
       },
       {
-        "title": "Housing Lock: Dutch Evidence on the Impact of Negative Home Equity on Household Mobility",
-        "doi": null,
-        "openalex": "https://openalex.org/W7222906934",
-        "venue": "OSF Preprints (OSF Preprints)",
-        "year": 2026,
-        "license": null
-      },
-      {
-        "title": "Increasing the Retirement Age: Policy Effects and Underlying Mechanisms",
-        "doi": null,
-        "openalex": "https://openalex.org/W7223192613",
-        "venue": "OSF Preprints (OSF Preprints)",
-        "year": 2026,
-        "license": null
-      },
-      {
         "title": "Comment on \"Empowerment contributes to exploration behaviour in a creative video game\"",
         "doi": "10.5281/zenodo.24409713",
         "openalex": "https://openalex.org/W7237349557",
         "venue": "Zenodo (CERN European Organization for Nuclear Research)",
         "year": 2026,
         "license": "cc-by"
-      },
-      {
-        "title": "Reproduction of \"Trusting young children to help causes them to cheat less\"",
-        "doi": null,
-        "openalex": "https://openalex.org/W7245708961",
-        "venue": "OSF Preprints (OSF Preprints)",
-        "year": 2026,
-        "license": null
       }
     ],
-    "citations_in_year": 159,
+    "citations_in_year": 218,
     "most_cited_in_year": [
       {
         "title": "Reproducibility and robustness of economics and political science research",
@@ -149,7 +117,7 @@
         "venue": "Nature",
         "year": 2026,
         "license": null,
-        "citations": 48
+        "citations": 63
       },
       {
         "title": "Investigating the analytical robustness of the social and behavioural sciences",
@@ -158,7 +126,7 @@
         "venue": "Nature",
         "year": 2026,
         "license": null,
-        "citations": 44
+        "citations": 57
       },
       {
         "title": "AI-assisted teams outperform AI-led teams but not human-only teams in assessing research reproducibility in quantitative social science",
@@ -167,7 +135,7 @@
         "venue": "Proceedings of the National Academy of Sciences",
         "year": 2026,
         "license": "cc-by-nc-nd",
-        "citations": 28
+        "citations": 47
       },
       {
         "title": "Competition and moral behavior: A meta-analysis of forty-five crowd-sourced experimental designs",
@@ -176,7 +144,7 @@
         "venue": "Proceedings of the National Academy of Sciences",
         "year": 2023,
         "license": "cc-by",
-        "citations": 16
+        "citations": 19
       },
       {
         "title": "CHARITABLE GIVING, EMOTIONS, AND THE DEFAULT EFFECT",
@@ -185,7 +153,7 @@
         "venue": "Economic Inquiry",
         "year": 2017,
         "license": null,
-        "citations": 7
+        "citations": 8
       }
     ],
     "blog_posts_left_out": 0
@@ -226,11 +194,12 @@
     "written": []
   },
   "data": {
-    "records_total": 9,
+    "records_total": 12,
     "types": {
-      "Text": 3,
+      "Text": 5,
       "JournalArticle": 2,
       "StudyRegistration": 1,
+      "Poster": 1,
       "Dataset": 1,
       "Other": 1,
       "Presentation": 1
@@ -243,8 +212,8 @@
       "cc-by-4.0": 1
     },
     "sources": {
-      "DataCite": 6,
-      "Zenodo": 3
+      "DataCite": 8,
+      "Zenodo": 4
     },
     "list": [
       {
@@ -255,8 +224,8 @@
         "reviews_of": [],
         "license": "cc-by-4.0",
         "version": null,
-        "views": 18,
-        "downloads": 19,
+        "views": 45,
+        "downloads": 34,
         "citations": 0,
         "releases": 3,
         "sources": [
@@ -276,8 +245,8 @@
         "reviews_of": [],
         "license": "cc-by-4.0",
         "version": null,
-        "views": 174,
-        "downloads": 32,
+        "views": 180,
+        "downloads": 39,
         "citations": 0,
         "releases": 1,
         "sources": [
@@ -285,8 +254,25 @@
         ]
       }
     ],
-    "posters": 0,
-    "poster_list": [],
+    "posters": 1,
+    "poster_list": [
+      {
+        "doi": "10.5281/zenodo.25059584",
+        "title": "Reproducibility and robustness of research conducted with administrative data: lessons learnt from the CBS Replication Games",
+        "type": "Poster",
+        "publisher": "Zenodo",
+        "reviews_of": [],
+        "license": "cc-by-4.0",
+        "version": null,
+        "views": 529,
+        "downloads": 13,
+        "citations": 0,
+        "releases": 1,
+        "sources": [
+          "Zenodo"
+        ]
+      }
+    ],
     "nanopubs": {
       "total": 0,
       "types": {},
@@ -343,7 +329,7 @@
           "url": "https://fr.wikipedia.org/wiki/Jeu_des_biens_publics"
         }
       ],
-      "works_searched": 39,
+      "works_searched": 43,
       "wikipedias": [
         "da",
         "de",
@@ -364,10 +350,10 @@
         "handle": "fialalenka.bsky.social",
         "platform": "Bluesky",
         "url": "https://bsky.app/profile/fialalenka.bsky.social",
-        "followers": 1971,
-        "posts": 19,
-        "favourites_received": 55,
-        "boosts_made": 64,
+        "followers": 1978,
+        "posts": 20,
+        "favourites_received": 59,
+        "boosts_made": 72,
         "top_post": {
           "url": "https://bsky.app/profile/fialalenka.bsky.social/post/3myunipwxlc22",
           "score": 20,
@@ -382,7 +368,7 @@
         ]
       }
     ],
-    "posts_total": 19,
+    "posts_total": 20,
     "videos_total": 0
   },
   "blogs": {

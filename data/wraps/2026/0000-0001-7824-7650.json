@@ -4,7 +4,7 @@
   "name": "Björn Brembs",
   "wikidata": "Q879571",
   "openalex": "A5004432486",
-  "generated": "2026-12-06",
+  "generated": "2027-01-01",
   "created": "2026-12-06T11:06:59Z",
   "articles": {
     "works_total": 6,
@@ -25,7 +25,7 @@
         "license": "cc-by"
       }
     ],
-    "citations_in_year": 577,
+    "citations_in_year": 658,
     "most_cited_in_year": [
       {
         "title": "Redefine statistical significance",
@@ -34,7 +34,7 @@
         "venue": "Nature Human Behaviour",
         "year": 2017,
         "license": null,
-        "citations": 296
+        "citations": 342
       },
       {
         "title": "Deep impact: unintended consequences of journal rank",
@@ -43,7 +43,7 @@
         "venue": "Frontiers in Human Neuroscience",
         "year": 2013,
         "license": "cc-by",
-        "citations": 39
+        "citations": 47
       },
       {
         "title": "Replacing academic journals",
@@ -52,16 +52,7 @@
         "venue": "Royal Society Open Science",
         "year": 2023,
         "license": "cc-by",
-        "citations": 24
-      },
-      {
-        "title": "Prestigious Science Journals Struggle to Reach Even Average Reliability",
-        "doi": "10.3389/fnhum.2018.00037",
-        "openalex": "https://openalex.org/W2794258166",
-        "venue": "Frontiers in Human Neuroscience",
-        "year": 2018,
-        "license": "cc-by",
-        "citations": 23
+        "citations": 33
       },
       {
         "title": "Current market rates for scholarly publishing services",
@@ -70,10 +61,19 @@
         "venue": "F1000Research",
         "year": 2021,
         "license": "cc-by",
-        "citations": 23
+        "citations": 26
+      },
+      {
+        "title": "Prestigious Science Journals Struggle to Reach Even Average Reliability",
+        "doi": "10.3389/fnhum.2018.00037",
+        "openalex": "https://openalex.org/W2794258166",
+        "venue": "Frontiers in Human Neuroscience",
+        "year": 2018,
+        "license": "cc-by",
+        "citations": 24
       }
     ],
-    "blog_posts_left_out": 2
+    "blog_posts_left_out": 3
   },
   "methods": {
     "protocols": [],
@@ -161,11 +161,6 @@
         },
         {
           "wiki": "en",
-          "title": "Journal ranking",
-          "url": "https://en.wikipedia.org/wiki/Journal_ranking"
-        },
-        {
-          "wiki": "en",
           "title": "Impact factor",
           "url": "https://en.wikipedia.org/wiki/Impact_factor"
         },
@@ -176,13 +171,18 @@
         },
         {
           "wiki": "en",
-          "title": "Operant conditioning chamber",
-          "url": "https://en.wikipedia.org/wiki/Operant_conditioning_chamber"
+          "title": "Journal ranking",
+          "url": "https://en.wikipedia.org/wiki/Journal_ranking"
         },
         {
           "wiki": "en",
           "title": "Science (journal)",
           "url": "https://en.wikipedia.org/wiki/Science_%28journal%29"
+        },
+        {
+          "wiki": "en",
+          "title": "Operant conditioning chamber",
+          "url": "https://en.wikipedia.org/wiki/Operant_conditioning_chamber"
         },
         {
           "wiki": "en",
@@ -216,8 +216,8 @@
         },
         {
           "wiki": "en",
-          "title": "Nature (journal)",
-          "url": "https://en.wikipedia.org/wiki/Nature_%28journal%29"
+          "title": "P-value",
+          "url": "https://en.wikipedia.org/wiki/P-value"
         },
         {
           "wiki": "en",
@@ -226,8 +226,8 @@
         },
         {
           "wiki": "en",
-          "title": "P-value",
-          "url": "https://en.wikipedia.org/wiki/P-value"
+          "title": "Nature (journal)",
+          "url": "https://en.wikipedia.org/wiki/Nature_%28journal%29"
         },
         {
           "wiki": "en",
@@ -300,9 +300,19 @@
           "url": "https://en.wikipedia.org/wiki/Scholarly_peer_review"
         },
         {
+          "wiki": "en",
+          "title": "Evolutionary game theory",
+          "url": "https://en.wikipedia.org/wiki/Evolutionary_game_theory"
+        },
+        {
           "wiki": "fr",
           "title": "Économie de la science ouverte",
           "url": "https://fr.wikipedia.org/wiki/%C3%89conomie_de_la_science_ouverte"
+        },
+        {
+          "wiki": "fr",
+          "title": "Théorie évolutive des jeux",
+          "url": "https://fr.wikipedia.org/wiki/Th%C3%A9orie_%C3%A9volutive_des_jeux"
         },
         {
           "wiki": "pt",
@@ -351,17 +361,17 @@
         "handle": "brembs@mastodon.social",
         "url": "https://mastodon.social/@brembs",
         "platform": "fediverse",
-        "followers": 4457,
-        "posts": 730,
-        "replies": 500,
-        "boosts_made": 466,
-        "favourites_received": 2239,
-        "boosts_received": 1530,
+        "followers": 4460,
+        "posts": 759,
+        "replies": 520,
+        "boosts_made": 489,
+        "favourites_received": 2330,
+        "boosts_received": 1566,
         "top_post": {
           "url": "https://mastodon.social/@brembs/116849057395859759",
-          "score": 470,
+          "score": 467,
           "favourites": 233,
-          "boosts": 237,
+          "boosts": 234,
           "date": "2026-07-02",
           "text": ""
         },
@@ -372,13 +382,13 @@
         ]
       }
     ],
-    "posts_total": 730,
+    "posts_total": 759,
     "videos_total": 0
   },
   "biohackrxiv": [],
   "citations": {
     "data": {
-      "outputs": 72,
+      "outputs": 71,
       "citations": 0,
       "self_citations": 0,
       "cited": []
@@ -440,8 +450,8 @@
         "reviews_of": [],
         "license": "cc-by-4.0",
         "version": null,
-        "views": 74,
-        "downloads": 12,
+        "views": 87,
+        "downloads": 17,
         "citations": 0,
         "releases": 2,
         "sources": [
@@ -456,8 +466,8 @@
         "reviews_of": [],
         "license": "cc-zero",
         "version": null,
-        "views": 7,
-        "downloads": 3,
+        "views": 13,
+        "downloads": 14,
         "citations": 0,
         "releases": 1,
         "sources": [
@@ -472,13 +482,13 @@
         "platform": "Rogue Scholar",
         "handle": "bjoern.brembs.blog",
         "url": "https://bjoern.brembs.net",
-        "posts": 4,
+        "posts": 5,
         "citations": 0,
         "self_citations": 0,
         "cited": []
       }
     ],
-    "posts_total": 4,
+    "posts_total": 5,
     "citations": 0,
     "self_citations": 0
   },

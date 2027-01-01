@@ -3,10 +3,10 @@
   "year": 2026,
   "name": "Frederique Bordignon",
   "wikidata": "Q132352569",
-  "generated": "2026-12-06",
+  "generated": "2027-01-01",
   "created": "2026-12-06T15:16:46Z",
   "articles": {
-    "works_total": 13,
+    "works_total": 14,
     "journal_articles": 2,
     "cc_by_journal_articles": 1,
     "cc_by_list": [
@@ -20,8 +20,8 @@
       }
     ],
     "oa_status": {
-      "green": 1,
-      "hybrid": 1
+      "hybrid": 1,
+      "green": 1
     },
     "preprints": 1,
     "preprint_list": [
@@ -34,7 +34,7 @@
         "license": "cc-by"
       }
     ],
-    "citations_in_year": 107,
+    "citations_in_year": 136,
     "most_cited_in_year": [
       {
         "title": "Promoting narrative CVs to improve research evaluation? A review of opinion pieces and experiments",
@@ -43,7 +43,7 @@
         "venue": "Research Evaluation",
         "year": 2023,
         "license": null,
-        "citations": 18
+        "citations": 23
       },
       {
         "title": "Technology hype: Dealing with bold expectations and overpromising",
@@ -52,25 +52,7 @@
         "venue": "TATuP - Zeitschrift für Technikfolgenabschätzung in Theorie und Praxis",
         "year": 2023,
         "license": "cc-by",
-        "citations": 11
-      },
-      {
-        "title": "Over‐promotion and caution in abstracts of preprints during the COVID ‐19 crisis",
-        "doi": "10.1002/leap.1411",
-        "openalex": "https://openalex.org/W3185872250",
-        "venue": "Learned Publishing",
-        "year": 2021,
-        "license": null,
-        "citations": 8
-      },
-      {
-        "title": "Dataset of search queries to map scientific publications to the UN sustainable development goals",
-        "doi": "10.1016/j.dib.2021.106731",
-        "openalex": "https://openalex.org/W3120920648",
-        "venue": "Data in Brief",
-        "year": 2021,
-        "license": "cc-by",
-        "citations": 8
+        "citations": 12
       },
       {
         "title": "Self-correction of science: a comparative study of negative citations and post-publication peer review",
@@ -79,7 +61,25 @@
         "venue": "Scientometrics",
         "year": 2020,
         "license": null,
-        "citations": 7
+        "citations": 10
+      },
+      {
+        "title": "Over‐promotion and caution in abstracts of preprints during the COVID‐19 crisis",
+        "doi": "10.1002/leap.1411",
+        "openalex": "https://openalex.org/W3185872250",
+        "venue": "Learned Publishing",
+        "year": 2021,
+        "license": null,
+        "citations": 9
+      },
+      {
+        "title": "Dataset of search queries to map scientific publications to the UN sustainable development goals",
+        "doi": "10.1016/j.dib.2021.106731",
+        "openalex": "https://openalex.org/W3120920648",
+        "venue": "Data in Brief",
+        "year": 2021,
+        "license": "cc-by",
+        "citations": 9
       }
     ],
     "blog_posts_left_out": 0
@@ -127,8 +127,8 @@
         "reviews_of": [],
         "license": "cc-by-4.0",
         "version": null,
-        "views": 261,
-        "downloads": 241,
+        "views": 315,
+        "downloads": 334,
         "citations": 0,
         "releases": 2,
         "sources": [
@@ -143,8 +143,8 @@
         "reviews_of": [],
         "license": "cc-by-4.0",
         "version": null,
-        "views": 163,
-        "downloads": 58,
+        "views": 186,
+        "downloads": 70,
         "citations": 0,
         "releases": 2,
         "sources": [
@@ -159,8 +159,8 @@
         "reviews_of": [],
         "license": "cc-by-4.0",
         "version": null,
-        "views": 193,
-        "downloads": 52,
+        "views": 216,
+        "downloads": 62,
         "citations": 0,
         "releases": 2,
         "sources": [
@@ -210,17 +210,17 @@
         "handle": "freddie2310.bsky.social",
         "platform": "Bluesky",
         "url": "https://bsky.app/profile/freddie2310.bsky.social",
-        "followers": 767,
-        "posts": 20,
-        "favourites_received": 26,
-        "boosts_made": 519,
+        "followers": 771,
+        "posts": 24,
+        "favourites_received": 38,
+        "boosts_made": 542,
         "top_post": {
-          "url": "https://bsky.app/profile/freddie2310.bsky.social/post/3mj2645auo22q",
-          "score": 10,
-          "favourites": 6,
-          "boosts": 4,
-          "date": "2026-04-09",
-          "text": "🚀 Happy to announce the Concordancer is now available in Cortext Manager! @umr-lisis.bsky.social \n➟ Search any word or expression in a corpus and view it in context\n➟ Use it with the Sctfc Doc Parser for citation context analysis\n\ndocs.cortext.net/concordancer/\nFunded by @nanobub"
+          "url": "https://bsky.app/profile/freddie2310.bsky.social/post/3n4xamejzms2i",
+          "score": 13,
+          "favourites": 8,
+          "boosts": 5,
+          "date": "2026-12-18",
+          "text": "How do we navigate the fragmented landscape of online scholarly communication? With Jacopo Ambrosj @jacopoambrosj.bsky.social, we're publishing a taxonomy of communication patterns across 450+ venues ➡️ Journal of Documentation doi.org/10.1108/JD-0..."
         },
         "bridged": false,
         "sources": [
@@ -229,7 +229,7 @@
         ]
       }
     ],
-    "posts_total": 20,
+    "posts_total": 24,
     "videos_total": 0
   },
   "citations": {

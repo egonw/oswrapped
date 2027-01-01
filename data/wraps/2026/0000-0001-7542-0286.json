@@ -4,10 +4,10 @@
   "name": "Egon Willighagen",
   "wikidata": "Q20895241",
   "openalex": "A5060194743",
-  "generated": "2026-12-06",
+  "generated": "2027-01-01",
   "created": "2026-12-05T18:19:51Z",
   "articles": {
-    "works_total": 66,
+    "works_total": 69,
     "journal_articles": 9,
     "cc_by_journal_articles": 8,
     "cc_by_list": [
@@ -39,7 +39,7 @@
         "title": "Promoting co-creation and flexibility in transdisciplinary research projects on alternatives - the agile approach of the virtual human platform for safety assessment project",
         "doi": "10.1016/j.namjnl.2026.100154",
         "openalex": "https://openalex.org/W7225449940",
-        "venue": "NAM journal.",
+        "venue": "NAM Journal",
         "year": 2026,
         "license": "cc-by"
       },
@@ -86,15 +86,7 @@
       {
         "title": "INTOXICOM Workshop Report: Advancing FAIR toxicology research output across Europe: ELIXIR & FAIRsharing studies",
         "doi": "10.37044/osf.io/64dfv_v1",
-        "openalex": "https://openalex.org/W7160328509",
-        "venue": "BioHackrXiv (OSF Preprints)",
-        "year": 2026,
-        "license": "cc-by"
-      },
-      {
-        "title": "INTOXICOM Workshop Report: Making toxicology tools more accessible and interoperable",
-        "doi": "10.37044/osf.io/u3fnh",
-        "openalex": "https://openalex.org/W7203735421",
+        "openalex": "https://openalex.org/W7160004947",
         "venue": "BioHackrXiv (OSF Preprints)",
         "year": 2026,
         "license": "cc-by"
@@ -108,12 +100,12 @@
         "license": "cc-by"
       },
       {
-        "title": "Limburg Open Science Communities",
-        "doi": null,
-        "openalex": "https://openalex.org/W7160365937",
-        "venue": "OSF Preprints (OSF Preprints)",
+        "title": "INTOXICOM Workshop Report: Making toxicology tools more accessible and interoperable",
+        "doi": "10.37044/osf.io/u3fnh",
+        "openalex": "https://openalex.org/W7203735421",
+        "venue": "BioHackrXiv (OSF Preprints)",
         "year": 2026,
-        "license": null
+        "license": "cc-by"
       },
       {
         "title": "BioHackrXiv: Creating a federated publishing platform",
@@ -146,9 +138,17 @@
         "venue": "ChemRxiv",
         "year": 2026,
         "license": "cc-by"
+      },
+      {
+        "title": "NPs4NPs: the Nanopublications for Natural Product Research Community Initiative",
+        "doi": "10.26434/chemrxiv.15014544/v1",
+        "openalex": "https://openalex.org/W7253838831",
+        "venue": "ChemRxiv",
+        "year": 2026,
+        "license": "cc-by"
       }
     ],
-    "citations_in_year": 2072,
+    "citations_in_year": 2402,
     "most_cited_in_year": [
       {
         "title": "Artificial intelligence for natural product drug discovery",
@@ -157,7 +157,7 @@
         "venue": "Nature Reviews Drug Discovery",
         "year": 2023,
         "license": null,
-        "citations": 298
+        "citations": 350
       },
       {
         "title": "WikiPathways 2024: next generation pathway database",
@@ -166,7 +166,7 @@
         "venue": "Nucleic Acids Research",
         "year": 2023,
         "license": "cc-by",
-        "citations": 293
+        "citations": 319
       },
       {
         "title": "The LOTUS initiative for open knowledge management in natural products research",
@@ -175,7 +175,7 @@
         "venue": "eLife",
         "year": 2022,
         "license": "cc-by",
-        "citations": 174
+        "citations": 205
       },
       {
         "title": "FAIR Principles: Interpretations and Implementation Considerations",
@@ -184,7 +184,7 @@
         "venue": "Data Intelligence",
         "year": 2019,
         "license": "cc-by",
-        "citations": 145
+        "citations": 179
       },
       {
         "title": "WikiPathways: connecting communities",
@@ -193,10 +193,10 @@
         "venue": "Nucleic Acids Research",
         "year": 2020,
         "license": "cc-by",
-        "citations": 98
+        "citations": 111
       }
     ],
-    "blog_posts_left_out": 17
+    "blog_posts_left_out": 20
   },
   "reviews": {
     "crossref": {
@@ -224,26 +224,26 @@
     "written": []
   },
   "data": {
-    "records_total": 43,
+    "records_total": 42,
     "types": {
-      "Dataset": 13,
+      "Dataset": 11,
       "Software": 11,
       "Text": 6,
       "Poster": 6,
-      "Presentation": 3,
+      "Presentation": 4,
       "Collection": 1,
       "Other": 1,
       "Event": 1,
       "Workflow": 1
     },
-    "datasets": 13,
+    "datasets": 11,
     "open_datasets": 8,
     "software": 11,
     "software_releases": 57,
     "licenses": {
       "cc-by-4.0": 10,
-      "none given": 5,
       "mit-license": 4,
+      "none given": 3,
       "cc-by-sa-4.0": 2,
       "cc0-1.0": 1,
       "lgpl-2.1": 1,
@@ -252,12 +252,12 @@
       "gpl-3.0": 1
     },
     "sources": {
-      "DataCite": 11,
-      "Zenodo": 32
+      "DataCite": 9,
+      "Zenodo": 33
     },
     "list": [
       {
-        "doi": "10.6084/m9.figshare.c.8884903",
+        "doi": "10.6084/m9.figshare.c.8884903.v1",
         "title": "Semantic annotation of bioactivity data in PubChem using the Resource Description Framework (RDF) and standard ontologies",
         "type": "Collection",
         "publisher": "figshare",
@@ -278,8 +278,8 @@
         "reviews_of": [],
         "license": "cc-by-4.0",
         "version": "2026-12",
-        "views": 4156,
-        "downloads": 11727,
+        "views": 4349,
+        "downloads": 12075,
         "citations": 0,
         "releases": 13,
         "sources": [
@@ -294,8 +294,8 @@
         "reviews_of": [],
         "license": "other-open",
         "version": "3.4.1",
-        "views": 2808,
-        "downloads": 1022,
+        "views": 2905,
+        "downloads": 1081,
         "citations": 0,
         "releases": 12,
         "sources": [
@@ -309,25 +309,9 @@
         "publisher": "Zenodo",
         "reviews_of": [],
         "license": "cc-by-sa-4.0",
-        "version": "2026-07-27",
-        "views": 282,
-        "downloads": 66,
-        "citations": 0,
-        "releases": 2,
-        "sources": [
-          "Zenodo"
-        ]
-      },
-      {
-        "doi": "10.5281/zenodo.21264952",
-        "title": "Gene Ontology Biological Process Annotations for Previously Unannotated Key Events in Organ-Specific Adverse Outcome Pathway Networks",
-        "type": "Dataset",
-        "publisher": "Zenodo",
-        "reviews_of": [],
-        "license": "cc-by-4.0",
-        "version": null,
-        "views": 371,
-        "downloads": 57,
+        "version": "2026-12-14",
+        "views": 367,
+        "downloads": 135,
         "citations": 0,
         "releases": 3,
         "sources": [
@@ -341,11 +325,27 @@
         "publisher": "Zenodo",
         "reviews_of": [],
         "license": "cc-by-sa-4.0",
-        "version": "1.2.3",
-        "views": 249,
-        "downloads": 31,
+        "version": "2.3.1",
+        "views": 595,
+        "downloads": 99,
         "citations": 0,
-        "releases": 6,
+        "releases": 36,
+        "sources": [
+          "Zenodo"
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.21264952",
+        "title": "Gene Ontology Biological Process Annotations for Previously Unannotated Key Events in Organ-Specific Adverse Outcome Pathway Networks",
+        "type": "Dataset",
+        "publisher": "Zenodo",
+        "reviews_of": [],
+        "license": "cc-by-4.0",
+        "version": null,
+        "views": 403,
+        "downloads": 83,
+        "citations": 0,
+        "releases": 4,
         "sources": [
           "Zenodo"
         ]
@@ -387,20 +387,6 @@
         "views": 0,
         "downloads": 0,
         "citations": 2,
-        "releases": 1,
-        "sources": [
-          "DataCite"
-        ]
-      },
-      {
-        "doi": "10.25504/fairsharing.522e02",
-        "title": "FAIRsharing record for: Cosmetic ingredient database",
-        "type": "Dataset",
-        "publisher": "FAIRsharing",
-        "license": null,
-        "views": 0,
-        "downloads": 0,
-        "citations": 0,
         "releases": 1,
         "sources": [
           "DataCite"
@@ -449,20 +435,6 @@
         ]
       },
       {
-        "doi": "10.25504/fairsharing.f37bb6",
-        "title": "FAIRsharing record for: Biocides in the environment ",
-        "type": "Dataset",
-        "publisher": "FAIRsharing",
-        "license": null,
-        "views": 0,
-        "downloads": 0,
-        "citations": 0,
-        "releases": 1,
-        "sources": [
-          "DataCite"
-        ]
-      },
-      {
         "doi": "10.5281/zenodo.4390079",
         "title": "Unifying the Identification of Biomedical Entities with the Bioregistry",
         "type": "Software",
@@ -470,8 +442,8 @@
         "reviews_of": [],
         "license": "mit-license",
         "version": "v0.15.15",
-        "views": 11352,
-        "downloads": 3557,
+        "views": 11821,
+        "downloads": 3741,
         "citations": 0,
         "releases": 33,
         "sources": [
@@ -486,8 +458,8 @@
         "reviews_of": [],
         "license": "cc-by-4.0",
         "version": "bacting-1.0.14",
-        "views": 8741,
-        "downloads": 1361,
+        "views": 8938,
+        "downloads": 1381,
         "citations": 0,
         "releases": 7,
         "sources": [
@@ -502,7 +474,7 @@
         "reviews_of": [],
         "license": "lgpl-2.1",
         "version": "2.14",
-        "views": 694,
+        "views": 728,
         "downloads": 75,
         "citations": 0,
         "releases": 5,
@@ -518,8 +490,8 @@
         "reviews_of": [],
         "license": "cc-by-4.0",
         "version": "jqudt-1.5.4",
-        "views": 335,
-        "downloads": 56,
+        "views": 365,
+        "downloads": 57,
         "citations": 0,
         "releases": 3,
         "sources": [
@@ -534,8 +506,8 @@
         "reviews_of": [],
         "license": "apache2.0",
         "version": "v0.2.8",
-        "views": 366,
-        "downloads": 36,
+        "views": 411,
+        "downloads": 44,
         "citations": 0,
         "releases": 2,
         "sources": [
@@ -550,8 +522,8 @@
         "reviews_of": [],
         "license": "gpl-3.0",
         "version": "v1.0.0",
-        "views": 396,
-        "downloads": 29,
+        "views": 403,
+        "downloads": 33,
         "citations": 0,
         "releases": 1,
         "sources": [
@@ -566,8 +538,8 @@
         "reviews_of": [],
         "license": "mit-license",
         "version": "1.0.0",
-        "views": 299,
-        "downloads": 27,
+        "views": 312,
+        "downloads": 32,
         "citations": 0,
         "releases": 1,
         "sources": [
@@ -582,26 +554,10 @@
         "reviews_of": [],
         "license": "mit-license",
         "version": "v1.4",
-        "views": 288,
-        "downloads": 20,
+        "views": 310,
+        "downloads": 31,
         "citations": 0,
         "releases": 2,
-        "sources": [
-          "Zenodo"
-        ]
-      },
-      {
-        "doi": "10.5281/zenodo.18468942",
-        "title": "pyBioDataFuse",
-        "type": "Software",
-        "publisher": "Zenodo",
-        "reviews_of": [],
-        "license": "cc-by-4.0",
-        "version": "v1.3.1",
-        "views": 313,
-        "downloads": 6,
-        "citations": 0,
-        "releases": 1,
         "sources": [
           "Zenodo"
         ]
@@ -614,8 +570,24 @@
         "reviews_of": [],
         "license": "mit-license",
         "version": "v1.0",
-        "views": 172,
-        "downloads": 5,
+        "views": 201,
+        "downloads": 12,
+        "citations": 0,
+        "releases": 1,
+        "sources": [
+          "Zenodo"
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.18468942",
+        "title": "pyBioDataFuse",
+        "type": "Software",
+        "publisher": "Zenodo",
+        "reviews_of": [],
+        "license": "cc-by-4.0",
+        "version": "v1.3.1",
+        "views": 321,
+        "downloads": 8,
         "citations": 0,
         "releases": 1,
         "sources": [
@@ -630,8 +602,8 @@
         "reviews_of": [],
         "license": "cc-by-4.0",
         "version": "2025",
-        "views": 160,
-        "downloads": 3,
+        "views": 165,
+        "downloads": 5,
         "citations": 0,
         "releases": 1,
         "sources": [
@@ -646,8 +618,8 @@
         "reviews_of": [],
         "license": "cc-by-4.0",
         "version": "v1.0.1",
-        "views": 1969,
-        "downloads": 91,
+        "views": 1991,
+        "downloads": 94,
         "citations": 0,
         "releases": 5,
         "sources": [
@@ -657,7 +629,7 @@
     ]
   },
   "outreach": {
-    "presentations": 3,
+    "presentations": 4,
     "presentation_list": [
       {
         "doi": "10.5281/zenodo.18654361",
@@ -667,8 +639,8 @@
         "reviews_of": [],
         "license": "cc-by-4.0",
         "version": null,
-        "views": 318,
-        "downloads": 276,
+        "views": 329,
+        "downloads": 286,
         "citations": 0,
         "releases": 1,
         "sources": [
@@ -683,8 +655,8 @@
         "reviews_of": [],
         "license": "cc-by-4.0",
         "version": null,
-        "views": 519,
-        "downloads": 107,
+        "views": 526,
+        "downloads": 113,
         "citations": 0,
         "releases": 1,
         "sources": [
@@ -699,8 +671,24 @@
         "reviews_of": [],
         "license": "cc-by-4.0",
         "version": null,
-        "views": 23,
-        "downloads": 20,
+        "views": 29,
+        "downloads": 29,
+        "citations": 0,
+        "releases": 1,
+        "sources": [
+          "Zenodo"
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.25197559",
+        "title": "Hiding ontologies in user-oriented interfaces: 15 years of research in the life sciences",
+        "type": "Presentation",
+        "publisher": "Zenodo",
+        "reviews_of": [],
+        "license": "cc-by-4.0",
+        "version": null,
+        "views": 16,
+        "downloads": 16,
         "citations": 0,
         "releases": 1,
         "sources": [
@@ -718,8 +706,8 @@
         "reviews_of": [],
         "license": "cc-by-4.0",
         "version": null,
-        "views": 119,
-        "downloads": 26,
+        "views": 128,
+        "downloads": 29,
         "citations": 0,
         "releases": 1,
         "sources": [
@@ -734,8 +722,8 @@
         "reviews_of": [],
         "license": "cc-by-4.0",
         "version": null,
-        "views": 148,
-        "downloads": 17,
+        "views": 163,
+        "downloads": 26,
         "citations": 0,
         "releases": 1,
         "sources": [
@@ -750,8 +738,8 @@
         "reviews_of": [],
         "license": "cc-by-4.0",
         "version": null,
-        "views": 21,
-        "downloads": 15,
+        "views": 33,
+        "downloads": 20,
         "citations": 0,
         "releases": 1,
         "sources": [
@@ -766,8 +754,8 @@
         "reviews_of": [],
         "license": "cc-by-4.0",
         "version": null,
-        "views": 19,
-        "downloads": 14,
+        "views": 22,
+        "downloads": 16,
         "citations": 0,
         "releases": 1,
         "sources": [
@@ -782,8 +770,8 @@
         "reviews_of": [],
         "license": "cc-by-4.0",
         "version": null,
-        "views": 23,
-        "downloads": 10,
+        "views": 28,
+        "downloads": 15,
         "citations": 0,
         "releases": 1,
         "sources": [
@@ -806,17 +794,45 @@
       }
     ],
     "nanopubs": {
-      "total": 12,
+      "total": 15,
       "types": {
         "citations (CiTO)": 7,
         "creative works": 6,
+        "event participations": 2,
         "assertion templates": 2,
+        "approvesOf": 1,
+        "disapprovesOf": 1,
+        "grlc-query": 1,
         "event observations": 1,
         "comments": 1,
-        "scholarly works": 1,
-        "event participations": 1
+        "scholarly works": 1
       },
       "latest": [
+        {
+          "uri": "https://w3id.org/np/RA-Wi7xOHWxLrQ2Due59UmApvCq1Jv1Gcl-BumIVJZDls",
+          "date": "2026-12-21",
+          "label": "approves of RAKV6mk6CT",
+          "types": [
+            "http://purl.org/nanopub/x/approvesOf",
+            "http://purl.org/nanopub/x/disapprovesOf"
+          ]
+        },
+        {
+          "uri": "https://w3id.org/np/RAdnMxHCu0SrHcYe9M-yd__w4-FW63roQ7CB659gJ6kss",
+          "date": "2026-12-21",
+          "label": "Get all citation intent nanopublications.",
+          "types": [
+            "https://w3id.org/kpxl/grlc/grlc-query"
+          ]
+        },
+        {
+          "uri": "https://w3id.org/np/RAcBem5zqBMpfyG1wfOOGTgKCVGA04usWnWQgk3Wx1Cto",
+          "date": "2026-12-13",
+          "label": "Egon Willighagen is participant in BioHackathon Europe 2026",
+          "types": [
+            "http://www.wikidata.org/entity/P1344"
+          ]
+        },
         {
           "uri": "https://w3id.org/np/RAX0aDTJHPCK-UtSbhwH17UWwfDHR1LC1Q220SRjXT0JI",
           "date": "2026-10-20",
@@ -935,8 +951,8 @@
         "reviews_of": [],
         "license": "cc-by-4.0",
         "version": "v1.0.1",
-        "views": 1969,
-        "downloads": 91,
+        "views": 1991,
+        "downloads": 94,
         "citations": 0,
         "releases": 5,
         "sources": [
@@ -953,12 +969,12 @@
     ],
     "wikidata_edits": 100000,
     "wikidata_capped": true,
-    "wikipedia_edits": 68,
+    "wikipedia_edits": 70,
     "wikipedias": [
       {
         "wiki": "en",
         "host": "en.wikipedia.org",
-        "edits": 63
+        "edits": 65
       },
       {
         "wiki": "nl",
@@ -1030,11 +1046,6 @@
         },
         {
           "wiki": "de",
-          "title": "Andreas Dräger (Bioinformatiker)",
-          "url": "https://de.wikipedia.org/wiki/Andreas_Dr%C3%A4ger_%28Bioinformatiker%29"
-        },
-        {
-          "wiki": "de",
           "title": "Avogadro (Moleküleditor)",
           "url": "https://de.wikipedia.org/wiki/Avogadro_%28Molek%C3%BCleditor%29"
         },
@@ -1042,6 +1053,11 @@
           "wiki": "de",
           "title": "SPLASH",
           "url": "https://de.wikipedia.org/wiki/SPLASH"
+        },
+        {
+          "wiki": "de",
+          "title": "Andreas Dräger (Bioinformatiker)",
+          "url": "https://de.wikipedia.org/wiki/Andreas_Dr%C3%A4ger_%28Bioinformatiker%29"
         },
         {
           "wiki": "de",
@@ -1115,18 +1131,23 @@
         },
         {
           "wiki": "en",
-          "title": "Gerhard Ecker",
-          "url": "https://en.wikipedia.org/wiki/Gerhard_Ecker"
-        },
-        {
-          "wiki": "en",
           "title": "ChemSpider",
           "url": "https://en.wikipedia.org/wiki/ChemSpider"
         },
         {
           "wiki": "en",
+          "title": "Gerhard Ecker",
+          "url": "https://en.wikipedia.org/wiki/Gerhard_Ecker"
+        },
+        {
+          "wiki": "en",
           "title": "JOELib",
           "url": "https://en.wikipedia.org/wiki/JOELib"
+        },
+        {
+          "wiki": "en",
+          "title": "Wikidata",
+          "url": "https://en.wikipedia.org/wiki/Wikidata"
         },
         {
           "wiki": "en",
@@ -1170,11 +1191,6 @@
         },
         {
           "wiki": "en",
-          "title": "Wikidata",
-          "url": "https://en.wikipedia.org/wiki/Wikidata"
-        },
-        {
-          "wiki": "en",
           "title": "Nanoinformatics",
           "url": "https://en.wikipedia.org/wiki/Nanoinformatics"
         },
@@ -1190,18 +1206,8 @@
         },
         {
           "wiki": "en",
-          "title": "Andreas Dräger",
-          "url": "https://en.wikipedia.org/wiki/Andreas_Dr%C3%A4ger"
-        },
-        {
-          "wiki": "en",
           "title": "List of OBO Foundry ontologies",
           "url": "https://en.wikipedia.org/wiki/List_of_OBO_Foundry_ontologies"
-        },
-        {
-          "wiki": "en",
-          "title": "Metadata",
-          "url": "https://en.wikipedia.org/wiki/Metadata"
         },
         {
           "wiki": "en",
@@ -1210,18 +1216,8 @@
         },
         {
           "wiki": "en",
-          "title": "Ejabberd",
-          "url": "https://en.wikipedia.org/wiki/Ejabberd"
-        },
-        {
-          "wiki": "en",
           "title": "CAS Registry Number",
           "url": "https://en.wikipedia.org/wiki/CAS_Registry_Number"
-        },
-        {
-          "wiki": "en",
-          "title": "Arnold Munnich",
-          "url": "https://en.wikipedia.org/wiki/Arnold_Munnich"
         },
         {
           "wiki": "en",
@@ -1245,8 +1241,18 @@
         },
         {
           "wiki": "en",
+          "title": "Metadata",
+          "url": "https://en.wikipedia.org/wiki/Metadata"
+        },
+        {
+          "wiki": "en",
           "title": "Metascience",
           "url": "https://en.wikipedia.org/wiki/Metascience"
+        },
+        {
+          "wiki": "en",
+          "title": "Arnold Munnich",
+          "url": "https://en.wikipedia.org/wiki/Arnold_Munnich"
         },
         {
           "wiki": "en",
@@ -1355,12 +1361,12 @@
         "handle": "egonw@social.edu.nl",
         "url": "https://social.edu.nl/@egonw",
         "platform": "fediverse",
-        "followers": 741,
-        "posts": 435,
-        "replies": 242,
-        "boosts_made": 540,
-        "favourites_received": 604,
-        "boosts_received": 412,
+        "followers": 756,
+        "posts": 488,
+        "replies": 278,
+        "boosts_made": 578,
+        "favourites_received": 721,
+        "boosts_received": 521,
         "top_post": {
           "url": "https://social.edu.nl/@egonw/115954595299720952",
           "score": 110,
@@ -1378,17 +1384,17 @@
         "handle": "egonw@mastodon.social",
         "url": "https://mastodon.social/@egonw",
         "platform": "fediverse",
-        "followers": 1048,
-        "posts": 764,
-        "replies": 379,
-        "boosts_made": 1636,
-        "favourites_received": 919,
-        "boosts_received": 445,
+        "followers": 1070,
+        "posts": 744,
+        "replies": 383,
+        "boosts_made": 1646,
+        "favourites_received": 996,
+        "boosts_received": 495,
         "top_post": {
           "url": "https://mastodon.social/@egonw/117466907108906368",
-          "score": 91,
+          "score": 90,
           "favourites": 49,
-          "boosts": 42,
+          "boosts": 41,
           "date": "2026-10-19",
           "text": "if you are serious about  # enshitification   and  # sovereignty  , but you still want to be on old platform &quot;to not use/lose your audience&quot;:  1. drop news on inclusive, equitable, open platforms like the  # fediverse   at least an hour earlier than on older platforms 2"
         },
@@ -1397,7 +1403,7 @@
         ]
       }
     ],
-    "posts_total": 1199,
+    "posts_total": 1232,
     "videos_total": 0
   },
   "biohackrxiv": [
@@ -1436,13 +1442,19 @@
   ],
   "citations": {
     "data": {
-      "outputs": 99,
-      "citations": 3,
+      "outputs": 100,
+      "citations": 6,
       "self_citations": 0,
       "cited": [
         {
           "doi": "10.5281/zenodo.24215047",
           "title": "FAIR implementation ecosystem for toxicology",
+          "citations": 1,
+          "self_citations": 0
+        },
+        {
+          "doi": "10.25504/fairsharing.44ce98",
+          "title": "FAIRsharing record for: Chemistry",
           "citations": 1,
           "self_citations": 0
         },
@@ -1457,14 +1469,32 @@
           "title": "NanoWiki (release 4)",
           "citations": 1,
           "self_citations": 0
+        },
+        {
+          "doi": "10.5281/zenodo.17967619",
+          "title": "PlantMetWiki RDF",
+          "citations": 1,
+          "self_citations": 0
+        },
+        {
+          "doi": "10.32614/cran.package.genalg",
+          "title": "genalg: R Based Genetic Algorithm",
+          "citations": 1,
+          "self_citations": 0
         }
       ]
     },
     "software": {
-      "outputs": 18,
-      "citations": 1,
+      "outputs": 17,
+      "citations": 2,
       "self_citations": 0,
       "cited": [
+        {
+          "doi": "10.5281/zenodo.21384259",
+          "title": "AOP-Wiki RDF Dashboard",
+          "citations": 1,
+          "self_citations": 0
+        },
         {
           "doi": "10.5281/zenodo.17802424",
           "title": "SnapQuery",
@@ -1499,8 +1529,8 @@
         ]
       }
     ],
-    "repositories": 143,
-    "with_citation_cff": 44,
+    "repositories": 147,
+    "with_citation_cff": 45,
     "list": [
       {
         "forge": "GitHub",
@@ -1508,7 +1538,7 @@
         "url": "https://github.com/wikipathways/wikipathways-database",
         "fork": false,
         "citation_cff": true,
-        "contributions": 340,
+        "contributions": 392,
         "mirrors": [
           "https://codeberg.org/wikipathways/wikipathways-database"
         ]
@@ -1546,11 +1576,20 @@
       },
       {
         "forge": "GitHub",
+        "name": "WDscholia/scholia",
+        "url": "https://github.com/WDscholia/scholia",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 77,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
         "name": "wikipathways/wikipathways-data-release",
         "url": "https://github.com/wikipathways/wikipathways-data-release",
         "fork": false,
         "citation_cff": true,
-        "contributions": 42,
+        "contributions": 56,
         "mirrors": []
       },
       {
@@ -1559,9 +1598,40 @@
         "url": "https://github.com/BlueObelisk/cmlxom",
         "fork": false,
         "citation_cff": true,
-        "contributions": 36,
+        "contributions": 51,
         "mirrors": [
           "https://codeberg.org/BlueObelisk/cmlxom"
+        ]
+      },
+      {
+        "forge": "GitHub",
+        "name": "cdk/cdk",
+        "url": "https://github.com/cdk/cdk",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 48,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "BlueObelisk/euclid",
+        "url": "https://github.com/BlueObelisk/euclid",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 44,
+        "mirrors": [
+          "https://codeberg.org/BlueObelisk/euclid"
+        ]
+      },
+      {
+        "forge": "GitHub",
+        "name": "egonw/org.pathvisio.io.rdf",
+        "url": "https://github.com/egonw/org.pathvisio.io.rdf",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 40,
+        "mirrors": [
+          "https://codeberg.org/egonw/org.pathvisio.io.rdf"
         ]
       },
       {
@@ -1584,17 +1654,6 @@
       },
       {
         "forge": "GitHub",
-        "name": "BlueObelisk/euclid",
-        "url": "https://github.com/BlueObelisk/euclid",
-        "fork": false,
-        "citation_cff": true,
-        "contributions": 32,
-        "mirrors": [
-          "https://codeberg.org/BlueObelisk/euclid"
-        ]
-      },
-      {
-        "forge": "GitHub",
         "name": "egonw/bacting-bioclipse",
         "url": "https://github.com/egonw/bacting-bioclipse",
         "fork": false,
@@ -1603,15 +1662,6 @@
         "mirrors": [
           "https://codeberg.org/egonw/bacting-bioclipse"
         ]
-      },
-      {
-        "forge": "GitHub",
-        "name": "cdk/cdk",
-        "url": "https://github.com/cdk/cdk",
-        "fork": false,
-        "citation_cff": true,
-        "contributions": 30,
-        "mirrors": []
       },
       {
         "forge": "GitHub",
@@ -1672,26 +1722,6 @@
         "mirrors": []
       },
       {
-        "forge": "GitHub",
-        "name": "egonw/org.pathvisio.io.rdf",
-        "url": "https://github.com/egonw/org.pathvisio.io.rdf",
-        "fork": false,
-        "citation_cff": true,
-        "contributions": 18,
-        "mirrors": [
-          "https://codeberg.org/egonw/org.pathvisio.io.rdf"
-        ]
-      },
-      {
-        "forge": "GitHub",
-        "name": "WDscholia/scholia",
-        "url": "https://github.com/WDscholia/scholia",
-        "fork": false,
-        "citation_cff": true,
-        "contributions": 13,
-        "mirrors": []
-      },
-      {
         "forge": "Codeberg",
         "name": "chemistry-development-kit/cdk-scaffold",
         "url": "https://codeberg.org/chemistry-development-kit/cdk-scaffold",
@@ -1720,6 +1750,15 @@
       },
       {
         "forge": "GitHub",
+        "name": "wikipathways/SPARQLQueries",
+        "url": "https://github.com/wikipathways/SPARQLQueries",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 10,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
         "name": "TGX-UM/bop-hub",
         "url": "https://github.com/TGX-UM/bop-hub",
         "fork": false,
@@ -1740,15 +1779,6 @@
         "forge": "GitHub",
         "name": "bridgedb/tiwid",
         "url": "https://github.com/bridgedb/tiwid",
-        "fork": false,
-        "citation_cff": true,
-        "contributions": 6,
-        "mirrors": []
-      },
-      {
-        "forge": "GitHub",
-        "name": "wikipathways/SPARQLQueries",
-        "url": "https://github.com/wikipathways/SPARQLQueries",
         "fork": false,
         "citation_cff": true,
         "contributions": 6,
@@ -1857,6 +1887,15 @@
       },
       {
         "forge": "GitHub",
+        "name": "egonw/libGPML",
+        "url": "https://github.com/egonw/libGPML",
+        "fork": true,
+        "citation_cff": true,
+        "contributions": 2,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
         "name": "egonw/molinorg",
         "url": "https://github.com/egonw/molinorg",
         "fork": false,
@@ -1924,7 +1963,7 @@
         "url": "https://github.com/egonw/blog2",
         "fork": false,
         "citation_cff": false,
-        "contributions": 508,
+        "contributions": 549,
         "mirrors": []
       },
       {
@@ -1933,7 +1972,7 @@
         "url": "https://github.com/egonw/blog",
         "fork": false,
         "citation_cff": false,
-        "contributions": 417,
+        "contributions": 452,
         "mirrors": [
           "https://codeberg.org/egonw/blog"
         ]
@@ -1944,7 +1983,7 @@
         "url": "https://github.com/BlueObelisk/iupac-names",
         "fork": false,
         "citation_cff": false,
-        "contributions": 231,
+        "contributions": 236,
         "mirrors": [
           "https://codeberg.org/BlueObelisk/iupac-names"
         ]
@@ -1955,7 +1994,7 @@
         "url": "https://github.com/biohackrxiv/bhxiv-index",
         "fork": false,
         "citation_cff": false,
-        "contributions": 194,
+        "contributions": 227,
         "mirrors": []
       },
       {
@@ -1964,25 +2003,7 @@
         "url": "https://github.com/wikipathways/wikipathways-collection",
         "fork": false,
         "citation_cff": false,
-        "contributions": 119,
-        "mirrors": []
-      },
-      {
-        "forge": "GitHub",
-        "name": "wikipathways/wikipathways.github.io",
-        "url": "https://github.com/wikipathways/wikipathways.github.io",
-        "fork": false,
-        "citation_cff": false,
-        "contributions": 85,
-        "mirrors": []
-      },
-      {
-        "forge": "Codeberg",
-        "name": "egonw/wikipathways-collection",
-        "url": "https://codeberg.org/egonw/wikipathways-collection",
-        "fork": false,
-        "citation_cff": false,
-        "contributions": 69,
+        "contributions": 132,
         "mirrors": []
       },
       {
@@ -1991,7 +2012,25 @@
         "url": "https://github.com/egonw/oswrapped",
         "fork": false,
         "citation_cff": false,
-        "contributions": 53,
+        "contributions": 94,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "wikipathways/wikipathways.github.io",
+        "url": "https://github.com/wikipathways/wikipathways.github.io",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 87,
+        "mirrors": []
+      },
+      {
+        "forge": "Codeberg",
+        "name": "egonw/wikipathways-collection",
+        "url": "https://codeberg.org/egonw/wikipathways-collection",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 72,
         "mirrors": []
       },
       {
@@ -2014,6 +2053,15 @@
       },
       {
         "forge": "GitHub",
+        "name": "FAIR4ChemNL/training-material",
+        "url": "https://github.com/FAIR4ChemNL/training-material",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 36,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
         "name": "VHP4Safety/ui-casestudy-config",
         "url": "https://github.com/VHP4Safety/ui-casestudy-config",
         "fork": false,
@@ -2022,6 +2070,15 @@
         "mirrors": [
           "https://codeberg.org/VHP4Safety/ui-casestudy-config"
         ]
+      },
+      {
+        "forge": "GitHub",
+        "name": "VHP4Safety/vhp-www",
+        "url": "https://github.com/VHP4Safety/vhp-www",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 33,
+        "mirrors": []
       },
       {
         "forge": "GitHub",
@@ -2036,32 +2093,14 @@
       },
       {
         "forge": "GitHub",
-        "name": "VHP4Safety/vhp-www",
-        "url": "https://github.com/VHP4Safety/vhp-www",
-        "fork": false,
-        "citation_cff": false,
-        "contributions": 31,
-        "mirrors": []
-      },
-      {
-        "forge": "GitHub",
         "name": "bridgedb/datasources",
         "url": "https://github.com/bridgedb/datasources",
         "fork": false,
         "citation_cff": false,
-        "contributions": 30,
+        "contributions": 31,
         "mirrors": [
           "https://codeberg.org/bridgedb/datasources"
         ]
-      },
-      {
-        "forge": "GitHub",
-        "name": "FAIR4ChemNL/training-material",
-        "url": "https://github.com/FAIR4ChemNL/training-material",
-        "fork": false,
-        "citation_cff": false,
-        "contributions": 26,
-        "mirrors": []
       },
       {
         "forge": "GitHub",
@@ -2148,6 +2187,24 @@
       },
       {
         "forge": "GitHub",
+        "name": "biohackrxiv/publication-template",
+        "url": "https://github.com/biohackrxiv/publication-template",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 13,
+        "mirrors": []
+      },
+      {
+        "forge": "Codeberg",
+        "name": "egonw/egonw-cv",
+        "url": "https://codeberg.org/egonw/egonw-cv",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 13,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
         "name": "Sara-Morsy/ExpoPortal",
         "url": "https://github.com/Sara-Morsy/ExpoPortal",
         "fork": false,
@@ -2175,24 +2232,6 @@
       },
       {
         "forge": "GitHub",
-        "name": "biohackrxiv/publication-template",
-        "url": "https://github.com/biohackrxiv/publication-template",
-        "fork": false,
-        "citation_cff": false,
-        "contributions": 12,
-        "mirrors": []
-      },
-      {
-        "forge": "Codeberg",
-        "name": "egonw/egonw-cv",
-        "url": "https://codeberg.org/egonw/egonw-cv",
-        "fork": false,
-        "citation_cff": false,
-        "contributions": 12,
-        "mirrors": []
-      },
-      {
-        "forge": "GitHub",
         "name": "egonw/6ppd_transformations",
         "url": "https://github.com/egonw/6ppd_transformations",
         "fork": false,
@@ -2211,6 +2250,17 @@
       },
       {
         "forge": "GitHub",
+        "name": "bridgedb/data",
+        "url": "https://github.com/bridgedb/data",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 8,
+        "mirrors": [
+          "https://codeberg.org/bridgedb/data"
+        ]
+      },
+      {
+        "forge": "GitHub",
         "name": "VHP4Safety/vhp4safety-docs",
         "url": "https://github.com/VHP4Safety/vhp4safety-docs",
         "fork": false,
@@ -2219,6 +2269,15 @@
         "mirrors": [
           "https://codeberg.org/VHP4Safety/vhp4safety-docs"
         ]
+      },
+      {
+        "forge": "GitHub",
+        "name": "wikipathways/WikiPathwaysCurator",
+        "url": "https://github.com/wikipathways/WikiPathwaysCurator",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 8,
+        "mirrors": []
       },
       {
         "forge": "GitHub",
@@ -2300,17 +2359,6 @@
         "citation_cff": false,
         "contributions": 5,
         "mirrors": []
-      },
-      {
-        "forge": "GitHub",
-        "name": "bridgedb/data",
-        "url": "https://github.com/bridgedb/data",
-        "fork": false,
-        "citation_cff": false,
-        "contributions": 5,
-        "mirrors": [
-          "https://codeberg.org/bridgedb/data"
-        ]
       },
       {
         "forge": "GitHub",
@@ -2415,6 +2463,15 @@
       },
       {
         "forge": "GitHub",
+        "name": "biohackrxiv/bhxiv-gen-pdf",
+        "url": "https://github.com/biohackrxiv/bhxiv-gen-pdf",
+        "fork": true,
+        "citation_cff": false,
+        "contributions": 4,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
         "name": "biohackrxiv/biohackrxiv.github.io",
         "url": "https://github.com/biohackrxiv/biohackrxiv.github.io",
         "fork": false,
@@ -2438,15 +2495,6 @@
         "fork": false,
         "citation_cff": false,
         "contributions": 4,
-        "mirrors": []
-      },
-      {
-        "forge": "GitHub",
-        "name": "biohackrxiv/bhxiv-gen-pdf",
-        "url": "https://github.com/biohackrxiv/bhxiv-gen-pdf",
-        "fork": true,
-        "citation_cff": false,
-        "contributions": 3,
         "mirrors": []
       },
       {
@@ -2498,15 +2546,6 @@
         "forge": "GitHub",
         "name": "wikipathways/sandbox-wp.gh.io",
         "url": "https://github.com/wikipathways/sandbox-wp.gh.io",
-        "fork": false,
-        "citation_cff": false,
-        "contributions": 3,
-        "mirrors": []
-      },
-      {
-        "forge": "GitHub",
-        "name": "wikipathways/WikiPathwaysCurator",
-        "url": "https://github.com/wikipathways/WikiPathwaysCurator",
         "fork": false,
         "citation_cff": false,
         "contributions": 3,
@@ -2631,6 +2670,15 @@
       },
       {
         "forge": "GitHub",
+        "name": "opensmiles/OpenSMILES",
+        "url": "https://github.com/opensmiles/OpenSMILES",
+        "fork": true,
+        "citation_cff": false,
+        "contributions": 2,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
         "name": "wikipathways/wikipathways-assets",
         "url": "https://github.com/wikipathways/wikipathways-assets",
         "fork": false,
@@ -2706,6 +2754,15 @@
         "name": "egonw/wikipathways-citedin",
         "url": "https://codeberg.org/egonw/wikipathways-citedin",
         "fork": false,
+        "citation_cff": false,
+        "contributions": 1,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "elixir2026-project22/biohackrxiv-publication",
+        "url": "https://github.com/elixir2026-project22/biohackrxiv-publication",
+        "fork": true,
         "citation_cff": false,
         "contributions": 1,
         "mirrors": []
@@ -2820,6 +2877,15 @@
       },
       {
         "forge": "GitHub",
+        "name": "wikipathways/Snorql-UI",
+        "url": "https://github.com/wikipathways/Snorql-UI",
+        "fork": true,
+        "citation_cff": false,
+        "contributions": 1,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
         "name": "xmetdb/xmetdb-server",
         "url": "https://github.com/xmetdb/xmetdb-server",
         "fork": false,
@@ -2835,7 +2901,7 @@
         "platform": "Rogue Scholar",
         "handle": "chem-bla-ics",
         "url": "https://chem-bla-ics.linkedchemistry.info",
-        "posts": 33,
+        "posts": 36,
         "citations": 4,
         "self_citations": 0,
         "cited": [
@@ -2856,7 +2922,7 @@
         ]
       }
     ],
-    "posts_total": 33,
+    "posts_total": 36,
     "citations": 4,
     "self_citations": 0
   },
@@ -2892,7 +2958,7 @@
         "sources": [
           "ELIXIR"
         ],
-        "modified": "2026-10-09"
+        "modified": "2026-12-17"
       }
     ],
     "updated_list": [
@@ -2919,7 +2985,7 @@
         "sources": [
           "ELIXIR"
         ],
-        "modified": "2026-10-09",
+        "modified": "2026-12-17",
         "open": false
       }
     ],

@@ -4,7 +4,7 @@
   "name": "Lars G. Willighagen",
   "wikidata": "Q45907528",
   "openalex": "A5090914801",
-  "generated": "2026-12-06",
+  "generated": "2027-01-01",
   "created": "2026-12-06T10:49:46Z",
   "articles": {
     "works_total": 3,
@@ -14,7 +14,7 @@
     "oa_status": {},
     "preprints": 0,
     "preprint_list": [],
-    "citations_in_year": 305,
+    "citations_in_year": 331,
     "most_cited_in_year": [
       {
         "title": "WikiPathways 2024: next generation pathway database",
@@ -23,7 +23,7 @@
         "venue": "Nucleic Acids Research",
         "year": 2023,
         "license": "cc-by",
-        "citations": 293
+        "citations": 319
       },
       {
         "title": "Library of Identification Resources: a FAIR overview of taxonomic keys",
@@ -62,7 +62,7 @@
         "citations": 1
       }
     ],
-    "blog_posts_left_out": 2
+    "blog_posts_left_out": 3
   },
   "methods": {
     "protocols": [],
@@ -94,11 +94,24 @@
     "poster_list": []
   },
   "knowledge": {
-    "usernames": [],
-    "wikidata_edits": 0,
+    "usernames": [
+      "Lagewi"
+    ],
+    "wikidata_edits": 1007,
     "wikidata_capped": false,
-    "wikipedia_edits": 0,
-    "wikipedias": [],
+    "wikipedia_edits": 8,
+    "wikipedias": [
+      {
+        "wiki": "en",
+        "host": "en.wikipedia.org",
+        "edits": 7
+      },
+      {
+        "wiki": "nl",
+        "host": "nl.wikipedia.org",
+        "edits": 1
+      }
+    ],
     "commons": [],
     "citations": {
       "pages": [
@@ -108,7 +121,7 @@
           "url": "https://en.wikipedia.org/wiki/WikiPathways"
         }
       ],
-      "works_searched": 120,
+      "works_searched": 118,
       "wikipedias": [
         "da",
         "de",
@@ -119,8 +132,8 @@
     },
     "commons_open": 0,
     "gbif": {
-      "occurrences": 1258,
-      "identifications": 1441
+      "occurrences": 1283,
+      "identifications": 1468
     }
   },
   "social": {
@@ -129,11 +142,11 @@
         "handle": "larsgw@mastodon.social",
         "url": "https://mastodon.social/@larsgw",
         "platform": "fediverse",
-        "followers": 160,
-        "posts": 62,
-        "replies": 34,
-        "boosts_made": 34,
-        "favourites_received": 63,
+        "followers": 161,
+        "posts": 64,
+        "replies": 33,
+        "boosts_made": 35,
+        "favourites_received": 64,
         "boosts_received": 20,
         "top_post": {
           "url": "https://mastodon.social/@larsgw/116917740879113195",
@@ -170,7 +183,7 @@
         ]
       }
     ],
-    "posts_total": 76,
+    "posts_total": 78,
     "videos_total": 0
   },
   "biohackrxiv": [],
@@ -206,9 +219,36 @@
         ]
       }
     ],
-    "repositories": 17,
-    "with_citation_cff": 2,
+    "repositories": 45,
+    "with_citation_cff": 7,
     "list": [
+      {
+        "forge": "GitHub",
+        "name": "identification-resources/catalog",
+        "url": "https://github.com/identification-resources/catalog",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 111,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "citation-js/citation-js",
+        "url": "https://github.com/citation-js/citation-js",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 62,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "WDscholia/scholia",
+        "url": "https://github.com/WDscholia/scholia",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 21,
+        "mirrors": []
+      },
       {
         "forge": "GitHub",
         "name": "cdli-gh/framework-api-client",
@@ -216,6 +256,24 @@
         "fork": false,
         "citation_cff": true,
         "contributions": 2,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "wikipathways/wikipathways-database",
+        "url": "https://github.com/wikipathways/wikipathways-database",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 2,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "identification-resources/browser-extension",
+        "url": "https://github.com/identification-resources/browser-extension",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 1,
         "mirrors": []
       },
       {
@@ -233,7 +291,43 @@
         "url": "https://gitlab.com/cdli/framework",
         "fork": false,
         "citation_cff": false,
-        "contributions": 135,
+        "contributions": 134,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "identification-resources/identification-resources.github.io",
+        "url": "https://github.com/identification-resources/identification-resources.github.io",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 132,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "identification-resources/formica",
+        "url": "https://github.com/identification-resources/formica",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 73,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "identification-resources/find-resources",
+        "url": "https://github.com/identification-resources/find-resources",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 24,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "citation-js/plugin-software-formats",
+        "url": "https://github.com/citation-js/plugin-software-formats",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 17,
         "mirrors": []
       },
       {
@@ -251,7 +345,43 @@
         "url": "https://github.com/larsgw/citation.js",
         "fork": false,
         "citation_cff": false,
+        "contributions": 17,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "citation-js/bundle-tool",
+        "url": "https://github.com/citation-js/bundle-tool",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 16,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "citation-js/plugin-isbn",
+        "url": "https://github.com/citation-js/plugin-isbn",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 14,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "identification-resources/tools",
+        "url": "https://github.com/identification-resources/tools",
+        "fork": false,
+        "citation_cff": false,
         "contributions": 13,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "citation-js/replacer",
+        "url": "https://github.com/citation-js/replacer",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 11,
         "mirrors": []
       },
       {
@@ -265,11 +395,74 @@
       },
       {
         "forge": "GitHub",
+        "name": "citation-js/plugin-enw",
+        "url": "https://github.com/citation-js/plugin-enw",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 8,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "citation-js/plugin-hayagriva",
+        "url": "https://github.com/citation-js/plugin-hayagriva",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 8,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "citation-js/site",
+        "url": "https://github.com/citation-js/site",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 8,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "citation-js/plugin-orcid",
+        "url": "https://github.com/citation-js/plugin-orcid",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 4,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "citation-js/toolforge-tool",
+        "url": "https://github.com/citation-js/toolforge-tool",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 4,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
         "name": "larsgw/abbreviso-bundle",
         "url": "https://github.com/larsgw/abbreviso-bundle",
         "fork": false,
         "citation_cff": false,
         "contributions": 4,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "citation-js/plugin-quickstatements",
+        "url": "https://github.com/citation-js/plugin-quickstatements",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 3,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "citation-js/plugin-wikipedia-templates",
+        "url": "https://github.com/citation-js/plugin-wikipedia-templates",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 3,
         "mirrors": []
       },
       {
@@ -285,6 +478,60 @@
         "forge": "GitLab",
         "name": "cdli/cdli-docs",
         "url": "https://gitlab.com/cdli/cdli-docs",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 2,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "citation-js/cff-generator",
+        "url": "https://github.com/citation-js/cff-generator",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 2,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "citation-js/plugin-pubmed",
+        "url": "https://github.com/citation-js/plugin-pubmed",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 2,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "citation-js/plugin-refer",
+        "url": "https://github.com/citation-js/plugin-refer",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 2,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "citation-js/plugin-refworks",
+        "url": "https://github.com/citation-js/plugin-refworks",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 2,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "citation-js/plugin-zotero-translation-server",
+        "url": "https://github.com/citation-js/plugin-zotero-translation-server",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 2,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "citation-js/title",
+        "url": "https://github.com/citation-js/title",
         "fork": false,
         "citation_cff": false,
         "contributions": 2,
@@ -310,8 +557,26 @@
       },
       {
         "forge": "GitHub",
+        "name": "kdl-org/kdljs",
+        "url": "https://github.com/kdl-org/kdljs",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 2,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
         "name": "larsgw/larsgw.github.io",
         "url": "https://github.com/larsgw/larsgw.github.io",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 2,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "wikipathways/wikipathways.github.io",
+        "url": "https://github.com/wikipathways/wikipathways.github.io",
         "fork": false,
         "citation_cff": false,
         "contributions": 2,
@@ -381,13 +646,13 @@
         "platform": "Rogue Scholar",
         "handle": "Syntaxus baccata",
         "url": "https://larsgw.blogspot.com/",
-        "posts": 5,
+        "posts": 6,
         "citations": 0,
         "self_citations": 0,
         "cited": []
       }
     ],
-    "posts_total": 5,
+    "posts_total": 6,
     "citations": 0,
     "self_citations": 0
   },

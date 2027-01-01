@@ -4,12 +4,12 @@
   "name": "Claudia Frick",
   "wikidata": "Q109279222",
   "openalex": "A5090240889",
-  "generated": "2026-12-06",
+  "generated": "2027-01-01",
   "created": "2026-12-06T14:45:06Z",
   "articles": {
-    "works_total": 12,
-    "journal_articles": 5,
-    "cc_by_journal_articles": 4,
+    "works_total": 14,
+    "journal_articles": 6,
+    "cc_by_journal_articles": 5,
     "cc_by_list": [
       {
         "title": "Out of Order: Queere, kritische und inklusive Perspektiven auf Ordnung und Abweichung",
@@ -42,10 +42,18 @@
         "venue": "BIBLIOTHEK Forschung und Praxis",
         "year": 2026,
         "license": "cc-by"
+      },
+      {
+        "title": "Der Masterstudiengang Bibliotheks- und Informationswissenschaft (MALIS) der TH Köln: Ein Modell für die Personalentwicklung an Bibliotheken",
+        "doi": "10.3205/mbi000646",
+        "openalex": "https://openalex.org/W7252719348",
+        "venue": "GMS. Medizin - Bibliothek - Information",
+        "year": 2026,
+        "license": "cc-by"
       }
     ],
     "oa_status": {
-      "diamond": 4,
+      "diamond": 5,
       "closed": 1
     },
     "preprints": 1,
@@ -59,7 +67,7 @@
         "license": "cc-by"
       }
     ],
-    "citations_in_year": 65,
+    "citations_in_year": 74,
     "most_cited_in_year": [
       {
         "title": "Eleven strategies for making reproducible research and open science training the norm at research institutions",
@@ -68,7 +76,7 @@
         "venue": "eLife",
         "year": 2023,
         "license": "cc-by",
-        "citations": 32
+        "citations": 36
       },
       {
         "title": "Science communication on TikTok: toward transformative and post-normal science",
@@ -77,7 +85,7 @@
         "venue": "Frontiers in Communication",
         "year": 2025,
         "license": "cc-by",
-        "citations": 12
+        "citations": 14
       },
       {
         "title": "Central European high-resolution gridded daily data sets (HYRAS): Mean temperature and relative humidity",
@@ -89,21 +97,21 @@
         "citations": 4
       },
       {
+        "title": "Wissenschaftskommunikation",
+        "doi": "10.1515/9783111032030-027",
+        "openalex": "https://openalex.org/W4398219003",
+        "venue": "De Gruyter eBooks",
+        "year": 2024,
+        "license": "cc-by-nc-nd",
+        "citations": 4
+      },
+      {
         "title": "A bulk parametrization of melting snowflakes with explicit liquid water fraction for the COSMO model",
         "doi": "10.5194/gmd-6-1925-2013",
         "openalex": "https://openalex.org/W2131823025",
         "venue": "Geoscientific model development",
         "year": 2013,
         "license": "cc-by",
-        "citations": 3
-      },
-      {
-        "title": "A Case Study of High-Impact Wet Snowfall in Northwest Germany (25–27 November 2005): Observations, Dynamics, and Forecast Performance",
-        "doi": "10.1175/waf-d-11-00084.1",
-        "openalex": "https://openalex.org/W2073177669",
-        "venue": "Weather and Forecasting",
-        "year": 2012,
-        "license": null,
         "citations": 3
       }
     ],
@@ -128,9 +136,9 @@
     "written": []
   },
   "data": {
-    "records_total": 3,
+    "records_total": 4,
     "types": {
-      "JournalArticle": 1,
+      "JournalArticle": 2,
       "Text": 1,
       "InteractiveResource": 1
     },
@@ -140,7 +148,7 @@
     "software_releases": 0,
     "licenses": {},
     "sources": {
-      "DataCite": 2,
+      "DataCite": 3,
       "Zenodo": 1
     },
     "list": []
@@ -171,7 +179,7 @@
           "url": "https://de.wikipedia.org/wiki/Christian_Drosten"
         }
       ],
-      "works_searched": 42,
+      "works_searched": 45,
       "wikipedias": [
         "da",
         "de",
@@ -192,19 +200,19 @@
         "handle": "fuzzyleapfrog@chaos.social",
         "url": "https://chaos.social/@fuzzyleapfrog",
         "platform": "fediverse",
-        "followers": 4805,
-        "posts": 2001,
-        "replies": 1560,
-        "boosts_made": 399,
-        "favourites_received": 21940,
-        "boosts_received": 5484,
+        "followers": 4853,
+        "posts": 1993,
+        "replies": 1549,
+        "boosts_made": 402,
+        "favourites_received": 20309,
+        "boosts_received": 4515,
         "top_post": {
-          "url": "https://chaos.social/@fuzzyleapfrog/116501024312288726",
-          "score": 2241,
-          "favourites": 1383,
-          "boosts": 858,
-          "date": "2026-05-01",
-          "text": "Von Dinosaur Couch 🦕🦖    https://  shopdinosaur.com/"
+          "url": "https://chaos.social/@fuzzyleapfrog/117331759889235333",
+          "score": 801,
+          "favourites": 541,
+          "boosts": 260,
+          "date": "2026-09-25",
+          "text": "Ich würde gerne in das Paralleluniversum wechseln, in dem all die Ressourcen, die in diesem Universum in generative KI geflossen sind, stattdessen in HI (Human Intelligence) geflossen sind, also in Schulen, Bibliotheken, Museen, Theater, Parks, Spiele, Kunstkurse, Volkshochschule"
         },
         "sources": [
           "Wikidata",
@@ -212,7 +220,7 @@
         ]
       }
     ],
-    "posts_total": 2001,
+    "posts_total": 1993,
     "videos_total": 0
   },
   "citations": {
@@ -255,8 +263,8 @@
         "license": "cc-by-4.0",
         "publisher": "Zenodo",
         "kind": null,
-        "views": 45,
-        "downloads": 118,
+        "views": 50,
+        "downloads": 157,
         "sources": [
           "Zenodo"
         ]
@@ -270,8 +278,8 @@
         "license": "cc-by-4.0",
         "publisher": "Zenodo",
         "kind": null,
-        "views": 45,
-        "downloads": 118,
+        "views": 50,
+        "downloads": 157,
         "sources": [
           "Zenodo"
         ],
@@ -280,7 +288,7 @@
     ],
     "resources": 1,
     "open": 1,
-    "downloads": 118,
+    "downloads": 157,
     "oersi": [],
     "dalia": [],
     "elixir": [],

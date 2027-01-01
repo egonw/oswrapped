@@ -4,12 +4,12 @@
   "name": "Adriano Rutz",
   "wikidata": "Q97455964",
   "openalex": "A5029012304",
-  "generated": "2026-12-06",
+  "generated": "2027-01-01",
   "created": "2026-12-06T07:27:14Z",
   "articles": {
-    "works_total": 9,
-    "journal_articles": 2,
-    "cc_by_journal_articles": 1,
+    "works_total": 12,
+    "journal_articles": 3,
+    "cc_by_journal_articles": 2,
     "cc_by_list": [
       {
         "title": "MultiMS2: A curated multi-modal, multi-energy spectral library for metabolomics",
@@ -18,14 +18,30 @@
         "venue": "GigaScience",
         "year": 2026,
         "license": "cc-by"
+      },
+      {
+        "title": "MIBiG 5.0: advancing biosynthetic gene cluster curation through global collaboration",
+        "doi": "10.1093/nar/gkag1161",
+        "openalex": "https://openalex.org/W7250713060",
+        "venue": "Nucleic Acids Research",
+        "year": 2026,
+        "license": "cc-by"
       }
     ],
     "oa_status": {
-      "hybrid": 1,
-      "gold": 1
+      "gold": 2,
+      "hybrid": 1
     },
-    "preprints": 3,
+    "preprints": 5,
     "preprint_list": [
+      {
+        "title": "The Digital Botanical Gardens Initiative",
+        "doi": "10.3897/arphapreprints.e222636",
+        "openalex": "https://openalex.org/W7225702531",
+        "venue": null,
+        "year": 2026,
+        "license": "cc-by"
+      },
       {
         "title": "LipidOracle: Ambiguity-aware lipid annotation across fragmentation methods",
         "doi": "10.26434/chemrxiv.15009711/v1",
@@ -43,15 +59,23 @@
         "license": "cc-by-nc-nd"
       },
       {
-        "title": "The Digital Botanical Gardens Initiative",
-        "doi": "10.3897/arphapreprints.e222636",
-        "openalex": "https://openalex.org/W7225702531",
-        "venue": null,
+        "title": "Matchms 1.0 - A Python library for large-scale processing and comparisons of tandem mass spectra",
+        "doi": "10.26434/chemrxiv.15013584/v1",
+        "openalex": "https://openalex.org/W7250021350",
+        "venue": "ChemRxiv",
+        "year": 2026,
+        "license": "cc-by-nc"
+      },
+      {
+        "title": "NPs4NPs: the Nanopublications for Natural Product Research Community Initiative",
+        "doi": "10.26434/chemrxiv.15014544/v1",
+        "openalex": "https://openalex.org/W7253838831",
+        "venue": "ChemRxiv",
         "year": 2026,
         "license": "cc-by"
       }
     ],
-    "citations_in_year": 723,
+    "citations_in_year": 825,
     "most_cited_in_year": [
       {
         "title": "MIBiG 4.0: advancing biosynthetic gene cluster curation through global collaboration",
@@ -60,7 +84,7 @@
         "venue": "Nucleic Acids Research",
         "year": 2024,
         "license": "cc-by",
-        "citations": 213
+        "citations": 246
       },
       {
         "title": "The LOTUS initiative for open knowledge management in natural products research",
@@ -69,7 +93,7 @@
         "venue": "eLife",
         "year": 2022,
         "license": "cc-by",
-        "citations": 174
+        "citations": 205
       },
       {
         "title": "microbeMASST: a taxonomically informed mass spectrometry search tool for microbial metabolomics data",
@@ -78,7 +102,7 @@
         "venue": "Nature Microbiology",
         "year": 2024,
         "license": "cc-by",
-        "citations": 63
+        "citations": 65
       },
       {
         "title": "Discovery of metabolites prevails amid in-source fragmentation",
@@ -87,7 +111,7 @@
         "venue": "Nature Metabolism",
         "year": 2025,
         "license": null,
-        "citations": 32
+        "citations": 36
       },
       {
         "title": "Taxonomically Informed Scoring Enhances Confidence in Natural Products Annotation",
@@ -96,10 +120,10 @@
         "venue": "Frontiers in Plant Science",
         "year": 2019,
         "license": "cc-by",
-        "citations": 24
+        "citations": 26
       }
     ],
-    "blog_posts_left_out": 0
+    "blog_posts_left_out": 1
   },
   "reviews": {
     "crossref": {
@@ -107,8 +131,8 @@
       "in_year": []
     },
     "orcid": {
-      "total_all_years": 22,
-      "in_year": 3
+      "total_all_years": 23,
+      "in_year": 4
     },
     "received": [],
     "written": []
@@ -142,8 +166,8 @@
         "reviews_of": [],
         "license": "cc-by-4.0",
         "version": null,
-        "views": 34820,
-        "downloads": 23568,
+        "views": 35729,
+        "downloads": 25292,
         "citations": 0,
         "releases": 1,
         "sources": [
@@ -158,8 +182,8 @@
         "reviews_of": [],
         "license": "cc-by-4.0",
         "version": null,
-        "views": 2637,
-        "downloads": 1117,
+        "views": 2719,
+        "downloads": 1175,
         "citations": 0,
         "releases": 1,
         "sources": [
@@ -174,8 +198,8 @@
         "reviews_of": [],
         "license": "mit-license",
         "version": "v0.15.15",
-        "views": 11352,
-        "downloads": 3557,
+        "views": 11821,
+        "downloads": 3741,
         "citations": 0,
         "releases": 33,
         "sources": [
@@ -190,8 +214,8 @@
         "reviews_of": [],
         "license": "cc-zero",
         "version": "1.33",
-        "views": 4839,
-        "downloads": 1086,
+        "views": 5022,
+        "downloads": 1113,
         "citations": 0,
         "releases": 12,
         "sources": [
@@ -206,8 +230,8 @@
         "reviews_of": [],
         "license": "apache2.0",
         "version": "1.0.0",
-        "views": 15315,
-        "downloads": 961,
+        "views": 15459,
+        "downloads": 990,
         "citations": 0,
         "releases": 3,
         "sources": [
@@ -222,8 +246,8 @@
         "reviews_of": [],
         "license": "agpl-3.0-or-later",
         "version": "2.13.0",
-        "views": 4135,
-        "downloads": 742,
+        "views": 4341,
+        "downloads": 764,
         "citations": 0,
         "releases": 1,
         "sources": [
@@ -238,8 +262,8 @@
         "reviews_of": [],
         "license": "mit-license",
         "version": "1.6.7",
-        "views": 2896,
-        "downloads": 726,
+        "views": 2967,
+        "downloads": 734,
         "citations": 0,
         "releases": 2,
         "sources": [
@@ -254,8 +278,8 @@
         "reviews_of": [],
         "license": "mit-license",
         "version": "1.9.0",
-        "views": 2219,
-        "downloads": 513,
+        "views": 2300,
+        "downloads": 522,
         "citations": 0,
         "releases": 2,
         "sources": [
@@ -423,7 +447,7 @@
     "usernames": [
       "AdrianoRutz"
     ],
-    "wikidata_edits": 28375,
+    "wikidata_edits": 28593,
     "wikidata_capped": false,
     "wikipedia_edits": 128,
     "wikipedias": [
@@ -451,6 +475,11 @@
     "commons": [],
     "citations": {
       "pages": [
+        {
+          "wiki": "de",
+          "title": "Griechische Nieswurz",
+          "url": "https://de.wikipedia.org/wiki/Griechische_Nieswurz"
+        },
         {
           "wiki": "en",
           "title": "Biocuration",
@@ -487,7 +516,7 @@
           "url": "https://fr.wikipedia.org/wiki/Produit_naturel"
         }
       ],
-      "works_searched": 74,
+      "works_searched": 77,
       "wikipedias": [
         "da",
         "de",
@@ -508,19 +537,19 @@
         "handle": "adafede@mastodon.online",
         "url": "https://mastodon.online/@adafede",
         "platform": "fediverse",
-        "followers": 171,
+        "followers": 173,
         "posts": 6,
         "replies": 5,
-        "boosts_made": 74,
+        "boosts_made": 78,
         "favourites_received": 8,
         "boosts_received": 0,
         "top_post": {
-          "url": "https://mastodon.online/@adafede/116691040043799989",
-          "score": 4,
-          "favourites": 4,
+          "url": "https://mastodon.online/@adafede/117738363958707202",
+          "score": 2,
+          "favourites": 2,
           "boosts": 0,
-          "date": "2026-06-04",
-          "text": "@ jonny      https://  en.wikipedia.org/wiki/List_of_  longest-living_organisms  ,   https://  en.wikipedia.org/wiki/Largest_  organisms  , then in terms of weird biologic processes:   https://  en.wikipedia.org/wiki/Cryptobi  osis  ,   https://  en.wikipedia.org/wiki/Apparent  _"
+          "date": "2026-12-06",
+          "text": "Super cool Dashboard by the one and only   @ egonw    !    https://  egonw.github.io/oswrapped/wrap  s/2026/0000-0003-0443-9902/    # openScience"
         },
         "sources": [
           "Wikidata",
@@ -535,18 +564,18 @@
   "citations": {
     "data": {
       "outputs": 11,
-      "citations": 9,
+      "citations": 10,
       "self_citations": 0,
       "cited": [
         {
-          "doi": "10.5281/zenodo.5607185",
-          "title": "ISDB: In Silico Spectral Database (of Natural Products)",
-          "citations": 4,
+          "doi": "10.5281/zenodo.5794106",
+          "title": "The LOTUS Initiative for Open Natural Products Research: frozen dataset union wikidata (with metadata)",
+          "citations": 5,
           "self_citations": 0
         },
         {
-          "doi": "10.5281/zenodo.5794106",
-          "title": "The LOTUS Initiative for Open Natural Products Research: frozen dataset union wikidata (with metadata)",
+          "doi": "10.5281/zenodo.5607185",
+          "title": "ISDB: In Silico Spectral Database (of Natural Products)",
           "citations": 4,
           "self_citations": 0
         },
@@ -590,8 +619,8 @@
         ]
       }
     ],
-    "repositories": 52,
-    "with_citation_cff": 20,
+    "repositories": 76,
+    "with_citation_cff": 23,
     "list": [
       {
         "forge": "GitHub",
@@ -599,25 +628,16 @@
         "url": "https://github.com/taxonomicallyinformedannotation/tima",
         "fork": false,
         "citation_cff": true,
-        "contributions": 1154,
+        "contributions": 2246,
         "mirrors": []
       },
       {
         "forge": "GitHub",
-        "name": "spectra-to-knowledge/SpectraToQueries",
-        "url": "https://github.com/spectra-to-knowledge/SpectraToQueries",
+        "name": "lotus-initiative/lotus-explore-rs",
+        "url": "https://github.com/lotus-initiative/lotus-explore-rs",
         "fork": false,
         "citation_cff": true,
-        "contributions": 276,
-        "mirrors": []
-      },
-      {
-        "forge": "GitHub",
-        "name": "Adafede/CentroidR",
-        "url": "https://github.com/Adafede/CentroidR",
-        "fork": false,
-        "citation_cff": true,
-        "contributions": 255,
+        "contributions": 1237,
         "mirrors": []
       },
       {
@@ -626,7 +646,16 @@
         "url": "https://github.com/Adafede/sapid",
         "fork": false,
         "citation_cff": true,
-        "contributions": 245,
+        "contributions": 586,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "Adafede/CentroidR",
+        "url": "https://github.com/Adafede/CentroidR",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 566,
         "mirrors": []
       },
       {
@@ -635,16 +664,7 @@
         "url": "https://github.com/Adafede/cascade",
         "fork": false,
         "citation_cff": true,
-        "contributions": 231,
-        "mirrors": []
-      },
-      {
-        "forge": "GitHub",
-        "name": "Adafede/SpectRalLibRaRies",
-        "url": "https://github.com/Adafede/SpectRalLibRaRies",
-        "fork": false,
-        "citation_cff": true,
-        "contributions": 214,
+        "contributions": 520,
         "mirrors": []
       },
       {
@@ -653,16 +673,25 @@
         "url": "https://github.com/Adafede/EthnoBotaPhyWR",
         "fork": false,
         "citation_cff": true,
-        "contributions": 208,
+        "contributions": 485,
         "mirrors": []
       },
       {
         "forge": "GitHub",
-        "name": "Adafede/mztab-m-rs",
-        "url": "https://github.com/Adafede/mztab-m-rs",
+        "name": "spectra-to-knowledge/SpectraToQueries",
+        "url": "https://github.com/spectra-to-knowledge/SpectraToQueries",
         "fork": false,
         "citation_cff": true,
-        "contributions": 170,
+        "contributions": 323,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "Adafede/SpectRalLibRaRies",
+        "url": "https://github.com/Adafede/SpectRalLibRaRies",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 311,
         "mirrors": []
       },
       {
@@ -671,16 +700,16 @@
         "url": "https://github.com/Adafede/rusti-graben",
         "fork": false,
         "citation_cff": true,
-        "contributions": 115,
+        "contributions": 286,
         "mirrors": []
       },
       {
         "forge": "GitHub",
-        "name": "zamboni-lab/MultiMS2",
-        "url": "https://github.com/zamboni-lab/MultiMS2",
+        "name": "zamboni-lab/mztab-m-rs",
+        "url": "https://github.com/zamboni-lab/mztab-m-rs",
         "fork": false,
         "citation_cff": true,
-        "contributions": 45,
+        "contributions": 243,
         "mirrors": []
       },
       {
@@ -689,7 +718,16 @@
         "url": "https://github.com/Adafede/wd-curation-r",
         "fork": false,
         "citation_cff": true,
-        "contributions": 42,
+        "contributions": 111,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "zamboni-lab/MultiMS2",
+        "url": "https://github.com/zamboni-lab/MultiMS2",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 61,
         "mirrors": []
       },
       {
@@ -721,6 +759,15 @@
       },
       {
         "forge": "GitHub",
+        "name": "lotus-initiative/lotus-sparql-examples",
+        "url": "https://github.com/lotus-initiative/lotus-sparql-examples",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 28,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
         "name": "matchms/matchms",
         "url": "https://github.com/matchms/matchms",
         "fork": false,
@@ -734,7 +781,25 @@
         "url": "https://github.com/HUPO-PSI/mzTab-M",
         "fork": false,
         "citation_cff": true,
-        "contributions": 8,
+        "contributions": 14,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "Adafede/wd-labels-to-iupac",
+        "url": "https://github.com/Adafede/wd-labels-to-iupac",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 10,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "zamboni-lab/masster-dist",
+        "url": "https://github.com/zamboni-lab/masster-dist",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 3,
         "mirrors": []
       },
       {
@@ -744,15 +809,6 @@
         "fork": false,
         "citation_cff": true,
         "contributions": 2,
-        "mirrors": []
-      },
-      {
-        "forge": "GitHub",
-        "name": "Adafede/wd-labels-to-iupac",
-        "url": "https://github.com/Adafede/wd-labels-to-iupac",
-        "fork": false,
-        "citation_cff": true,
-        "contributions": 1,
         "mirrors": []
       },
       {
@@ -779,16 +835,7 @@
         "url": "https://github.com/Adafede/dioxus",
         "fork": false,
         "citation_cff": false,
-        "contributions": 1571,
-        "mirrors": []
-      },
-      {
-        "forge": "GitHub",
-        "name": "Adafede/marimo",
-        "url": "https://github.com/Adafede/marimo",
-        "fork": false,
-        "citation_cff": false,
-        "contributions": 882,
+        "contributions": 2589,
         "mirrors": []
       },
       {
@@ -797,7 +844,25 @@
         "url": "https://github.com/Adafede/adafede.github.io",
         "fork": false,
         "citation_cff": false,
-        "contributions": 489,
+        "contributions": 1018,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "Adafede/marimo",
+        "url": "https://github.com/Adafede/marimo",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 968,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "zamboni-lab/smartclass",
+        "url": "https://github.com/zamboni-lab/smartclass",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 303,
         "mirrors": []
       },
       {
@@ -806,13 +871,13 @@
         "url": "https://codeberg.org/adafede/pages",
         "fork": false,
         "citation_cff": false,
-        "contributions": 274,
+        "contributions": 294,
         "mirrors": []
       },
       {
         "forge": "GitHub",
-        "name": "zamboni-lab/smartclass",
-        "url": "https://github.com/zamboni-lab/smartclass",
+        "name": "lotus-initiative/lotus-manuscript-isnptta",
+        "url": "https://github.com/lotus-initiative/lotus-manuscript-isnptta",
         "fork": false,
         "citation_cff": false,
         "contributions": 118,
@@ -824,16 +889,25 @@
         "url": "https://github.com/Adafede/my-presentations",
         "fork": false,
         "citation_cff": false,
-        "contributions": 64,
+        "contributions": 114,
         "mirrors": []
       },
       {
         "forge": "GitHub",
-        "name": "spectra-to-knowledge/miadb-visualization",
-        "url": "https://github.com/spectra-to-knowledge/miadb-visualization",
+        "name": "lotus-initiative/lotus-presentations",
+        "url": "https://github.com/lotus-initiative/lotus-presentations",
         "fork": false,
         "citation_cff": false,
-        "contributions": 60,
+        "contributions": 113,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "lotusnprod/lotus-wikidata-interact",
+        "url": "https://github.com/lotusnprod/lotus-wikidata-interact",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 104,
         "mirrors": []
       },
       {
@@ -842,7 +916,70 @@
         "url": "https://github.com/Adafede/wd-np-up-to-date",
         "fork": false,
         "citation_cff": false,
-        "contributions": 35,
+        "contributions": 96,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "lotus-initiative/lotus-daily",
+        "url": "https://github.com/lotus-initiative/lotus-daily",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 92,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "lotusnprod/lotus-processor",
+        "url": "https://github.com/lotusnprod/lotus-processor",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 87,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "lotusnprod/lotus-search",
+        "url": "https://github.com/lotusnprod/lotus-search",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 62,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "spectra-to-knowledge/miadb-visualization",
+        "url": "https://github.com/spectra-to-knowledge/miadb-visualization",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 61,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "lotusnprod/lotusnprod.github.io",
+        "url": "https://github.com/lotusnprod/lotusnprod.github.io",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 55,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "zamboni-lab/lipidoracle-smiles",
+        "url": "https://github.com/zamboni-lab/lipidoracle-smiles",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 43,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "Adafede/wd-taxon-names",
+        "url": "https://github.com/Adafede/wd-taxon-names",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 30,
         "mirrors": []
       },
       {
@@ -851,7 +988,25 @@
         "url": "https://github.com/Adafede/my-queries",
         "fork": false,
         "citation_cff": false,
-        "contributions": 25,
+        "contributions": 29,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "taxonomicallyinformedannotation/tima-example-files",
+        "url": "https://github.com/taxonomicallyinformedannotation/tima-example-files",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 27,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "zamboni-lab/ion-type-analysis",
+        "url": "https://github.com/zamboni-lab/ion-type-analysis",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 27,
         "mirrors": []
       },
       {
@@ -874,35 +1029,17 @@
       },
       {
         "forge": "GitHub",
-        "name": "zamboni-lab/lipidoracle-smiles",
-        "url": "https://github.com/zamboni-lab/lipidoracle-smiles",
-        "fork": false,
-        "citation_cff": false,
-        "contributions": 21,
-        "mirrors": []
-      },
-      {
-        "forge": "GitHub",
-        "name": "zamboni-lab/ion-type-analysis",
-        "url": "https://github.com/zamboni-lab/ion-type-analysis",
-        "fork": false,
-        "citation_cff": false,
-        "contributions": 19,
-        "mirrors": []
-      },
-      {
-        "forge": "GitHub",
         "name": "Adafede/pre-commit-uv-pep723-upgrade",
         "url": "https://github.com/Adafede/pre-commit-uv-pep723-upgrade",
         "fork": false,
         "citation_cff": false,
-        "contributions": 15,
+        "contributions": 17,
         "mirrors": []
       },
       {
         "forge": "GitHub",
-        "name": "taxonomicallyinformedannotation/tima-example-files",
-        "url": "https://github.com/taxonomicallyinformedannotation/tima-example-files",
+        "name": "zamboni-lab/.github",
+        "url": "https://github.com/zamboni-lab/.github",
         "fork": false,
         "citation_cff": false,
         "contributions": 14,
@@ -910,17 +1047,26 @@
       },
       {
         "forge": "GitHub",
-        "name": "Adafede/wd-taxon-names",
-        "url": "https://github.com/Adafede/wd-taxon-names",
+        "name": "zamboni-lab/bop-dist",
+        "url": "https://github.com/zamboni-lab/bop-dist",
         "fork": false,
         "citation_cff": false,
-        "contributions": 13,
+        "contributions": 14,
         "mirrors": []
       },
       {
         "forge": "GitHub",
         "name": "commons-research/ontology-weaver",
         "url": "https://github.com/commons-research/ontology-weaver",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 10,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "lotusnprod/lotus-manuscript",
+        "url": "https://github.com/lotusnprod/lotus-manuscript",
         "fork": false,
         "citation_cff": false,
         "contributions": 10,
@@ -937,17 +1083,17 @@
       },
       {
         "forge": "GitHub",
-        "name": "zamboni-lab/bop-dist",
-        "url": "https://github.com/zamboni-lab/bop-dist",
+        "name": "flomehl/ET02_metabolomique_et_sante_humaine",
+        "url": "https://github.com/flomehl/ET02_metabolomique_et_sante_humaine",
         "fork": false,
         "citation_cff": false,
-        "contributions": 10,
+        "contributions": 8,
         "mirrors": []
       },
       {
         "forge": "GitHub",
-        "name": "flomehl/ET02_metabolomique_et_sante_humaine",
-        "url": "https://github.com/flomehl/ET02_metabolomique_et_sante_humaine",
+        "name": "lotusnprod/lotus-queries",
+        "url": "https://github.com/lotusnprod/lotus-queries",
         "fork": false,
         "citation_cff": false,
         "contributions": 8,
@@ -973,11 +1119,56 @@
       },
       {
         "forge": "GitHub",
+        "name": "zamboni-lab/mzforge-dist",
+        "url": "https://github.com/zamboni-lab/mzforge-dist",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 6,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
         "name": "samwho/obsidian-wikidata-importer",
         "url": "https://github.com/samwho/obsidian-wikidata-importer",
         "fork": false,
         "citation_cff": false,
         "contributions": 5,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "zamboni-lab/quack-dist",
+        "url": "https://github.com/zamboni-lab/quack-dist",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 5,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "zamboni-lab/fluxxy-dist",
+        "url": "https://github.com/zamboni-lab/fluxxy-dist",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 4,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "Adafede/redaktion-chemie-wd",
+        "url": "https://github.com/Adafede/redaktion-chemie-wd",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 3,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "zamboni-lab/lipidoracle",
+        "url": "https://github.com/zamboni-lab/lipidoracle",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 3,
         "mirrors": []
       },
       {
@@ -1009,6 +1200,15 @@
       },
       {
         "forge": "GitHub",
+        "name": "chemkg/chemrof",
+        "url": "https://github.com/chemkg/chemrof",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 2,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
         "name": "mzmine/mzmine",
         "url": "https://github.com/mzmine/mzmine",
         "fork": false,
@@ -1018,8 +1218,26 @@
       },
       {
         "forge": "GitHub",
-        "name": "Adafede/chemrof",
-        "url": "https://github.com/Adafede/chemrof",
+        "name": "rcp01/ChemoBot",
+        "url": "https://github.com/rcp01/ChemoBot",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 2,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "taxonomicallyinformedannotation/taxonomicallyinformedannotation.r-universe.dev",
+        "url": "https://github.com/taxonomicallyinformedannotation/taxonomicallyinformedannotation.r-universe.dev",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 2,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "Adafede/jmzTab-m-webapp",
+        "url": "https://github.com/Adafede/jmzTab-m-webapp",
         "fork": true,
         "citation_cff": false,
         "contributions": 1,
@@ -1027,8 +1245,8 @@
       },
       {
         "forge": "GitHub",
-        "name": "chemkg/chemrof",
-        "url": "https://github.com/chemkg/chemrof",
+        "name": "BlueObelisk/wikidata-chemistry-curation",
+        "url": "https://github.com/BlueObelisk/wikidata-chemistry-curation",
         "fork": false,
         "citation_cff": false,
         "contributions": 1,
@@ -1038,6 +1256,24 @@
         "forge": "GitHub",
         "name": "earth-metabolome-initiative/smarts-evolution",
         "url": "https://github.com/earth-metabolome-initiative/smarts-evolution",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 1,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "lifs-tools/jmzTab-m-webapp",
+        "url": "https://github.com/lifs-tools/jmzTab-m-webapp",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 1,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "lotusnprod/lotus-web",
+        "url": "https://github.com/lotusnprod/lotus-web",
         "fork": false,
         "citation_cff": false,
         "contributions": 1,
@@ -1060,6 +1296,15 @@
         "citation_cff": false,
         "contributions": 1,
         "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "zamboni-lab/masster-format",
+        "url": "https://github.com/zamboni-lab/masster-format",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 1,
+        "mirrors": []
       }
     ]
   },
@@ -1069,13 +1314,13 @@
         "platform": "Rogue Scholar",
         "handle": "Adriano Rutz",
         "url": "https://adafede.github.io",
-        "posts": 1,
+        "posts": 2,
         "citations": 0,
         "self_citations": 0,
         "cited": []
       }
     ],
-    "posts_total": 1,
+    "posts_total": 2,
     "citations": 0,
     "self_citations": 0
   },
