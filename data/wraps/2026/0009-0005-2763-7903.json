@@ -3,11 +3,8 @@
   "year": 2026,
   "name": "William Weber Berrutti",
   "wikidata": null,
-  "generated": "2026-12-07",
+  "generated": "2027-01-01",
   "created": "2026-12-07T10:51:45Z",
-  "missing": [
-    "nanopubs"
-  ],
   "articles": {
     "works_total": 0,
     "journal_articles": 0,
@@ -66,8 +63,8 @@
         "reviews_of": [],
         "license": "cc-by-4.0",
         "version": null,
-        "views": 91,
-        "downloads": 66,
+        "views": 101,
+        "downloads": 80,
         "citations": 0,
         "releases": 2,
         "sources": [
@@ -82,8 +79,8 @@
         "reviews_of": [],
         "license": "cc-by-4.0",
         "version": null,
-        "views": 105,
-        "downloads": 46,
+        "views": 113,
+        "downloads": 54,
         "citations": 0,
         "releases": 2,
         "sources": [
@@ -98,8 +95,8 @@
         "reviews_of": [],
         "license": "cc-by-4.0",
         "version": null,
-        "views": 27,
-        "downloads": 40,
+        "views": 29,
+        "downloads": 51,
         "citations": 0,
         "releases": 1,
         "sources": [
@@ -108,7 +105,12 @@
       }
     ],
     "posters": 0,
-    "poster_list": []
+    "poster_list": [],
+    "nanopubs": {
+      "total": 0,
+      "types": {},
+      "latest": []
+    }
   },
   "citations": {
     "data": {
@@ -160,12 +162,12 @@
         "handle": "wwberrutti@ohai.social",
         "url": "https://ohai.social/@wwberrutti",
         "platform": "fediverse",
-        "followers": 101,
-        "posts": 264,
-        "replies": 171,
-        "boosts_made": 1906,
-        "favourites_received": 263,
-        "boosts_received": 96,
+        "followers": 111,
+        "posts": 274,
+        "replies": 175,
+        "boosts_made": 1984,
+        "favourites_received": 274,
+        "boosts_received": 98,
         "top_post": {
           "url": "https://ohai.social/@wwberrutti/116642060998301840",
           "score": 22,
@@ -179,7 +181,7 @@
         ]
       }
     ],
-    "posts_total": 264,
+    "posts_total": 274,
     "videos_total": 0
   },
   "blogs": {

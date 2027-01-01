@@ -3,10 +3,10 @@
   "year": 2026,
   "name": "Bastian Greshake Tzovaras",
   "wikidata": "Q30561958",
-  "generated": "2026-12-07",
+  "generated": "2027-01-01",
   "created": "2026-12-07T12:51:09Z",
   "articles": {
-    "works_total": 14,
+    "works_total": 13,
     "journal_articles": 3,
     "cc_by_journal_articles": 2,
     "cc_by_list": [
@@ -33,16 +33,16 @@
     },
     "preprints": 0,
     "preprint_list": [],
-    "citations_in_year": 347,
+    "citations_in_year": 390,
     "most_cited_in_year": [
       {
         "title": "A multi-disciplinary perspective on emergent and future innovations in peer review",
         "doi": "10.12688/f1000research.12037.3",
-        "openalex": "https://openalex.org/W4245802241",
+        "openalex": "https://openalex.org/W4238684574",
         "venue": "F1000Research",
         "year": 2017,
         "license": "cc-by",
-        "citations": 69
+        "citations": 89
       },
       {
         "title": "Contours of citizen science: a vignette study",
@@ -51,7 +51,7 @@
         "venue": "Royal Society Open Science",
         "year": 2021,
         "license": "cc-by",
-        "citations": 46
+        "citations": 57
       },
       {
         "title": "Illumina metabarcoding of a soil fungal community",
@@ -60,28 +60,28 @@
         "venue": "Soil Biology and Biochemistry",
         "year": 2013,
         "license": null,
-        "citations": 23
+        "citations": 25
       },
       {
         "title": "Sci-Hub provides access to nearly all scholarly literature",
-        "doi": "10.7554/elife.32822",
+        "doi": "10.21428/cb6ab371.fe311245",
         "openalex": "https://openalex.org/W2785823074",
         "venue": "eLife",
         "year": 2018,
         "license": "cc-by",
-        "citations": 16
+        "citations": 23
       },
       {
-        "title": "Co-designing a wiki-based community knowledge management system for personal science",
-        "doi": "10.1098/rsos.240275",
-        "openalex": "https://openalex.org/W4400439163",
+        "title": "An epistemology for democratic citizen science",
+        "doi": "10.1098/rsos.231100",
+        "openalex": "https://openalex.org/W4388706049",
         "venue": "Royal Society Open Science",
-        "year": 2024,
+        "year": 2023,
         "license": "cc-by",
-        "citations": 14
+        "citations": 16
       }
     ],
-    "blog_posts_left_out": 8
+    "blog_posts_left_out": 9
   },
   "openalex": "A5018956214",
   "methods": {
@@ -156,7 +156,7 @@
         ]
       }
     ],
-    "repositories": 49,
+    "repositories": 54,
     "with_citation_cff": 1,
     "list": [
       {
@@ -170,20 +170,11 @@
       },
       {
         "forge": "Codeberg",
-        "name": "gedankenstuecke/comaps-website",
-        "url": "https://codeberg.org/gedankenstuecke/comaps-website",
-        "fork": true,
-        "citation_cff": false,
-        "contributions": 203,
-        "mirrors": []
-      },
-      {
-        "forge": "Codeberg",
         "name": "gedankenstuecke/pages-source",
         "url": "https://codeberg.org/gedankenstuecke/pages-source",
         "fork": false,
         "citation_cff": false,
-        "contributions": 184,
+        "contributions": 190,
         "mirrors": []
       },
       {
@@ -192,16 +183,16 @@
         "url": "https://codeberg.org/comaps/website",
         "fork": false,
         "citation_cff": false,
-        "contributions": 165,
+        "contributions": 175,
         "mirrors": []
       },
       {
         "forge": "Codeberg",
-        "name": "comaps/comaps",
-        "url": "https://codeberg.org/comaps/comaps",
-        "fork": false,
+        "name": "gedankenstuecke/comaps-website",
+        "url": "https://codeberg.org/gedankenstuecke/comaps-website",
+        "fork": true,
         "citation_cff": false,
-        "contributions": 63,
+        "contributions": 171,
         "mirrors": []
       },
       {
@@ -210,16 +201,16 @@
         "url": "https://codeberg.org/comaps/meta-php",
         "fork": false,
         "citation_cff": false,
-        "contributions": 50,
+        "contributions": 63,
         "mirrors": []
       },
       {
         "forge": "Codeberg",
-        "name": "gedankenstuecke/talks",
-        "url": "https://codeberg.org/gedankenstuecke/talks",
+        "name": "comaps/comaps",
+        "url": "https://codeberg.org/comaps/comaps",
         "fork": false,
         "citation_cff": false,
-        "contributions": 31,
+        "contributions": 62,
         "mirrors": []
       },
       {
@@ -228,7 +219,7 @@
         "url": "https://codeberg.org/comaps/Governance",
         "fork": false,
         "citation_cff": false,
-        "contributions": 26,
+        "contributions": 31,
         "mirrors": []
       },
       {
@@ -251,6 +242,15 @@
       },
       {
         "forge": "Codeberg",
+        "name": "gedankenstuecke/talks",
+        "url": "https://codeberg.org/gedankenstuecke/talks",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 24,
+        "mirrors": []
+      },
+      {
+        "forge": "Codeberg",
         "name": "comaps/communication",
         "url": "https://codeberg.org/comaps/communication",
         "fork": false,
@@ -269,20 +269,29 @@
       },
       {
         "forge": "Codeberg",
-        "name": "gedankenstuecke/comaps-map-distributor",
-        "url": "https://codeberg.org/gedankenstuecke/comaps-map-distributor",
-        "fork": false,
-        "citation_cff": false,
-        "contributions": 18,
-        "mirrors": []
-      },
-      {
-        "forge": "Codeberg",
         "name": "gedankenstuecke/test-old",
         "url": "https://codeberg.org/gedankenstuecke/test-old",
         "fork": false,
         "citation_cff": false,
         "contributions": 15,
+        "mirrors": []
+      },
+      {
+        "forge": "Codeberg",
+        "name": "comaps/subways",
+        "url": "https://codeberg.org/comaps/subways",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 14,
+        "mirrors": []
+      },
+      {
+        "forge": "Codeberg",
+        "name": "gedankenstuecke/comaps-map-distributor",
+        "url": "https://codeberg.org/gedankenstuecke/comaps-map-distributor",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 14,
         "mirrors": []
       },
       {
@@ -332,20 +341,20 @@
       },
       {
         "forge": "Codeberg",
+        "name": "gedankenstuecke/comaps-subways",
+        "url": "https://codeberg.org/gedankenstuecke/comaps-subways",
+        "fork": true,
+        "citation_cff": false,
+        "contributions": 9,
+        "mirrors": []
+      },
+      {
+        "forge": "Codeberg",
         "name": "gedankenstuecke/woodpecker-examples",
         "url": "https://codeberg.org/gedankenstuecke/woodpecker-examples",
         "fork": true,
         "citation_cff": false,
         "contributions": 7,
-        "mirrors": []
-      },
-      {
-        "forge": "Codeberg",
-        "name": "comaps/subways",
-        "url": "https://codeberg.org/comaps/subways",
-        "fork": false,
-        "citation_cff": false,
-        "contributions": 6,
         "mirrors": []
       },
       {
@@ -376,6 +385,15 @@
         "mirrors": []
       },
       {
+        "forge": "GitHub",
+        "name": "mana-venado-tuerto/mana-venado-tuerto.github.io",
+        "url": "https://github.com/mana-venado-tuerto/mana-venado-tuerto.github.io",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 5,
+        "mirrors": []
+      },
+      {
         "forge": "Codeberg",
         "name": "comaps/url-processor",
         "url": "https://codeberg.org/comaps/url-processor",
@@ -395,8 +413,8 @@
       },
       {
         "forge": "Codeberg",
-        "name": "gedankenstuecke/freshrss-xpath-scraping-settings-examples",
-        "url": "https://codeberg.org/gedankenstuecke/freshrss-xpath-scraping-settings-examples",
+        "name": "comaps/.profile",
+        "url": "https://codeberg.org/comaps/.profile",
         "fork": false,
         "citation_cff": false,
         "contributions": 3,
@@ -442,6 +460,15 @@
         "forge": "Codeberg",
         "name": "Codeberg-CI/examples",
         "url": "https://codeberg.org/Codeberg-CI/examples",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 2,
+        "mirrors": []
+      },
+      {
+        "forge": "Codeberg",
+        "name": "comaps/webapp",
+        "url": "https://codeberg.org/comaps/webapp",
         "fork": false,
         "citation_cff": false,
         "contributions": 2,
@@ -521,6 +548,15 @@
       },
       {
         "forge": "Codeberg",
+        "name": "Amatal28/subways",
+        "url": "https://codeberg.org/Amatal28/subways",
+        "fork": true,
+        "citation_cff": false,
+        "contributions": 1,
+        "mirrors": []
+      },
+      {
+        "forge": "Codeberg",
         "name": "Codeberg/blog",
         "url": "https://codeberg.org/Codeberg/blog",
         "fork": false,
@@ -559,6 +595,15 @@
         "forge": "Codeberg",
         "name": "Freeyourgadget/website",
         "url": "https://codeberg.org/Freeyourgadget/website",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 1,
+        "mirrors": []
+      },
+      {
+        "forge": "Codeberg",
+        "name": "gedankenstuecke/freshrss-xpath-scraping-settings-examples",
+        "url": "https://codeberg.org/gedankenstuecke/freshrss-xpath-scraping-settings-examples",
         "fork": false,
         "citation_cff": false,
         "contributions": 1,
@@ -618,11 +663,6 @@
         },
         {
           "wiki": "de",
-          "title": "Alexandra Elbakyan",
-          "url": "https://de.wikipedia.org/wiki/Alexandra_Elbakyan"
-        },
-        {
-          "wiki": "de",
           "title": "Sci-Hub",
           "url": "https://de.wikipedia.org/wiki/Sci-Hub"
         },
@@ -638,33 +678,18 @@
         },
         {
           "wiki": "en",
-          "title": "Serials crisis",
-          "url": "https://en.wikipedia.org/wiki/Serials_crisis"
-        },
-        {
-          "wiki": "en",
-          "title": "Library Genesis",
-          "url": "https://en.wikipedia.org/wiki/Library_Genesis"
-        },
-        {
-          "wiki": "en",
-          "title": "Open access",
-          "url": "https://en.wikipedia.org/wiki/Open_access"
-        },
-        {
-          "wiki": "en",
           "title": "Personal genomics",
           "url": "https://en.wikipedia.org/wiki/Personal_genomics"
         },
         {
           "wiki": "en",
-          "title": "Alexandra Elbakyan",
-          "url": "https://en.wikipedia.org/wiki/Alexandra_Elbakyan"
+          "title": "Scholarly peer review",
+          "url": "https://en.wikipedia.org/wiki/Scholarly_peer_review"
         },
         {
           "wiki": "en",
-          "title": "Scholarly peer review",
-          "url": "https://en.wikipedia.org/wiki/Scholarly_peer_review"
+          "title": "Open access",
+          "url": "https://en.wikipedia.org/wiki/Open_access"
         },
         {
           "wiki": "en",
@@ -703,18 +728,8 @@
         },
         {
           "wiki": "fr",
-          "title": "Alexandra Elbakyan",
-          "url": "https://fr.wikipedia.org/wiki/Alexandra_Elbakyan"
-        },
-        {
-          "wiki": "fr",
           "title": "Sci-Hub",
           "url": "https://fr.wikipedia.org/wiki/Sci-Hub"
-        },
-        {
-          "wiki": "pt",
-          "title": "Library Genesis",
-          "url": "https://pt.wikipedia.org/wiki/Library_Genesis"
         }
       ],
       "works_searched": 150,
@@ -738,17 +753,17 @@
         "handle": "gedankenstuecke@scholar.social",
         "url": "https://scholar.social/@gedankenstuecke",
         "platform": "fediverse",
-        "followers": 2690,
-        "posts": 1608,
-        "replies": 620,
-        "boosts_made": 792,
-        "favourites_received": 12065,
-        "boosts_received": 5682,
+        "followers": 2784,
+        "posts": 1579,
+        "replies": 679,
+        "boosts_made": 817,
+        "favourites_received": 13832,
+        "boosts_received": 6446,
         "top_post": {
           "url": "https://scholar.social/@gedankenstuecke/117255845706181884",
-          "score": 1675,
-          "favourites": 983,
-          "boosts": 692,
+          "score": 1648,
+          "favourites": 981,
+          "boosts": 667,
           "date": "2026-09-12",
           "text": "I still lurk on the r/London subreddit and came across this hilarious piece of activist art which turns a bin into a &quot;smart glasses amnesty bin&quot; that apparently is just across the Ray Ban store. 💅    https://www.  reddit.com/r/london/comments/1  wdqum6/outside_ray_ban_c"
         },
@@ -759,7 +774,7 @@
         ]
       }
     ],
-    "posts_total": 1608,
+    "posts_total": 1579,
     "videos_total": 0
   },
   "blogs": {
@@ -768,8 +783,8 @@
         "platform": "Rogue Scholar",
         "handle": "Bastian Greshake Tzovaras |",
         "url": "https://tzovar.as/",
-        "posts": 17,
-        "citations": 5,
+        "posts": 18,
+        "citations": 6,
         "self_citations": 2,
         "cited": [
           {
@@ -796,8 +811,8 @@
         ]
       }
     ],
-    "posts_total": 17,
-    "citations": 5,
+    "posts_total": 18,
+    "citations": 6,
     "self_citations": 2
   },
   "education": {
@@ -844,7 +859,7 @@
         "sources": [
           "ELIXIR"
         ],
-        "modified": "2026-12-02"
+        "modified": "2026-12-17"
       }
     ],
     "updated_list": [
@@ -858,7 +873,7 @@
         "sources": [
           "ELIXIR"
         ],
-        "modified": "2026-12-02",
+        "modified": "2026-12-17",
         "open": false
       },
       {

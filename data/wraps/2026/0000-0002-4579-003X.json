@@ -3,17 +3,17 @@
   "year": 2026,
   "name": "Danny Garside",
   "wikidata": "Q59150045",
-  "generated": "2026-12-07",
+  "generated": "2027-01-01",
   "created": "2026-12-07T10:33:39Z",
   "articles": {
-    "works_total": 4,
+    "works_total": 3,
     "journal_articles": 0,
     "cc_by_journal_articles": 0,
     "cc_by_list": [],
     "oa_status": {},
     "preprints": 0,
     "preprint_list": [],
-    "citations_in_year": 38,
+    "citations_in_year": 42,
     "most_cited_in_year": [
       {
         "title": "The origin of color categories",
@@ -22,7 +22,7 @@
         "venue": "Proceedings of the National Academy of Sciences",
         "year": 2024,
         "license": "cc-by",
-        "citations": 12
+        "citations": 14
       },
       {
         "title": "A dataset of acoustic measurements from soundscapes collected worldwide during the COVID-19 pandemic",
@@ -31,7 +31,16 @@
         "venue": "Scientific Data",
         "year": 2024,
         "license": "cc-by-nc-nd",
-        "citations": 11
+        "citations": 12
+      },
+      {
+        "title": "How is museum lighting selected? An insight into current practice in UK museums",
+        "doi": "10.1080/19455224.2016.1267025",
+        "openalex": "https://openalex.org/W2584857966",
+        "venue": "Journal of the Institute of Conservation",
+        "year": 2017,
+        "license": "cc-by",
+        "citations": 5
       },
       {
         "title": "Toward next-generation primate neuroscience: A collaboration-based strategic plan for integrative neuroimaging",
@@ -41,15 +50,6 @@
         "year": 2021,
         "license": null,
         "citations": 5
-      },
-      {
-        "title": "How is museum lighting selected? An insight into current practice in UK museums",
-        "doi": "10.1080/19455224.2016.1267025",
-        "openalex": "https://openalex.org/W2584857966",
-        "venue": "Journal of the Institute of Conservation",
-        "year": 2017,
-        "license": "cc-by",
-        "citations": 4
       },
       {
         "title": "A Manifesto for Rewarding and Recognizing Team Infrastructure Roles",
@@ -111,8 +111,8 @@
         "reviews_of": [],
         "license": "cc-by-4.0",
         "version": null,
-        "views": 525,
-        "downloads": 585,
+        "views": 553,
+        "downloads": 619,
         "citations": 0,
         "releases": 2,
         "sources": [
@@ -127,8 +127,8 @@
         "reviews_of": [],
         "license": "cc-by-4.0",
         "version": null,
-        "views": 396,
-        "downloads": 133,
+        "views": 429,
+        "downloads": 145,
         "citations": 0,
         "releases": 2,
         "sources": [
@@ -143,8 +143,8 @@
         "reviews_of": [],
         "license": "cc-by-4.0",
         "version": null,
-        "views": 133,
-        "downloads": 70,
+        "views": 141,
+        "downloads": 85,
         "citations": 0,
         "releases": 1,
         "sources": [
@@ -196,7 +196,7 @@
         ]
       }
     ],
-    "repositories": 21,
+    "repositories": 22,
     "with_citation_cff": 2,
     "list": [
       {
@@ -205,7 +205,7 @@
         "url": "https://github.com/the-turing-way/the-turing-way",
         "fork": false,
         "citation_cff": true,
-        "contributions": 35,
+        "contributions": 38,
         "mirrors": []
       },
       {
@@ -223,7 +223,16 @@
         "url": "https://github.com/da5nsy/da5nsy.github.io",
         "fork": false,
         "citation_cff": false,
-        "contributions": 37,
+        "contributions": 47,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "da5nsy/NYEpresentation2026",
+        "url": "https://github.com/da5nsy/NYEpresentation2026",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 11,
         "mirrors": []
       },
       {
@@ -259,7 +268,7 @@
         "url": "https://github.com/CAKE-DRI/CAKE-DRI.github.io",
         "fork": false,
         "citation_cff": false,
-        "contributions": 3,
+        "contributions": 4,
         "mirrors": []
       },
       {
@@ -407,7 +416,7 @@
     "commons": [],
     "citations": {
       "pages": [],
-      "works_searched": 31,
+      "works_searched": 30,
       "wikipedias": [
         "da",
         "de",
@@ -428,19 +437,19 @@
         "handle": "da5nsy@social.coop",
         "url": "https://social.coop/@da5nsy",
         "platform": "fediverse",
-        "followers": 1504,
-        "posts": 321,
-        "replies": 205,
-        "boosts_made": 663,
-        "favourites_received": 673,
-        "boosts_received": 323,
+        "followers": 1520,
+        "posts": 340,
+        "replies": 219,
+        "boosts_made": 710,
+        "favourites_received": 828,
+        "boosts_received": 492,
         "top_post": {
-          "url": "https://social.coop/@da5nsy/116432516145201849",
-          "score": 75,
-          "favourites": 47,
-          "boosts": 28,
-          "date": "2026-04-19",
-          "text": ""
+          "url": "https://social.coop/@da5nsy/117771976111865375",
+          "score": 223,
+          "favourites": 107,
+          "boosts": 116,
+          "date": "2026-12-12",
+          "text": "Is it possible to run a distributed mastodon server? I&#39;m on a solarpowered mastodon server (  @ da5nsy@solarcene.community   ) , which goes down when the sun isn&#39;t shining (which is great and I love and there&#39;s a certain simple beauty to that) but I&#39;m wondering if"
         },
         "sources": [
           "Wikidata",
@@ -462,7 +471,7 @@
         ]
       }
     ],
-    "posts_total": 321,
+    "posts_total": 340,
     "videos_total": 0
   },
   "blogs": {
@@ -491,7 +500,7 @@
         "sources": [
           "ELIXIR"
         ],
-        "modified": "2026-12-02"
+        "modified": "2026-12-17"
       }
     ],
     "updated_list": [
@@ -505,7 +514,7 @@
         "sources": [
           "ELIXIR"
         ],
-        "modified": "2026-12-02",
+        "modified": "2026-12-17",
         "open": false
       }
     ],

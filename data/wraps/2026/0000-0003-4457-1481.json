@@ -3,10 +3,10 @@
   "year": 2026,
   "name": "Jonathan Swain",
   "wikidata": null,
-  "generated": "2026-12-08",
+  "generated": "2027-01-01",
   "created": "2026-12-08T01:48:27Z",
   "articles": {
-    "works_total": 16,
+    "works_total": 17,
     "journal_articles": 0,
     "cc_by_journal_articles": 0,
     "cc_by_list": [],
@@ -15,7 +15,7 @@
     "preprint_list": [
       {
         "title": "Assessing the state of the art in ADMET prediction: Lessons from the OpenADMET-ExpansionRx community blind challenge",
-        "doi": "10.26434/chemrxiv.15009342/v1",
+        "doi": "10.26434/chemrxiv.15009342/v2",
         "openalex": "https://openalex.org/W7214098325",
         "venue": "ChemRxiv",
         "year": 2026,
@@ -23,15 +23,24 @@
       },
       {
         "title": "Operational insights from the front lines of OpenADMET: lessons from our blind challenges",
-        "doi": "10.26434/chemrxiv.15009105/v1",
+        "doi": "10.26434/chemrxiv.15009105/v2",
         "openalex": "https://openalex.org/W7213943203",
         "venue": "ChemRxiv",
         "year": 2026,
         "license": "cc-by"
       }
     ],
-    "citations_in_year": 22,
+    "citations_in_year": 31,
     "most_cited_in_year": [
+      {
+        "title": "It's the End of the PXR Challenge as We Know It (and I feel fine)",
+        "doi": "10.5281/zenodo.21786098",
+        "openalex": "https://openalex.org/W7172450735",
+        "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+        "year": 2026,
+        "license": "cc-by",
+        "citations": 4
+      },
       {
         "title": "Announcing the next OpenADMET Blind Challenge: Predicting PXR Induction",
         "doi": "10.5281/zenodo.21784673",
@@ -42,10 +51,10 @@
         "citations": 3
       },
       {
-        "title": "It's the End of the PXR Challenge as We Know It (and I feel fine)",
-        "doi": "10.5281/zenodo.21786098",
-        "openalex": "https://openalex.org/W7172450735",
-        "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+        "title": "Assessing the state of the art in ADMET prediction: Lessons from the OpenADMET-ExpansionRx community blind challenge",
+        "doi": "10.26434/chemrxiv.15009342/v2",
+        "openalex": "https://openalex.org/W7214098325",
+        "venue": "ChemRxiv",
         "year": 2026,
         "license": "cc-by",
         "citations": 3
@@ -60,20 +69,11 @@
         "citations": 3
       },
       {
-        "title": "The tryptophan connection: cyclic peptide natural products linked via the tryptophan side chain",
-        "doi": "10.1039/d1np00043h",
-        "openalex": "https://openalex.org/W3202213208",
-        "venue": "Natural Product Reports",
-        "year": 2022,
-        "license": null,
-        "citations": 2
-      },
-      {
-        "title": "H-Bonded Duplexes based on a Phenylacetylene Backbone",
-        "doi": "10.1021/jacs.8b08087",
-        "openalex": "https://openalex.org/W2890416042",
-        "venue": "Journal of the American Chemical Society",
-        "year": 2018,
+        "title": "Announcing OpenADMET's CYP inhibition blind challenge",
+        "doi": "10.5281/zenodo.21789716",
+        "openalex": "https://openalex.org/W7172379367",
+        "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+        "year": 2026,
         "license": "cc-by",
         "citations": 2
       }
@@ -101,9 +101,9 @@
     "written": []
   },
   "data": {
-    "records_total": 8,
+    "records_total": 9,
     "types": {
-      "Text": 5,
+      "Text": 6,
       "Other": 2,
       "Dataset": 1
     },
@@ -115,7 +115,7 @@
       "cc-by-4.0": 1
     },
     "sources": {
-      "Zenodo": 8
+      "Zenodo": 9
     },
     "list": [
       {
@@ -126,8 +126,8 @@
         "reviews_of": [],
         "license": "cc-by-4.0",
         "version": null,
-        "views": 15,
-        "downloads": 73,
+        "views": 24,
+        "downloads": 176,
         "citations": 0,
         "releases": 1,
         "sources": [
@@ -156,9 +156,16 @@
     },
     "software": {
       "outputs": 1,
-      "citations": 0,
+      "citations": 1,
       "self_citations": 0,
-      "cited": []
+      "cited": [
+        {
+          "doi": "10.5281/zenodo.21504225",
+          "title": "OpenADMET/PXR-Challenge-Tutorial: v0.1.0",
+          "citations": 1,
+          "self_citations": 0
+        }
+      ]
     }
   },
   "repositories": {
@@ -171,7 +178,7 @@
         ]
       }
     ],
-    "repositories": 29,
+    "repositories": 30,
     "with_citation_cff": 2,
     "list": [
       {
@@ -243,7 +250,7 @@
         "url": "https://github.com/jonswain/year-in-training",
         "fork": false,
         "citation_cff": false,
-        "contributions": 8,
+        "contributions": 9,
         "mirrors": []
       },
       {
@@ -257,11 +264,20 @@
       },
       {
         "forge": "GitHub",
+        "name": "OpenADMET/openadmet-models",
+        "url": "https://github.com/OpenADMET/openadmet-models",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 7,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
         "name": "jonswain/AoC",
         "url": "https://github.com/jonswain/AoC",
         "fork": false,
         "citation_cff": false,
-        "contributions": 4,
+        "contributions": 5,
         "mirrors": []
       },
       {
@@ -270,7 +286,7 @@
         "url": "https://github.com/jonswain/whau_river_conditions",
         "fork": false,
         "citation_cff": false,
-        "contributions": 3,
+        "contributions": 4,
         "mirrors": []
       },
       {
@@ -279,7 +295,7 @@
         "url": "https://github.com/jonswain/WorkoutMapper",
         "fork": false,
         "citation_cff": false,
-        "contributions": 3,
+        "contributions": 4,
         "mirrors": []
       },
       {
@@ -446,7 +462,7 @@
     "commons": [],
     "citations": {
       "pages": [],
-      "works_searched": 41,
+      "works_searched": 40,
       "wikipedias": [
         "da",
         "de",
@@ -473,21 +489,21 @@
         "handle": "Jon Swain",
         "url": "https://jonswain.github.io/",
         "posts": 2,
-        "citations": 5,
+        "citations": 3,
         "self_citations": 0,
         "cited": [
           {
             "doi": "10.59350/a3xwq-kgr43",
             "title": "Peak Performance or Just Noise?",
             "date": "2026-05-13",
-            "citations": 5,
+            "citations": 3,
             "self_citations": 0
           }
         ]
       }
     ],
     "posts_total": 2,
-    "citations": 5,
+    "citations": 3,
     "self_citations": 0
   },
   "education": {

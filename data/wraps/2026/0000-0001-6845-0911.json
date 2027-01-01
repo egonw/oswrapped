@@ -3,7 +3,7 @@
   "year": 2026,
   "name": "SE Bosch",
   "wikidata": "Q84318509",
-  "generated": "2026-12-07",
+  "generated": "2027-01-01",
   "created": "2026-12-07T07:54:10Z",
   "articles": {
     "works_total": 4,
@@ -13,7 +13,7 @@
     "oa_status": {},
     "preprints": 0,
     "preprint_list": [],
-    "citations_in_year": 260,
+    "citations_in_year": 306,
     "most_cited_in_year": [
       {
         "title": "Shared Neural Mechanisms of Visual Perception and Imagery",
@@ -22,7 +22,7 @@
         "venue": "Trends in Cognitive Sciences",
         "year": 2019,
         "license": null,
-        "citations": 109
+        "citations": 129
       },
       {
         "title": "Vividness of Visual Imagery Depends on the Neural Overlap with Perception in Visual Areas",
@@ -31,7 +31,7 @@
         "venue": "Journal of Neuroscience",
         "year": 2017,
         "license": "cc-by-nc-sa",
-        "citations": 40
+        "citations": 49
       },
       {
         "title": "Differential temporal dynamics during visual imagery and perception",
@@ -40,7 +40,7 @@
         "venue": "eLife",
         "year": 2018,
         "license": "cc-by",
-        "citations": 22
+        "citations": 27
       },
       {
         "title": "Reinstatement of Associative Memories in Early Visual Cortex Is Signaled by the Hippocampus",
@@ -49,7 +49,7 @@
         "venue": "Journal of Neuroscience",
         "year": 2014,
         "license": "cc-by-nc-sa",
-        "citations": 21
+        "citations": 22
       },
       {
         "title": "Convolutional neural network-based encoding and decoding of visual object recognition in space and time",
@@ -110,8 +110,8 @@
         "reviews_of": [],
         "license": "cc-by-4.0",
         "version": "1.0",
-        "views": 254,
-        "downloads": 132,
+        "views": 269,
+        "downloads": 140,
         "citations": 0,
         "releases": 1,
         "sources": [
@@ -126,8 +126,8 @@
         "reviews_of": [],
         "license": "cc-by-4.0",
         "version": "1.0",
-        "views": 94,
-        "downloads": 34,
+        "views": 104,
+        "downloads": 49,
         "citations": 0,
         "releases": 1,
         "sources": [
@@ -142,8 +142,8 @@
         "reviews_of": [],
         "license": "cc-by-4.0",
         "version": null,
-        "views": 165,
-        "downloads": 27,
+        "views": 264,
+        "downloads": 36,
         "citations": 0,
         "releases": 1,
         "sources": [
@@ -215,10 +215,10 @@
         "handle": "sebosch@mas.to",
         "url": "https://mas.to/@sebosch",
         "platform": "fediverse",
-        "followers": 270,
+        "followers": 273,
         "posts": 0,
         "replies": 0,
-        "boosts_made": 229,
+        "boosts_made": 259,
         "favourites_received": 0,
         "boosts_received": 0,
         "top_post": null,

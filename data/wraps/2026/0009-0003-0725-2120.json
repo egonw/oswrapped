@@ -3,12 +3,12 @@
   "year": 2026,
   "name": "Felix Wiegand",
   "wikidata": null,
-  "generated": "2026-12-07",
+  "generated": "2027-01-01",
   "created": "2026-12-07T18:51:08Z",
   "articles": {
-    "works_total": 2,
-    "journal_articles": 1,
-    "cc_by_journal_articles": 1,
+    "works_total": 4,
+    "journal_articles": 2,
+    "cc_by_journal_articles": 2,
     "cc_by_list": [
       {
         "title": "Virus variant quantification with Orthanq",
@@ -17,10 +17,18 @@
         "venue": "BMC Bioinformatics",
         "year": 2026,
         "license": "cc-by"
+      },
+      {
+        "title": "AI-framed evidence labels redirect physician attention and increase expert-concordant selection in multicentre randomised eye-tracking study",
+        "doi": "10.1371/journal.pdig.0001895",
+        "openalex": "https://openalex.org/W7254908478",
+        "venue": "PLOS Digital Health",
+        "year": 2026,
+        "license": "cc-by"
       }
     ],
     "oa_status": {
-      "gold": 1
+      "gold": 2
     },
     "preprints": 0,
     "preprint_list": [],
@@ -88,7 +96,7 @@
       "cited": []
     },
     "software": {
-      "outputs": 1,
+      "outputs": 2,
       "citations": 0,
       "self_citations": 0,
       "cited": []
@@ -109,7 +117,7 @@
     "commons": [],
     "citations": {
       "pages": [],
-      "works_searched": 8,
+      "works_searched": 10,
       "wikipedias": [
         "da",
         "de",

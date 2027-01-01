@@ -3,7 +3,7 @@
   "year": 2026,
   "name": "Charles Tapley Hoyt",
   "wikidata": "Q47475003",
-  "generated": "2026-12-08",
+  "generated": "2027-01-01",
   "created": "2026-12-08T09:15:08Z",
   "articles": {
     "works_total": 45,
@@ -50,7 +50,7 @@
         "license": "cc-by"
       }
     ],
-    "citations_in_year": 1068,
+    "citations_in_year": 1236,
     "most_cited_in_year": [
       {
         "title": "The Human Phenotype Ontology in 2024: phenotypes around the world",
@@ -59,7 +59,7 @@
         "venue": "Nucleic Acids Research",
         "year": 2023,
         "license": "cc-by",
-        "citations": 299
+        "citations": 346
       },
       {
         "title": "Mondo: integrating disease terminology across communities",
@@ -68,7 +68,7 @@
         "venue": "Genetics",
         "year": 2025,
         "license": "cc-by",
-        "citations": 93
+        "citations": 109
       },
       {
         "title": "The role of metadata in reproducible computational research",
@@ -77,16 +77,7 @@
         "venue": "Patterns",
         "year": 2021,
         "license": "cc-by",
-        "citations": 69
-      },
-      {
-        "title": "A review of biomedical datasets relating to drug discovery: a knowledge graph perspective",
-        "doi": "10.1093/bib/bbac404",
-        "openalex": "https://openalex.org/W3132689447",
-        "venue": "Briefings in Bioinformatics",
-        "year": 2022,
-        "license": "cc-by",
-        "citations": 55
+        "citations": 74
       },
       {
         "title": "A Simple Standard for Sharing Ontological Mappings (SSSOM)",
@@ -95,10 +86,19 @@
         "venue": "Database",
         "year": 2022,
         "license": "cc-by",
-        "citations": 48
+        "citations": 70
+      },
+      {
+        "title": "A review of biomedical datasets relating to drug discovery: a knowledge graph perspective",
+        "doi": "10.1093/bib/bbac404",
+        "openalex": "https://openalex.org/W3132689447",
+        "venue": "Briefings in Bioinformatics",
+        "year": 2022,
+        "license": null,
+        "citations": 61
       }
     ],
-    "blog_posts_left_out": 16
+    "blog_posts_left_out": 17
   },
   "openalex": "A5065488553",
   "methods": {
@@ -131,13 +131,13 @@
   },
   "citations": {
     "data": {
-      "outputs": 28,
+      "outputs": 33,
       "citations": 0,
       "self_citations": 0,
       "cited": []
     },
     "software": {
-      "outputs": 19,
+      "outputs": 21,
       "citations": 1,
       "self_citations": 0,
       "cited": [
@@ -161,8 +161,8 @@
         ]
       }
     ],
-    "repositories": 120,
-    "with_citation_cff": 40,
+    "repositories": 124,
+    "with_citation_cff": 43,
     "list": [
       {
         "forge": "GitHub",
@@ -170,7 +170,7 @@
         "url": "https://github.com/biopragmatics/bioregistry",
         "fork": false,
         "citation_cff": true,
-        "contributions": 707,
+        "contributions": 708,
         "mirrors": []
       },
       {
@@ -179,7 +179,7 @@
         "url": "https://github.com/biopragmatics/biomappings",
         "fork": false,
         "citation_cff": true,
-        "contributions": 87,
+        "contributions": 88,
         "mirrors": []
       },
       {
@@ -188,7 +188,7 @@
         "url": "https://github.com/cthoyt/sssom-curator",
         "fork": false,
         "citation_cff": true,
-        "contributions": 80,
+        "contributions": 82,
         "mirrors": []
       },
       {
@@ -197,25 +197,7 @@
         "url": "https://github.com/cthoyt/opencitations-client",
         "fork": false,
         "citation_cff": true,
-        "contributions": 60,
-        "mirrors": []
-      },
-      {
-        "forge": "GitHub",
-        "name": "biopragmatics/semra",
-        "url": "https://github.com/biopragmatics/semra",
-        "fork": false,
-        "citation_cff": true,
-        "contributions": 48,
-        "mirrors": []
-      },
-      {
-        "forge": "GitHub",
-        "name": "data-literacy-alliance/dalia-dif",
-        "url": "https://github.com/data-literacy-alliance/dalia-dif",
-        "fork": false,
-        "citation_cff": true,
-        "contributions": 43,
+        "contributions": 61,
         "mirrors": []
       },
       {
@@ -224,7 +206,25 @@
         "url": "https://github.com/mapping-commons/sssom",
         "fork": false,
         "citation_cff": true,
-        "contributions": 37,
+        "contributions": 51,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "biopragmatics/semra",
+        "url": "https://github.com/biopragmatics/semra",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 49,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "data-literacy-alliance/dalia-dif",
+        "url": "https://github.com/data-literacy-alliance/dalia-dif",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 44,
         "mirrors": []
       },
       {
@@ -242,7 +242,7 @@
         "url": "https://github.com/cthoyt/ror-downloader",
         "fork": false,
         "citation_cff": true,
-        "contributions": 22,
+        "contributions": 23,
         "mirrors": []
       },
       {
@@ -251,7 +251,7 @@
         "url": "https://github.com/cthoyt/wikidata-client",
         "fork": false,
         "citation_cff": true,
-        "contributions": 21,
+        "contributions": 22,
         "mirrors": []
       },
       {
@@ -260,13 +260,22 @@
         "url": "https://github.com/cthoyt/figshare-client",
         "fork": false,
         "citation_cff": true,
-        "contributions": 18,
+        "contributions": 19,
         "mirrors": []
       },
       {
         "forge": "GitHub",
         "name": "cthoyt/jskos",
         "url": "https://github.com/cthoyt/jskos",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 18,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "cthoyt/robot-obo-tool",
+        "url": "https://github.com/cthoyt/robot-obo-tool",
         "fork": false,
         "citation_cff": true,
         "contributions": 17,
@@ -278,16 +287,7 @@
         "url": "https://github.com/cthoyt/pubmed-classifier",
         "fork": false,
         "citation_cff": true,
-        "contributions": 14,
-        "mirrors": []
-      },
-      {
-        "forge": "GitHub",
-        "name": "cthoyt/robot-obo-tool",
-        "url": "https://github.com/cthoyt/robot-obo-tool",
-        "fork": false,
-        "citation_cff": true,
-        "contributions": 12,
+        "contributions": 15,
         "mirrors": []
       },
       {
@@ -296,7 +296,7 @@
         "url": "https://github.com/cthoyt/ontoportal-client",
         "fork": false,
         "citation_cff": true,
-        "contributions": 8,
+        "contributions": 9,
         "mirrors": []
       },
       {
@@ -305,13 +305,22 @@
         "url": "https://github.com/cthoyt/quickstatements-client",
         "fork": false,
         "citation_cff": true,
-        "contributions": 8,
+        "contributions": 9,
         "mirrors": []
       },
       {
         "forge": "GitHub",
         "name": "data-literacy-alliance/oerbservatory",
         "url": "https://github.com/data-literacy-alliance/oerbservatory",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 9,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "ISE-FIZKarlsruhe/ontoink",
+        "url": "https://github.com/ISE-FIZKarlsruhe/ontoink",
         "fork": false,
         "citation_cff": true,
         "contributions": 8,
@@ -332,7 +341,7 @@
         "url": "https://github.com/cthoyt/drugbank-downloader",
         "fork": false,
         "citation_cff": true,
-        "contributions": 6,
+        "contributions": 7,
         "mirrors": []
       },
       {
@@ -341,7 +350,7 @@
         "url": "https://github.com/cthoyt/fairsharing-client",
         "fork": false,
         "citation_cff": true,
-        "contributions": 6,
+        "contributions": 7,
         "mirrors": []
       },
       {
@@ -350,7 +359,16 @@
         "url": "https://github.com/cthoyt/unittest-templates",
         "fork": false,
         "citation_cff": true,
-        "contributions": 6,
+        "contributions": 7,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "cthoyt/curies-processing",
+        "url": "https://github.com/cthoyt/curies-processing",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 5,
         "mirrors": []
       },
       {
@@ -364,17 +382,8 @@
       },
       {
         "forge": "GitHub",
-        "name": "cthoyt/curies-processing",
-        "url": "https://github.com/cthoyt/curies-processing",
-        "fork": false,
-        "citation_cff": true,
-        "contributions": 4,
-        "mirrors": []
-      },
-      {
-        "forge": "GitHub",
-        "name": "ISE-FIZKarlsruhe/ontoink",
-        "url": "https://github.com/ISE-FIZKarlsruhe/ontoink",
+        "name": "cthoyt/semantic-pydantic",
+        "url": "https://github.com/cthoyt/semantic-pydantic",
         "fork": false,
         "citation_cff": true,
         "contributions": 4,
@@ -391,8 +400,44 @@
       },
       {
         "forge": "GitHub",
-        "name": "cthoyt/semantic-pydantic",
-        "url": "https://github.com/cthoyt/semantic-pydantic",
+        "name": "biopragmatics/biosynonyms",
+        "url": "https://github.com/biopragmatics/biosynonyms",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 3,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "cthoyt/clinicaltrials-downloader",
+        "url": "https://github.com/cthoyt/clinicaltrials-downloader",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 3,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "cthoyt/ols-client",
+        "url": "https://github.com/cthoyt/ols-client",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 3,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "cthoyt/pydantic-metamodel",
+        "url": "https://github.com/cthoyt/pydantic-metamodel",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 3,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "cthoyt/sphinx-unpack",
+        "url": "https://github.com/cthoyt/sphinx-unpack",
         "fork": false,
         "citation_cff": true,
         "contributions": 3,
@@ -409,8 +454,17 @@
       },
       {
         "forge": "GitHub",
-        "name": "biopragmatics/biosynonyms",
-        "url": "https://github.com/biopragmatics/biosynonyms",
+        "name": "IUPAC-InChI/InChI",
+        "url": "https://github.com/IUPAC-InChI/InChI",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 3,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "biopragmatics/biolexica",
+        "url": "https://github.com/biopragmatics/biolexica",
         "fork": false,
         "citation_cff": true,
         "contributions": 2,
@@ -418,35 +472,8 @@
       },
       {
         "forge": "GitHub",
-        "name": "cthoyt/ols-client",
-        "url": "https://github.com/cthoyt/ols-client",
-        "fork": false,
-        "citation_cff": true,
-        "contributions": 2,
-        "mirrors": []
-      },
-      {
-        "forge": "GitHub",
-        "name": "cthoyt/pydantic-metamodel",
-        "url": "https://github.com/cthoyt/pydantic-metamodel",
-        "fork": false,
-        "citation_cff": true,
-        "contributions": 2,
-        "mirrors": []
-      },
-      {
-        "forge": "GitHub",
-        "name": "cthoyt/sphinx-unpack",
-        "url": "https://github.com/cthoyt/sphinx-unpack",
-        "fork": false,
-        "citation_cff": true,
-        "contributions": 2,
-        "mirrors": []
-      },
-      {
-        "forge": "GitHub",
-        "name": "y0-causal-inference/eliater",
-        "url": "https://github.com/y0-causal-inference/eliater",
+        "name": "cthoyt/tess-downloader",
+        "url": "https://github.com/cthoyt/tess-downloader",
         "fork": false,
         "citation_cff": true,
         "contributions": 2,
@@ -456,15 +483,6 @@
         "forge": "GitHub",
         "name": "BioDataFuse/pyBiodatafuse",
         "url": "https://github.com/BioDataFuse/pyBiodatafuse",
-        "fork": false,
-        "citation_cff": true,
-        "contributions": 1,
-        "mirrors": []
-      },
-      {
-        "forge": "GitHub",
-        "name": "biopragmatics/biolexica",
-        "url": "https://github.com/biopragmatics/biolexica",
         "fork": false,
         "citation_cff": true,
         "contributions": 1,
@@ -526,20 +544,20 @@
       },
       {
         "forge": "GitHub",
-        "name": "cthoyt/sssom-pydantic",
-        "url": "https://github.com/cthoyt/sssom-pydantic",
+        "name": "y0-causal-inference/eliater",
+        "url": "https://github.com/y0-causal-inference/eliater",
         "fork": false,
-        "citation_cff": false,
-        "contributions": 368,
+        "citation_cff": true,
+        "contributions": 1,
         "mirrors": []
       },
       {
         "forge": "GitHub",
-        "name": "biopragmatics/pyobo",
-        "url": "https://github.com/biopragmatics/pyobo",
+        "name": "cthoyt/sssom-pydantic",
+        "url": "https://github.com/cthoyt/sssom-pydantic",
         "fork": false,
         "citation_cff": false,
-        "contributions": 256,
+        "contributions": 371,
         "mirrors": []
       },
       {
@@ -548,7 +566,16 @@
         "url": "https://github.com/cthoyt/pystow",
         "fork": false,
         "citation_cff": false,
-        "contributions": 245,
+        "contributions": 266,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "biopragmatics/pyobo",
+        "url": "https://github.com/biopragmatics/pyobo",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 261,
         "mirrors": []
       },
       {
@@ -557,7 +584,7 @@
         "url": "https://github.com/biopragmatics/curies",
         "fork": false,
         "citation_cff": false,
-        "contributions": 184,
+        "contributions": 190,
         "mirrors": []
       },
       {
@@ -566,7 +593,7 @@
         "url": "https://github.com/cthoyt/cthoyt.github.io",
         "fork": false,
         "citation_cff": false,
-        "contributions": 142,
+        "contributions": 150,
         "mirrors": []
       },
       {
@@ -575,7 +602,7 @@
         "url": "https://github.com/pykeen/pykeen",
         "fork": false,
         "citation_cff": false,
-        "contributions": 85,
+        "contributions": 88,
         "mirrors": []
       },
       {
@@ -584,7 +611,7 @@
         "url": "https://github.com/cthoyt/cookiecutter-snekpack",
         "fork": false,
         "citation_cff": false,
-        "contributions": 72,
+        "contributions": 76,
         "mirrors": []
       },
       {
@@ -598,6 +625,15 @@
       },
       {
         "forge": "GitHub",
+        "name": "biopragmatics/bioversions",
+        "url": "https://github.com/biopragmatics/bioversions",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 49,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
         "name": "nfdi-de/section-int-wg-landscape",
         "url": "https://github.com/nfdi-de/section-int-wg-landscape",
         "fork": false,
@@ -607,11 +643,11 @@
       },
       {
         "forge": "GitHub",
-        "name": "biopragmatics/bioversions",
-        "url": "https://github.com/biopragmatics/bioversions",
+        "name": "cthoyt/ssslm",
+        "url": "https://github.com/cthoyt/ssslm",
         "fork": false,
         "citation_cff": false,
-        "contributions": 48,
+        "contributions": 44,
         "mirrors": []
       },
       {
@@ -620,16 +656,7 @@
         "url": "https://github.com/cthoyt/functional-owl",
         "fork": false,
         "citation_cff": false,
-        "contributions": 42,
-        "mirrors": []
-      },
-      {
-        "forge": "GitHub",
-        "name": "cthoyt/ssslm",
-        "url": "https://github.com/cthoyt/ssslm",
-        "fork": false,
-        "citation_cff": false,
-        "contributions": 42,
+        "contributions": 43,
         "mirrors": []
       },
       {
@@ -647,13 +674,31 @@
         "url": "https://github.com/biopragmatics/bioontologies",
         "fork": false,
         "citation_cff": false,
-        "contributions": 34,
+        "contributions": 35,
         "mirrors": []
       },
       {
         "forge": "GitHub",
         "name": "cthoyt/pubmed-downloader",
         "url": "https://github.com/cthoyt/pubmed-downloader",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 33,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "nfdi-de/section-metadata-wg-onto",
+        "url": "https://github.com/nfdi-de/section-metadata-wg-onto",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 33,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "nfdi-de/nfdi-sections",
+        "url": "https://github.com/nfdi-de/nfdi-sections",
         "fork": false,
         "citation_cff": false,
         "contributions": 32,
@@ -665,16 +710,7 @@
         "url": "https://github.com/cthoyt/obographs",
         "fork": false,
         "citation_cff": false,
-        "contributions": 30,
-        "mirrors": []
-      },
-      {
-        "forge": "GitHub",
-        "name": "nfdi-de/section-metadata-wg-onto",
-        "url": "https://github.com/nfdi-de/section-metadata-wg-onto",
-        "fork": false,
-        "citation_cff": false,
-        "contributions": 30,
+        "contributions": 31,
         "mirrors": []
       },
       {
@@ -683,16 +719,7 @@
         "url": "https://github.com/NFDI4Chem/basis-set-exchange-ontology",
         "fork": false,
         "citation_cff": false,
-        "contributions": 30,
-        "mirrors": []
-      },
-      {
-        "forge": "GitHub",
-        "name": "nfdi-de/nfdi-sections",
-        "url": "https://github.com/nfdi-de/nfdi-sections",
-        "fork": false,
-        "citation_cff": false,
-        "contributions": 28,
+        "contributions": 31,
         "mirrors": []
       },
       {
@@ -706,11 +733,20 @@
       },
       {
         "forge": "GitHub",
+        "name": "cthoyt/class-resolver",
+        "url": "https://github.com/cthoyt/class-resolver",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 22,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
         "name": "cthoyt/orcid-downloader",
         "url": "https://github.com/cthoyt/orcid-downloader",
         "fork": false,
         "citation_cff": false,
-        "contributions": 20,
+        "contributions": 21,
         "mirrors": []
       },
       {
@@ -724,20 +760,11 @@
       },
       {
         "forge": "GitHub",
-        "name": "cthoyt/class-resolver",
-        "url": "https://github.com/cthoyt/class-resolver",
-        "fork": false,
-        "citation_cff": false,
-        "contributions": 19,
-        "mirrors": []
-      },
-      {
-        "forge": "GitHub",
         "name": "biopragmatics/obo-db-ingest",
         "url": "https://github.com/biopragmatics/obo-db-ingest",
         "fork": false,
         "citation_cff": false,
-        "contributions": 18,
+        "contributions": 19,
         "mirrors": []
       },
       {
@@ -746,7 +773,7 @@
         "url": "https://github.com/cthoyt/sssea",
         "fork": false,
         "citation_cff": false,
-        "contributions": 18,
+        "contributions": 19,
         "mirrors": []
       },
       {
@@ -755,7 +782,7 @@
         "url": "https://github.com/cthoyt/orbital-ontology",
         "fork": false,
         "citation_cff": false,
-        "contributions": 16,
+        "contributions": 17,
         "mirrors": []
       },
       {
@@ -764,7 +791,7 @@
         "url": "https://github.com/cthoyt/zenodo-client",
         "fork": false,
         "citation_cff": false,
-        "contributions": 16,
+        "contributions": 17,
         "mirrors": []
       },
       {
@@ -778,17 +805,17 @@
       },
       {
         "forge": "GitHub",
-        "name": "mapping-commons/semantic-mapping-vocabulary",
-        "url": "https://github.com/mapping-commons/semantic-mapping-vocabulary",
+        "name": "pybel/pybel",
+        "url": "https://github.com/pybel/pybel",
         "fork": false,
         "citation_cff": false,
-        "contributions": 12,
+        "contributions": 13,
         "mirrors": []
       },
       {
         "forge": "GitHub",
-        "name": "pybel/pybel",
-        "url": "https://github.com/pybel/pybel",
+        "name": "mapping-commons/semantic-mapping-vocabulary",
+        "url": "https://github.com/mapping-commons/semantic-mapping-vocabulary",
         "fork": false,
         "citation_cff": false,
         "contributions": 12,
@@ -868,6 +895,15 @@
       },
       {
         "forge": "GitHub",
+        "name": "cthoyt/resume",
+        "url": "https://github.com/cthoyt/resume",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 6,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
         "name": "cthoyt/status-ontology",
         "url": "https://github.com/cthoyt/status-ontology",
         "fork": false,
@@ -895,8 +931,26 @@
       },
       {
         "forge": "GitHub",
-        "name": "cthoyt/resume",
-        "url": "https://github.com/cthoyt/resume",
+        "name": "cthoyt/nih-reporter-downloader",
+        "url": "https://github.com/cthoyt/nih-reporter-downloader",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 5,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "cthoyt/sparql-endpoint-assessment",
+        "url": "https://github.com/cthoyt/sparql-endpoint-assessment",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 5,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "cthoyt/umls-downloader",
+        "url": "https://github.com/cthoyt/umls-downloader",
         "fork": false,
         "citation_cff": false,
         "contributions": 5,
@@ -933,15 +987,6 @@
         "forge": "GitHub",
         "name": "cthoyt/ALGII",
         "url": "https://github.com/cthoyt/ALGII",
-        "fork": false,
-        "citation_cff": false,
-        "contributions": 4,
-        "mirrors": []
-      },
-      {
-        "forge": "GitHub",
-        "name": "cthoyt/umls-downloader",
-        "url": "https://github.com/cthoyt/umls-downloader",
         "fork": false,
         "citation_cff": false,
         "contributions": 4,
@@ -994,6 +1039,15 @@
       },
       {
         "forge": "GitHub",
+        "name": "cthoyt/citation-url",
+        "url": "https://github.com/cthoyt/citation-url",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 3,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
         "name": "information-artifact-ontology/ontology-metadata",
         "url": "https://github.com/information-artifact-ontology/ontology-metadata",
         "fork": false,
@@ -1012,8 +1066,8 @@
       },
       {
         "forge": "GitHub",
-        "name": "bridgedb/datasources",
-        "url": "https://github.com/bridgedb/datasources",
+        "name": "biopragmatics/biolookup",
+        "url": "https://github.com/biopragmatics/biolookup",
         "fork": false,
         "citation_cff": false,
         "contributions": 2,
@@ -1030,8 +1084,8 @@
       },
       {
         "forge": "GitHub",
-        "name": "cthoyt/citation-url",
-        "url": "https://github.com/cthoyt/citation-url",
+        "name": "cthoyt/cob-root-analysis",
+        "url": "https://github.com/cthoyt/cob-root-analysis",
         "fork": false,
         "citation_cff": false,
         "contributions": 2,
@@ -1048,26 +1102,8 @@
       },
       {
         "forge": "GitHub",
-        "name": "Darren01/ont_mm",
-        "url": "https://github.com/Darren01/ont_mm",
-        "fork": false,
-        "citation_cff": false,
-        "contributions": 2,
-        "mirrors": []
-      },
-      {
-        "forge": "GitHub",
         "name": "INCATools/odkcore",
         "url": "https://github.com/INCATools/odkcore",
-        "fork": false,
-        "citation_cff": false,
-        "contributions": 2,
-        "mirrors": []
-      },
-      {
-        "forge": "GitHub",
-        "name": "IUPAC-InChI/InChI",
-        "url": "https://github.com/IUPAC-InChI/InChI",
         "fork": false,
         "citation_cff": false,
         "contributions": 2,
@@ -1084,35 +1120,8 @@
       },
       {
         "forge": "GitHub",
-        "name": "pydantic/pydantic-extra-types",
-        "url": "https://github.com/pydantic/pydantic-extra-types",
-        "fork": false,
-        "citation_cff": false,
-        "contributions": 2,
-        "mirrors": []
-      },
-      {
-        "forge": "GitHub",
-        "name": "python/peps",
-        "url": "https://github.com/python/peps",
-        "fork": false,
-        "citation_cff": false,
-        "contributions": 2,
-        "mirrors": []
-      },
-      {
-        "forge": "GitHub",
-        "name": "ResearchObject/ro-crate",
-        "url": "https://github.com/ResearchObject/ro-crate",
-        "fork": false,
-        "citation_cff": false,
-        "contributions": 2,
-        "mirrors": []
-      },
-      {
-        "forge": "GitHub",
-        "name": "biopragmatics/biolookup",
-        "url": "https://github.com/biopragmatics/biolookup",
+        "name": "bridgedb/datasources",
+        "url": "https://github.com/bridgedb/datasources",
         "fork": false,
         "citation_cff": false,
         "contributions": 1,
@@ -1120,17 +1129,8 @@
       },
       {
         "forge": "GitHub",
-        "name": "biopragmatics/biopragmatics.github.io",
-        "url": "https://github.com/biopragmatics/biopragmatics.github.io",
-        "fork": false,
-        "citation_cff": false,
-        "contributions": 1,
-        "mirrors": []
-      },
-      {
-        "forge": "GitHub",
-        "name": "cthoyt/cob-root-analysis",
-        "url": "https://github.com/cthoyt/cob-root-analysis",
+        "name": "cthoyt/cthoyt",
+        "url": "https://github.com/cthoyt/cthoyt",
         "fork": false,
         "citation_cff": false,
         "contributions": 1,
@@ -1141,6 +1141,15 @@
         "name": "cthoyt/monarch-mapping-commons",
         "url": "https://github.com/cthoyt/monarch-mapping-commons",
         "fork": true,
+        "citation_cff": false,
+        "contributions": 1,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "Darren01/ont_mm",
+        "url": "https://github.com/Darren01/ont_mm",
+        "fork": false,
         "citation_cff": false,
         "contributions": 1,
         "mirrors": []
@@ -1237,6 +1246,33 @@
       },
       {
         "forge": "GitHub",
+        "name": "pydantic/pydantic-extra-types",
+        "url": "https://github.com/pydantic/pydantic-extra-types",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 1,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "python/peps",
+        "url": "https://github.com/python/peps",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 1,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "ResearchObject/ro-crate",
+        "url": "https://github.com/ResearchObject/ro-crate",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 1,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
         "name": "stewardshiplab/contributorpledge",
         "url": "https://github.com/stewardshiplab/contributorpledge",
         "fork": false,
@@ -1262,8 +1298,8 @@
         "reviews_of": [],
         "license": "cc-by-4.0",
         "version": null,
-        "views": 284,
-        "downloads": 78,
+        "views": 311,
+        "downloads": 89,
         "citations": 0,
         "releases": 1,
         "sources": [
@@ -1278,8 +1314,8 @@
         "reviews_of": [],
         "license": "cc-by-4.0",
         "version": null,
-        "views": 71,
-        "downloads": 50,
+        "views": 98,
+        "downloads": 80,
         "citations": 0,
         "releases": 2,
         "sources": [
@@ -1294,8 +1330,8 @@
         "reviews_of": [],
         "license": "cc-by-4.0",
         "version": null,
-        "views": 30,
-        "downloads": 11,
+        "views": 50,
+        "downloads": 23,
         "citations": 0,
         "releases": 1,
         "sources": [
@@ -1313,8 +1349,8 @@
         "reviews_of": [],
         "license": "cc-by-4.0",
         "version": null,
-        "views": 75,
-        "downloads": 50,
+        "views": 86,
+        "downloads": 54,
         "citations": 0,
         "releases": 1,
         "sources": [
@@ -1329,8 +1365,8 @@
         "reviews_of": [],
         "license": "cc-by-4.0",
         "version": null,
-        "views": 191,
-        "downloads": 21,
+        "views": 231,
+        "downloads": 34,
         "citations": 0,
         "releases": 1,
         "sources": [
@@ -1345,7 +1381,7 @@
         "reviews_of": [],
         "license": "cc-by-4.0",
         "version": null,
-        "views": 104,
+        "views": 112,
         "downloads": 7,
         "citations": 0,
         "releases": 1,
@@ -1368,13 +1404,13 @@
       "pages": [
         {
           "wiki": "en",
-          "title": "LinkML",
-          "url": "https://en.wikipedia.org/wiki/LinkML"
+          "title": "Pathway analysis",
+          "url": "https://en.wikipedia.org/wiki/Pathway_analysis"
         },
         {
           "wiki": "en",
-          "title": "Pathway analysis",
-          "url": "https://en.wikipedia.org/wiki/Pathway_analysis"
+          "title": "LinkML",
+          "url": "https://en.wikipedia.org/wiki/LinkML"
         },
         {
           "wiki": "en",
@@ -1428,12 +1464,12 @@
         "handle": "cthoyt@scholar.social",
         "url": "https://scholar.social/@cthoyt",
         "platform": "fediverse",
-        "followers": 501,
-        "posts": 202,
-        "replies": 88,
-        "boosts_made": 38,
-        "favourites_received": 231,
-        "boosts_received": 95,
+        "followers": 504,
+        "posts": 212,
+        "replies": 85,
+        "boosts_made": 40,
+        "favourites_received": 245,
+        "boosts_received": 96,
         "top_post": {
           "url": "https://scholar.social/@cthoyt/116990907673808018",
           "score": 32,
@@ -1449,7 +1485,7 @@
         ]
       }
     ],
-    "posts_total": 202,
+    "posts_total": 212,
     "videos_total": 0
   },
   "blogs": {
@@ -1458,13 +1494,13 @@
         "platform": "Rogue Scholar",
         "handle": "Biopragmatics",
         "url": "https://cthoyt.com/",
-        "posts": 29,
+        "posts": 30,
         "citations": 0,
         "self_citations": 0,
         "cited": []
       }
     ],
-    "posts_total": 29,
+    "posts_total": 30,
     "citations": 0,
     "self_citations": 0
   },
@@ -1501,8 +1537,8 @@
         "reviews_of": [],
         "license": "cc-zero",
         "version": null,
-        "views": 1300,
-        "downloads": 7609,
+        "views": 1357,
+        "downloads": 7917,
         "citations": 0,
         "releases": 1,
         "sources": [
@@ -1517,8 +1553,8 @@
         "reviews_of": [],
         "license": "cc-zero",
         "version": null,
-        "views": 1056,
-        "downloads": 7199,
+        "views": 1114,
+        "downloads": 7515,
         "citations": 0,
         "releases": 1,
         "sources": [
@@ -1533,8 +1569,8 @@
         "reviews_of": [],
         "license": "cc-zero",
         "version": null,
-        "views": 831,
-        "downloads": 6346,
+        "views": 865,
+        "downloads": 6525,
         "citations": 0,
         "releases": 1,
         "sources": [
@@ -1549,8 +1585,8 @@
         "reviews_of": [],
         "license": "cc-zero",
         "version": null,
-        "views": 881,
-        "downloads": 5653,
+        "views": 927,
+        "downloads": 5954,
         "citations": 0,
         "releases": 1,
         "sources": [
@@ -1593,8 +1629,8 @@
         "reviews_of": [],
         "license": "mit-license",
         "version": "v0.15.15",
-        "views": 11352,
-        "downloads": 3557,
+        "views": 11821,
+        "downloads": 3741,
         "citations": 0,
         "releases": 33,
         "sources": [
@@ -1609,8 +1645,8 @@
         "reviews_of": [],
         "license": "mit-license",
         "version": "v0.2.0",
-        "views": 1155,
-        "downloads": 357,
+        "views": 1229,
+        "downloads": 366,
         "citations": 0,
         "releases": 1,
         "sources": [
@@ -1625,8 +1661,8 @@
         "reviews_of": [],
         "license": "apache2.0",
         "version": "v0.2.8",
-        "views": 366,
-        "downloads": 36,
+        "views": 411,
+        "downloads": 44,
         "citations": 0,
         "releases": 2,
         "sources": [
@@ -1655,7 +1691,7 @@
         "sources": [
           "ELIXIR"
         ],
-        "modified": "2026-10-09"
+        "modified": "2026-12-17"
       },
       {
         "title": "OBOAcademy/obook",
@@ -1667,7 +1703,7 @@
         "sources": [
           "ELIXIR"
         ],
-        "modified": "2026-12-02"
+        "modified": "2026-12-11"
       }
     ],
     "updated_list": [
@@ -1681,7 +1717,7 @@
         "sources": [
           "ELIXIR"
         ],
-        "modified": "2026-12-02",
+        "modified": "2026-12-11",
         "open": true
       },
       {
@@ -1694,7 +1730,7 @@
         "sources": [
           "ELIXIR"
         ],
-        "modified": "2026-10-09",
+        "modified": "2026-12-17",
         "open": false
       }
     ],

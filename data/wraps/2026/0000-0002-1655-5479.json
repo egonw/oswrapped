@@ -3,21 +3,13 @@
   "year": 2026,
   "name": "Maria Meier",
   "wikidata": "Q98166289",
-  "generated": "2026-12-09",
+  "generated": "2027-01-01",
   "created": "2026-12-09T08:26:40Z",
   "articles": {
-    "works_total": 19,
-    "journal_articles": 8,
-    "cc_by_journal_articles": 8,
+    "works_total": 18,
+    "journal_articles": 9,
+    "cc_by_journal_articles": 9,
     "cc_by_list": [
-      {
-        "title": "Redox dysregulation, inflammation and mental health in adults with high risk of childhood maltreatment",
-        "doi": "10.1007/s00787-026-03023-5",
-        "openalex": "https://openalex.org/W4411844943",
-        "venue": "European Child & Adolescent Psychiatry",
-        "year": 2026,
-        "license": "cc-by"
-      },
       {
         "title": "Coupled hearts – effect of partner stress on cardiac synchronization",
         "doi": "10.1016/j.biopsycho.2026.109205",
@@ -27,10 +19,10 @@
         "license": "cc-by"
       },
       {
-        "title": "The effect of glucose on cardiac reactivity to a standardized massage in healthy adults",
-        "doi": "10.1016/j.ijpsycho.2026.113367",
-        "openalex": "https://openalex.org/W7140033552",
-        "venue": "International Journal of Psychophysiology",
+        "title": "Different Rhythms, Different Roles: Frequency‐Specific Heart Rate Variability Synchrony During Social Interaction",
+        "doi": "10.1111/psyp.70479",
+        "openalex": "https://openalex.org/W7130819171",
+        "venue": "Psychophysiology",
         "year": 2026,
         "license": "cc-by"
       },
@@ -39,6 +31,22 @@
         "doi": "10.3389/fnetp.2026.1869004",
         "openalex": "https://openalex.org/W7167712128",
         "venue": "Frontiers in Network Physiology",
+        "year": 2026,
+        "license": "cc-by"
+      },
+      {
+        "title": "Redox dysregulation, inflammation and mental health in adults with high risk of childhood maltreatment",
+        "doi": "10.1007/s00787-026-03023-5",
+        "openalex": "https://openalex.org/W4411844943",
+        "venue": "European Child & Adolescent Psychiatry",
+        "year": 2026,
+        "license": "cc-by"
+      },
+      {
+        "title": "The effect of glucose on cardiac reactivity to a standardized massage in healthy adults",
+        "doi": "10.1016/j.ijpsycho.2026.113367",
+        "openalex": "https://openalex.org/W7140033552",
+        "venue": "International Journal of Psychophysiology",
         "year": 2026,
         "license": "cc-by"
       },
@@ -76,24 +84,24 @@
       }
     ],
     "oa_status": {
-      "hybrid": 4,
+      "hybrid": 5,
       "gold": 3,
       "diamond": 1
     },
-    "preprints": 9,
+    "preprints": 3,
     "preprint_list": [
       {
-        "title": "The influence of glucose intake and psychosocial stress on food craving in healthy adults",
-        "doi": "10.31234/osf.io/gc5ue_v3",
-        "openalex": "https://openalex.org/W7160986294",
-        "venue": "PsyArXiv (OSF Preprints)",
+        "title": "Heart Rate Variability Synchronization relates to Trust Decisions during an Economic Investment Game",
+        "doi": "10.21203/rs.3.rs-8927804/v1",
+        "openalex": "https://openalex.org/W7131433931",
+        "venue": "Research Square",
         "year": 2026,
         "license": "cc-by"
       },
       {
-        "title": "Differential effects of childhood maltreatment types and timing on psychopathology in formerly out-of-home placed young adults",
-        "doi": "10.31234/osf.io/2vrjt_v2",
-        "openalex": "https://openalex.org/W7125733312",
+        "title": "The influence of glucose intake and psychosocial stress on food craving in healthy adults",
+        "doi": "10.31234/osf.io/gc5ue_v3",
+        "openalex": "https://openalex.org/W7160986294",
         "venue": "PsyArXiv (OSF Preprints)",
         "year": 2026,
         "license": "cc-by"
@@ -105,57 +113,9 @@
         "venue": "PsyArXiv (OSF Preprints)",
         "year": 2026,
         "license": "cc-by"
-      },
-      {
-        "title": "Different rhythms, different roles: frequency-specific heart rate variability synchrony during social interaction",
-        "doi": "10.22541/au.177165920.08800975/v1",
-        "openalex": "https://openalex.org/W7130819171",
-        "venue": "Authorea",
-        "year": 2026,
-        "license": null
-      },
-      {
-        "title": "Heart Rate Variability Synchronization relates to Trust Decisions during an Economic Investment Game",
-        "doi": "10.21203/rs.3.rs-8927804/v1",
-        "openalex": "https://openalex.org/W7131433931",
-        "venue": "Research Square",
-        "year": 2026,
-        "license": "cc-by"
-      },
-      {
-        "title": "The influence of glucose intake and psychosocial stress on food craving in healthy adults (Sweet Cravings)",
-        "doi": null,
-        "openalex": "https://openalex.org/W7132650584",
-        "venue": "OSF Preprints (OSF Preprints)",
-        "year": 2026,
-        "license": "cc-by"
-      },
-      {
-        "title": "The effect of sugar on the cortisol awakening response (SuCAR)",
-        "doi": "10.17605/osf.io/bh48f",
-        "openalex": "https://openalex.org/W7143359746",
-        "venue": null,
-        "year": 2026,
-        "license": "cc-by"
-      },
-      {
-        "title": "Epigenetic signatures of childhood maltreatment in a high-risk sample - a replication study (LOC-o-met)",
-        "doi": null,
-        "openalex": "https://openalex.org/W7160004828",
-        "venue": "OSF Preprints (OSF Preprints)",
-        "year": 2026,
-        "license": "cc-by"
-      },
-      {
-        "title": "Epigenetic signatures of different types of childhood maltreatment in a high-risk sample: a preregistered replication study",
-        "doi": null,
-        "openalex": "https://openalex.org/W7162614860",
-        "venue": "PsyArXiv (OSF Preprints)",
-        "year": 2026,
-        "license": "cc-by"
       }
     ],
-    "citations_in_year": 294,
+    "citations_in_year": 331,
     "most_cited_in_year": [
       {
         "title": "Enhancing precision in human neuroscience",
@@ -164,7 +124,7 @@
         "venue": "eLife",
         "year": 2023,
         "license": "cc-by",
-        "citations": 27
+        "citations": 30
       },
       {
         "title": "Relaxing effects of virtual environments on the autonomic nervous system indicated by heart rate variability: A systematic review",
@@ -173,7 +133,7 @@
         "venue": "Journal of Environmental Psychology",
         "year": 2023,
         "license": null,
-        "citations": 25
+        "citations": 26
       },
       {
         "title": "Nature-Based Relaxation Videos and Their Effect on Heart Rate Variability",
@@ -182,7 +142,7 @@
         "venue": "Frontiers in Psychology",
         "year": 2022,
         "license": "cc-by",
-        "citations": 20
+        "citations": 21
       },
       {
         "title": "Childhood maltreatment and mental health problems in a 10-year follow-up study of adolescents in youth residential care: A latent transition analysis",
@@ -191,13 +151,13 @@
         "venue": "Development and Psychopathology",
         "year": 2023,
         "license": "cc-by",
-        "citations": 20
+        "citations": 21
       },
       {
-        "title": "Childhood trauma is linked to epigenetic age deceleration in young adults with previous youth residential care placements",
-        "doi": "10.1080/20008066.2024.2379144",
-        "openalex": "https://openalex.org/W4400984075",
-        "venue": "European Journal of Psychotraumatology",
+        "title": "Is boredom a source of noise and/or a confound in behavioral science research?",
+        "doi": "10.1057/s41599-024-02851-7",
+        "openalex": "https://openalex.org/W4392520180",
+        "venue": "Humanities and Social Sciences Communications",
         "year": 2024,
         "license": "cc-by",
         "citations": 17
@@ -241,23 +201,23 @@
     "written": []
   },
   "data": {
-    "records_total": 3,
+    "records_total": 4,
     "types": {
+      "Dataset": 2,
       "StudyRegistration": 1,
-      "Dataset": 1,
       "Software": 1
     },
-    "datasets": 1,
-    "open_datasets": 1,
+    "datasets": 2,
+    "open_datasets": 2,
     "software": 1,
     "software_releases": 1,
     "licenses": {
-      "cc-by-4.0": 1,
+      "cc-by-4.0": 2,
       "none given": 1
     },
     "sources": {
       "DataCite": 1,
-      "Zenodo": 2
+      "Zenodo": 3
     },
     "list": [
       {
@@ -268,8 +228,24 @@
         "reviews_of": [],
         "license": "cc-by-4.0",
         "version": "2026.11.2",
-        "views": 135,
-        "downloads": 126,
+        "views": 250,
+        "downloads": 337,
+        "citations": 0,
+        "releases": 1,
+        "sources": [
+          "Zenodo"
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.25578345",
+        "title": "Data, Code and Output for: \"An experimental investigation of affective and autonomic responding to interpersonal feedback from strangers and close others in personality pathology\"",
+        "type": "Dataset",
+        "publisher": "Zenodo",
+        "reviews_of": [],
+        "license": "cc-by-4.0",
+        "version": null,
+        "views": 21,
+        "downloads": 26,
         "citations": 0,
         "releases": 1,
         "sources": [
@@ -284,8 +260,8 @@
         "reviews_of": [],
         "license": null,
         "version": "0.1.12",
-        "views": 221,
-        "downloads": 39,
+        "views": 237,
+        "downloads": 56,
         "citations": 0,
         "releases": 1,
         "sources": [
@@ -320,7 +296,7 @@
   },
   "citations": {
     "data": {
-      "outputs": 2,
+      "outputs": 3,
       "citations": 0,
       "self_citations": 0,
       "cited": []
@@ -353,7 +329,7 @@
           "url": "https://de.wikipedia.org/wiki/Trier_Social_Stress_Test"
         }
       ],
-      "works_searched": 74,
+      "works_searched": 72,
       "wikipedias": [
         "da",
         "de",
@@ -374,10 +350,10 @@
         "handle": "mariame.bsky.social",
         "platform": "Bluesky",
         "url": "https://bsky.app/profile/mariame.bsky.social",
-        "followers": 1450,
-        "posts": 275,
-        "favourites_received": 924,
-        "boosts_made": 92,
+        "followers": 1455,
+        "posts": 284,
+        "favourites_received": 939,
+        "boosts_made": 94,
         "top_post": {
           "url": "https://bsky.app/profile/mariame.bsky.social/post/3mrrmlyvz6s2m",
           "score": 45,
@@ -392,7 +368,7 @@
         ]
       }
     ],
-    "posts_total": 275,
+    "posts_total": 284,
     "videos_total": 0
   },
   "blogs": {
