@@ -3,7 +3,7 @@
   "year": 2026,
   "name": "Florian Huber",
   "wikidata": "Q60735170",
-  "generated": "2026-12-10",
+  "generated": "2027-01-01",
   "created": "2026-12-10T13:08:20Z",
   "articles": {
     "works_total": 7,
@@ -43,11 +43,11 @@
     "preprint_list": [
       {
         "title": "Bridging MS2 Spectra and Chemical Space: Advances in Spectral Similarity, Molecular Retrieval, and De Novo Structure Discovery",
-        "doi": "10.26434/chemrxiv.15000536/v2",
-        "openalex": "https://openalex.org/W7134274856",
+        "doi": "10.26434/chemrxiv.15000536/v3",
+        "openalex": "https://openalex.org/W7133258598",
         "venue": "ChemRxiv",
         "year": 2026,
-        "license": "cc-by-nc-nd"
+        "license": "cc-by"
       },
       {
         "title": "Beyond the Default: Optimizing Molecular Networking with arteMIS",
@@ -66,7 +66,7 @@
         "license": "cc-by-nc"
       }
     ],
-    "citations_in_year": 1233,
+    "citations_in_year": 1341,
     "most_cited_in_year": [
       {
         "title": "Artificial intelligence for natural product drug discovery",
@@ -75,7 +75,7 @@
         "venue": "Nature Reviews Drug Discovery",
         "year": 2023,
         "license": null,
-        "citations": 299
+        "citations": 350
       },
       {
         "title": "GGIR: A Research Community–Driven Open Source R Package for Generating Physical Activity and Sleep Outcomes From Multi-Day Raw Accelerometer Data",
@@ -83,8 +83,8 @@
         "openalex": "https://openalex.org/W2945073425",
         "venue": "Journal for the Measurement of Physical Behaviour",
         "year": 2019,
-        "license": "other-oa",
-        "citations": 261
+        "license": null,
+        "citations": 279
       },
       {
         "title": "MS2DeepScore: a novel deep learning similarity measure to compare tandem mass spectra",
@@ -93,7 +93,7 @@
         "venue": "Journal of Cheminformatics",
         "year": 2021,
         "license": "cc-by",
-        "citations": 103
+        "citations": 112
       },
       {
         "title": "Spec2Vec: Improved mass spectral similarity scoring through learning of structural relationships",
@@ -102,7 +102,7 @@
         "venue": "PLoS Computational Biology",
         "year": 2021,
         "license": "cc-by",
-        "citations": 97
+        "citations": 108
       },
       {
         "title": "Good practices and recommendations for using and benchmarking computational metabolomics metabolite annotation tools",
@@ -111,7 +111,7 @@
         "venue": "Metabolomics",
         "year": 2022,
         "license": "cc-by",
-        "citations": 73
+        "citations": 83
       }
     ],
     "blog_posts_left_out": 0
@@ -192,8 +192,8 @@
         "reviews_of": [],
         "license": "cc-by-4.0",
         "version": "v1",
-        "views": 359,
-        "downloads": 357,
+        "views": 422,
+        "downloads": 374,
         "citations": 0,
         "releases": 1,
         "sources": [
@@ -208,8 +208,8 @@
         "reviews_of": [],
         "license": "cc-by-4.0",
         "version": null,
-        "views": 30,
-        "downloads": 5,
+        "views": 39,
+        "downloads": 8,
         "citations": 0,
         "releases": 1,
         "sources": [
@@ -224,8 +224,8 @@
         "reviews_of": [],
         "license": "apache2.0",
         "version": "1.0.0",
-        "views": 15323,
-        "downloads": 961,
+        "views": 15457,
+        "downloads": 990,
         "citations": 0,
         "releases": 3,
         "sources": [
@@ -341,7 +341,7 @@
           "url": "https://pt.wikipedia.org/wiki/Migra%C3%A7%C3%A3o_celular"
         }
       ],
-      "works_searched": 64,
+      "works_searched": 60,
       "wikipedias": [
         "da",
         "de",
@@ -362,10 +362,10 @@
         "handle": "me-datapoint.bsky.social",
         "platform": "Bluesky",
         "url": "https://bsky.app/profile/me-datapoint.bsky.social",
-        "followers": 2169,
-        "posts": 31,
-        "favourites_received": 96,
-        "boosts_made": 31,
+        "followers": 2173,
+        "posts": 34,
+        "favourites_received": 104,
+        "boosts_made": 35,
         "top_post": {
           "url": "https://bsky.app/profile/me-datapoint.bsky.social/post/3mq7ydsdtl22r",
           "score": 21,
@@ -380,7 +380,7 @@
         ]
       }
     ],
-    "posts_total": 31,
+    "posts_total": 34,
     "videos_total": 0
   },
   "blogs": {

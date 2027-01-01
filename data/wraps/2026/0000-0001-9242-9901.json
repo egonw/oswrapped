@@ -3,10 +3,10 @@
   "year": 2026,
   "name": "Evgeny A. Pidko",
   "wikidata": "Q43062225",
-  "generated": "2026-12-09",
+  "generated": "2027-01-01",
   "created": "2026-12-09T12:31:11Z",
   "articles": {
-    "works_total": 22,
+    "works_total": 23,
     "journal_articles": 10,
     "cc_by_journal_articles": 9,
     "cc_by_list": [
@@ -35,18 +35,18 @@
         "license": "cc-by"
       },
       {
-        "title": "Topological graphs: a review of some of our achievements and perspectives in physical chemistry and homogeneous catalysis",
-        "doi": "10.5802/crchim.317",
-        "openalex": "https://openalex.org/W4404751393",
-        "venue": "Comptes Rendus Chimie",
-        "year": 2026,
-        "license": "cc-by"
-      },
-      {
         "title": "Origin of the 31 P NMR Chemical Shift in Lewis Acid Adducts of Triethylphosphine Oxide. Does the Gutmann–Beckett Method Relate to Lewis Acid Strength?",
         "doi": "10.1021/jacs.5c17621",
         "openalex": "https://openalex.org/W7147673107",
         "venue": "Journal of the American Chemical Society",
+        "year": 2026,
+        "license": "cc-by"
+      },
+      {
+        "title": "Topological graphs: a review of some of our achievements and perspectives in physical chemistry and homogeneous catalysis",
+        "doi": "10.5802/crchim.317",
+        "openalex": "https://openalex.org/W4404751393",
+        "venue": "Comptes Rendus. Chimie",
         "year": 2026,
         "license": "cc-by"
       },
@@ -88,12 +88,12 @@
       "gold": 3,
       "diamond": 1
     },
-    "preprints": 2,
+    "preprints": 3,
     "preprint_list": [
       {
         "title": "Foundation interatomic potentials learn the practical chemistry they were never taught",
         "doi": "10.26434/chemrxiv.15005743/v2",
-        "openalex": "https://openalex.org/W7169843645",
+        "openalex": "https://openalex.org/W7167576354",
         "venue": "ChemRxiv",
         "year": 2026,
         "license": "cc-by"
@@ -105,9 +105,17 @@
         "venue": "arXiv",
         "year": 2026,
         "license": "cc-by"
+      },
+      {
+        "title": "The Limits of My Language Are the Limits of My Chemistry",
+        "doi": "10.5281/zenodo.25181598",
+        "openalex": "https://openalex.org/W7252240787",
+        "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+        "year": 2026,
+        "license": "cc-by"
       }
     ],
-    "citations_in_year": 2031,
+    "citations_in_year": 2201,
     "most_cited_in_year": [
       {
         "title": "Computational Approach to Molecular Catalysis by 3d Transition Metals: Challenges and Opportunities",
@@ -116,7 +124,7 @@
         "venue": "Chemical Reviews",
         "year": 2018,
         "license": "cc-by-nc-nd",
-        "citations": 84
+        "citations": 85
       },
       {
         "title": "Catalytic (de)hydrogenation promoted by non-precious metals – Co, Fe and Mn: recent advances in an emerging field",
@@ -125,7 +133,7 @@
         "venue": "Chemical Society Reviews",
         "year": 2018,
         "license": "cc-by-nc",
-        "citations": 68
+        "citations": 78
       },
       {
         "title": "Modeling the electrical double layer to understand the reaction environment in a CO 2 electrocatalytic system",
@@ -143,16 +151,16 @@
         "venue": "Nature Communications",
         "year": 2015,
         "license": "cc-by",
-        "citations": 51
+        "citations": 54
       },
       {
-        "title": "Engineering of Transition Metal Catalysts Confined in Zeolites",
-        "doi": "10.1021/acs.chemmater.8b01311",
-        "openalex": "https://openalex.org/W2800021356",
-        "venue": "Chemistry of Materials",
+        "title": "Towards operando computational modeling in heterogeneous catalysis",
+        "doi": "10.1039/c8cs00398j",
+        "openalex": "https://openalex.org/W2890801368",
+        "venue": "Chemical Society Reviews",
         "year": 2018,
-        "license": "cc-by-nc-nd",
-        "citations": 49
+        "license": "cc-by",
+        "citations": 53
       }
     ],
     "blog_posts_left_out": 0
@@ -178,9 +186,10 @@
     "written": []
   },
   "data": {
-    "records_total": 2,
+    "records_total": 3,
     "types": {
-      "Dataset": 2
+      "Dataset": 2,
+      "Text": 1
     },
     "datasets": 2,
     "open_datasets": 2,
@@ -190,7 +199,7 @@
       "cc-by-4.0": 2
     },
     "sources": {
-      "Zenodo": 2
+      "Zenodo": 3
     },
     "list": [
       {
@@ -201,8 +210,8 @@
         "reviews_of": [],
         "license": "cc-by-4.0",
         "version": null,
-        "views": 523,
-        "downloads": 536,
+        "views": 615,
+        "downloads": 1068,
         "citations": 0,
         "releases": 1,
         "sources": [
@@ -217,8 +226,8 @@
         "reviews_of": [],
         "license": "cc-by-4.0",
         "version": null,
-        "views": 297,
-        "downloads": 38,
+        "views": 302,
+        "downloads": 62,
         "citations": 0,
         "releases": 1,
         "sources": [
@@ -253,7 +262,7 @@
   },
   "citations": {
     "data": {
-      "outputs": 115,
+      "outputs": 112,
       "citations": 1,
       "self_citations": 0,
       "cited": [

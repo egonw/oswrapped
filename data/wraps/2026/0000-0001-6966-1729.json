@@ -3,7 +3,7 @@
   "year": 2026,
   "name": "Ronald Visser",
   "wikidata": "Q58529575",
-  "generated": "2026-12-12",
+  "generated": "2027-01-01",
   "created": "2026-12-12T08:25:50Z",
   "articles": {
     "works_total": 5,
@@ -13,7 +13,7 @@
     "oa_status": {},
     "preprints": 0,
     "preprint_list": [],
-    "citations_in_year": 15,
+    "citations_in_year": 17,
     "most_cited_in_year": [
       {
         "title": "On the similarity of tree‐ring patterns: Assessing the influence of semi‐synchronous growth changes on the Gleichläufigkeitskoeffizient for big tree‐ring data sets",
@@ -22,16 +22,7 @@
         "venue": "Archaeometry",
         "year": 2020,
         "license": "cc-by",
-        "citations": 4
-      },
-      {
-        "title": "Imperial timber? Dendrochronological evidence for large-scale road building along the Roman limes in the Netherlands",
-        "doi": "10.1016/j.jas.2014.10.017",
-        "openalex": "https://openalex.org/W2047585437",
-        "venue": "Journal of Archaeological Science",
-        "year": 2014,
-        "license": null,
-        "citations": 2
+        "citations": 5
       },
       {
         "title": "Growing and Felling? Theory and Evidence Related to the Application of Silvicultural Systems in the Roman Period",
@@ -40,6 +31,15 @@
         "venue": "Theoretical Roman Archaeology Journal",
         "year": 2010,
         "license": "cc-by",
+        "citations": 3
+      },
+      {
+        "title": "Imperial timber? Dendrochronological evidence for large-scale road building along the Roman limes in the Netherlands",
+        "doi": "10.1016/j.jas.2014.10.017",
+        "openalex": "https://openalex.org/W2047585437",
+        "venue": "Journal of Archaeological Science",
+        "year": 2014,
+        "license": null,
         "citations": 2
       },
       {
@@ -86,42 +86,22 @@
   "data": {
     "records_total": 4,
     "types": {
-      "Software": 1,
-      "Presentation": 1,
+      "Presentation": 2,
       "Poster": 1,
       "Text": 1
     },
     "datasets": 0,
     "open_datasets": 0,
-    "software": 1,
-    "software_releases": 1,
-    "licenses": {
-      "cc-by-4.0": 1
-    },
+    "software": 0,
+    "software_releases": 0,
+    "licenses": {},
     "sources": {
       "Zenodo": 4
     },
-    "list": [
-      {
-        "doi": "10.5281/zenodo.24775696",
-        "title": "Die römische Holzbeschaffung aus interdisziplinärer Sicht: Herkunft und Transport",
-        "type": "Software",
-        "publisher": "Zenodo",
-        "reviews_of": [],
-        "license": "cc-by-4.0",
-        "version": "1.0",
-        "views": 6,
-        "downloads": 2,
-        "citations": 0,
-        "releases": 1,
-        "sources": [
-          "Zenodo"
-        ]
-      }
-    ]
+    "list": []
   },
   "outreach": {
-    "presentations": 1,
+    "presentations": 2,
     "presentation_list": [
       {
         "doi": "10.5281/zenodo.24370941",
@@ -131,8 +111,24 @@
         "reviews_of": [],
         "license": "cc-by-4.0",
         "version": null,
-        "views": 86,
-        "downloads": 31,
+        "views": 101,
+        "downloads": 41,
+        "citations": 0,
+        "releases": 1,
+        "sources": [
+          "Zenodo"
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.24775696",
+        "title": "Die römische Holzbeschaffung aus interdisziplinärer Sicht: Herkunft und Transport",
+        "type": "Presentation",
+        "publisher": "Zenodo",
+        "reviews_of": [],
+        "license": "cc-by-4.0",
+        "version": "1.0",
+        "views": 13,
+        "downloads": 4,
         "citations": 0,
         "releases": 1,
         "sources": [
@@ -150,8 +146,8 @@
         "reviews_of": [],
         "license": "cc-by-4.0",
         "version": null,
-        "views": 145,
-        "downloads": 69,
+        "views": 156,
+        "downloads": 84,
         "citations": 0,
         "releases": 1,
         "sources": [
@@ -186,7 +182,7 @@
       "cited": []
     },
     "software": {
-      "outputs": 1,
+      "outputs": 0,
       "citations": 0,
       "self_citations": 0,
       "cited": []
@@ -204,7 +200,7 @@
       }
     ],
     "repositories": 10,
-    "with_citation_cff": 5,
+    "with_citation_cff": 6,
     "list": [
       {
         "forge": "GitHub",
@@ -212,7 +208,16 @@
         "url": "https://github.com/Bomenluisteraar/Bomenluisteraar_treetalker",
         "fork": false,
         "citation_cff": true,
-        "contributions": 74,
+        "contributions": 76,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "RonaldVisser/Grounded_R",
+        "url": "https://github.com/RonaldVisser/Grounded_R",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 54,
         "mirrors": []
       },
       {
@@ -249,15 +254,6 @@
         "fork": false,
         "citation_cff": true,
         "contributions": 2,
-        "mirrors": []
-      },
-      {
-        "forge": "GitHub",
-        "name": "RonaldVisser/Grounded_R",
-        "url": "https://github.com/RonaldVisser/Grounded_R",
-        "fork": false,
-        "citation_cff": false,
-        "contributions": 45,
         "mirrors": []
       },
       {
@@ -341,37 +337,13 @@
   "social": {
     "accounts": [
       {
-        "handle": "RonaldVisser@akademienl.social",
-        "url": "https://akademienl.social/@RonaldVisser",
-        "platform": "fediverse",
-        "followers": 86,
-        "posts": 35,
-        "replies": 13,
-        "boosts_made": 43,
-        "favourites_received": 86,
-        "boosts_received": 24,
-        "top_post": {
-          "url": "https://akademienl.social/@RonaldVisser/116335474400956778",
-          "score": 18,
-          "favourites": 11,
-          "boosts": 7,
-          "date": "2026-04-02",
-          "text": null,
-          "not_quoted": "noindex"
-        },
-        "sources": [
-          "Wikidata",
-          "ORCID"
-        ]
-      },
-      {
         "handle": "ronaldvisser.bsky.social",
         "platform": "Bluesky",
         "url": "https://bsky.app/profile/ronaldvisser.bsky.social",
-        "followers": 1920,
-        "posts": 37,
-        "favourites_received": 85,
-        "boosts_made": 47,
+        "followers": 1923,
+        "posts": 45,
+        "favourites_received": 105,
+        "boosts_made": 57,
         "top_post": {
           "url": "https://bsky.app/profile/ronaldvisser.bsky.social/post/3mj4ncd3rmr2n",
           "score": 15,
@@ -386,7 +358,7 @@
         ]
       }
     ],
-    "posts_total": 72,
+    "posts_total": 45,
     "videos_total": 0
   },
   "blogs": {

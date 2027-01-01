@@ -3,10 +3,10 @@
   "year": 2026,
   "name": "Jorge Saturno",
   "wikidata": "Q56881459",
-  "generated": "2026-12-13",
+  "generated": "2027-01-01",
   "created": "2026-12-13T10:53:11Z",
   "articles": {
-    "works_total": 14,
+    "works_total": 13,
     "journal_articles": 2,
     "cc_by_journal_articles": 1,
     "cc_by_list": [
@@ -41,7 +41,7 @@
         "license": "cc-by"
       }
     ],
-    "citations_in_year": 258,
+    "citations_in_year": 280,
     "most_cited_in_year": [
       {
         "title": "The Amazon Tall Tower Observatory (ATTO): overview of pilot measurements on ecosystem ecology, meteorology, trace gases, and aerosols",
@@ -50,7 +50,25 @@
         "venue": "Atmospheric chemistry and physics",
         "year": 2015,
         "license": "cc-by",
-        "citations": 60
+        "citations": 61
+      },
+      {
+        "title": "Mass absorption cross-section of ambient black carbon aerosols - a review",
+        "doi": "10.1038/s41612-025-01288-2",
+        "openalex": "https://openalex.org/W4417434455",
+        "venue": "npj Climate and Atmospheric Science",
+        "year": 2025,
+        "license": "cc-by",
+        "citations": 20
+      },
+      {
+        "title": "Amazon boundary layer aerosol concentration sustained by vertical transport during rainfall",
+        "doi": "10.1038/nature19819",
+        "openalex": "https://openalex.org/W2539196118",
+        "venue": "Nature",
+        "year": 2016,
+        "license": null,
+        "citations": 19
       },
       {
         "title": "Long-term observations of cloud condensation nuclei in the Amazon rain forest – Part 1: Aerosol size distribution, hygroscopicity, and new model parametrizations for CCN prediction",
@@ -62,15 +80,6 @@
         "citations": 18
       },
       {
-        "title": "Amazon boundary layer aerosol concentration sustained by vertical transport during rainfall",
-        "doi": "10.1038/nature19819",
-        "openalex": "https://openalex.org/W2539196118",
-        "venue": "Nature",
-        "year": 2016,
-        "license": null,
-        "citations": 17
-      },
-      {
         "title": "African biomass burning affects aerosol cycling over the Amazon",
         "doi": "10.1038/s43247-023-00795-5",
         "openalex": "https://openalex.org/W4372291580",
@@ -78,15 +87,6 @@
         "year": 2023,
         "license": "cc-by",
         "citations": 17
-      },
-      {
-        "title": "Strong impact of wildfires on the abundance and aging of black carbon in the lowermost stratosphere",
-        "doi": "10.1073/pnas.1806868115",
-        "openalex": "https://openalex.org/W2902829285",
-        "venue": "Proceedings of the National Academy of Sciences",
-        "year": 2018,
-        "license": "cc-by-nc-nd",
-        "citations": 16
       }
     ],
     "blog_posts_left_out": 0
@@ -133,7 +133,9 @@
           "10.5194/ar-2026-33-RC1",
           "10.5194/ar-2026-33-RC2",
           "10.5194/ar-2026-33-RC1",
-          "10.5194/ar-2026-33-RC2"
+          "10.5194/ar-2026-33-RC2",
+          "10.5194/ar-2026-33-AC2",
+          "10.5194/ar-2026-33-AC1"
         ],
         "sources": [
           "Crossref"
@@ -167,8 +169,8 @@
         "reviews_of": [],
         "license": "cc-by-4.0",
         "version": null,
-        "views": 44,
-        "downloads": 28,
+        "views": 59,
+        "downloads": 48,
         "citations": 0,
         "releases": 1,
         "sources": [
@@ -266,7 +268,7 @@
           "url": "https://pt.wikipedia.org/wiki/Amaz%C3%B4nia"
         }
       ],
-      "works_searched": 77,
+      "works_searched": 65,
       "wikipedias": [
         "da",
         "de",
@@ -287,16 +289,16 @@
         "handle": "jorgeluis@mastodon.pub.solar",
         "url": "https://mastodon.pub.solar/@jorgeluis",
         "platform": "fediverse",
-        "followers": 1632,
-        "posts": 173,
-        "replies": 102,
-        "boosts_made": 150,
-        "favourites_received": 385,
-        "boosts_received": 167,
+        "followers": 1627,
+        "posts": 181,
+        "replies": 105,
+        "boosts_made": 159,
+        "favourites_received": 403,
+        "boosts_received": 177,
         "top_post": {
           "url": "https://mastodon.pub.solar/@jorgeluis/115865957899152727",
-          "score": 49,
-          "favourites": 34,
+          "score": 48,
+          "favourites": 33,
           "boosts": 15,
           "date": "2026-01-09",
           "text": null,
@@ -308,7 +310,7 @@
         ]
       }
     ],
-    "posts_total": 173,
+    "posts_total": 181,
     "videos_total": 0
   },
   "blogs": {

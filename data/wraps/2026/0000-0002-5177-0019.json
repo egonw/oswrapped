@@ -3,35 +3,53 @@
   "year": 2026,
   "name": "Kenneth Rioja",
   "wikidata": null,
-  "generated": "2026-12-15",
+  "generated": "2027-01-01",
   "created": "2026-12-15T12:58:26Z",
   "articles": {
-    "works_total": 17,
+    "works_total": 19,
     "journal_articles": 0,
     "cc_by_journal_articles": 0,
     "cc_by_list": [],
     "oa_status": {},
     "preprints": 0,
     "preprint_list": [],
-    "citations_in_year": 25,
+    "citations_in_year": 33,
     "most_cited_in_year": [
       {
         "title": "Unraveling the link between media multitasking and attention across three samples.",
         "doi": "10.1037/tmb0000106",
         "openalex": "https://openalex.org/W4382498745",
-        "venue": "Technology Mind and Behavior",
+        "venue": "Technology, Mind, and Behavior",
         "year": 2023,
         "license": "cc-by-nc-nd",
-        "citations": 20
+        "citations": 21
+      },
+      {
+        "title": "EVERSE Training – A training catalogue for Research Software Engineering curated by EVERSE",
+        "doi": "10.5281/zenodo.18695268",
+        "openalex": "https://openalex.org/W7130561872",
+        "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+        "year": 2026,
+        "license": "cc-by",
+        "citations": 5
       },
       {
         "title": "Attentional modulation as a mechanism for enhanced facial emotion discrimination: The case of action video game players",
         "doi": "10.3758/s13415-022-01055-3",
         "openalex": "https://openalex.org/W4317566632",
-        "venue": "Cognitive Affective & Behavioral Neuroscience",
+        "venue": "Cognitive, Affective, & Behavioral Neuroscience",
         "year": 2023,
         "license": "cc-by",
         "citations": 4
+      },
+      {
+        "title": "MS17: Prototype of a training catalogue made available to the science clusters with feedback collected on the usability by early adopters",
+        "doi": "10.5281/zenodo.20392623",
+        "openalex": "https://openalex.org/W7162435885",
+        "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+        "year": 2026,
+        "license": "cc-by",
+        "citations": 1
       },
       {
         "title": "EVERSE Project: Tools and Resources for Research Software Quality",
@@ -66,10 +84,10 @@
     "written": []
   },
   "data": {
-    "records_total": 19,
+    "records_total": 21,
     "types": {
+      "Presentation": 9,
       "Text": 7,
-      "Presentation": 7,
       "Poster": 3,
       "Software": 2
     },
@@ -82,7 +100,7 @@
       "cc-by-4.0": 1
     },
     "sources": {
-      "Zenodo": 19
+      "Zenodo": 21
     },
     "list": [
       {
@@ -93,8 +111,8 @@
         "reviews_of": [],
         "license": "cc-by-4.0",
         "version": "v1.3",
-        "views": 269,
-        "downloads": 70,
+        "views": 276,
+        "downloads": 71,
         "citations": 0,
         "releases": 1,
         "sources": [
@@ -109,8 +127,8 @@
         "reviews_of": [],
         "license": "cc-zero",
         "version": "v1.1.0",
-        "views": 243,
-        "downloads": 22,
+        "views": 262,
+        "downloads": 23,
         "citations": 0,
         "releases": 2,
         "sources": [
@@ -120,7 +138,7 @@
     ]
   },
   "outreach": {
-    "presentations": 7,
+    "presentations": 9,
     "presentation_list": [
       {
         "doi": "10.5281/zenodo.20553814",
@@ -130,8 +148,8 @@
         "reviews_of": [],
         "license": "cc-by-4.0",
         "version": null,
-        "views": 108,
-        "downloads": 138,
+        "views": 117,
+        "downloads": 154,
         "citations": 0,
         "releases": 1,
         "sources": [
@@ -146,8 +164,24 @@
         "reviews_of": [],
         "license": "cc-by-4.0",
         "version": null,
-        "views": 60,
-        "downloads": 104,
+        "views": 62,
+        "downloads": 117,
+        "citations": 0,
+        "releases": 1,
+        "sources": [
+          "Zenodo"
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.25286302",
+        "title": "Kick-off meeting for Bioconductor into TeSS and Beyond (BITS) Project",
+        "type": "Presentation",
+        "publisher": "Zenodo",
+        "reviews_of": [],
+        "license": "cc-by-4.0",
+        "version": null,
+        "views": 37,
+        "downloads": 101,
         "citations": 0,
         "releases": 1,
         "sources": [
@@ -162,8 +196,8 @@
         "reviews_of": [],
         "license": "cc-by-4.0",
         "version": null,
-        "views": 56,
-        "downloads": 86,
+        "views": 71,
+        "downloads": 99,
         "citations": 0,
         "releases": 1,
         "sources": [
@@ -178,8 +212,8 @@
         "reviews_of": [],
         "license": "cc-by-4.0",
         "version": "1.0",
-        "views": 135,
-        "downloads": 66,
+        "views": 139,
+        "downloads": 73,
         "citations": 0,
         "releases": 1,
         "sources": [
@@ -194,8 +228,8 @@
         "reviews_of": [],
         "license": "cc-by-4.0",
         "version": null,
-        "views": 75,
-        "downloads": 62,
+        "views": 77,
+        "downloads": 71,
         "citations": 0,
         "releases": 1,
         "sources": [
@@ -210,8 +244,8 @@
         "reviews_of": [],
         "license": "cc-by-4.0",
         "version": null,
-        "views": 306,
-        "downloads": 59,
+        "views": 329,
+        "downloads": 64,
         "citations": 0,
         "releases": 1,
         "sources": [
@@ -226,8 +260,24 @@
         "reviews_of": [],
         "license": "cc-by-4.0",
         "version": null,
-        "views": 44,
-        "downloads": 37,
+        "views": 47,
+        "downloads": 49,
+        "citations": 0,
+        "releases": 1,
+        "sources": [
+          "Zenodo"
+        ]
+      },
+      {
+        "doi": "10.5281/zenodo.25292390",
+        "title": "EVERSE Webinar - Capacity Building and Recognition: An Integrated Framework for Research Software Engineering",
+        "type": "Presentation",
+        "publisher": "Zenodo",
+        "reviews_of": [],
+        "license": "cc-by-4.0",
+        "version": null,
+        "views": 33,
+        "downloads": 22,
         "citations": 0,
         "releases": 1,
         "sources": [
@@ -245,8 +295,8 @@
         "reviews_of": [],
         "license": "cc-by-4.0",
         "version": "1.0",
-        "views": 655,
-        "downloads": 188,
+        "views": 695,
+        "downloads": 202,
         "citations": 0,
         "releases": 1,
         "sources": [
@@ -261,7 +311,7 @@
         "reviews_of": [],
         "license": "cc-by-4.0",
         "version": null,
-        "views": 120,
+        "views": 128,
         "downloads": 40,
         "citations": 0,
         "releases": 2,
@@ -277,8 +327,8 @@
         "reviews_of": [],
         "license": "cc-by-4.0",
         "version": "1.0",
-        "views": 40,
-        "downloads": 19,
+        "views": 53,
+        "downloads": 22,
         "citations": 0,
         "releases": 1,
         "sources": [
@@ -340,7 +390,7 @@
           "url": "https://en.wikipedia.org/wiki/Continuous_partial_attention"
         }
       ],
-      "works_searched": 28,
+      "works_searched": 30,
       "wikipedias": [
         "da",
         "de",

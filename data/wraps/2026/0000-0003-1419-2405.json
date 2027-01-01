@@ -3,17 +3,28 @@
   "year": 2026,
   "name": "Martin Fenner",
   "wikidata": "Q30532925",
-  "generated": "2026-12-11",
+  "generated": "2027-01-01",
   "created": "2026-12-11T07:49:15Z",
   "articles": {
-    "works_total": 26,
-    "journal_articles": 0,
-    "cc_by_journal_articles": 0,
-    "cc_by_list": [],
-    "oa_status": {},
+    "works_total": 27,
+    "journal_articles": 1,
+    "cc_by_journal_articles": 1,
+    "cc_by_list": [
+      {
+        "title": "Association of silicon application with rice blast severity and defence responses under natural field conditions",
+        "doi": "10.14719/pst.17860",
+        "openalex": "https://openalex.org/W7250388515",
+        "venue": "Plant Science Today",
+        "year": 2026,
+        "license": "cc-by"
+      }
+    ],
+    "oa_status": {
+      "diamond": 1
+    },
     "preprints": 0,
     "preprint_list": [],
-    "citations_in_year": 409,
+    "citations_in_year": 475,
     "most_cited_in_year": [
       {
         "title": "ORCID: a system to uniquely identify researchers",
@@ -22,7 +33,16 @@
         "venue": "Learned Publishing",
         "year": 2012,
         "license": null,
-        "citations": 89
+        "citations": 125
+      },
+      {
+        "title": "A data citation roadmap for scholarly data repositories",
+        "doi": "10.1038/s41597-019-0031-8",
+        "openalex": "https://openalex.org/W2950860947",
+        "venue": "Scientific Data",
+        "year": 2019,
+        "license": "cc-by",
+        "citations": 36
       },
       {
         "title": "Sharing and reuse of individual participant data from clinical trials: principles and recommendations",
@@ -34,22 +54,13 @@
         "citations": 29
       },
       {
-        "title": "A data citation roadmap for scholarly data repositories",
-        "doi": "10.1038/s41597-019-0031-8",
-        "openalex": "https://openalex.org/W2950860947",
-        "venue": "Scientific Data",
-        "year": 2019,
-        "license": "cc-by",
-        "citations": 27
-      },
-      {
         "title": "Connected Research: The Potential of the PID Graph",
         "doi": "10.1016/j.patter.2020.100180",
         "openalex": "https://openalex.org/W3119243113",
         "venue": "Patterns",
         "year": 2021,
         "license": "cc-by",
-        "citations": 22
+        "citations": 28
       },
       {
         "title": "Recognizing the value of software: a software citation guide",
@@ -58,10 +69,10 @@
         "venue": "F1000Research",
         "year": 2020,
         "license": "cc-by",
-        "citations": 15
+        "citations": 19
       }
     ],
-    "blog_posts_left_out": 19
+    "blog_posts_left_out": 23
   },
   "openalex": "A5069389160",
   "methods": {
@@ -110,8 +121,8 @@
         "reviews_of": [],
         "license": "cc-by-4.0",
         "version": null,
-        "views": 130,
-        "downloads": 193,
+        "views": 147,
+        "downloads": 202,
         "citations": 0,
         "releases": 1,
         "sources": [
@@ -126,8 +137,8 @@
         "reviews_of": [],
         "license": "cc-by-4.0",
         "version": null,
-        "views": 52,
-        "downloads": 0,
+        "views": 57,
+        "downloads": 1,
         "citations": 0,
         "releases": 1,
         "sources": [
@@ -145,8 +156,8 @@
         "reviews_of": [],
         "license": "cc-by-4.0",
         "version": null,
-        "views": 31,
-        "downloads": 18,
+        "views": 44,
+        "downloads": 22,
         "citations": 0,
         "releases": 1,
         "sources": [
@@ -205,7 +216,7 @@
         ]
       }
     ],
-    "repositories": 29,
+    "repositories": 34,
     "with_citation_cff": 2,
     "list": [
       {
@@ -214,7 +225,7 @@
         "url": "https://github.com/front-matter/commonmeta-py",
         "fork": false,
         "citation_cff": true,
-        "contributions": 290,
+        "contributions": 307,
         "mirrors": []
       },
       {
@@ -232,7 +243,7 @@
         "url": "https://github.com/front-matter/invenio-rdm-starter",
         "fork": false,
         "citation_cff": false,
-        "contributions": 367,
+        "contributions": 369,
         "mirrors": []
       },
       {
@@ -242,6 +253,15 @@
         "fork": false,
         "citation_cff": false,
         "contributions": 279,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "front-matter/homepageable",
+        "url": "https://github.com/front-matter/homepageable",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 191,
         "mirrors": []
       },
       {
@@ -300,11 +320,29 @@
       },
       {
         "forge": "GitHub",
+        "name": "front-matter/citeproc",
+        "url": "https://github.com/front-matter/citeproc",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 72,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
         "name": "front-matter/invenio-observability",
         "url": "https://github.com/front-matter/invenio-observability",
         "fork": false,
         "citation_cff": false,
         "contributions": 67,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "front-matter/commonmeta",
+        "url": "https://github.com/front-matter/commonmeta",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 33,
         "mirrors": []
       },
       {
@@ -340,16 +378,25 @@
         "url": "https://github.com/inveniosoftware/invenio-rdm-records",
         "fork": false,
         "citation_cff": false,
-        "contributions": 22,
+        "contributions": 24,
         "mirrors": []
       },
       {
         "forge": "GitHub",
-        "name": "front-matter/homepageable",
-        "url": "https://github.com/front-matter/homepageable",
+        "name": "front-matter/goldmark-citeproc",
+        "url": "https://github.com/front-matter/goldmark-citeproc",
         "fork": false,
         "citation_cff": false,
-        "contributions": 13,
+        "contributions": 21,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "front-matter/blog.rogue-scholar.org",
+        "url": "https://github.com/front-matter/blog.rogue-scholar.org",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 19,
         "mirrors": []
       },
       {
@@ -358,16 +405,7 @@
         "url": "https://github.com/inveniosoftware/inveniosoftware.org",
         "fork": false,
         "citation_cff": false,
-        "contributions": 10,
-        "mirrors": []
-      },
-      {
-        "forge": "GitHub",
-        "name": "front-matter/citeproc",
-        "url": "https://github.com/front-matter/citeproc",
-        "fork": false,
-        "citation_cff": false,
-        "contributions": 9,
+        "contributions": 11,
         "mirrors": []
       },
       {
@@ -417,6 +455,15 @@
       },
       {
         "forge": "GitHub",
+        "name": "front-matter/homebrew-citeproc",
+        "url": "https://github.com/front-matter/homebrew-citeproc",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 2,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
         "name": "front-matter/rdmx",
         "url": "https://github.com/front-matter/rdmx",
         "fork": false,
@@ -431,6 +478,15 @@
         "fork": false,
         "citation_cff": false,
         "contributions": 2,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "front-matter/homebrew-commonmeta",
+        "url": "https://github.com/front-matter/homebrew-commonmeta",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 1,
         "mirrors": []
       },
       {
@@ -544,19 +600,19 @@
         "handle": "mfenner@hachyderm.io",
         "url": "https://hachyderm.io/@mfenner",
         "platform": "fediverse",
-        "followers": 760,
-        "posts": 1,
+        "followers": 763,
+        "posts": 7,
         "replies": 1,
-        "boosts_made": 1,
-        "favourites_received": 1,
-        "boosts_received": 0,
+        "boosts_made": 3,
+        "favourites_received": 5,
+        "boosts_received": 3,
         "top_post": {
-          "url": "https://hachyderm.io/@mfenner/117038328862322378",
-          "score": 1,
-          "favourites": 1,
-          "boosts": 0,
-          "date": "2026-08-04",
-          "text": "@ egonw    I know of WordPress and Ghost, probably more. Static site generators can use   https://  getindiekit.com/     but have not tried that myself."
+          "url": "https://hachyderm.io/@mfenner/117870983130056243",
+          "score": 3,
+          "favourites": 2,
+          "boosts": 1,
+          "date": "2026-12-29",
+          "text": "https://  doi.org/10.53731/5h5mn-gv214"
         },
         "sources": [
           "added by hand",
@@ -567,7 +623,7 @@
         "handle": "mfenner.bsky.social",
         "platform": "Bluesky",
         "url": "https://bsky.app/profile/mfenner.bsky.social",
-        "followers": 508,
+        "followers": 506,
         "posts": 3,
         "favourites_received": 6,
         "boosts_made": 0,
@@ -585,7 +641,7 @@
         ]
       }
     ],
-    "posts_total": 4,
+    "posts_total": 10,
     "videos_total": 0
   },
   "blogs": {
@@ -593,9 +649,9 @@
       {
         "platform": "Rogue Scholar",
         "handle": "Front Matter",
-        "url": "https://blog.front-matter.de/",
-        "posts": 42,
-        "citations": 46,
+        "url": "https://front-matter.de/posts/",
+        "posts": 44,
+        "citations": 51,
         "self_citations": 20,
         "cited": [
           {
@@ -623,6 +679,23 @@
       },
       {
         "platform": "Rogue Scholar",
+        "handle": "Rogue Scholar Blog",
+        "url": "https://blog.rogue-scholar.org",
+        "posts": 1,
+        "citations": 1,
+        "self_citations": 0,
+        "cited": [
+          {
+            "doi": "10.59350/m2z5q-apz13",
+            "title": "Welcome to the Rogue Scholar Blog",
+            "date": "2026-12-28",
+            "citations": 1,
+            "self_citations": 0
+          }
+        ]
+      },
+      {
+        "platform": "Rogue Scholar",
         "handle": "Upstream",
         "url": "https://upstream.force11.org",
         "posts": 1,
@@ -631,8 +704,8 @@
         "cited": []
       }
     ],
-    "posts_total": 43,
-    "citations": 46,
+    "posts_total": 46,
+    "citations": 52,
     "self_citations": 20
   }
 }

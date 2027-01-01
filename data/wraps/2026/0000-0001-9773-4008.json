@@ -3,10 +3,10 @@
   "year": 2026,
   "name": "Andra Waagmeester",
   "wikidata": "Q19845625",
-  "generated": "2026-12-11",
+  "generated": "2027-01-01",
   "created": "2026-12-11T17:51:40Z",
   "articles": {
-    "works_total": 4,
+    "works_total": 5,
     "journal_articles": 0,
     "cc_by_journal_articles": 0,
     "cc_by_list": [],
@@ -30,7 +30,7 @@
         "license": "cc-by"
       }
     ],
-    "citations_in_year": 6099,
+    "citations_in_year": 7392,
     "most_cited_in_year": [
       {
         "title": "The FAIR Guiding Principles for scientific data management and stewardship",
@@ -39,7 +39,7 @@
         "venue": "Scientific Data",
         "year": 2016,
         "license": "cc-by",
-        "citations": 5345
+        "citations": 6543
       },
       {
         "title": "WikiPathways 2024: next generation pathway database",
@@ -48,7 +48,7 @@
         "venue": "Nucleic Acids Research",
         "year": 2023,
         "license": "cc-by",
-        "citations": 293
+        "citations": 319
       },
       {
         "title": "FAIR Principles: Interpretations and Implementation Considerations",
@@ -57,7 +57,7 @@
         "venue": "Data Intelligence",
         "year": 2019,
         "license": "cc-by",
-        "citations": 154
+        "citations": 179
       },
       {
         "title": "WikiPathways: connecting communities",
@@ -66,7 +66,7 @@
         "venue": "Nucleic Acids Research",
         "year": 2020,
         "license": "cc-by",
-        "citations": 100
+        "citations": 111
       },
       {
         "title": "WikiPathways: a multifaceted pathway database bridging metabolomics to other omics research",
@@ -75,7 +75,7 @@
         "venue": "Nucleic Acids Research",
         "year": 2017,
         "license": "cc-by",
-        "citations": 53
+        "citations": 59
       }
     ],
     "blog_posts_left_out": 0
@@ -118,26 +118,44 @@
     "written": []
   },
   "data": {
-    "records_total": 7,
+    "records_total": 8,
     "types": {
       "Poster": 2,
+      "Dataset": 1,
       "Software": 1,
       "Presentation": 1,
       "Event": 1,
       "InteractiveResource": 1,
       "Text": 1
     },
-    "datasets": 0,
+    "datasets": 1,
     "open_datasets": 0,
     "software": 1,
     "software_releases": 1,
     "licenses": {
+      "cc-by-nc-4.0": 1,
       "mit-license": 1
     },
     "sources": {
-      "Zenodo": 7
+      "Zenodo": 8
     },
     "list": [
+      {
+        "doi": "10.5281/zenodo.25103373",
+        "title": "GBIF occurrence records for Montserrat and Suriname (snapshot 2025-02-01) as Parquet and RDF, with an Ontop virtual knowledge graph mapping",
+        "type": "Dataset",
+        "publisher": "Zenodo",
+        "reviews_of": [],
+        "license": "cc-by-nc-4.0",
+        "version": "2025-02-01",
+        "views": 11,
+        "downloads": 8,
+        "citations": 0,
+        "releases": 1,
+        "sources": [
+          "Zenodo"
+        ]
+      },
       {
         "doi": "10.5281/zenodo.23808571",
         "title": "Semantic artifacts for: Making geospatial data FAIR for digital health: a semantic interoperability framework",
@@ -146,8 +164,8 @@
         "reviews_of": [],
         "license": "mit-license",
         "version": "V-1.0.0",
-        "views": 100,
-        "downloads": 31,
+        "views": 110,
+        "downloads": 32,
         "citations": 0,
         "releases": 1,
         "sources": [
@@ -167,8 +185,8 @@
         "reviews_of": [],
         "license": "cc-by-4.0",
         "version": null,
-        "views": 214,
-        "downloads": 108,
+        "views": 230,
+        "downloads": 119,
         "citations": 0,
         "releases": 1,
         "sources": [
@@ -186,8 +204,8 @@
         "reviews_of": [],
         "license": "cc-by-4.0",
         "version": null,
-        "views": 88,
-        "downloads": 58,
+        "views": 94,
+        "downloads": 61,
         "citations": 0,
         "releases": 1,
         "sources": [
@@ -202,7 +220,7 @@
         "reviews_of": [],
         "license": "cc-by-4.0",
         "version": null,
-        "views": 85,
+        "views": 100,
         "downloads": 26,
         "citations": 0,
         "releases": 1,
@@ -230,8 +248,8 @@
         "license": "cc-by-4.0",
         "publisher": "Zenodo",
         "kind": null,
-        "views": 78,
-        "downloads": 32,
+        "views": 82,
+        "downloads": 35,
         "sources": [
           "Zenodo"
         ]
@@ -245,20 +263,44 @@
         "license": "cc-by-4.0",
         "publisher": "Zenodo",
         "kind": null,
-        "views": 78,
-        "downloads": 32,
+        "views": 82,
+        "downloads": 35,
         "sources": [
           "Zenodo"
         ],
         "open": true
+      },
+      {
+        "title": "Koetai/scopoli",
+        "url": "https://koetai.github.io/scopoli/",
+        "doi": null,
+        "license": null,
+        "publisher": "Glittr.org",
+        "kind": null,
+        "sources": [
+          "ELIXIR"
+        ],
+        "open": false
       }
     ],
-    "resources": 1,
+    "resources": 2,
     "open": 1,
-    "downloads": 32,
+    "downloads": 35,
     "oersi": [],
     "dalia": [],
-    "elixir": [],
+    "elixir": [
+      {
+        "title": "Koetai/scopoli",
+        "url": "https://koetai.github.io/scopoli/",
+        "doi": null,
+        "license": null,
+        "publisher": "Glittr.org",
+        "kind": null,
+        "sources": [
+          "ELIXIR"
+        ]
+      }
+    ],
     "elixir_updated": [
       {
         "title": "OBOAcademy/obook",
@@ -270,7 +312,7 @@
         "sources": [
           "ELIXIR"
         ],
-        "modified": "2026-12-02"
+        "modified": "2026-12-11"
       }
     ],
     "updated_list": [
@@ -284,7 +326,7 @@
         "sources": [
           "ELIXIR"
         ],
-        "modified": "2026-12-02",
+        "modified": "2026-12-11",
         "open": true
       }
     ],
@@ -292,7 +334,7 @@
   },
   "citations": {
     "data": {
-      "outputs": 38,
+      "outputs": 39,
       "citations": 0,
       "self_citations": 0,
       "cited": []
@@ -321,7 +363,7 @@
         ]
       }
     ],
-    "repositories": 58,
+    "repositories": 59,
     "with_citation_cff": 14,
     "list": [
       {
@@ -362,20 +404,20 @@
       },
       {
         "forge": "GitHub",
+        "name": "AmsterdamUMC/Ontop4OMOP",
+        "url": "https://github.com/AmsterdamUMC/Ontop4OMOP",
+        "fork": false,
+        "citation_cff": true,
+        "contributions": 17,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
         "name": "LeanFDP/staticfdp-vp",
         "url": "https://github.com/LeanFDP/staticfdp-vp",
         "fork": false,
         "citation_cff": true,
         "contributions": 15,
-        "mirrors": []
-      },
-      {
-        "forge": "GitHub",
-        "name": "AmsterdamUMC/Ontop4OMOP",
-        "url": "https://github.com/AmsterdamUMC/Ontop4OMOP",
-        "fork": false,
-        "citation_cff": true,
-        "contributions": 14,
         "mirrors": []
       },
       {
@@ -461,6 +503,15 @@
       },
       {
         "forge": "GitHub",
+        "name": "Koetai/biodiversity-fdp",
+        "url": "https://github.com/Koetai/biodiversity-fdp",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 46,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
         "name": "Koetai/koetai-platform",
         "url": "https://github.com/Koetai/koetai-platform",
         "fork": false,
@@ -469,18 +520,18 @@
         "mirrors": []
       },
       {
-        "forge": "Codeberg",
-        "name": "andrawaag/koetai-platform",
-        "url": "https://codeberg.org/andrawaag/koetai-platform",
-        "fork": false,
-        "citation_cff": false,
-        "contributions": 36,
-        "mirrors": []
-      },
-      {
         "forge": "GitHub",
         "name": "frontdemer/frontdemercerbere.github.io",
         "url": "https://github.com/frontdemer/frontdemercerbere.github.io",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 37,
+        "mirrors": []
+      },
+      {
+        "forge": "Codeberg",
+        "name": "andrawaag/koetai-platform",
+        "url": "https://codeberg.org/andrawaag/koetai-platform",
         "fork": false,
         "citation_cff": false,
         "contributions": 36,
@@ -517,8 +568,8 @@
       },
       {
         "forge": "GitHub",
-        "name": "Koetai/biodiversity-fdp",
-        "url": "https://github.com/Koetai/biodiversity-fdp",
+        "name": "LeanFDP/fdp-index",
+        "url": "https://github.com/LeanFDP/fdp-index",
         "fork": false,
         "citation_cff": false,
         "contributions": 31,
@@ -526,11 +577,20 @@
       },
       {
         "forge": "GitHub",
-        "name": "LeanFDP/fdp-index",
-        "url": "https://github.com/LeanFDP/fdp-index",
+        "name": "AmsterdamUMC/ontop-vkg-tutorial",
+        "url": "https://github.com/AmsterdamUMC/ontop-vkg-tutorial",
         "fork": false,
         "citation_cff": false,
-        "contributions": 31,
+        "contributions": 27,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "LeanFDP/fdp-ecosystem-template",
+        "url": "https://github.com/LeanFDP/fdp-ecosystem-template",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 27,
         "mirrors": []
       },
       {
@@ -549,15 +609,6 @@
         "fork": false,
         "citation_cff": false,
         "contributions": 24,
-        "mirrors": []
-      },
-      {
-        "forge": "GitHub",
-        "name": "LeanFDP/fdp-ecosystem-template",
-        "url": "https://github.com/LeanFDP/fdp-ecosystem-template",
-        "fork": false,
-        "citation_cff": false,
-        "contributions": 23,
         "mirrors": []
       },
       {
@@ -585,15 +636,6 @@
         "fork": false,
         "citation_cff": false,
         "contributions": 20,
-        "mirrors": []
-      },
-      {
-        "forge": "GitHub",
-        "name": "AmsterdamUMC/ontop-vkg-tutorial",
-        "url": "https://github.com/AmsterdamUMC/ontop-vkg-tutorial",
-        "fork": false,
-        "citation_cff": false,
-        "contributions": 19,
         "mirrors": []
       },
       {
@@ -843,6 +885,15 @@
         "forge": "GitHub",
         "name": "ERDERA/ordolineage",
         "url": "https://github.com/ERDERA/ordolineage",
+        "fork": false,
+        "citation_cff": false,
+        "contributions": 1,
+        "mirrors": []
+      },
+      {
+        "forge": "GitHub",
+        "name": "perma-id/w3id.org",
+        "url": "https://github.com/perma-id/w3id.org",
         "fork": false,
         "citation_cff": false,
         "contributions": 1,
@@ -1354,13 +1405,13 @@
         },
         {
           "wiki": "en",
-          "title": "BioCompute Object",
-          "url": "https://en.wikipedia.org/wiki/BioCompute_Object"
+          "title": "International Neuroinformatics Coordinating Facility",
+          "url": "https://en.wikipedia.org/wiki/International_Neuroinformatics_Coordinating_Facility"
         },
         {
           "wiki": "en",
-          "title": "International Neuroinformatics Coordinating Facility",
-          "url": "https://en.wikipedia.org/wiki/International_Neuroinformatics_Coordinating_Facility"
+          "title": "BioCompute Object",
+          "url": "https://en.wikipedia.org/wiki/BioCompute_Object"
         },
         {
           "wiki": "en",
@@ -1424,13 +1475,13 @@
         },
         {
           "wiki": "en",
-          "title": "LinkML",
-          "url": "https://en.wikipedia.org/wiki/LinkML"
+          "title": "Altmetrics",
+          "url": "https://en.wikipedia.org/wiki/Altmetrics"
         },
         {
           "wiki": "en",
-          "title": "Altmetrics",
-          "url": "https://en.wikipedia.org/wiki/Altmetrics"
+          "title": "LinkML",
+          "url": "https://en.wikipedia.org/wiki/LinkML"
         },
         {
           "wiki": "fr",
@@ -1483,7 +1534,7 @@
           "url": "https://pt.wikipedia.org/wiki/Wikidata"
         }
       ],
-      "works_searched": 117,
+      "works_searched": 118,
       "wikipedias": [
         "da",
         "de",
@@ -1504,7 +1555,7 @@
         "handle": "Andrawaag@genomic.social",
         "url": "https://genomic.social/@Andrawaag",
         "platform": "fediverse",
-        "followers": 199,
+        "followers": 200,
         "posts": 0,
         "replies": 0,
         "boosts_made": 0,
